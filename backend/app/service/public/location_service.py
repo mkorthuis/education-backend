@@ -5,14 +5,15 @@ from sqlalchemy.orm import selectinload
 from sqlmodel import Session, func, select
 from fastapi import HTTPException
 
-from app.model.location import SAU, District, Region, SchoolType, Grade, Town, School
+from app.model.location import SAU, District, Region, SchoolType, Grade, Town, School, SchoolGradeLink
+from app.model.reference import DistrictService, OutsideSchool
 from app.model.assessment import AssessmentSchool
 from app.model.enrollment import SchoolEnrollment
 from app.model.outcome import SchoolGraduationCohort
 from app.model.safety import SchoolBullying, SchoolHarassment, SchoolRestraint, SchoolSafety, SchoolSeclusion, SchoolTruancy
 from app.schema.location_schema import (
     SAUGet, DistrictGet, RegionGet, SchoolTypeGet, 
-    GradeGet, TownGet, SchoolGet
+    GradeGet, TownGet, SchoolGet, DistrictServiceGet, ReceivingSchoolGet
 )
 
 # The topics a school's own figures come in, with the tables that hold them (a school has safety
@@ -24,6 +25,8 @@ SCHOOL_TOPICS = {
     "safety": [SchoolSafety, SchoolHarassment, SchoolTruancy, SchoolBullying, SchoolRestraint, SchoolSeclusion],
 }
 GRADE_12_ID = 14
+# The grades table's id for kindergarten: a grade's number (0 for kindergarten) is its id less this
+KINDERGARTEN_ID = 2
 
 
 class LocationService:
@@ -373,5 +376,65 @@ class LocationService:
         
         # Create TownGet object from dictionary using Pydantic v2 method
         return TownGet.model_validate(town_dict)
+
+    def get_district_service(self, session: Session, district_id: int, today: Optional[date] = None) -> List[DistrictServiceGet]:
+        """
+        Where a district sends its students for the grades it doesn't run: its arrangements in effect, and those
+        already signed to start later. One without an end date is taken to be in effect; one that has ended is left
+        out. A contract and its signed renewal (the same place, grades and arrangement) are one, ending when the
+        renewal does. A New Hampshire district comes with its current schools that teach the grades.
+        """
+        if not session.get(District, district_id):
+            raise HTTPException(status_code=404, detail="District not found")
+        today = today or date.today()
+        rows = session.exec(select(DistrictService).where(DistrictService.district_id_fk == district_id)).all()
+        groups: Dict[tuple, List[DistrictService]] = defaultdict(list)
+        for row in rows:
+            if row.ends is None or row.ends >= today:
+                groups[(row.receiving_district_id_fk, row.outside_school_id_fk, row.grade_low, row.grade_high, row.arrangement)].append(row)
+        district_ids = {key[0] for key in groups if key[0]}
+        outside_ids = {key[1] for key in groups if key[1]}
+        districts = {d.id: d for d in session.exec(select(District).where(District.id.in_(district_ids))).all()} if district_ids else {}
+        outside = {o.id: o for o in session.exec(select(OutsideSchool).where(OutsideSchool.id.in_(outside_ids))).all()} if outside_ids else {}
+        teaching = self._school_grades(session, district_ids)
+
+        result = []
+        for (receiving_id, outside_id, low, high, arrangement), group in groups.items():
+            # The contract in effect, or (none yet) the first to start; a signed renewal extends it
+            started = sorted((r for r in group if r.starts is None or r.starts <= today), key=lambda r: r.starts or date.min)
+            first = started[0] if started else min(group, key=lambda r: r.starts)
+            ends = None if any(r.ends is None for r in group) else max(r.ends for r in group)
+            receiving, school = districts.get(receiving_id), outside.get(outside_id)
+            schools = []
+            for school_id, name, grades in teaching.get(receiving_id, []):
+                taught = sorted(g for g in grades if low <= g <= high)
+                if taught:
+                    schools.append(ReceivingSchoolGet(id=school_id, name=name.strip(), grade_low=taught[0], grade_high=taught[-1]))
+            result.append(DistrictServiceGet(
+                grade_low=low, grade_high=high, arrangement=arrangement, starts=first.starts, ends=ends,
+                upcoming=not started, source_url=first.source_url,
+                receiving_district_id=receiving_id, receiving_district_name=receiving.name if receiving else None,
+                outside_school_name=school.name if school else None, outside_school_state=school.state if school else None,
+                outside_school_url=school.url if school else None,
+                schools=sorted(schools, key=lambda s: (s.grade_low, s.name)),
+            ))
+        return sorted(result, key=lambda s: (s.grade_low, s.upcoming, s.receiving_district_name or s.outside_school_name or ''))
+
+    def _school_grades(self, session: Session, district_ids: set) -> Dict[int, List[tuple]]:
+        """Each district's current schools, as (id, name, the grades it teaches by number), kindergarten to grade 12"""
+        if not district_ids:
+            return {}
+        statement = (select(School.id, School.name, School.district_id_fk, SchoolGradeLink.grade_id_fk)
+                     .join(SchoolGradeLink, SchoolGradeLink.school_id_fk == School.id)
+                     .where(School.district_id_fk.in_(district_ids), School.is_current))
+        grades: Dict[tuple, set] = defaultdict(set)
+        for school_id, name, district_id, grade_id in session.exec(statement).all():
+            grade = grade_id - KINDERGARTEN_ID
+            if 0 <= grade <= 12:
+                grades[(district_id, school_id, name)].add(grade)
+        by_district: Dict[int, List[tuple]] = defaultdict(list)
+        for (district_id, school_id, name), taught in grades.items():
+            by_district[district_id].append((school_id, name, taught))
+        return by_district
 
 location_service = LocationService() 

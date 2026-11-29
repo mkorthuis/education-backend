@@ -4,7 +4,7 @@ from typing import List, Optional
 from app.api.v1.deps import SessionDep
 from app.schema.location_schema import (
     SAUGet, DistrictGet, RegionGet, SchoolTypeGet, 
-    GradeGet, TownGet, SchoolGet
+    GradeGet, TownGet, SchoolGet, DistrictServiceGet
 )
 from app.service.public.location_service import location_service
 from app.core.cache import cache_response
@@ -59,6 +59,17 @@ def get_districts(
 @cache_response("location_district_by_id")
 def get_district(district_id: int, session: SessionDep):
     return location_service.get_district_by_id(session=session, district_id=district_id)
+
+@router.get("/district/{district_id}/receiving",
+    response_model=List[DistrictServiceGet],
+    summary="Where a district sends its students",
+    description="The schools and districts a district's students attend for the grades it doesn't run, under the "
+                "arrangements in effect (a contract with no end date is taken to be in effect) or already signed, "
+                "with the receiving district's schools that teach those grades",
+    response_description="Arrangements by grade, with their receiving schools")
+@cache_response("location_district_receiving")
+def get_district_receiving(district_id: int, session: SessionDep):
+    return location_service.get_district_service(session=session, district_id=district_id)
 
 @router.get("/school", 
     response_model=List[SchoolGet],

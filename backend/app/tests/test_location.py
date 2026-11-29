@@ -6,15 +6,18 @@ run against the local database after `alembic upgrade head`:
     docker exec -w /app education-backend-backend-1 python -m unittest app.tests.test_location -v
 """
 import unittest
+from datetime import date
 
 import pandas as pd
 from fastapi.testclient import TestClient
 from sqlalchemy import text
+from sqlmodel import Session
 
 from app.core.config import settings
 from app.core.db import engine
 from app.etl import location
 from app.main import app
+from app.service.public.location_service import location_service
 
 CONFIG = location.load_config(location.CONFIG)
 
@@ -170,6 +173,43 @@ class LocationApiTests(unittest.TestCase):
         self.assertTrue(every & boards, "charter boards have district rows")
         self.assertFalse(districts & boards)
         self.assertEqual(districts, every - boards - {d["id"] for d in self.get("location/district", kind="private")})
+
+    # Where a district sends its students for the grades it doesn't run (district_service)
+    JACKSON, CHESTER, FREMONT, HOLLIS, WARREN = 271, 93, 189, 259, 549
+
+    def receiving(self, district_id):
+        return {(r["receiving_district_name"] or r["outside_school_name"], r["grade_low"], r["grade_high"]): r
+                for r in self.get(f"location/district/{district_id}/receiving")}
+
+    def test_a_district_shows_the_schools_its_students_attend_under_its_contracts(self):
+        jackson = self.receiving(self.JACKSON)
+        self.assertEqual(set(jackson), {("Bartlett", 7, 8), ("Conway", 9, 12), ("Fryeburg Academy", 9, 12)})
+        bartlett = jackson[("Bartlett", 7, 8)]
+        self.assertEqual((bartlett["arrangement"], bartlett["ends"]), ("tuition_contract", "2029-06-30"))
+        self.assertEqual([(s["name"], s["grade_low"], s["grade_high"]) for s in bartlett["schools"]], [("Josiah Bartlett Elementary School", 7, 8)])
+        # The 2003 contract and its signed renewal are one, ending with the renewal
+        conway = jackson[("Conway", 9, 12)]
+        self.assertEqual((conway["starts"], conway["ends"], conway["upcoming"]), ("2006-07-01", "2032-06-30", False))
+        self.assertEqual([s["name"] for s in conway["schools"]], ["Kennett High School"])
+        # Signed, starting in 2027: a school outside the state, with its site
+        fryeburg = jackson[("Fryeburg Academy", 9, 12)]
+        self.assertEqual((fryeburg["upcoming"], fryeburg["starts"], fryeburg["outside_school_state"]), (True, "2027-07-01", "ME"))
+        self.assertTrue(fryeburg["outside_school_url"].startswith("https://"))
+        self.assertEqual(self.receiving(self.CHESTER)[("Pinkerton Academy", 9, 12)]["schools"][0]["name"], "Pinkerton Academy")
+
+    def test_an_arrangement_without_an_end_date_is_in_effect_and_an_ended_one_is_not(self):
+        hollis = self.receiving(self.HOLLIS)[("Hollis-Brookline Cooperative", 7, 12)]
+        self.assertEqual((hollis["arrangement"], hollis["ends"]), ("cooperative", None))
+        self.assertEqual([s["name"] for s in hollis["schools"]], ["Hollis-Brookline Middle School", "Hollis-Brookline High School"])
+        self.assertIn(("St. Johnsbury Academy", 9, 12), self.receiving(self.WARREN))
+        # Fremont's grades 10-12 contract with Sanborn ended June 30, 2026
+        self.assertNotIn("Sanborn Regional", {key[0] for key in self.receiving(self.FREMONT)})
+        with Session(engine) as session:
+            before = location_service.get_district_service(session, self.FREMONT, today=date(2026, 6, 1))
+        self.assertIn("Sanborn Regional", {r.receiving_district_name for r in before})
+
+    def test_where_an_unknown_district_sends_its_students_is_not_found(self):
+        self.assertEqual(self.api.get(f"{settings.API_V1_STR}/location/district/99999999/receiving").status_code, 404)
 
 
 if __name__ == "__main__":

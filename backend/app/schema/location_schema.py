@@ -122,3 +122,33 @@ class SchoolGet(BaseModel):
     class Config:
         from_attributes = True
         populate_by_name = True 
+
+class ReceivingSchoolGet(BaseModel):
+    """A school a district's students attend for the grades it doesn't run: the grades of the arrangement that it teaches"""
+    id: int
+    name: str
+    grade_low: int  # 0 is kindergarten
+    grade_high: int
+
+
+class DistrictServiceGet(BaseModel):
+    """
+    Where a district sends its students for grades it doesn't run itself, as an arrangement in effect or already
+    signed: another New Hampshire district (with its schools that teach those grades) or a school outside the
+    state. A renewal already signed is folded into the contract it follows, so `ends` is the later end; `upcoming`
+    marks one that hasn't started yet.
+    """
+    grade_low: int  # 0 is kindergarten
+    grade_high: int
+    # tuition_contract, area_agreement, cooperative, choice, no_contract, interstate_district or joint_maintenance
+    arrangement: str
+    starts: Optional[date] = None
+    ends: Optional[date] = None
+    upcoming: bool = False
+    source_url: str
+    receiving_district_id: Optional[int] = None
+    receiving_district_name: Optional[str] = None
+    outside_school_name: Optional[str] = None
+    outside_school_state: Optional[str] = None
+    outside_school_url: Optional[str] = None
+    schools: List[ReceivingSchoolGet] = []
