@@ -1,0 +1,57 @@
+# Lyme Research Brief
+
+Read `/Users/michaelkorthuis/workspace/education/town/research-brief-template.md` first. It holds the goal, rules, format, safety rules and output layout. This file fills in its blanks for Lyme and lists what is already researched. Use the topics in `/Users/michaelkorthuis/workspace/education/town/shared-topics.md`. The questions are in `/Users/michaelkorthuis/workspace/education/town/Lyme/questions.md`: 20 profiles and 60 questions, shared by 4 agents.
+
+Dates: `as_of` is the day you check a page, `review_by` is one year later for local facts, and 2027-08-15 for state law.
+
+**Web searches are shared by every agent running at once** (about 200 for all of them, refilling about 100 an hour). Use at most 8 searches for your whole task, and only to find a source you can't reach by following links from the sites below; use WebFetch for pages. If a search is refused, don't retry it: write "SEARCH BLOCKED" in your report and carry on with WebFetch.
+
+## What you need to know about Lyme
+
+- **Lyme** is a town in Grafton County on the Connecticut River (Lyme Center, Lyme Plain, Post Pond, Loch Lyme, Dorchester Road; check its setting). Its site town id is 327.
+- **The Lyme School District** (site district id 327; **SAU 76**, the Lyme SAU office) runs Lyme School (20835; kindergarten to grade 8; 187 students in 2024-25) and pays tuition for grades 9–12. Check how the town sets tuition, which schools are approved, who is paid what, and the board's role.
+- **Site figures:** resident students 233 (2014-15), 255 (2019-20), 255 (2024-25), 252 (2025-26); cost per pupil FY2025 Lyme $33,556 (state $22,699); 2025 tax rates per $1,000: total $28.19 (2024: $27.50), local school $18.60, state education $1.69, municipal $6.41, county $1.49; Question 2: 52.2% yes (unofficial).
+- **The site's own data** has every school's enrollment by grade, test scores, class sizes, staff and salary schedules, free and reduced-price meals, English learners, safety counts, graduation and plans, licensed child care, EFAs by town, Census estimates, adequacy aid, special education aid, tax rates and school taxes. Point to these; don't restate them.
+
+## Premises to check
+
+Report each in your "Premises checked" table.
+
+- **Lyme School:** readiness for Hanover High in math and writing (P1.1); after-school care to 5:30 (P1.2); class sizes and help in the room (P1.3); full-day kindergarten and the Post Pond bus (P4.1, P4.2); the PTO (P4.3); mud-season weight limits and bus routes (P5.2); in-house special education and reading support (P6.1); bullying in a class of 20 that stays together K–8 (P6.2); 504 transfer to high school (P6.3); EFAs and later tuition eligibility (P8.1); homeschoolers in soccer, band and Spanish (P8.2); the library's daytime co-op (P8.3); Chromebook time in 4th grade (P9.1); Spanish if the child moves to Rivendell or Thetford (P9.2); scores against Hanover and Norwich (P9.3); the loss of the "community feel" (P10.3); childcare around Lyme Rec (P11.1); snow-day calls against Hanover's (P11.2); outdoor learning (P11.3); phonics, grammar and history (P14.2); preschool for 3- and 4-year-olds (P15.1); the kindergarten cutoff and screenings (P15.2); summer camps (P15.3); one-on-one aides and Crossroads Academy (P17.1); summer tutoring (P17.2); evaluations (P17.3); free or reduced lunch and fee waivers (P13.3).
+- **The high school choice:** Hanover or Thetford (P3.1); 100% of tuition or paying the difference (P3.2); AP STEM and robotics (P3.3); hands-on trades at Lebanon against Hanover (P5.1); a late bus back to Lyme (P12.1); 9th-grade algebra and biology readiness (P12.2); Dartmouth classes through Hanover High (P12.3); a bus north to Rivendell (P13.1); sports, field trips and laptops (P13.2); how much of St. Johnsbury Academy's bill Lyme covers, switching mid-year and applying (P16.1–P16.3); explaining the choice to out-of-state buyers (P18.1); Vermont's or New Hampshire's graduation rules for a Thetford student (P19.1); after-school arts across the river (P19.2); why the split between Thetford and Hanover varies by year (P19.3).
+- **Money and governance:** why two-thirds of the bill goes to the school (P2.1); 39 staff becoming almost 50 with fewer students (P2.2); senior breaks and caps (P2.3); why Lyme's taxes go to Vermont (P5.3); rent and a budget growing "twice as fast as inflation" (P7.1); which warrant articles matter (P7.2); "nearly five full-time administrators" (P7.3); teacher and para pay (P10.1); administrative roles (P10.2); "over $3,800 per student on administration" (P14.1); zoning and young families (P14.3); Lyme's rate against Hanover, Orford and Thetford (P18.2); taxes and buyers (P18.3); recordings of SAU 76 meetings (P20.1); a cooperative district instead of tuition (P20.2); a default budget almost as high as the proposed one (P20.3).
+
+## Already researched
+
+| File | What it covers |
+|---|---|
+| `town/Hanover/` | Hanover School District and the Dresden School District (SAU 70; interstate with Norwich, Vermont): the Ray School, Richmond Middle, Hanover High (the Hartford Area Career and Technology Center, half-day, Dresden pays tuition; Dartmouth courses free, up to four; no AP and unlimited honors; five math entry levels; sports fee $150, waived; parking by lottery; the late-game rule for athletes; college counseling), and money (Hanover's 2026-27 school tax $9.09; the Dresden assessment; **Lyme's tuition of $23,420**; the per-pupil split with Norwich; tax relief). |
+| `town/Lebanon/`, `town/Plainfield/` | Lebanon High School and the Hartford center (half-day buses at 8:00 and 11:00; $15,000 per student paid by Lebanon; River Valley courses from grade 10, Dartmouth from grade 11), and Plainfield's K–8 side with the Grantham–Lebanon–Plainfield AREA agreement ($19,344 a student for 2026-27), Kimball Union Academy's day tuition, and the K–8 town's budget, buses, homeschool access and special education for comparison. |
+| `town/Haverhill/`, `town/Canaan/`, `town/Enfield/` | Upper Valley and Grafton County K–8 and tuition towns for comparison (Woodsville's River Bend credits, Canaan and Enfield tax, tuition and phone facts). |
+| Library and earlier towns | State rules: EFAs and home education access (`district-homeschool-access`; the yearly evaluation was repealed July 1, 2026, `choice-hb-1268-home-education-history`); special education, out-of-district placements and 504 plans (Nashua's `special-education.md`); English learners and translation; free and reduced-price meals; guardianship, residency and records; bullying (`students-hb-131-bullying-law`); phones (`climate-phone-free-school-day`); dual enrollment and college credit (`dual-enrollment-rules`, `college-credit-for-ap-and-dual-enrollment`); open enrollment (`open-enrollment-status`); youth employment; default budgets, deliberative sessions and tax caps (`budget-hb-1300-school-tax-cap`, `local-tax-and-budget-caps`); property tax relief (`property-tax-relief`: RSA 72:38-a and elderly exemptions in Concord's, Derry's, Hampton's, Sunapee's and Tuftonboro's files); voting (`voting-in-local-elections`). Cite these by file, topic and fact number; don't write them again. Where they lack a state rule you need, write it with no place. |
+
+**Being researched at the same time** (November 29, 2026): Alexandria, Alstead, Andover, Ashland, Canterbury, Colebrook, Deering, East Kingston, Fitzwilliam, Greenville, Hampton Falls, Hancock, Holderness, Kensington, Madbury, Marlborough, Middleton, New Hampton, Newbury, Newfields, Northumberland, Sutton, Troy, Webster. Don't write facts about those towns. Lyme is a K–8 town that pays tuition for high school. Hanover's research already records Lyme's tuition at Hanover High; cite it and write only Lyme's side: its own school, its board's rules on high school choice, its tuition costs at each school, and its own votes. Check anything new on Lyme's tuition rates and the 2027 warrant.
+
+## Where facts go
+
+- `district Lyme` for Lyme School, its budget, board, warrant, the tuition rules and the high school choice.
+- `district Dresden` / `district Hanover` for Hanover High and Richmond Middle facts (cite Hanover's files first); `district Lebanon` for Lebanon High; Vermont schools as `no place` unless a site district exists.
+- `sau 76` for SAU 76 facts.
+- `town Lyme` for town government, the library, recreation, roads, zoning, tax bills and exemptions.
+- No place for general NH rules.
+
+All agents write in `town/Lyme/`. Shared slugs may repeat across files; within one file each slug appears once.
+
+- **Raw copies:** under your own area folder (named in your prompt). Keep each area under about 100 MB, and save only files your facts cite.
+- **Scripts:** in your own scratchpad subfolder.
+- **Overlap:** Money, taxes, staffing, tuition costs and governance belong to agent 4; the high school choice (Hanover, Lebanon, Thetford, Rivendell, St. Johnsbury) to agent 3; Lyme School's curriculum, special education, homeschool and choices to agent 2; Lyme School's day, care, buses, preschool and families to agent 1. Put what you find for another area in your "For another file" section rather than writing it twice.
+- **Blocked pages:** if a page refuses automated requests (HTTP 403, a bot check), list its URL under "Not retrieved" and move on. Don't retry it or route around it through mirrors or archives; the main session opens those in a browser.
+
+## Agent split
+
+| Agent | Area | Output file | Raw folder | Questions |
+|---|---|---|---|---|
+| 1 | Lyme School's day and families: after-school care, class sizes and help in the room, full-day kindergarten and buses, the PTO, mud-season buses, Chromebook time, childcare and Lyme Rec, snow-day calls, outdoor learning, preschool for 3- and 4-year-olds, the kindergarten cutoff, summer camps | `lyme-school-and-families.md` | `raw/elementary/` | P1.2, P1.3, P4.1, P4.2, P4.3, P5.2, P9.1, P11.1, P11.2, P11.3, P15.1, P15.2, P15.3 |
+| 2 | Lyme School's learning, special education and choices: IEP and reading support, bullying, 504 transfer, EFAs and homeschool access, Spanish, scores against Hanover and Norwich, the community feel, fee waivers and lunch, phonics, one-on-one aides, summer tutoring, evaluations | `lyme-school-support-and-choices.md` | `raw/middle/` | P6.1, P6.2, P6.3, P8.1, P8.2, P8.3, P9.2, P9.3, P10.3, P13.2, P13.3, P14.2, P17.1, P17.2, P17.3 |
+| 3 | The high school choice, from Lyme: readiness for Hanover High, Hanover or Thetford, tuition coverage, AP STEM, Lebanon's trades, the late bus, 9th grade algebra, Dartmouth classes, a bus to Rivendell, St. Johnsbury Academy (cost, switching, applying), explaining the choice, Vermont's graduation rules, arts across the river, why choices vary by year | `high-school-choice-from-lyme.md` | `raw/high/` | P1.1, P3.1, P3.2, P3.3, P5.1, P12.1, P12.2, P12.3, P13.1, P16.1, P16.2, P16.3, P18.1, P19.1, P19.2, P19.3 |
+| 4 | Money and governance, with SAU 76: why the school takes two-thirds of the bill, staff growth, senior tax breaks, tuition outside New Hampshire, rent and the budget's growth, which warrant articles matter, administrators and their cost, pay for teachers and paras, zoning and young families, Lyme's rate against its neighbors, buyers, recordings of board meetings, a cooperative district, the default budget | `money-and-governance.md` | `raw/money/` | P2.1, P2.2, P2.3, P5.3, P7.1, P7.2, P7.3, P10.1, P10.2, P14.1, P14.3, P18.2, P18.3, P20.1, P20.2, P20.3 |

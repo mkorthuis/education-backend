@@ -1,0 +1,57 @@
+# Madbury Research Brief
+
+Read `/Users/michaelkorthuis/workspace/education/town/research-brief-template.md` first. It holds the goal, rules, format, safety rules and output layout. This file fills in its blanks for Madbury and lists what is already researched. Use the topics in `/Users/michaelkorthuis/workspace/education/town/shared-topics.md`. The questions are in `/Users/michaelkorthuis/workspace/education/town/Madbury/questions.md`: 20 profiles and 60 questions, shared by 4 agents.
+
+Dates: `as_of` is the day you check a page, `review_by` is one year later for local facts, and 2027-08-15 for state law.
+
+**Web searches are shared by every agent running at once** (about 200 for all of them, refilling about 100 an hour). Use at most 8 searches for your whole task, and only to find a source you can't reach by following links from the sites below; use WebFetch for pages. If a search is refused, don't retry it: write "SEARCH BLOCKED" in your report and carry on with WebFetch.
+
+## What you need to know about Madbury
+
+- **Madbury** is a town in Strafford County (Town Hall, Lee Road, Route 155, Route 108, Route 9, Knox Marsh Road; check its setting). Its site town id is 331. The University of New Hampshire is next door in Durham.
+- **The Oyster River Cooperative School District** (site district id 423; **SAU 5**; Durham, Lee and Madbury) runs Moharimet School in Madbury (26660; 309 students in 2024-25), Mast Way in Lee (22805; 348), Oyster River Middle (22790; 585), Oyster River High (22800; 825) and a preschool program (29210). Check the cost split among the three towns and Madbury's board seats.
+- **Site figures:** resident students 382 (2014-15), 366 (2019-20), 334 (2024-25), 314 (2025-26); cost per pupil FY2025 Oyster River $23,921 (elementary $24,061, middle $24,148, high $23,632; state $22,699); 2025 tax rates per $1,000: total $17.94 (2024: $29.19; a revaluation), local school $11.77, state education $0.99, municipal $3.64, county $1.54; Question 2: 54.3% yes (unofficial).
+- **The site's own data** has every school's enrollment by grade, test scores, class sizes, staff and salary schedules, free and reduced-price meals, English learners, safety counts, graduation and plans, licensed child care, EFAs by town, Census estimates, adequacy aid, special education aid, tax rates and school taxes. Point to these; don't restate them.
+
+## Premises to check
+
+Report each in your "Premises checked" table.
+
+- **Moharimet:** the bus on Lee Road and after-school care (P1.1); kindergarten class sizes (P1.2); a preschool spot for typical peers (P1.3); daycare waitlists (P9.2); absences and makeup work (P8.1; check the grade levels); snow days and two-hour delays (P12.3); hands-on and outdoor learning (P14.1); behavior and the office (P14.2); lunch costs (P14.3); teacher pay and retention (P15.1); para and bus driver shortages (P15.2); translation and ESL (P17.1, P17.2); free or reduced lunch (P17.3); sports, instruments and field-trip fees (P20.3).
+- **Oyster River Middle and the learning questions:** "around 74%" scores at Moharimet (P2.1); the jump to the middle school (P2.2); math levels (P2.3); the diversity of Moharimet (P5.3); IEP follow-through, extended school year services and paraprofessionals (P7.1–P7.3); homeschool sports, band, credits and single classes (P11.1–P11.3); the bus ride to Durham, start times and a late bus (P12.1, P12.2); sports from 5th grade and a late bus back to Madbury (P20.1, P20.2); whether Oyster River is truly among the best districts or reflects tutoring (P9.1).
+- **Oyster River High and career programs:** CTE through Oyster River (P4.1); the bus to Dover or Somersworth (P4.2); paid apprenticeships (P4.3); UNH classes (P5.2); AP, grading and preparation (P8.2); phones (P8.3); counselors, bullying and social media, ELOs (P13.1–P13.3); SAT, competency grading, retakes and college applications (P18.1–P18.3); UNH partnerships (P19.3).
+- **Money and governance:** "we just voted down the tax cap in November" and the next year's bump (P3.1); the district's share going up (P3.2); roofs and building upkeep (P3.3); the interim superintendent and finalists (P5.1, P15.3); the cost split among Madbury, Lee and Durham (P6.1); new vans and buses (P6.2); the state's funding (P6.3); a school bond right after buying and the tax jump (P9.3); the failed HB1300 cap and a 4–5% FY28 budget (P10.1); health insurance and contracts (P10.2); watching meetings on YouTube (P10.3); home values (P16.1); why Madbury's taxes are lower than Durham's (P16.2); a school tax bill on $600,000–$700,000 (P16.3); voting as a renter (P19.1); the March ballot (P19.2).
+
+## Already researched
+
+| File | What it covers |
+|---|---|
+| `town/Durham/` | The Oyster River Cooperative School District (SAU 5; Durham, Lee and Madbury) from its largest town: elementary and early years (school assignment by policy IIB-A, bus times, Seven Rivers care at Moharimet at $35 a day, the preschool, meals, class sizes of 18–19 in kindergarten, reading, counselors), the middle and high school (Grade 8 Algebra, UNH courses, the 8:15 start, CTE in Dover, Somersworth and Rochester with 128 of 150 accepted, apprenticeships), support and choices (the paraeducator contract, 504 and IEP moves, evaluations, EFAs, Article 9, Barrington's tuition students, solar), and money (the failed $9,827,000 elementary bond at 49.3%, Question 2, Durham's share, salaries and benefits at 77%, the elderly exemption, UNH's agreement). |
+| `town/Lee/` | Lee's side: Mast Way's dismissal and bus times on Lee's roads (which part of Lee rides Moharimet's buses), class sizes, outdoor learning, help with food and costs, summer camps, middle and high school buses (pickups from 6:53; 4:30 late bus at ORHS), UNH courses, the 12 daily shuttles to Dover, AP results, the 187 tuition students at ORHS, Personal Finance, IEP meeting requests (21 days), homeschoolers in sports and band (policy JJJ), no yearly homeschool filing since July 2026, and money (Lee's 33.0% share of the FY27 estimate, the failed 15% cap 1,246 to 1,698, the internal superintendent search, the FY28 turf and track request). |
+| `town/Dover/`, `town/Somersworth/` | The Dover and Somersworth career centers and districts, for CTE questions and comparisons of spending. |
+| Library and earlier towns | State rules: EFAs and home education access (`district-homeschool-access`; the yearly evaluation was repealed July 1, 2026, `choice-hb-1268-home-education-history`); special education, out-of-district placements and 504 plans (Nashua's `special-education.md`); English learners and translation; free and reduced-price meals; guardianship, residency and records; bullying (`students-hb-131-bullying-law`); phones (`climate-phone-free-school-day`); dual enrollment and college credit (`dual-enrollment-rules`, `college-credit-for-ap-and-dual-enrollment`); open enrollment (`open-enrollment-status`); youth employment; default budgets, deliberative sessions and tax caps (`budget-hb-1300-school-tax-cap`, `local-tax-and-budget-caps`); property tax relief (`property-tax-relief`: RSA 72:38-a and elderly exemptions in Concord's, Derry's, Hampton's, Sunapee's and Tuftonboro's files); voting (`voting-in-local-elections`). Cite these by file, topic and fact number; don't write them again. Where they lack a state rule you need, write it with no place. |
+
+**Being researched at the same time** (November 29, 2026): Alexandria, Alstead, Andover, Ashland, Canterbury, Colebrook, Deering, East Kingston, Fitzwilliam, Greenville, Hampton Falls, Hancock, Holderness, Kensington, Lyme, Marlborough, Middleton, New Hampton, Newbury, Newfields, Northumberland, Sutton, Troy, Webster. Don't write facts about those towns. Madbury is one of the three towns of the Oyster River Cooperative School District (SAU 5), with Durham and Lee, who are researched. Don't write district-wide facts again: cite their files and write only Madbury's side (Moharimet and its buses, Madbury's share and taxes, its own votes and board seats). Check anything new on the superintendent search, the FY28 budget and the March 2027 warrant.
+
+## Where facts go
+
+- `district Oyster River Cooperative` for Moharimet, the middle and high schools, the district's buses, budget, board and warrant (cite Durham's and Lee's files first).
+- `sau 5` for SAU 5 facts.
+- `town Madbury` for town government, the library, recreation, roads, tax bills and exemptions.
+- No place for general NH rules.
+
+All agents write in `town/Madbury/`. Shared slugs may repeat across files; within one file each slug appears once.
+
+- **Raw copies:** under your own area folder (named in your prompt). Keep each area under about 100 MB, and save only files your facts cite.
+- **Scripts:** in your own scratchpad subfolder.
+- **Overlap:** Money, taxes, the superintendent search and governance belong to agent 4; Oyster River High and career programs from Madbury to agent 3; Moharimet's learning, special education, the middle school, homeschool and choices to agent 2; Moharimet's day, care, buses, meals and families to agent 1. Put what you find for another area in your "For another file" section rather than writing it twice.
+- **Blocked pages:** if a page refuses automated requests (HTTP 403, a bot check), list its URL under "Not retrieved" and move on. Don't retry it or route around it through mirrors or archives; the main session opens those in a browser.
+
+## Agent split
+
+| Agent | Area | Output file | Raw folder | Questions |
+|---|---|---|---|---|
+| 1 | Moharimet's day and families: the bus on Lee Road and after-school care, kindergarten class sizes, the preschool and daycare waitlists, snow days and delays, hands-on and outdoor learning, behavior, lunch cost and food, teacher pay, para and bus driver shortages, school fees and costs, translation, free or reduced lunch | `moharimet-and-families.md` | `raw/elementary/` | P1.1, P1.2, P1.3, P9.2, P12.3, P14.1, P14.2, P14.3, P15.1, P15.2, P17.2, P17.3, P20.3 |
+| 2 | Moharimet's learning and special education, Oyster River Middle, homeschool and choices: scores and enrichment, the jump to the middle school, math levels, diversity, IEP follow-through and extended school year, para support, homeschool sports and credits, the bus to Durham and late buses, ESL, school sports from 5th grade, whether the district's reputation is deserved | `moharimet-support-and-oyster-river-middle.md` | `raw/middle/` | P2.1, P2.2, P2.3, P5.3, P7.1, P7.2, P7.3, P9.1, P11.1, P11.2, P11.3, P12.1, P12.2, P17.1, P20.1, P20.2 |
+| 3 | Oyster River High and career programs from Madbury: CTE and the bus to Dover and Somersworth, apprenticeships, UNH classes, absences, AP and grading, phones, counselors, bullying and social media, ELOs, SAT and competency grading, retakes, college applications, UNH partnerships | `oyster-river-high-and-career-from-madbury.md` | `raw/high/` | P4.1, P4.2, P4.3, P5.2, P8.1, P8.2, P8.3, P13.1, P13.2, P13.3, P18.1, P18.2, P18.3, P19.3 |
+| 4 | Money and governance, with SAU 5: the tax cap vote and the next budget, the district's share, building upkeep, the superintendent search, the cost split, vans and buses, state funding, a bond's effect, health insurance, watching meetings online, home values, why Madbury's rate is lower than Durham's, a tax bill on $600,000, voting as a renter, the March ballot | `money-and-governance.md` | `raw/money/` | P3.1, P3.2, P3.3, P5.1, P6.1, P6.2, P6.3, P9.3, P10.1, P10.2, P10.3, P15.3, P16.1, P16.2, P16.3, P19.1, P19.2 |
