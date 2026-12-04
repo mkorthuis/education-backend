@@ -53,6 +53,8 @@ class AskChart(BaseModel):
     series: List[str]
     points: List[AskChartPoint]
     note: Optional[str] = None
+    # The state test's results by year, drawn with the years the test changed and the year with no test
+    state_test: bool = False
 
 
 class AskTable(BaseModel):

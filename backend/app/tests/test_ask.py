@@ -419,6 +419,34 @@ class AskTests(unittest.TestCase):
         answer = build_answer({"status": "general", "answer": ["..."], "references": [{"label": "EFAs", "path": "/state/efa"}]}, registry)
         self.assertEqual(answer["references"], [{"label": "EFAs", "path": "/state/efa"}])
 
+    def test_only_charts_of_the_state_test_by_year_are_marked_as_its_results(self):
+        from app.service.internal.ask.data_tools import compare_places
+        from app.service.internal.ask.national_tools import naep_results
+        scores = get_data(self.session, "test_scores", "district", 111)["datasets"]
+        # Its results by year, by grade over the years among them, but not one year's by group or grade
+        self.assertEqual([data["title"] for data in scores if data.get("state_test")],
+                         [data["title"] for data in scores if data["columns"][0] == "School year"])
+        self.assertTrue(any("by grade and year" in data["title"] for data in scores if data.get("state_test")))
+        self.assertTrue(any(not data.get("state_test") for data in scores))
+        # Places side by side: each subject by year, but not the latest year's table
+        compared = compare_places(self.session, "test_scores", [{"level": "district", "id": 111}, {"level": "state", "id": None}])["datasets"]
+        self.assertEqual([bool(data.get("state_test")) for data in compared], [True, True, True, False])
+        # Other data, and NAEP, a different test, aren't
+        others = [*get_data(self.session, "enrollment", "district", 111)["datasets"],
+                  *compare_places(self.session, "graduation", [{"level": "district", "id": 111}, {"level": "state", "id": None}])["datasets"],
+                  *naep_results(self.session, "math", 8, "at_or_above_proficient", ["NH", "US"], "All students")["datasets"]]
+        self.assertFalse(any(data.get("state_test") for data in others))
+
+        # The chart drawn from them says so
+        registry = DatasetRegistry()
+        registry.add({"datasets": [scores[0], others[0]]})
+        answer = build_answer({
+            "status": "answered", "answer": ["..."], "tables": [],
+            "charts": [{"dataset": "d1", "kind": "line", "title": "Proficiency", "series": ["Math"]},
+                       {"dataset": "d2", "kind": "line", "title": "Students", "series": [others[0]["columns"][1]]}],
+        }, registry)
+        self.assertEqual([chart["state_test"] for chart in answer["charts"]], [True, False])
+
     def test_compare_places_lines_places_up_by_year(self):
         from app.service.internal.ask.data_tools import compare_places
         result = compare_places(self.session, "spending", [{"level": "district", "id": 111}, {"level": "state", "id": None}])

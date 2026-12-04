@@ -219,13 +219,15 @@ def _grade_order(name: str) -> int:
 
 
 def dataset(title: str, unit: str, columns: List[str], rows: List[list], page: str, note: Optional[str] = None,
-            column_units: Optional[Dict[str, str]] = None, key: Optional[str] = None) -> dict:
+            column_units: Optional[Dict[str, str]] = None, key: Optional[str] = None, state_test: bool = False) -> dict:
     """One dataset as the tools return it. `unit` (percent, dollars, count, number, or rate: dollars per $1,000 of
     property value, to the cent) applies to every
     value column except those named in `column_units`, such as a count beside percentages. `key`
-    names the dataset for compare_places."""
+    names the dataset for compare_places. `state_test` marks the state test's results by year, which a chart
+    of them shows with the years the test changed and the year with no test."""
     units = {name: (column_units or {}).get(name, unit) for name in columns[1:]}
-    return {"title": title, "unit": unit, "columns": columns, "units": units, "rows": rows, "page": page, "note": note, "key": key}
+    found = {"title": title, "unit": unit, "columns": columns, "units": units, "rows": rows, "page": page, "note": note, "key": key}
+    return {**found, "state_test": True} if state_test else found
 
 
 def _per_thousand(count: Optional[float], students: Optional[float]) -> Optional[float]:
@@ -749,14 +751,14 @@ def _test_scores(session: Session, place: dict) -> List[dict]:
         [[school_year(year), *(by_year[year].get(subject) for subject in SUBJECTS.values())] for year in sorted(by_year)],
         page,
         "Proficient means level 3 or 4 of 4. The state changed tests in 2014-15 and 2017-18, so scores before and after aren't directly comparable. No tests were given in spring 2020.",
-        key="proficiency",
+        key="proficiency", state_test=True,
     )]
     if top:
         results.append(dataset(
             f"Percent at the highest level (4 of 4) by year, all students, {place['name']}", "percent",
             ["School year", *SUBJECTS.values()],
             [[school_year(year), *(top[year].get(subject) for subject in SUBJECTS.values())] for year in sorted(top)],
-            page, "The share of students above the grade-level standard, the top of the four levels.",
+            page, "The share of students above the grade-level standard, the top of the four levels.", state_test=True,
         ))
     by_group: Dict[str, dict] = defaultdict(dict)
     by_grade: Dict[str, dict] = defaultdict(dict)
@@ -797,7 +799,7 @@ def _test_scores(session: Session, place: dict) -> List[dict]:
                 f"Percent proficient in {subject.lower()} by grade and year, all students, {place['name']}", "percent",
                 ["School year", *names],
                 [[school_year(year), *(by_grade_year[year].get(name) for name in names)] for year in sorted(by_grade_year)],
-                page,
+                page, state_test=True,
             ))
     return results
 
@@ -2624,7 +2626,7 @@ def compare_places(session: Session, topic: str, places: List[dict]) -> dict:
     latest_units: Dict[str, str] = {}
     for key, column, label in COMPARE_MEASURES[topic]:
         by_label: Dict[str, dict] = defaultdict(dict)
-        unit, first_column, source = None, None, None
+        unit, first_column, source, state_test = None, None, None, False
         for name, datasets in found:
             data = datasets.get(key)
             if not data:
@@ -2636,6 +2638,7 @@ def compare_places(session: Session, topic: str, places: List[dict]) -> dict:
             first_column = first_column or data["columns"][0]
             # Data with no site page (Question 2) names its outside source instead
             source = source or data.get("source")
+            state_test = state_test or data.get("state_test", False)
             for row in data["rows"]:
                 by_label[row[0]][name] = row[index]
         if not by_label:
@@ -2644,7 +2647,7 @@ def compare_places(session: Session, topic: str, places: List[dict]) -> dict:
         present = [name for name in names if any(name in values for values in by_label.values())]
         results.append(dataset(
             f"{label} by year: {', '.join(present)}", unit, [first_column, *present],
-            [[x, *(by_label[x].get(name) for name in present)] for x in labels], STATE_PAGES.get(topic),
+            [[x, *(by_label[x].get(name) for name in present)] for x in labels], STATE_PAGES.get(topic), state_test=state_test,
         ))
         if source:
             results[-1]["source"] = source

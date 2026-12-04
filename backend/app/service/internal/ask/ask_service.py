@@ -640,6 +640,7 @@ def build_answer(reply: dict, registry: DatasetRegistry) -> dict:
             "series": series,
             "points": points,
             "note": data.get("note"),
+            "state_test": data.get("state_test", False),
         })
     tables = []
     for table in reply.get("tables", [])[:MAX_TABLES]:
