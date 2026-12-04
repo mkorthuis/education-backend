@@ -38,7 +38,7 @@ installed Chrome with `headless=False`.
 | 6 | School metrics (`measurement`) | iExplore dashboard download | `YYYY-school-metrics.xlsx` (3 years per workbook) | 2016–2025 | ✅ 2025 loaded (exported by hand from iExplore) |
 | 7 | State targets (`measurement-state-target`) | NH ESSA consolidated state plan, Table 1 (ELA/Math proficiency interim targets), shifted two years by the 2022 COVID-19 addendum | `state_targets.csv` (sources in `state-targets-source/`) | 2019–2027 | ✅ 2025–2027 added; 2027 is the final (long-term goal) year |
 | 8 | Assessment results (`assessment`) | Assessment Data › Disaggregated Data File (Regular Denominator) | `assessments/assessments-YYYY.csv` | 2009–2026 (no 2020) | ✅ 2026 loaded |
-| 9 | DOE-25 annual financial reports (`finance`) | iPlatform › DOE-25 Reports | `finance/YYYY/{district}-doe-25-YYYY.xlsx` | 2010–2025 | ✅ FY2025 loaded (176 districts); Newfound Area FY2024 added |
+| 9 | DOE-25 annual financial reports (`finance`) | iPlatform › DOE-25 Reports | `finance/YYYY/{district}-doe-25-YYYY.xlsx` | 2010–2025 | ✅ FY2025 loaded (176 districts); Newfound Area FY2024 and Goshen FY2016 added |
 | 10 | Cost per pupil by district (`cost-per-pupil`) | Financial Reports › Cost Per Pupil By District | `cost-per-pupil/cost-per-pupil-YYYY.csv` | 2010–2025 | ✅ FY2025 loaded; FY2024 replaced with the 2025-12-23 revision |
 | 11 | State average cost per pupil & total expenditures (`state-expenditure`; its enrollment rows are in `state_enrollment_level`) | Financial Reports › State Average Cost Per Pupil and Total Expenditures | `state-expenditure/state-expenditures-YYYY.csv` | 2010–2025 | ✅ FY2025 loaded; FY2024 replaced with the 2025-12-23 revision |
 | 12 | Valuations, property tax assessments & school tax rates (`property-tax`) | Financial Reports › Valuations, Property Tax Assessments, and School Tax Rates | `equalized-value/equalized-value-YYYY.xls(x)`, read through `property-tax/school-tax-by-town.csv` | Tax years 2011–2025 (see *Property tax* below; the 2010 file has no district numbers, so it isn't loaded) | ✅ Loaded 2026-11-15 into `town_school_tax`: 237 towns a year, and the part of each town's local school tax that goes to a cooperative |
@@ -138,6 +138,10 @@ Those files are in the repo, and the load stops if one is missing:
 - **Revised history.** On 2025-12-23 NHED reissued FY2024 cost per pupil and state expenditures. The
   revision adds Newfound Area, which the January 2025 file excluded, and adjusts the state averages.
   Newfound's FY2024 DOE-25 form, missing until now, was added too.
+- **Goshen FY2016.** Goshen's DOE-25 for its first year as its own district (2015-16, after leaving the
+  Goshen-Lempster Cooperative) was missing; it was added on 2026-12-04 (migration `2e1149bd7c4f`).
+  Goshen's forms now cover FY2016-FY2025. The cooperative (207, a former district) has no forms loaded;
+  iPlatform lists its DOE-25s (at least FY2013-FY2015, `d207000.xlsx`), but they were never saved.
 - **District changes in the 2026 list.**
   - New district Pasquaney (584) takes Bridgewater, Groton and Hebron from Newfound Area.
   - Lisbon moved to new SAU 110 and Unity to new SAU 109.
