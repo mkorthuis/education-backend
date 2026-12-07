@@ -6,6 +6,7 @@ from fastapi import HTTPException
 from sqlalchemy import text
 from sqlmodel import Session
 
+from app.etl.core import load_config
 from app.schema.state_share_schema import StateShareModelGet
 from app.service.public.census_finance_service import census_finance_service
 
@@ -30,6 +31,13 @@ BETWEEN_DISTRICTS = ("1321", "1322", "1323", "1951", "1952", "1953")
 
 def _number(value) -> Optional[float]:
     return None if value is None else float(value)
+
+
+def _whole_towns() -> dict:
+    """Each part the DOE reports apart from its town, and that town: property_tax_config's combined_towns
+    (Penacook's 429 is in Concord's 111)"""
+    combined = load_config("property_tax_config.yaml").get("combined_towns") or {}
+    return {part: int(town) for town, parts in combined.items() for part in parts if part != int(town)}
 
 
 class StateShareService:
@@ -129,6 +137,9 @@ class StateShareService:
                 "income_brackets": brackets.get(r["id"]),
                 "acs_release": f"{acs_release - 4}-{acs_release}" if acs_release and r["households"] is not None else None,
             })
+        names, wholes = {town["town_id"]: town["name"] for town in towns}, _whole_towns()
+        for town in towns:
+            town["part_of"] = names.get(wholes.get(town["town_id"]))
         return towns
 
     def _revenue_sources(self, session: Session) -> list:
@@ -145,11 +156,13 @@ class StateShareService:
         """)).mappings().all()]
 
     def _national(self, session: Session) -> list:
+        """Every state's shares in the Census's latest year, the only one the page compares"""
+        latest = session.execute(text("SELECT MAX(year) FROM census_state_revenue")).scalar()
         return [{
             "year": row["year"], "code": row["jurisdiction"]["code"], "name": row["jurisdiction"]["name"],
             "kind": row["jurisdiction"]["kind"], "state_share": row["state"]["share_of_total"],
             "federal_share": row["federal"]["share_of_total"], "local_share": row["local"]["share_of_total"],
-        } for row in census_finance_service.get_summary(session) if row["total"]["amount"]]
+        } for row in census_finance_service.get_summary(session, year=latest) if row["total"]["amount"]]
 
     def get_model(self, session: Session) -> StateShareModelGet:
         """Everything the state share page's model starts from"""

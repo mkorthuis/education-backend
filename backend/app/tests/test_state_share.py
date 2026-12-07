@@ -113,6 +113,14 @@ class StateShareModelTests(unittest.TestCase):
         self.assertIsNone(penacook["households"])
         self.assertIsNone(penacook["acs_release"])
 
+    def test_a_part_of_a_town_names_its_town(self):
+        towns = {town["name"]: town for town in self.model["towns"]}
+        self.assertEqual(towns["Penacook"]["part_of"], "Concord")
+        self.assertIsNone(towns["Concord"]["part_of"])
+
+    def test_the_national_shares_are_the_latest_years(self):
+        self.assertEqual({row["year"] for row in self.model["national"]}, {2024})
+
 
 class StateShareApiTests(unittest.TestCase):
     @classmethod

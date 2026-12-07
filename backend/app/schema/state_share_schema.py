@@ -47,6 +47,9 @@ class StateShareTownGet(BaseModel):
     household. Dollars unless noted; rates are per $1,000 of assessed value, as on a tax bill."""
     town_id: int
     name: str
+    # The town a part belongs to, where the DOE reports the part on its own (Penacook, in Concord): its money
+    # counts in the state's totals, but it isn't a town to choose or count
+    part_of: Optional[str] = None
     districts: List[str]
     resident_students: Optional[float] = None  # average daily membership of the town's resident students
     cost_adequate_education: Optional[float] = None  # the adequacy formula's cost: base plus extra student rates
