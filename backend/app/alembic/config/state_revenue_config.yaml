@@ -1,0 +1,24 @@
+# New Hampshire's General Fund and Education Trust Fund (ETF) revenue by source, for the state share page's
+# model (see app/etl/state_revenue.py). Two files in assets/state-revenue:
+#
+# - nh-revenue-sources.csv: one row per source: its code, name, kind (rate: raised by a tax rate; volume: by
+#   sales or profit alone, such as the Liquor and Lottery Commissions; fixed: can't be raised, such as the
+#   tobacco settlement or a repealed tax), its rate and the rate's unit, the rate and base in words, and the
+#   law that sets it
+# - nh-state-revenue.csv: one row per source and fiscal year: the General Fund and ETF parts and the total,
+#   whether the figure is actual (audited), unaudited, budget or estimate, and where it was read
+#
+# Sources: the State's Annual Comprehensive Financial Report (FY2024, FY2025: Schedule of Unrestricted
+# Revenue, and the ETF's statutory fund balance schedule), and the Department of Administrative Services'
+# June Revenue Focus (FY2026, preliminary and unaudited). SWEPT is listed as the ETF reports it; the model
+# takes SWEPT town by town from the DOE instead.
+directory: "../assets/state-revenue"
+sources_file: nh-revenue-sources.csv
+revenue_file: nh-state-revenue.csv
+rates_as_of: 2026-12-06
+# Each year's rows must add up to the report's own total of General Fund and ETF unrestricted revenue
+expected_totals:
+  2024:
+    total: 3331977000
+  2025:
+    total: 3101169000
