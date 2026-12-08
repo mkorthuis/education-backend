@@ -837,7 +837,7 @@ None of the 15 questions is answered wholly by earlier files. P10.1 rests mostly
 - raw: raw/elementary/sau16-enrollment-report-2026-11.pdf (.txt)
 - topic: district-classrooms-and-staff
 - place: sau 16
-- note: Read from the rendered page. Each town's column includes tuition students attending its school ("*Includes students who pay tuition to attend in Brentwood, Exeter, Stratham and ERCSD schools"). Kindergarten to grade 5 totals are **derived** (sub-total minus preschool). Blank preschool cells (East Kingston, Newfields) are shown as blank. Each town's own elementary school: Swasey Central (Brentwood), East Kingston Elementary, Main Street and Lincoln Street (Exeter), Kensington Elementary, Newfields Elementary, Stratham Memorial.
+- note: Read from the rendered page. **Corrected November 29, 2026:** the town columns count children by town of residence, not students in each town's school. The report's asterisk is on the "PRE-SCHOOL*" row and the "ALL OTHER*" column only, and its footnote ("*Includes students who pay tuition to attend in Brentwood, Exeter, Stratham and ERCSD schools") applies to those, not to each town's grade counts (an earlier version of this note said each town's column included tuition students). Kindergarten to grade 5 totals are **derived** (sub-total minus preschool). Blank preschool cells (East Kingston, Newfields) are shown as blank. Each town's own elementary school: Swasey Central (Brentwood), East Kingston Elementary, Main Street and Lincoln Street (Exeter), Kensington Elementary, Newfields Elementary, Stratham Memorial.
 
 | Place | id | Preschool | K | 1 | 2 | 3 | 4 | 5 | K–5 total (derived) | Note |
 |---|---|---|---|---|---|---|---|---|---|---|

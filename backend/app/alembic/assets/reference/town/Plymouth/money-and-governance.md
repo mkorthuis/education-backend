@@ -632,7 +632,7 @@ Part of the Plymouth research (town/Plymouth). Gathered November 21, 2026.
 - raw: raw/money/pemibaker-annual-report-2025.pdf (PDF page 14; transcribed from image)
 - topic: district-tax-and-state-aid
 - place: district Pemi-Baker Regional
-- note: "Value" is each town's apportionment rate, the average of its ADM share and its property value share. "ADM share" is **derived** (2 × Value − property value share) because the scan cuts off the ADM rows. Assessments are before each town's education adequacy money is subtracted. Estimated 2026 and actual 2025 rates are Pemi-Baker's own, in dollars per $1,000 of assessed value, made before the March 2026 vote. See district-tax-and-state-aid facts 1–3.
+- note: "Value" is each town's apportionment rate, the average of its ADM share and its property value share. "ADM share" is **derived** (2 × Value − property value share) because the scan cuts off the ADM rows. Assessments are before each town's education adequacy money is subtracted. Estimated 2026 and actual 2025 rates are Pemi-Baker's own, in dollars per $1,000 of assessed value, made before the March 2026 vote. See district-tax-and-state-aid facts 1–3. **Correction (December 5, 2026, from a later town's research):** The page image does show the ADM rows (Rumney's three-year ADM is 148.37, or 7.908301%, which matches the 7.91% derived here), per `Rumney/money-and-governance.md`.
 
 | Place | Town id | Value | Property value share (3-year) | ADM share (derived) | 2026-27 assessment | 2025-26 assessment | Education adequacy subtracted | Estimated 2026 rate | Actual 2025 rate | Note |
 |---|---|---|---|---|---|---|---|---|---|---|

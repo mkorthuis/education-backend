@@ -3,9 +3,9 @@
 **Summary**
 
 - **What this file is:** cited facts on the state laws, court cases, budgets, elections and trends affecting New Hampshire public schools in 2025-26, from a list of the 50 main state-level issues drawn up on November 10, 2026. Each topic adds to the library's rules and how-it-works topics: a bill's history and votes, a ruling's holding, the current status, the numbers and what happens next. Facts already in other files are not repeated.
-- **Size:** 50 topics, 450 facts, in eight sections: School Funding Law and Revenue (4 topics, 38 facts); Local Control, School Budgets and Who Decides (8 topics, 65 facts); Special Education Aid, School Buildings, Medicaid and Federal Funding (7 topics, 66 facts); School Choice (8 topics, 62 facts); Rights and Classroom Rules (5 topics, 48 facts); School Climate, Students and School Standards (6 topics, 65 facts); Students and Safety (7 topics, 66 facts); Teachers, Pay and Dual Enrollment (5 topics, 40 facts).
-- **Sources:** primary records first: the General Court's bill status pages and chaptered bill texts, the RSA, the Governor's signing and veto releases, New Hampshire Supreme Court and federal court orders, NH DOE, LBA, Department of Revenue Administration, DHHS and Secretary of State records, and federal agencies. News is cited only where no primary record exists yet (WMUR's unofficial Question 2 tally; the Concord Monitor's report of the State's legal spending), and those facts say so.
-- **Dates:** every source was read on November 11, 2026. gc.nh.gov stopped answering for part of that day, so some of its pages were read from same-day Wayback snapshots (as_of "Wayback snapshot 2026-11-11"); check those against the live site at review.
+- **Size:** 50 topics, 452 facts, in eight sections: School Funding Law and Revenue (4 topics, 38 facts); Local Control, School Budgets and Who Decides (8 topics, 67 facts); Special Education Aid, School Buildings, Medicaid and Federal Funding (7 topics, 66 facts); School Choice (8 topics, 62 facts); Rights and Classroom Rules (5 topics, 48 facts); School Climate, Students and School Standards (6 topics, 65 facts); Students and Safety (7 topics, 66 facts); Teachers, Pay and Dual Enrollment (5 topics, 40 facts).
+- **Sources:** primary records first: the General Court's bill status pages and chaptered bill texts, the RSA, the Governor's signing and veto releases, New Hampshire Supreme Court and federal court orders, NH DOE, LBA, Department of Revenue Administration, DHHS and Secretary of State records, and federal agencies. News is cited only where no primary record exists yet (WMUR's unofficial Question 2 tally; the Concord Monitor's report of the State's legal spending; NHPR's report of the December 5, 2026 Kearsarge vote on closing Sutton Central), and those facts say so.
+- **Dates:** every source was read on November 11, 2026. gc.nh.gov stopped answering for part of that day, so some of its pages were read from same-day Wayback snapshots (as_of "Wayback snapshot 2026-11-11"); check those against the live site at review. Exception: gov-school-closures-2026 facts 10 and 11 were added December 8, 2026 from NHPR's December 5, 2026 report (and fact 8's note was updated); they are unofficial, news-reported results.
 - **Review dates:** enacted NH law and rules 2027-08-15; anything still open (pending appeals and lawsuits, uncertified results, waitlists, committee reports) 2027-05-11; everything else, including federal law, 2027-11-11.
 - **Raw copies:** `raw/state-issues/<topic-slug>/`.
 - **Covered by existing topics instead:** the ConVal ruling (money-conval-case), this year's adequacy aid rates (money-adequacy-aid-amounts, money-fy2027-aid-and-tax), chronic absenteeism (chronic-absenteeism-nh-data) and HB 564's SAU budget vote (budget-sau-budget-vote).
@@ -274,7 +274,7 @@
 
 - Researched 2026-11-11. Eight topics, listed below with their fact counts.
 - Primary sources: General Court bill dockets, status pages and bill texts (gc.nh.gov, read before the site stopped answering, or from Wayback snapshots); the RSA chapter pages for RSA 194-C and 198 saved from gc.nh.gov on 2026-11-08; the Secretary of State's 2026 ballot-question PDF and unofficial 2026 general election tallies (sos.nh.gov spreadsheets); Merrimack County Superior Court and NH Supreme Court orders; governor press releases (live pages and a Wayback snapshot); NH Department of Education pages and State Board minutes; the NH Constitution (nh.gov) and the Executive Council's own site; Claremont School Board minutes (SAU 6) and Kearsarge Regional School Board minutes.
-- News source cited: WMUR's unofficial district tally of Question 2 (no official, certified results exist yet).
+- News sources cited: WMUR's unofficial district tally of Question 2 (no official, certified results exist yet); NHPR's December 5, 2026 report of the Kearsarge vote on closing Sutton Central (gov-school-closures-2026 facts 10 and 11, added December 8, 2026).
 - Review dates: 2027-08-15 for laws and the constitution; 2027-05-11 for uncertified results and pending local processes; 2027-11-11 for everything else.
 - Raw copies: `additional-data/raw/state-issues/<slug>/` for each slug below.
 - HB 564 (SAU budgets as a separate warrant article) is 2026 chapter 153, which the existing topic budget-sau-budget-vote already covers, so it is not repeated here.
@@ -522,7 +522,7 @@
 
 - kind: how_it_works
 - question_type: governance_money
-- description: How HB 1374 (2026), the school closure vote law, passed, and recent closures: Claremont's Bluff Elementary and Kearsarge's Sutton and Simonds plans.
+- description: How HB 1374 (2026), the school closure vote law, passed, and recent closures: Claremont's Bluff Elementary, Kearsarge's Sutton and Simonds plans, and the December 5, 2026 vote in which Kearsarge's voters rejected closing Sutton Central.
 
 1. New Hampshire's HB 1374 (2026), prime sponsor Rep. Mary Murphy, passed the House 179-149 on March 11, 2026 and the Senate with an amendment 14-8 on May 7, 2026; both chambers adopted the conference version on June 4, 2026 (Senate by voice vote, House 179-161). Governor Ayotte signed it on July 10, 2026 as chapter 303, effective October 8, 2026.
    - citation: HB 1374 (2026), chapter 303; bill docket
@@ -574,10 +574,10 @@
 8. On October 8, 2026, the Kearsarge Regional School Board was told that a petition under HB 1374 to close the Sutton school had been received and its signatures were being validated, that the district had to hold a meeting within 60 days, and it voted 5-4 to hold that meeting on December 5, 2026.
    - citation: Kearsarge Regional School Board, approved minutes of October 8, 2026
    - source: https://www.kearsarge.org/sites/g/files/vyhlif731/f/pages/8_october_2026_meeting_minutes_approved.pdf
-   - as_of: 2026-11-11
-   - review_by: 2027-05-11
+   - as_of: 2026-12-08
+   - review_by: 2027-12-08
    - place: district Kearsarge Regional
-   - note: The minutes say "A petition was received to close Sutton Elementary School"; the district's school in Sutton is Sutton Central School. The November 5, 2026 agenda lists "HB1374 Dec 5 Special Hearing" (raw: krsd-agenda-2026-11-05.pdf). Outcome pending.
+   - note: The minutes say "A petition was received to close Sutton Elementary School"; the district's school in Sutton is Sutton Central School. The November 5, 2026 agenda lists "HB1374 Dec 5 Special Hearing" (raw: krsd-agenda-2026-11-05.pdf). Updated December 8, 2026: the meeting was held on December 5, 2026 and voters rejected closing the school (fact 10).
 9. On October 22, 2026, the Kearsarge Regional School Board voted 5-1-1 to change its long-term goal to a three-school elementary configuration (New London, Bradford and Simonds), keeping its direction to plan for closing Sutton Central, and then voted 7-0-1 to stop planning for the closure of Simonds Elementary School.
    - citation: Kearsarge Regional School Board, approved minutes of October 22, 2026
    - source: https://www.kearsarge.org/sites/g/files/vyhlif731/f/pages/22_october_2026_meeting_minutes_approved.pdf
@@ -585,6 +585,20 @@
    - review_by: 2027-05-11
    - place: district Kearsarge Regional
    - note: The motion says the superintendent "shall continue planning for a closure under HB 1374 in the event that a lawful petition is received and approved by the voters" and that nothing in it "constitutes final closure authorization for any school." The Simonds motion says planning stops "unless and until the Board provides further direction." Raw: 22_october_2026_meeting_minutes_approved.pdf.
+10. On December 5, 2026, the voters of the Kearsarge Regional School District, counted together across the district, rejected closing Sutton Central School by 221 to 1,004 at the first vote held under the HB 1374 petition process, according to NHPR (an unofficial, news-reported result).
+   - citation: NHPR, "Kearsarge voters overwhelmingly reject effort to close Sutton's elementary school," by Annmarie Timmins, December 5, 2026
+   - source: https://www.nhpr.org/education/2026-12-05/sutton-central-school-kearsarge-regional-school-district-closure-declining-enrollment
+   - as_of: 2026-12-08
+   - review_by: 2027-12-08
+   - place: district Kearsarge Regional
+   - note: NHPR: "The measure failed 221 to 1,004 after a public hearing at the Kearsarge Regional Middle School." It says the school board had to "put the question to voters in the entire district" and that this was the first test of the law. A photo caption says more than 1,200 voters turned out; 221 + 1,004 = 1,225 ballots and 82% no (derived). Had it passed, the school would have had to close by July (2027, inferred from the article's date) and its 64 students would have started next year in another district elementary school. NHPR says 70 voters signed the petition (the law needs 20); Sutton's town research records an earlier Concord Monitor report of 67. The district's official notice of the result and the meeting's minutes were not read. Raw: nhpr-kearsarge-voters-reject-closing-sutton-central-2026-12-05.txt (short excerpts of the page).
+11. NHPR reported on December 5, 2026 that, despite the vote, the future of Sutton Central School was uncertain: the Kearsarge school board has proposed closing it in two years, a group of parents sued in state court on December 3, 2026 to challenge HB 1374, a second petition is reportedly circulating to close the district's elementary school in Warner, and Sen. Rebecca Harned has submitted legislation to repeal the law.
+   - citation: NHPR, "Kearsarge voters overwhelmingly reject effort to close Sutton's elementary school," by Annmarie Timmins, December 5, 2026
+   - source: https://www.nhpr.org/education/2026-12-05/sutton-central-school-kearsarge-regional-school-district-closure-declining-enrollment
+   - as_of: 2026-12-08
+   - review_by: 2027-06-08
+   - place: district Kearsarge Regional
+   - note: NHPR: "Despite Saturday's vote, the fate of Sutton's elementary school is uncertain." The board's proposal cites declining enrollment and $2.5 million in anticipated maintenance needs (compare the board's earlier direction in facts 7 and 9). The lawsuit is by parents in the district and challenges the law largely because it overrides the district's charter, which NHPR says lets only the voters of the town where a school stands close it. NHPR does not name the Warner school; Simonds Elementary is the district's school in Warner (fact 7). The law does not limit how often a petition can be filed. Sen. Harned, of Sutton, defeated Sen. Dan Innis, whom NHPR calls the law's sponsor (he was the prime sponsor of SB 588, fact 2), in November. These are NHPR's reports: the lawsuit's filings, the second petition and the repeal bill's number and text were not read. Raw: nhpr-kearsarge-voters-reject-closing-sutton-central-2026-12-05.txt.
 
 ## gov-2026-election-results: The 2026 Election: Governor, Legislature and Veto Overrides
 
@@ -3211,6 +3225,7 @@
 - Claremont's official March 10, 2026 vote count on the article to sell or lease Bluff School (news reports give 1,675 to 201): the City of Claremont's election pages (https://www.claremontnh.com/city-clerk/elections and the press room) list only November 2026 results.
 - The SB 574 SAU study commission's report, due November 1, 2026: not found on the web.
 - Kearsarge Superintendent Michael Bessette's early-September 2026 letter to families (reported by the Concord Monitor): kearsarge.org's news pages were not searched page by page; the board minutes were used instead.
+- The Kearsarge Regional School District's official notice of the December 5, 2026 vote result and the minutes of that special meeting: not read (added December 8, 2026); facts 10 and 11 of gov-school-closures-2026 rest on NHPR's report only, so the 221-to-1,004 count is unofficial. Also not read: the parents' lawsuit filing in state court (December 3, 2026), the text and number of Sen. Harned's repeal bill, and any second petition.
 - The official home of the July 30, 2025 Governor and Council minutes: the copy read is on a non-government mirror (pub-53c5014580f5456185d5efde8511a616.r2.dev); sos.nh.gov's G&C pages were not reachable by plain download.
 - Commissioner Davis's exact swearing-in date (August 5, 2025 per Ballotpedia): no primary source found; NH DOE says August 2025.
 - An official count of the new House by party: none published yet; the House count in gov-2026-election-results is derived from the county spreadsheets.

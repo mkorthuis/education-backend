@@ -310,7 +310,7 @@ This file covers the Hooksett School District's two elementary schools, Fred C. 
    - as_of: 2026-11-21
    - review_by: 2027-11-21
    - place: district Hooksett
-   - note: Route text: "1271 HOOKSETT RD (KMART PLAZA STE #3) [NE] PICKUP UNDERHILL HOOKSETT'S BEST DAYCARE"; "13 MORGAN DR (Mary Go Round)"; "147 WHITEHALL RD-MISS STEPHANIE'S"; "BRIGHT BEGINNINGS [S]"; "BRIGHTER FUTURE [S]". Policy EEAC requires requests for care-provider stops by July 15 (fact 7). Raw: raw/elementary/elem-bus-routes-2026-09-11.txt
+   - note: Route text: "1271 HOOKSETT RD (KMART PLAZA STE #3) [NE] PICKUP UNDERHILL HOOKSETT'S BEST DAYCARE"; "MORGAN DR (Mary Go Round)"; "WHITEHALL RD-MISS STEPHANIE'S"; "BRIGHT BEGINNINGS [S]"; "BRIGHTER FUTURE [S]". Policy EEAC requires requests for care-provider stops by July 15 (fact 7). Raw: raw/elementary/elem-bus-routes-2026-09-11.txt
 
 12. Hooksett School Board policy EBCD lets the superintendent close schools or dismiss early for hazardous weather or other emergencies and says every delayed opening is two hours; on a delay, Underhill and Memorial start at 11:00 a.m. and bus pickups are two hours later than usual (a 7:50 a.m. pickup becomes 9:50 a.m.).
    - citation: Hooksett School Board Policy EBCD, School Closings (revised March 21, 2023); Hooksett School District Parent/Student Handbook 2026-2027; SAU 15 letter on cancellations and delays, K–8, August 31, 2026

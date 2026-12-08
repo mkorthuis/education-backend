@@ -21,10 +21,10 @@ Gathered November 29, 2026, in the fourth ToLoad batch of this session. Newbury 
 - **Parser:** all 4 files pass the backend's parser (`tools/check_mine.sh "Newbury"`): 159 facts, 13 tables, 13 linked to a topic.
 - **Coverage:** every question is addressed (facts or a written gap): 37 partial, 22 full, 1 with a written gap and no facts.
 - **Topics:** no new topics flagged by the loader.
-- **Places:** district Kearsarge Regional 116, town Newbury 34, (no place) 13, town Bradford 3, district Concord 1.
+- **Places:** district Kearsarge Regional 108, town Newbury 34, (no place) 13, town Bradford 3, district Concord 1.
 - **Pending facts:** 2 (notes that say draft or pending: they cite draft minutes or draft budgets, as the notes say).
 - **Raw folders:** the 4 total 22 MB; each is under 100 MB.
-- **Quotes:** 503 of 533 quoted passages found word for word in the raw copies (the rest are table text, quotes of library files and quote-pairing artifacts).
+- **Quotes:** 463 of 493 quoted passages found word for word in the raw copies (the rest are table text, quotes of library files and quote-pairing artifacts).
 - **Spot checks** (main session):
 
   | Fact | Checked against |
@@ -78,11 +78,11 @@ Gathered November 29, 2026, in the fourth ToLoad batch of this session. Newbury 
 | Closing Sutton Central may lower the bill, or busing and repairs may eat the savings (P2.1) | **Nobody has published the net figure.** The board's only savings numbers are April 23, 2026 drafts ($1,381,750 of critical needs avoided at Sutton; $2,625,296.17 a year in "facilities,… |
 | The middle school bond is wrapping up, and a giant roofs bond is coming (P2.2) | **Partly correct.** The 2006 middle school bond's building aid ends in 2026-27. The proposed bond is $34,838,930 for March 2027 for the district's critical building needs ($77 million… |
 | "Over $27,000 a kid" (P2.3) | **Matches NH DOE's FY2025 cost per pupil for Kearsarge, $27,691** (state $22,699, site data). Total budget divided by students is higher ($33,720 to $34,672, Warner's file); Newbury's own… |
-| Voters can vote on December 5 in North Sutton; maybe by ballot not in person (P6.1) | **In person only.** Saturday, December 5, 2026, 9:00 a.m., Kearsarge Regional Middle School, North Sutton; the board said absentee ballots are not permitted (unapproved November 5… |
+| Voters can vote on December 5 in North Sutton; maybe by ballot not in person (P6.1) | **In person only, and the vote was held.** Saturday, December 5, 2026, 9:00 a.m., Kearsarge Regional Middle School, North Sutton; the board said absentee ballots are not permitted; voters rejected closing Sutton Central, 221 to 1,004… |
 | "The $56 million budget" (P6.3) | **Correct for 2026-27:** $56,653,713 operating, $56,820,685 with the paraeducators' contract. About 71% is staff pay and benefits. The first 2027-28 articles total $58,742,554 (derived). |
 | Newbury gave up its own elementary school decades ago (P9.1) | **Not verified.** No source reached says when or why. Newbury children attend Kearsarge Regional Elementary at Bradford (74 of 80 in kindergarten to grade 5 in October 2025). |
 | Sutton could be stuck with an empty building it can't sell back to the town (P9.1) | **Not what the law says.** The town where a closed school stands may vote to keep it open under an agreement that includes transfer of title (RSA 194:3-g); an unused district building must… |
-| A law lets 20 people force a vote across all seven towns (P9.2) | **Correct** (RSA 194:3-f, effective October 8, 2026). The petition was 67 signatures. |
+| A law lets 20 people force a vote across all seven towns (P9.2) | **Correct** (RSA 194:3-f, effective October 8, 2026). The petition had 67 signatures by the Concord Monitor's October 29 count and 70 by NHPR's December 5 report. |
 | The school board itself voted against the law (P9.2) | **No such vote found** in the 2026 minutes read (May to November). Board members said they don't want to close schools through HB 1374, and a member said the petition route costs $25,000… |
 | The district moves hundreds of thousands of dollars mid-year (P12.3) | **Correct.** Single transfers of $300,000, $111,000, $110,000 and $105,237 were approved between May and August 2026 (table kearsarge_budget_transfers_2026_27). |
 | $110,000 more to outside architects (P16.1) | **Correct.** On August 20, 2026 the board voted 8-0-1 to extend LaVallee Brensinger's contract by $110,000. |
@@ -100,7 +100,7 @@ From the agents' "For another file" sections:
 - **Agent 1 (`kearsarge-elementary-from-newbury.md`):** the second page of the Bus 21 and Bus 24 route sheets is the elementary run to KRES at Bradford: Bus 21 (headed "ES Newbury-Sutton to KRES Bradford") picks up from 7:50 to 8:14 a.m. and returns 3:28 to 4:07 p.m.; Bus 24 ("ES Newbury to KRES Bradford") 7:51 to 8:21 a.m. and 3:20 to 3:53 p.m. (route_21_9-18_updates.pdf and route_24_9-18_updates.pdf, page 2; times…
 - **Agent 3 (`kearsarge-high-from-newbury.md`):** the Newbury late run leaves KRHS fifth in line at 4:45 p.m. (raw/middle/late-runs-2026-27-transcribed.txt); Newbury had 55 students at KRHS in October 2025 (12 in grade 9, 14 in 10, 15 in 11, 14 in 12; raw/middle/district/kearsarge-59th-annual-report-excerpts.txt); KRHS's 2026-27 Program of Studies is saved at raw/middle/krhs-program-of-studies-2026-27.txt (it says…
 - **Agent 4 (`money-and-governance.md`):** the October 8, 2026 minutes say the Facilities Committee "is not moving forward with the previously proposed addition to Bradford" (raw/middle/board/2026-10-08-minutes-bond-excerpt.txt); the September 17 director's report puts out-of-district special education costs up $600,000 for 2027-28; the site's NH DOE EFA data count Newbury students for base aid at 15 (fiscal 2025),…
-- **Library (state-issues.md gov-school-closures-2026 7–9):** fact 8 can be followed by district-consolidation-history 3 here (67 signatures, the 5-4 vote's alternative date).
+- **Library (state-issues.md gov-school-closures-2026 7–9):** fact 8 can be followed by district-consolidation-history 3 here (67 signatures in the Monitor, 70 in NHPR, the 5-4 vote's alternative date) and by the December 5 result in Sutton's `closing-sutton-central.md` district-consolidation-history 18.
 
 ## Browser pass
 

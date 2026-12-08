@@ -8,24 +8,24 @@ Gathered November 29, 2026, in the fourth ToLoad batch of this session. Sutton's
 
 | File | What's in it | Topic sections | Facts | Tables | Raw copies |
 |---|---|---|---|---|---|
-| `closing-sutton-central.md` | The petition and the law; Voting in person; The savings and the repairs; If it fails, and the long-term plan; The building; The children and the schools they'd go to; The board's listening; Older residents and the town; Research | 13 | 56 | 5 | 2.1 MB |
+| `closing-sutton-central.md` | The petition and the law; Voting in person; The savings and the repairs; If it fails, and the long-term plan; The building; The children and the schools they'd go to; The board's listening; Older residents and the town; Research | 13 | 62 | 5 | 2.1 MB |
 | `kearsarge-middle-and-high-from-sutton.md` | When the Day Starts at Kearsarge Middle and High, and What Happens…; Late Bus Stops in Sutton, Morning Pickups and the Two-Tier Buses; After-School Care for a Middle Schooler in and Near Sutton; Free and Reduced-Price Lunch at Kearsarge Middle and High; Grading, Retakes and Math Help at Kearsarge Middle; Computer Science, Robotics and Engineering at Kearsarge High; Early College Credits, Math, the Grade 11 Test and the Move to…; Engineering and Welding at the Concord Career Center, and the Drive…; Proctor Academy… | 11 | 35 | 2 | 3.5 MB |
 | `money-and-governance.md` | Sutton's share and tax bill; Savings from closing Sutton Central; Police, fire and plowing; The $27,000 cap and cost per pupil; Open enrollment article; Staff, budget growth and sources | 7 | 52 | 5 | 9.2 MB |
 | `sutton-central-and-families.md` | Sutton Central's School Day and Early Arrival; Sutton's Elementary Bus Route, the Loops, Stops and Delays; How Closing and Delay Notices Reach Sutton Central Families; Where Sutton's Children Attend and Where They Would Go; Multi-Grade Classrooms and Staff at Sutton Central; Kindergarten Entry Age at Sutton Central; Kindergarten's School Day at Sutton Central; Preschool for Sutton's Children (Kearsarge Regional Preschool at…; Recess, Outdoor Time and Sports at Sutton Central | 13 | 44 | 1 | 0.3 MB |
 | `sutton-curriculum-support-and-choices.md` | Special Education Staff, Services and Who to Call at SAU 65; Sutton Central's Multi-Grade Classes, Enrollment and Staff; Sutton Central's Learning Targets and the District's Literacy Plan; New Chromebooks for First Graders; Enrichment, Gifted Plans and the Arts Staff at Sutton Central; Homeschool and EFA Students at Sutton Central and the Middle School; Sutton Central's Fifth Graders and Grade 6; Registering a Child at Sutton Central or Kearsarge Middle School; Reading and Math Results at Sutton Central, the… | 10 | 41 | 1 | 0.2 MB |
-| **Total** | | **54** | **228** | **14** | **15 MB** |
+| **Total** | | **54** | **234** | **14** | **15 MB** |
 
 `brief.md` is the brief the research agents worked from. 5 agents (Sonnet) used about 2.7 million tokens.
 
 ## Checks
 
-- **Parser:** all 5 files pass the backend's parser (`tools/check_mine.sh "Sutton"`): 228 facts, 14 tables, 14 linked to a topic.
+- **Parser:** all 5 files pass the backend's parser (`tools/check_mine.sh "Sutton"`): 234 facts, 14 tables, 14 linked to a topic.
 - **Coverage:** every question is addressed (facts or a written gap): 37 partial, 23 full.
 - **Topics:** no new topics flagged by the loader.
-- **Places:** district Kearsarge Regional 168, town Sutton 43, (no place) 12, sau 65 2, town New London 1, district Concord 1, town Sunapee 1.
+- **Places:** district Kearsarge Regional 174, town Sutton 43, (no place) 12, sau 65 2, district Concord 1, town New London 1, town Sunapee 1.
 - **Pending facts:** 0 (notes that say draft or pending: they cite draft minutes or draft budgets, as the notes say).
 - **Raw folders:** the 5 total 15 MB; each is under 100 MB.
-- **Quotes:** 707 of 740 quoted passages found word for word in the raw copies (the rest are table text, quotes of library files and quote-pairing artifacts).
+- **Quotes:** 722 of 755 quoted passages found word for word in the raw copies (the rest are table text, quotes of library files and quote-pairing artifacts).
 - **Spot checks** (main session):
 
   | Fact | Checked against |
@@ -34,7 +34,7 @@ Gathered November 29, 2026, in the fourth ToLoad batch of this session. Sutton's
   | Before the December 5 meeting the superintendent was "in talks with town clerks and law enforcement" (October 8) and had… (`closing-sutton-central.md` fact 1) | `raw/closure/board/8_october_2026-minutes_approved.txt`: every figure in the fact found in the saved copy |
   | The superintendent told Sutton's Select Board on October 12, 2026 that the school's staff is about 13.5 full-time equiva… (`money-and-governance.md` fact 7) | `raw/money/town/sutton-select-board-minutes-2026-10-12-excerpt.txt`: every figure in the fact found in the saved copy |
 - **Figure check:** a script looked for each dollar amount and percentage of every non-derived fact in the raw copy its note cites: 46 facts have every figure there; 10 facts have a figure it couldn't find (mostly rounded amounts, figures read from page images and figures split across several sources), and 58 derived facts were skipped.
-- **Vote date:** the files treat the December 5, 2026 vote on closing Sutton Central as upcoming (checked November 29); they will need a refresh after the vote.
+- **Vote date:** the December 5, 2026 vote on closing Sutton Central was held after the files were gathered (November 29). Voters rejected closing (unofficial, reported by NHPR); the files were updated on December 8, 2026 to say so, and the result and what stays open are in `closing-sutton-central.md` (district-consolidation-history 18-19). The district's official notice of the result and the meeting's minutes were not read.
 
 ## Premises checked
 
@@ -52,7 +52,7 @@ Gathered November 29, 2026, in the fourth ToLoad batch of this session. Sutton's
 | Sutton pays extra for police, fire and snowplowing for all seven towns (P3.2) | **Partly supported, and not measured in any source.** In 2024, 18% of Sutton's police calls came from the high school, middle school and Sutton Central; Kearsarge's schools pay no property… |
 | Closing Sutton Central will save taxpayers money (P3.1) | **Not settled.** The superintendent estimates $1.7 million a year in building and staffing costs; the Facilities "B" committee used $2,625,296; the district's handout says its figures are… |
 | The district rejected a $27,000 per-student cap (P7.2) | **Voters rejected it, not the district.** At the January 4, 2025 deliberative session voters turned down a petition by 35 residents, 1,435 to 113. Its $27,000 was set against $32,566 spent… |
-| The school board is proposing something to vote on December 5 (P7.3) | **The December 5 meeting is on a citizens' petition under HB 1374**, received October 8, 2026, not a board proposal. The board's own September 3 and October 22 votes set a separate… |
+| The school board is proposing something to vote on December 5 (P7.3) | **The December 5 meeting was on a citizens' petition under HB 1374**, received October 8, 2026, not a board proposal. The board's own September 3 and October 22 votes set a separate… |
 | An open enrollment warrant article is coming up (P16.1) | **It was decided in January.** Article 6 passed by paper ballot at the January 10, 2026 deliberative session and was not on the March ballot. It lets up to 30 outside students attend… |
 | School taxes are higher in Sutton than in Warner or Bradford (P17.1) | **Not against Warner.** In 2025 Sutton's two school lines were $9.94 per $1,000, Warner's $10.30 and Bradford's $8.80 (derived from the site's DRA data). The district's January 2026… |
 | Enrollment has been shrinking (P16.2) | **Yes.** The district's students fell from 1,801 (2015-16) to 1,668 (2024-25) in the site's data; Sutton's resident students fell from 296 (2014-15) to 247 (2025-26). The budget rose 30.0%… |

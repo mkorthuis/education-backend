@@ -134,7 +134,7 @@ This file covers Mount Caesar Elementary School (Mt. Caesar, "MTC"), the Monadno
    - as_of: 2026-11-21
    - review_by: 2027-11-21
    - place: district Monadnock Regional
-   - note: Route text: "M-8 West Swanzey 7:28 @ Basehill Rd ... 7:46 @ Swanzey & West ST 7:47 @ S. Winchester @ S. Winchester @ S. Winchester 7:50 @ Princeton Properties ... 8:08 @ Riverbend (@ cross walk on S. Winchester) @ S. Winchester ST 8:21 Arrive Mt. Caesar"; "M-12 Swanzey Lake/West Swanzey 7:42 @ 16 Denman Thomsen ... 7:44 @ Cobble & South Winchester ... 8:13 @ Arrive Mt. Caesar". Only morning times are posted. See table swanzey_mtc_bus_ride_minutes_2026_27. Raw: raw/elementary/mrsd-elementary-bus-routes-2026-27.txt
+   - note: Route text: "M-8 West Swanzey 7:28 @ Basehill Rd ... 7:46 @ Swanzey & West ST 7:47 @ S. Winchester @ S. Winchester @ S. Winchester 7:50 @ Princeton Properties ... 8:08 @ Riverbend (@ cross walk on S. Winchester) @ S. Winchester ST 8:21 Arrive Mt. Caesar"; "M-12 Swanzey Lake/West Swanzey 7:42 @ Denman Thomsen (house stop) ... 7:44 @ Cobble & South Winchester ... 8:13 @ Arrive Mt. Caesar". Only morning times are posted. See table swanzey_mtc_bus_ride_minutes_2026_27. Raw: raw/elementary/mrsd-elementary-bus-routes-2026-27.txt
 3. **Derived:** on the 2026-27 morning routes, the scheduled ride from South Winchester Street to Mount Caesar is about 34 minutes from the 7:47 stops and about 13 minutes from the Riverbend stop, the longest West Swanzey ride (M-8's first stop on Basehill Road) is about 53 minutes, and Mount Caesar's buses are scheduled to arrive between 8:10 and 8:21 a.m., before the 8:30 school day.
    - citation: Monadnock Regional School District, 2026-2027 Elementary Bus Routes (as of 8/13/2026); 2026-2027 Elementary Parent and Student Guide (p. 7)
    - source: https://www.mrsd.org/fs/resource-manager/view/f7112cc0-a2a4-4f68-bcd1-36455668ca63
@@ -613,10 +613,10 @@ This file covers Mount Caesar Elementary School (Mt. Caesar, "MTC"), the Monadno
 |---|---|---|---|
 | Swanzey | M-8 West Swanzey: Basehill Rd, first stop (7:28) to Mt. Caesar (8:21) | 53 | Longest West Swanzey ride |
 | Swanzey | M-8: three S. Winchester St stops (7:47) to Mt. Caesar (8:21) | 34 | |
-| Swanzey | M-8: Riverbend crosswalk on S. Winchester St, and a S. Winchester St stop (8:08) to Mt. Caesar (8:21) | 13 | 94 S. Winchester has no time of its own |
-| Swanzey | M-12 Swanzey Lake/West Swanzey: 16 Denman Thomsen, first stop (7:42) to Mt. Caesar (8:13) | 31 | |
+| Swanzey | M-8: Riverbend crosswalk on S. Winchester St, and a S. Winchester St stop (8:08) to Mt. Caesar (8:21) | 13 | A S. Winchester St house stop has no time of its own |
+| Swanzey | M-12 Swanzey Lake/West Swanzey: Denman Thomsen (house stop), first stop (7:42) to Mt. Caesar (8:13) | 31 | |
 | Swanzey | M-12: Cobble Hill Rd and S. Winchester St (7:44) to Mt. Caesar (8:13) | 29 | |
-| Richmond | Richmond feeder: 360 Taylor Hill, first stop (7:25) to Mt. Caesar (8:20) | 55 | Longest ride to Mt. Caesar |
+| Richmond | Richmond feeder: Taylor Hill (house stop), first stop (7:25) to Mt. Caesar (8:20) | 55 | Longest ride to Mt. Caesar |
 | Richmond | M-7 Richmond/Swanzey: Fitzwilliam Rd, first stop (7:35) to Mt. Caesar (8:20) | 45 | |
 | Swanzey | M-9 Marcy Hill/N. Swanzey: first stop (7:45) to Mt. Caesar (8:18) | 33 | |
 | Swanzey | M-10 Old Homestead Hwy/Flat Roof: first stop (7:45) to Mt. Caesar (8:15) | 30 | |

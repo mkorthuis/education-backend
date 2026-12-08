@@ -24,10 +24,10 @@ The district votes by official ballot. kearsarge.org's web pages show a bot chec
 ## Checks
 
 - **Parser:** all four files pass the backend's loader, run against the loaded towns plus New London. All 5 tables are linked to a topic.
-- **Coverage:** all 60 questions have facts: 36 full, 22 partial, 2 from the site's data. P15.2 (high school music for 8th graders) is partial: no source says whether 8th graders can join.
+- **Coverage:** every question is addressed (facts or a written gap): 36 full, 22 partial, 2 data only.
 - **Topics:** no new topics.
-- **Places:** `district Kearsarge Regional` 230, `town New London` 32, statewide 3.
-- **Pending facts:** 1 (the December 5, 2026 vote on closing Sutton Central).
+- **Places:** district Kearsarge Regional 230, town New London 32, (no place) 3.
+- **Pending facts:** 0 after the December 8, 2026 update (the one earlier pending fact, the December 5, 2026 vote on closing Sutton Central in money-and-governance district-consolidation-history 4, now records the result: it failed 221 to 1,004, unofficial, reported by NHPR).
 - **Raw folders:** each under 100 MB. PTO officers' names and personal emails are masked; the September 24 minutes copy has residents' names and house numbers removed.
 - **Privacy:** the main session removed graduates' names from six saved copies of the district's annual reports (2023–2026) and the town's 2025 report, and births, marriages and deaths from the town report, and deleted those seven PDFs. One citation now points to the text copy. The address scans find only schools, the SAU and town offices.
 - **Quotes:** 559 of 725 quoted passages found word for word in the raw copies.
