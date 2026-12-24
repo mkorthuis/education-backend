@@ -69,6 +69,7 @@ installed Chrome with `headless=False`.
 | 37 | Private school tuition (`private-tuition`) | Not NHED: each private school's own website, or a document it links to (third-party listings aren't used); read for the 2026-11 research, sites that refuse automated readers in a normal Chrome window, and written into CSVs by `backend/scripts/private_tuition_to_csv.py` | `private-tuition/school-tuition-sources.csv`, `private-tuition/school-tuition-rates.csv` | Mostly 2026-27; some schools 2025-26 or 2027-28 | ✅ Loaded 2026-11-21 into `school_tuition_source` (103 schools: 74 publish their tuition, 24 don't, 5 sites couldn't be read; 105 school-years) and `school_tuition` (264 rates). Read again each fall for the next school year |
 | 38 | Special education aid (`special-education-aid`) | Other State Aid Programs page (https://www.education.nh.gov/who-we-are/division-of-educator-and-analytic-resources/bureau-of-education-statistics/other-state-aid-programs): each year's special education aid (catastrophic aid until 2017) by district, saved through a browser; FY2024 copied from the PDF into `fy24-from-pdf.csv` | `special-education-aid/*.csv` (one per year, listed in `special_education_aid_config.yaml`) | FY2021–FY2026 (aid on 2019-20 to 2024-25 costs) | ✅ Loaded 2026-11-15 into `special_education_aid_year`, `special_education_aid_band`, `district_special_education_aid` (712 district-years) and `district_special_education_aid_band`; each district checked against the year's bands and proration, and the districts against the DOE's state row. The DOE leaves district student counts blank, so they aren't loaded |
 | 39 | Ballot Question 2 results (`question-two`) | Not NHED: WMUR's town-by-town results table, updated 2026-11-09 (https://www.wmur.com/article/town-district-question-2-results-nh-110926/74379244); a copy is in `additional-data/raw/question-two/` | `question-two/question-two-YYYY-{districts,saus,towns}.csv` | 2026 general election | ✅ Loaded 2026-11-11 into `district_question_two` (179 districts), `sau_question_two` (107 SAUs) and `town_question_two` (236 towns). Unofficial: replace the files with certified results when they're published (see `question_two_config.yaml`) |
+| 40 | State General Fund and Education Trust Fund revenue by source (`state-revenue`) | Not NHED: the State of New Hampshire's Annual Comprehensive Financial Report for FY2025 (audited; Schedule of Unrestricted Revenue, p. 152, and the Education Trust Fund's statutory fund balance schedule, p. 154), read from the Wayback Machine's copy of https://www.das.nh.gov/accounting/FY%2025/FY_2025_Annual_Comprehensive_Financial_Report.pdf; each source's rate from its RSA on gc.nh.gov, read 2026-12-06; meals and rooms gross collections from DAS's June FY2025 cash Revenue Focus | `state-revenue/nh-revenue-sources.csv`, `state-revenue/nh-state-revenue.csv` | FY2024–FY2025 | ✅ Loaded 2026-12-06 into `state_revenue_source` (21 sources) and `state_revenue` (38 rows); each year adds up to the report's total ($3,332.0 million and $3,101.2 million). FY2026 waits for the FY2026 report, the first to split the two business taxes for that year |
 
 ## Property tax
 
@@ -354,6 +355,21 @@ Those files are in the repo, and the load stops if one is missing:
     error (`town_acs_housing`, …) and `{level}_acs_summary`: 40 measures (rates, shares, medians) with margins of error
     by Census's formulas and a reliability rating by coefficient of variation: high to 15%, caution to 30%, low above
     (`acs_reliability`). A load refreshes them.
+- **State revenue by source.**
+  - The figures are the State's own General Fund and Education Trust Fund (ETF) unrestricted revenue, as the
+    audited financial report gives it, for the state share page's model: how much each source would have to raise
+    if the state paid a larger share of school costs. SWEPT is listed as the ETF reports it; the model takes SWEPT
+    town by town from the DOE instead.
+  - Meals and rooms revenue is after towns' 30% share and school building debt service; `rate_base_total` gives
+    what the rate raised ($481.1 million in FY2025, DRA's cash collections) and `state_share_of_increase` the 70%
+    the state keeps of any increase (RSA 78-A:26, III). Real estate transfer revenue is after the Land and
+    Community Heritage Investment Program and the affordable housing fund.
+  - Since July 1, 2025, the ETF gets 39% of the business profits, business enterprise, tobacco and real estate
+    transfer taxes (2025 HB 2); FY2025's ETF shares were under the old rules. The video lottery machines that
+    began in late 2025 have no revenue before FY2026.
+  - Kinds: `rate` (a tax rate the state could raise), `volume` (Liquor and Lottery Commission profits, which grow
+    only by selling more) and `fixed` (the tobacco settlement, the repealed interest and dividends tax, interest,
+    fees and other revenue the state can't raise by a rate).
 - **Adequacy aid.**
   - NH DOE calculates aid for each town by where students live (RSA 198:40-a to 198:42): resident students and the
     extra rates for free or reduced-price meal, special education and English learner students make the cost of an

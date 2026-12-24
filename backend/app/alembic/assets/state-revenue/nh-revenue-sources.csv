@@ -1,0 +1,22 @@
+code,name,kind,rate,rate_unit,rate_text,base_text,citation,state_share_of_increase,source_url,note
+bpt,Business profits tax,rate,7.5,percent,7.5% of taxable business profits,Business profits apportioned to New Hampshire,RSA 77-A:2,,https://gc.nh.gov/rsa/html/V/77-A/77-A-2.htm,
+bet,Business enterprise tax,rate,0.55,percent,0.55% of the enterprise value tax base,"Compensation, interest and dividends paid",RSA 77-E:2,,https://gc.nh.gov/rsa/html/V/77-E/77-E-2.htm,The business enterprise tax paid is a credit against the business profits tax (RSA 77-A:5).
+meals_rooms,Meals and rooms tax,rate,8.5,percent,"8.5% of meals, rooms and car rentals","Meals, hotel and short-term rentals, motor vehicle rentals",RSA 78-A:6,70,https://gc.nh.gov/rsa/html/V/78-A/78-A-6.htm,"Revenue is after towns' 30% share and school building debt service; towns get 30% of any added net income (RSA 78-A:26, III)."
+tobacco,Tobacco tax,rate,1.78,dollars_per_pack,$1.78 a pack of 20 cigarettes; 65.03% of wholesale on other tobacco,Cigarettes and other tobacco products,RSA 78:7,,https://gc.nh.gov/rsa/html/V/78/78-2.htm,Other tobacco products are taxed at 65.03% of wholesale and e-cigarettes by the milliliter or 8%.
+liquor,Liquor Commission profit,volume,,,,Profit on state liquor and wine store sales,RSA 176:16,,https://gc.nh.gov/rsa/html/XIII/176/176-16.htm,
+lottery,Lottery Commission,volume,,,,"Lottery, iLottery, Keno, sports betting and charitable gaming",RSA 284:21-j,,https://gc.nh.gov/rsa/html/XXIV/284/284-21-j.htm,Includes historic horse racing (.0 million of gross revenue in 2024-25) and sports betting.
+video_lottery,Video lottery machines,volume,,,,Historic horse racing and video lottery machines,RSA 287-J,,https://gc.nh.gov/rsa/html/XXIV/287-J/287-J-6.htm,"New July 1, 2025: no revenue in 2024-25."
+real_estate_transfer,Real estate transfer tax,rate,1.5,dollars_per_100,$0.75 per $100 from the buyer and $0.75 from the seller,The price of each property sold,RSA 78-B:1,,https://gc.nh.gov/rsa/html/V/78-B/78-B-1.htm,Revenue is after the Land and Community Heritage Investment Program and the affordable housing fund.
+insurance,Insurance premium tax,rate,1.25,percent,1.25% of premiums,Insurance premiums written in New Hampshire,RSA 400-A:32,,https://gc.nh.gov/rsa/html/XXXVII/400-A/400-A-32.htm,2% for accident and health premiums.
+communications,Communications services tax,rate,7.0,percent,7% of communications services,Phone and other communications services,RSA 82-A:3,,https://gc.nh.gov/rsa/html/V/82-A/82-A-3.htm,
+utility_property,Utility property tax,rate,6.6,dollars_per_1000,"$6.60 per $1,000 of utility property",Utility property,RSA 83-F:2,,https://gc.nh.gov/rsa/html/V/83-F/83-F-2.htm,
+beer,Beer tax,rate,0.3,dollars_per_gallon,$0.30 a gallon,Beer sold by wholesalers and brewers,RSA 178:26,,https://gc.nh.gov/rsa/html/XIII/178/178-26.htm,
+tobacco_settlement,Tobacco settlement,fixed,,,,Payments under the 1998 Master Settlement Agreement,,,https://gc.nh.gov/rsa/html/XV/198/198-39.htm,
+interest_dividends,Interest and dividends tax (repealed),fixed,,,,"Repealed for tax periods after December 31, 2024",RSA 77,,https://gc.nh.gov/rsa/html/V/77/77-mrg.htm,
+court_fines,Court fines and fees,fixed,,,,,,,,
+securities,Securities fees,fixed,,,,,RSA 421-B,,,
+interest_earnings,Interest on state funds,fixed,,,,,,,,
+other,Other revenue,fixed,,,,,,,,
+medicaid_recoveries,Medicaid recoveries,fixed,,,,,,,,
+tax_amnesty,Tax amnesty (one time),fixed,,,,,,,,
+swept,Statewide education property tax,fixed,,,,Raised and kept by towns; the model takes it town by town,RSA 76:3,,https://gc.nh.gov/rsa/html/V/76/76-3.htm,
