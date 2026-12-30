@@ -10,6 +10,11 @@ file_settings:
   unreadable_files:
     2010: ["warren-doe-25-2010.xlsx"]
     2014: ["hales-location-doe-25-2014.xlsx"]
+  # Districts a year's statewide totals wait for, by id: the year has none until all of them have a form,
+  # so the statewide pages stay on the year before. Loading the form (python -m app.etl load finance
+  # --year 2026) adds the year.
+  state_totals_wait_for:
+    2026: [101]  # Claremont
 
 initial_data: 
   balance_entry_super_category_type:

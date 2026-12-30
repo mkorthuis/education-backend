@@ -249,6 +249,11 @@ def _once(session: Session, name: str, load: Callable[[], object]):
 
 # How a charter school is described to the model: it has no district to fall back on
 CHARTER_SCHOOL = "public charter school, run by its own board rather than a school district"
+# Topics a charter school has from its board's own annual financial report (DOE-25)
+CHARTER_TOPICS = ("spending", "balance_sheet")
+CHARTER_NOTE = "From the charter school board's own annual financial report (DOE-25), which covers every school under its charter. "
+CHARTER_SOURCE = {"label": "NH Department of Education, DOE-25 annual financial reports",
+                  "url": "https://my.doe.nh.gov/iPlatform/DOE25/DOE25Reports", "site": "my.doe.nh.gov"}
 
 def find_places(session: Session, query: str) -> List[dict]:
     """
@@ -554,10 +559,26 @@ def _place(session: Session, level: str, place_id: Optional[int]) -> dict:
             "not_yet_reported": school.not_yet_reported}
 
 
+def _charter_board(place: dict) -> dict:
+    """A charter school as the board that files its financial report: the topics in CHARTER_TOPICS take it as a district"""
+    return {**place, "level": "charter", "id": place["district_id"]}
+
+
+def _with_charter_source(place: dict, datasets: List[dict]) -> List[dict]:
+    """A charter school's finances aren't on a page of the site: their source is the state's own reports"""
+    if place["level"] == "charter":
+        for item in datasets:
+            item["note"] = CHARTER_NOTE + (item.get("note") or "")
+            item["source"] = CHARTER_SOURCE
+    return datasets
+
+
 def page_for(place: dict, topic: str) -> Optional[str]:
     """The site page showing a topic for a place, or None when no page shows it."""
     if place["level"] == "state":
         return STATE_PAGES.get(topic)
+    if place["level"] == "charter":
+        return None
     section = (DISTRICT_SECTIONS if place["level"] == "district" else SCHOOL_SECTIONS).get(topic)
     return f"/{place['level']}/{place['id']}/{section}" if section else None
 
@@ -872,6 +893,8 @@ def _spending(session: Session, place: dict) -> List[dict]:
     page = page_for(place, "spending")
     if place["level"] == "state":
         rows = finance_service.get_state_per_pupil_costs(session)
+    elif place["level"] == "charter":
+        rows = []  # the state's cost per pupil leaves charter schools out
     else:
         rows = finance_service.get_district_per_pupil_costs(session, district_id=place["id"])
     rows = sorted(rows, key=lambda r: _field(r, "year"))
@@ -888,7 +911,7 @@ def _spending(session: Session, place: dict) -> List[dict]:
             f"The state's cost per pupil: operating spending less tuition and transportation, per student. The last column adjusts all grades for inflation into {school_year(latest)} dollars (consumer price index), as the page's inflation switch does.",
             key="cost",
         ))
-    return results + _money(session, place, page)
+    return _with_charter_source(place, results + _money(session, place, page))
 
 
 def _revenue_source(entry_type) -> str:
@@ -946,6 +969,9 @@ def _money(session: Session, place: dict, page: str) -> List[dict]:
                 if line:
                     spending[year][line] += row.value or 0
     results = []
+    districts_only = "School districts only: public charter schools' own reports aren't in it. " if place["level"] == "state" else ""
+    local_note = ("Local is mostly donations, tuition from school districts and fees: a charter school raises no property taxes."
+                  if place["level"] == "charter" else "Local is mostly property taxes.")
     if revenue:
         share_columns = [f"{source} share" for source in REVENUE_SOURCES[:3]]
         rows = []
@@ -956,7 +982,7 @@ def _money(session: Session, place: dict, page: str) -> List[dict]:
         results.append(dataset(
             f"Revenue by source, {place['name']}", "dollars",
             ["School year", *REVENUE_SOURCES, "Total revenue", *share_columns], rows, page,
-            "All revenue reported to the state on the DOE-25, every fund. Local is mostly property taxes; borrowing and transfers are bond sales and transfers between funds. Not adjusted for inflation.",
+            districts_only + "All revenue reported to the state on the DOE-25, every fund. " + local_note + " Borrowing and transfers are bond sales and transfers between funds. Not adjusted for inflation.",
             {column: "percent" for column in share_columns}, key="revenue",
         ))
     if spending:
@@ -970,7 +996,7 @@ def _money(session: Session, place: dict, page: str) -> List[dict]:
         results.append(dataset(
             f"Spending by category, {place['name']}", "dollars",
             ["School year", *SPENDING_GROUPS, "Total spending", *share_columns], rows, page,
-            "All spending reported on the DOE-25 except bond principal and transfers between funds; this is total spending, not cost per student. Special education is the special programs instruction line. Not adjusted for inflation.",
+            districts_only + "All spending reported on the DOE-25 except bond principal and transfers between funds; this is total spending, not cost per student. Special education is the special programs instruction line. Not adjusted for inflation.",
             {column: "percent" for column in share_columns}, key="categories",
         ))
         years = sorted(spending)[-LINE_YEARS:]
@@ -979,14 +1005,14 @@ def _money(session: Session, place: dict, page: str) -> List[dict]:
             f"Spending by line, {place['name']}", "dollars",
             ["School year", *lines],
             [[school_year(year), *(round(spending[year].get(line, 0)) for line in lines)] for year in years], page,
-            "Each spending line summed over school levels and funds, as in the spending tables on the site. Vocational education is career and technical education. Not adjusted for inflation.",
+            districts_only + "Each spending line summed over school levels and funds, as in the spending tables on the site. Vocational education is career and technical education. Not adjusted for inflation.",
         ))
     return results
 
 
 def _balance_sheet(session: Session, place: dict) -> List[dict]:
     """A district's DOE-25 balance sheet: fund balance by year, and every line in the latest two years."""
-    if place["level"] != "district":
+    if place["level"] not in ("district", "charter"):
         raise DataToolError("Balance sheets are reported for districts, not the state or individual schools; ask for a district.")
     page = page_for(place, "balance_sheet")
     types = _once(session, "balance_types", lambda: {t.id: t for t in finance_service.get_balance_entry_types(session)})
@@ -1036,7 +1062,7 @@ def _balance_sheet(session: Session, place: dict) -> List[dict]:
           *([round(lines[previous].get((section, category, name), 0))] if previous else [])] for section, category, name in keys],
         page, note,
     ))
-    return results
+    return _with_charter_source(place, results)
 
 
 def _staff(session: Session, place: dict) -> List[dict]:
@@ -2616,6 +2642,8 @@ def compare_places(session: Session, topic: str, places: List[dict]) -> dict:
     found = []
     for item in places:
         place = _place(session, item.get("level"), item.get("id"))
+        if place.get("kind") == "charter" and topic in CHARTER_TOPICS:
+            place = _charter_board(place)
         if place["level"] == "school" and topic not in SCHOOL_SECTIONS:
             raise DataToolError(f"{topic} isn't reported for individual schools; compare their districts.")
         name = "New Hampshire" if place["level"] == "state" else place["name"]
@@ -2710,7 +2738,9 @@ def get_data(session: Session, topic: str, level: str, place_id: Optional[int] =
     place = _place(session, level, place_id)
     if level == "school" and topic in (place.get("not_yet_reported") or []):
         raise DataToolError(_not_yet_message(place, topic))
-    if level == "school" and topic not in SCHOOL_SECTIONS:
+    if place.get("kind") == "charter" and topic in CHARTER_TOPICS:
+        place = _charter_board(place)
+    elif level == "school" and topic not in SCHOOL_SECTIONS:
         if place.get("kind") == "charter":
             raise DataToolError(f"{topic} isn't on this site for charter schools: {place['name']} is a {CHARTER_SCHOOL}, so no district's figures cover it.")
         raise DataToolError(f"{topic} isn't reported for individual schools; ask for the school's district (district id {place.get('district_id')}).")

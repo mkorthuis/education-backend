@@ -622,9 +622,32 @@ class AskTests(unittest.TestCase):
         self.assertIn("charter", ranking["note"])
         concord = rank_schools(self.session, "students", "highest", "all", 111)["datasets"][0]
         self.assertNotIn("Charter school", [row[1] for row in concord["rows"]])
-        # A charter school has no district's spending or staff to fall back on
+        # A charter school has no district's staff to fall back on
         with self.assertRaisesRegex(DataToolError, "charter"):
             get_data(self.session, "staff", "school", vlacs[0]["id"])
+
+    def test_a_charter_schools_finances_come_from_its_boards_own_report(self):
+        from app.service.internal.ask.data_tools import compare_places
+        # Next Charter School (29105), whose board (740) files the report
+        found = get_data(self.session, "spending", "school", 29105)
+        self.assertEqual(found["place"], "Next Charter School")
+        datasets = {d["key"] or d["title"]: d for d in found["datasets"]}
+        self.assertNotIn("cost", datasets)  # the state figures no cost per student for charter schools
+        revenue = {row[0]: row for row in datasets["revenue"]["rows"]}
+        self.assertEqual(revenue["2025-26"][5], 2069501)
+        balance = get_data(self.session, "balance_sheet", "school", 29105)["datasets"]
+        self.assertEqual(balance[0]["rows"][-1][:1] + balance[0]["rows"][-1][3:4], ["2025-26", 948470])
+        for dataset in [*found["datasets"], *balance]:
+            # Not on a page of the site, so the state's reports are the source
+            self.assertIsNone(dataset["page"])
+            self.assertEqual(dataset["source"]["site"], "my.doe.nh.gov")
+            self.assertIn("every school under its charter", dataset["note"])
+        self.assertNotIn("mostly property taxes", datasets["revenue"]["note"])
+        beside = compare_places(self.session, "spending", [{"level": "school", "id": 29105}, {"level": "district", "id": 111}])
+        self.assertEqual(beside["places"], ["Next Charter School", "Concord"])
+        # A district's school still has none of its own
+        with self.assertRaisesRegex(DataToolError, "district"):
+            get_data(self.session, "spending", "school", 20240)
 
     def test_a_new_school_has_no_figures_yet_and_says_when_it_opened(self):
         from app.service.internal.ask.data_tools import find_places

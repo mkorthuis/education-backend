@@ -38,7 +38,7 @@ installed Chrome with `headless=False`.
 | 6 | School metrics (`measurement`) | iExplore dashboard download | `YYYY-school-metrics.xlsx` (3 years per workbook) | 2016–2025 | ✅ 2025 loaded (exported by hand from iExplore) |
 | 7 | State targets (`measurement-state-target`) | NH ESSA consolidated state plan, Table 1 (ELA/Math proficiency interim targets), shifted two years by the 2022 COVID-19 addendum | `state_targets.csv` (sources in `state-targets-source/`) | 2019–2027 | ✅ 2025–2027 added; 2027 is the final (long-term goal) year |
 | 8 | Assessment results (`assessment`) | Assessment Data › Disaggregated Data File (Regular Denominator) | `assessments/assessments-YYYY.csv` | 2009–2026 (no 2020) | ✅ 2026 loaded |
-| 9 | DOE-25 annual financial reports (`finance`) | iPlatform › DOE-25 Reports | `finance/YYYY/{district}-doe-25-YYYY.xlsx` | 2010–2026 | ⚠️ FY2026 loaded 2026-12-30 (175 districts, no Claremont or Unity) before NHED listed it: see *DOE-25 FY2026* below. FY2025 has 176 districts; Newfound Area FY2024 and Goshen FY2016 added |
+| 9 | DOE-25 annual financial reports (`finance`) | iPlatform › DOE-25 Reports | `finance/YYYY/{district}-doe-25-YYYY.xlsx` | 2010–2026 | ⚠️ FY2026 loaded 2026-12-30 (175 districts, no Claremont or Unity) before NHED listed it: see *DOE-25 FY2026* below. Charter schools' forms, FY2013-FY2026, loaded the same day: see *DOE-25 coverage*. FY2025 has 176 districts; Newfound Area FY2024 and Goshen FY2016 added |
 | 10 | Cost per pupil by district (`cost-per-pupil`) | Financial Reports › Cost Per Pupil By District | `cost-per-pupil/cost-per-pupil-YYYY.csv` | 2010–2025 | ✅ FY2025 loaded; FY2024 replaced with the 2025-12-23 revision |
 | 11 | State average cost per pupil & total expenditures (`state-expenditure`; its enrollment rows are in `state_enrollment_level`) | Financial Reports › State Average Cost Per Pupil and Total Expenditures | `state-expenditure/state-expenditures-YYYY.csv` | 2010–2025 | ✅ FY2025 loaded; FY2024 replaced with the 2025-12-23 revision |
 | 12 | Valuations, property tax assessments & school tax rates (`property-tax`) | Financial Reports › Valuations, Property Tax Assessments, and School Tax Rates | `equalized-value/equalized-value-YYYY.xls(x)`, read through `property-tax/school-tax-by-town.csv` | Tax years 2011–2025 (see *Property tax* below; the 2010 file has no district numbers, so it isn't loaded) | ✅ Loaded 2026-11-15 into `town_school_tax`: 237 towns a year, and the part of each town's local school tax that goes to a cooperative |
@@ -155,7 +155,10 @@ Those files are in the repo, and the load stops if one is missing:
   ended at id 2634 (FY2025) that day, so they may still be revised.
   - Claremont and Unity had no form. Ids 2626, 2627, 2827 and 2850 return a server error, so theirs could be among them.
   - Pasquaney's first form is loaded. Three towns moved to it from Newfound Area, whose own enrollment falls that year.
-  - The state totals for FY2026 leave out Claremont and Unity (1.0% of FY2025 revenue, 1.2% of spending).
+  - FY2026 has no statewide totals yet: they wait for Claremont's form (`state_totals_wait_for` in
+    `generate_finance_config.yaml`), so the statewide pages stay on FY2025, and district pages show the state's FY2025
+    figures beside a district's FY2026. Without Claremont and Unity the totals would be about 1% low. Loading Claremont's
+    form adds the year; Unity's (0.1% of FY2025 revenue) isn't waited for.
   - Checked against the state's own payments: all 123 districts reporting special education aid
     and all 153 reporting an adequacy grant match to the dollar.
   - To do: once NHED lists FY2026, save the listed forms again, add the missing two, and run
@@ -165,8 +168,18 @@ Those files are in the repo, and the load stops if one is missing:
   without a warning (adequacy aid is one). `app.tests.test_finance_config` fails until it's done.
 - **DOE-25 district numbers.** When cell B2 is blank or names a different district (16 forms carry a
   typo, e.g. Thornton's 531 as 53), the district in the file name is used, and the case is logged.
-- **DOE-25 coverage.** FY2025 has forms for charter schools and Hill as well. Earlier years have none,
-  so they are not loaded (see `DATA_NOT_LOADED.md`).
+- **DOE-25 coverage.** Charter schools' boards file the form too. Theirs were loaded on 2026-12-30 (migration
+  `9e6b3d5c1a48`): 320 for FY2013-FY2025, every one on NHED's DOE-25 Reports page, and 38 for FY2026.
+  - An earlier note here said there were none before FY2025. That was wrong: the page lists them back to FY2013.
+  - The page has none for CSI in FY2017, Making Community Connections in FY2016, or Gate City in FY2017 and FY2020.
+  - They are left out of the statewide totals and students (`revenue_state_total`, `expenditure_state_total`,
+    `doe_form_adm_state`), which stay school districts' only. A sum over `doe_form` needs `district.kind = 'district'`.
+  - Checked against each form's own totals: revenue, assets, liabilities and fund equity match on all 358, and spending
+    on all but MicroSociety (Riverwood) FY2025, $11,568 (0.1%) over. On nine forms the column totals don't add up, and
+    spending matches the grand total instead.
+  - Five have no student count: Gate City FY2019, and Seacoast, Synergy, Cornerstone and Breakthrough FY2026.
+  - The Ask uses them (spending and balance_sheet for a charter school); no page of the site shows them yet.
+  - Hill (247) has forms listed for FY2013-FY2025 as well, which are not loaded.
 - **Renamed educator indicators (2025 school metrics).** iExplore replaced "Classes by Certified Educators in
   the Subject (%)" and "Classes by Experienced Educators (%)" with "Educators certified in the subject (%)" and
   "Experienced Educators (%)". The new workbook recomputes 2023–2024 under the new names and the values differ

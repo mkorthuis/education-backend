@@ -4,6 +4,10 @@ District finances from the DOE-25 annual financial reports (one workbook per dis
 Loads the entry, category and fund types from the config (their ids are fixed: the frontend
 uses them), one doe_form per district and year, its balance sheet, revenue and expenditure
 values, and its average daily membership (doe_form_adm).
+
+Charter schools' boards file the form too, and are districts here (district.kind = 'charter'). The
+statewide totals are school districts' only, and a year has them once the districts it waits for
+(state_totals_wait_for in the config) have filed.
 """
 import logging
 import os
@@ -69,6 +73,7 @@ def district_file(config: dict, district_name: str, year: int) -> str:
             .replace(' (carroll county)', '')
             .replace('oyster river cooperative', 'oyster river coop')
             .replace("'", '')
+            .replace('&', 'and')
             .strip()
             .replace(' ', '-'))
     pattern = config["file_settings"]["default_input"]
@@ -196,12 +201,36 @@ def delete_other_rows(conn: Connection, table: str, key_columns: Sequence[str], 
     return deleted
 
 
+def years_waiting(conn: Connection, years: Sequence[int]) -> dict:
+    """The years whose statewide totals wait for districts that haven't filed, and those districts' ids"""
+    wait_for = load_config(CONFIG)["file_settings"].get("state_totals_wait_for") or {}
+    waiting = {}
+    for year in years:
+        filed = {id_ for (id_,) in conn.execute(text(
+            "SELECT district_id_fk FROM doe_form WHERE year = :year AND district_id_fk = ANY(:ids)"
+        ), {"year": year, "ids": wait_for.get(year, [])})}
+        missing = [id_ for id_ in wait_for.get(year, []) if id_ not in filed]
+        if missing:
+            waiting[year] = missing
+    return waiting
+
+
 def rebuild_state_totals(conn: Connection, years: Sequence[int]) -> list:
     """
     Recompute revenue_state_total and expenditure_state_total (sums per entry type and year, built by
     migrations 745adf234bc3 and 49358ad1275f) for the given years. Skipped where those tables don't
     exist yet, or (before 49358ad1275f) when expenditure_state_total is still the older rollup table.
+
+    School districts' forms only, not charter schools' (all forms before b3d5f7a9c1e4 added
+    district.kind; the migration that loads charter schools' forms rebuilds every year). A year
+    waiting for a district has no totals.
     """
+    waiting = years_waiting(conn, years)
+    if waiting:
+        logger.warning(f"No statewide totals yet for years waiting for districts' forms: {waiting}")
+    has_kind = conn.execute(text(
+        "SELECT 1 FROM information_schema.columns WHERE table_name = 'district' AND column_name = 'kind'")).first()
+    districts_only = "AND d.kind <> 'charter'" if has_kind else ""
     rebuilt = []
     for name, table in (("revenue", "revenue_state_total"), ("expenditure", "expenditure_state_total")):
         entry_column = f"{name}_entry_type_id_fk"
@@ -209,18 +238,19 @@ def rebuild_state_totals(conn: Connection, years: Sequence[int]) -> list:
             "SELECT 1 FROM information_schema.columns WHERE table_name = :table AND column_name = :column"
         ), {"table": table, "column": entry_column}).first():
             continue
-        # Same sums as the migrations that built the tables
+        # The sums of the migrations that built the tables, for school districts and the years that are ready
         totals = f"""
             SELECT et.id AS entry_type_id, df.year, SUM(v.value) AS value
             FROM doe_form df
+            JOIN district d ON d.id = df.district_id_fk
             JOIN {name} v ON v.doe_form_id_fk = df.id
             JOIN {name}_entry_type et ON v.{entry_column} = et.id
             JOIN {name}_entry_category_type ct ON et.{name}_entry_category_type_id_fk = ct.id
             JOIN {name}_entry_super_category_type st ON ct.{name}_entry_super_category_type_id_fk = st.id
-            WHERE df.year = ANY(:years)
+            WHERE df.year = ANY(:ready) {districts_only}
             GROUP BY et.id, df.year
         """
-        params = {"years": list(years)}
+        params = {"years": list(years), "ready": [year for year in years if year not in waiting]}
         deleted = conn.execute(text(f"""
             DELETE FROM {table} t WHERE t.year = ANY(:years) AND NOT EXISTS (
                 SELECT 1 FROM ({totals}) s WHERE s.entry_type_id = t.{entry_column} AND s.year = t.year)
@@ -236,11 +266,15 @@ def rebuild_state_totals(conn: Connection, years: Sequence[int]) -> list:
     return rebuilt
 
 
-def load(conn: Connection, years: Optional[Iterable[int]] = None) -> dict:
-    """Load the types and the given years (default: every configured year) of DOE-25 forms."""
+def load(conn: Connection, years: Optional[Iterable[int]] = None, kind: Optional[str] = None) -> dict:
+    """
+    Load the types and the given years (default: every configured year) of DOE-25 forms, of every
+    district or of one kind (district.kind: "district" or "charter").
+    """
     config = load_config(CONFIG)
     years = configured_years(config["file_settings"], years)
-    districts = conn.execute(text("SELECT id, name FROM district ORDER BY id")).all()
+    of_kind = "WHERE kind = :kind " if kind else ""
+    districts = conn.execute(text(f"SELECT id, name FROM district {of_kind}ORDER BY id"), {"kind": kind} if kind else {}).all()
 
     # Read every form first, in the original order: by year, then district id
     forms, skipped, missing_files = [], Counter(), Counter()
@@ -262,7 +296,7 @@ def load(conn: Connection, years: Optional[Iterable[int]] = None) -> dict:
             raise FileNotFoundError(f"No DOE-25 files found for {year}: {district_file(config, '<district>', year)}")
 
     if missing_files:
-        # Districts without a file (charter schools, districts that did not exist yet) have no form
+        # Districts without a file (ones that did not exist yet, private schools' operators) have no form
         logger.warning(f"DOE-25 files missing for {sum(missing_files.values())} district-years "
                        f"({dict(missing_files)}); skipped")
     if skipped:
@@ -287,7 +321,8 @@ def load(conn: Connection, years: Optional[Iterable[int]] = None) -> dict:
     counts[ADM_TABLE] = upsert_rows(conn, ADM_TABLE, ADM_COLUMNS, ADM_COLUMNS[:1], adm_rows)
     counts[ADM_TABLE]["deleted"] = delete_other_rows(conn, ADM_TABLE, ADM_COLUMNS[:1], adm_rows, loaded_ids)
 
+    # The totals first: doe_form_adm_state has the years they have
+    counts["totals_rebuilt"] = rebuild_state_totals(conn, years)
     counts["views_refreshed"] = sorted({view for table in (FORM_TABLE, ADM_TABLE, *VALUE_TABLES.values())
                                         for view in refresh_dependent_views(conn, table)})
-    counts["totals_rebuilt"] = rebuild_state_totals(conn, years)
     return counts
