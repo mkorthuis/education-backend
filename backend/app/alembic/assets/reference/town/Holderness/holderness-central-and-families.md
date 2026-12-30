@@ -126,6 +126,13 @@ This file covers Holderness Central School (HCS, kindergarten to grade 8) day to
    - review_by: 2027-11-29
    - place: town Holderness
    - note: **Derived.** See table holderness_drive_to_preschool_and_care_options_2026. The start point is the school's coordinates as listed for the Boys & Girls Club program at 19 School Road in the site's child care table. OSRM times are a car with no traffic or snow. Only school and child care center coordinates were sent, with the identifier nhfacts-research (webmaster@nhfacts.com). White Mountain Montessori School's license is a permit (the site data show "Permit Issued", 28 places, ages 3 months to 6 years); no page of its own was reached for hours or tuition. Raw: raw/elementary/routing-holderness-to-nearby.txt; raw/elementary/site-data-holderness-queries.txt
+7. On December 9, 2026 the Holderness School Board voted to welcome Thornton students, at full price, into the Boys & Girls Club program at Holderness Central after Thornton's after-school program was reported ending, with town and district money going only to offset costs for Holderness students.
+   - citation: Holderness School Board minutes, December 9, 2026 (unofficial)
+   - source: https://docs.google.com/document/d/1OD_kpEWgSlJgedh6y3sjVsCYN_TAAJSfWzQGE5Vts2c/edit
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Holderness
+   - note: Text: "we welcome Thornton students to our Boys & Girls Club with the understanding that the funding provided by the Town of Holderness and School go only to offset the cost to Holderness Students." Raw: raw/update-2026-12/holderness-board-minutes-2026-12-09-unofficial.txt
 
 ## district-school-day-and-calendar: HCS School Day, Care, Calendar and Absences
 

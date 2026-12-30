@@ -270,13 +270,13 @@ None of the 14 questions was answered wholly by earlier files. P26.2 and P36.1 r
    - review_by: 2027-11-15
    - place: town Nashua
    - note: Text: "The money Nashua raises in property taxes funds the City's schools, pays for police and fire protection, maintains roads, and supports many other municipal services ... It also pays for a portion of the costs necessary to support Hillsborough County services, as well as the state education tax"; "These revenues are subtracted from the original budget and the remainder becomes the tax levy"; "The property tax differs from an income tax and a sales tax because it does not depend on how much money you earn or on how much you spend. It is based totally on how much the property you own is worth." The guide is undated. Raw: raw/money/city/taxbill-explained.pdf, .txt
-5. Nashua revalues property every two years, according to the city's tax bill guide; the city's tax rate history marks 2018, 2022 and 2024 as update years, gives a 2025 total rate of $16.83 per $1,000 of assessed value, and had no 2026 rate posted as of November 15, 2026.
-   - citation: City of Nashua, Tax Rate History; "Guide to Understanding Your Tax Bill"
-   - source: https://www.nashuanh.gov/1708/Tax-Rate-History
-   - as_of: 2026-11-15
-   - review_by: 2027-11-15
+5. Nashua's 2026 tax rate, set on November 6, 2026, is $18.43 per $1,000 of assessed value ($8.59 local school, $1.11 state education, $7.63 city and $1.10 county), up from $16.83 in 2025; the city revalues property every two years, according to its tax bill guide, and its rate history marks 2018, 2022 and 2024 as update years.
+   - citation: NH Department of Revenue Administration, 2026 Completed Public Tax Rates (as of December 28, 2026); City of Nashua, Tax Rate History; "Guide to Understanding Your Tax Bill"
+   - source: https://www.revenue.nh.gov/sites/g/files/ehbemt736/files/documents/2026-municipal-tax-rates.pdf
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: town Nashua
-   - note: Guide: "This is done every two years and sometimes results in shifts in value from one sector to another." History page: "The asterisk star (*) represents an update year"; "2025 | $7.19 | $7.48 | $1.01 | $1.15 | 90.40% | $16.83"; the 2026 row is blank. The city page's 2025 State Ed ($1.01) and County ($1.15) are the reverse of DRA's figures in the site's data (county $1.01, state education $1.15); its ratio (90.40%) also differs from DRA's 89.03%. The site's data is DRA's and should be used. Raw: raw/money/city/taxrate-history.html, .txt; raw/money/city/taxbill-explained.txt
+   - note: State list row: Nashua, 11/06/26, municipal $7.63, county $1.10, state ed. $1.11, local ed. $8.59, total $18.43; the 2025 rates are the site's. Raw: additional-data/raw/town/dra/2026-municipal-tax-rates-2026-12-29.pdf and 2026-municipal-tax-rates-2026-12-28.csv. Earlier: Guide: "This is done every two years and sometimes results in shifts in value from one sector to another." History page: "The asterisk star (*) represents an update year"; "2025 | $7.19 | $7.48 | $1.01 | $1.15 | 90.40% | $16.83"; the 2026 row is blank. The city page's 2025 State Ed ($1.01) and County ($1.15) are the reverse of DRA's figures in the site's data (county $1.01, state education $1.15); its ratio (90.40%) also differs from DRA's 89.03%. The site's data is DRA's and should be used. Raw: raw/money/city/taxrate-history.html, .txt; raw/money/city/taxbill-explained.txt
 6. Nashua's elderly exemption (RSA 72:39-a) takes $305,000 off the assessed value for owners aged 65 to 74, $350,000 for ages 75 to 79 and $430,000 for 80 and older (the larger amounts began in 2025), for owners with gross income up to $57,000 (single) or $67,000 (married) and assets up to $171,000, not counting the home.
    - citation: City of Nashua Assessing Department, Elderly Exemptions; 2026 Elderly Property Owners Exemption RSA 72:39-a (application information)
    - source: https://www.nashuanh.gov/162/Elderly-Exemptions
@@ -312,6 +312,20 @@ None of the 14 questions was answered wholly by earlier files. P26.2 and P36.1 r
    - review_by: 2027-11-15
    - place: district Nashua
    - note: Slide 26: "EDUCATION FREEDOM ACCOUNT AID $ 51,413 $ 55,197 $ 50,000 $ 92,713 $ 50,000" (FY2024, FY2025, FY2026 estimate, FY2026 actuals, FY2027 estimate). The source doesn't explain the payment; how EFA funding relates to adequacy aid is in the library (money-efa-funding-link). Raw: raw/money/district/fy27-boa-presentation-5-5-26.txt
+11. Nashua has no school tax cap under the state's 2026 law: a November 14, 2026 recount found 18,895 votes for Question 2 and 13,244 against, 58.79% yes, short of the 60% needed, so neither the cap on the school district's tax levy nor the 6% cap on central office spending applies.
+   - citation: Nashua Ink Link, "Recount confirms 'tax cap' ballot question did not pass in Nashua" (November 15, 2026)
+   - source: https://nashua.inklink.news/recount-confirms-tax-cap-ballot-question-did-not-pass-in-nashua/
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Nashua
+   - note: News report. "found 18,895 votes in favor (58.79%) and 13,244 against (41.21%)", "fell short of the 60% voter approval it needed to pass". Raw: raw/update-2026-12/inklink-2026-11-15-recount.txt
+12. In December 2026 Nashua city finance officials told the Board of Aldermen that a draft FY2028 city budget, with 5% department increases that would still mean service cuts and layoffs, was on track for an 11.94% tax rate increase, after a 9.5% increase in 2026; they named the loss of state school adequacy aid, with another $9 million expected to be lost in FY2028, as one of the major drivers.
+   - citation: Nashua Ink Link, "Nashua faces nearly 12% tax rate increase for 2028 as officials weigh spending cuts, layoffs" (December 9, 2026) and "Mount Pleasant community mourning" (December 15, 2026)
+   - source: https://nashua.inklink.news/nashua-faces-nearly-12-tax-rate-increase-for-2028-as-officials-weigh-spending-cuts-layoffs/
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: town Nashua
+   - note: News reports. "on track for a 11.94% tax rate increase if significant changes to the budget are not made", "based on a 5% department budget increase, which would include reduction in services and layoffs", "It is expected the city will lose another $9 million in state adequacy aid in FY28"; December 15 story: "Nashua residents receiving a 9.5% tax rate increase". Raw: raw/update-2026-12/inklink-2026-12-09-city-budget.txt; raw/update-2026-12/inklink-2026-12-15-vote.txt
 
 ## district-facilities-and-capital: McCarthy's Bonds, the Elm Street Building and School Debt
 
@@ -396,13 +410,13 @@ None of the 14 questions was answered wholly by earlier files. P26.2 and P36.1 r
    - review_by: 2027-11-15
    - place: district Nashua
    - note: Text: "$197M+/- in repairs identified within the next 10 years. • Current CIP for 10 years based on $2M/year. This will leave $167M in repairs unaddressed"; "$114M+/- in program space modifications"; "Based on October 1, 2025 enrollment, there is capacity for up to 1,164 more students in the elementary schools". Linked from https://www.nashua.edu/our-district/board-of-education/facilities-master-plan-2025. Raw: raw/money/district/fmp-workshop-10-21-26.pdf, .txt
-12. Nashua's facilities master plan estimates that each school closed would save about $1.6 to $1.8 million a year in operating costs; its October 2026 options range from repairing all 12 elementary schools (Option A, $164 to $211 million for the elementary schools) to closing Mount Pleasant (F), closing Mount Pleasant and New Searles (B), or replacing two to five older schools with one or two new ones (C to E), and the plan's next step was to narrow the options to one.
-   - citation: Nashua School District, Facilities Master Plan, School Board Workshop presentation, October 21, 2026, slides 50, 52, 54 and 56
+12. Nashua's facilities master plan estimated that each school closed would save about $1.6 to $1.8 million a year in operating costs and offered options from repairing all 12 elementary schools ($164 to $211 million) to closing or replacing several; on December 14, 2026 the Board of Education voted 6–3 to close one, Mount Pleasant, at the end of 2026-27.
+   - citation: Nashua School District, Facilities Master Plan, School Board Workshop presentation, October 21, 2026, slides 50, 52, 54 and 56; Nashua Ink Link (December 14, 2026)
    - source: https://www.nashua.edu/fs/resource-manager/view/87de9b02-bd48-4e0a-959f-a3a1a15ec4c0
-   - as_of: 2026-11-15
-   - review_by: 2027-11-15
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Nashua
-   - note: Text: "For Each school that closes it equates to approximately $1.6 to 1.8M in operational savings per year"; "If new schools are built as part of an option there will be cost savings ... but the savings will most likely be less"; Option A "Estimated ROM ES Cost: $164M to $211M"; "Option B Redistributes students into existing buildings and closes ... one in the northern (MP) and one in the southern area (NS)"; "Option F ... closes one school (MP)"; "Next Steps • Narrow the Options • Identify the Final Long-Term Option". Community feedback opposed closing Mount Pleasant and New Searles (slides 45–46). Raw: raw/money/district/fmp-workshop-10-21-26.txt
+   - note: Plan text: "For Each school that closes it equates to approximately $1.6 to 1.8M in operational savings per year"; Option A "Estimated ROM ES Cost: $164M to $211M" (slides 45-56). News report of the vote (https://nashua.inklink.news/breaking-news-the-board-of-education-vote-to-close-mount-pleasant-elementary-school/): "voted 6-3 to close Mount Pleasant Elementary School". Raw: raw/money/district/fmp-workshop-10-21-26.txt; raw/update-2026-12/inklink-2026-12-14-vote.txt
 13. Nashua's FY2027 city budget has $500,000 for school deferred maintenance in capital improvements ($300,000 proposed plus $200,000 added during budget review), and the district's FY2027 capital request also listed a Bicentennial roof ($1.857 million), security system replacements ($500,000), air filtration at both high schools ($1.3 million), complete repaving at Nashua North ($1.4 million) and facilities master plan projects ($1.947 million).
    - citation: City of Nashua FY 2027 Adopted Budget, pp. 12 and 240; Nashua School District FY 2027 Budget Presentation, February 17, 2026, slide 21
    - source: https://www.nashuanh.gov/DocumentCenter/View/36466/FY-2027-Adopted-Budget-PDF

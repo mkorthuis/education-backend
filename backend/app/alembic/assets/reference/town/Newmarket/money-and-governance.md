@@ -95,13 +95,13 @@ Part of the Newmarket research (town/Newmarket). Gathered November 21, 2026.
    - review_by: 2027-11-21
    - place: district Newmarket
    - note: Read from the rendered slide: "Average Annual Rate Increases 2022-2026: CPI (Inflation) 4.1%, Special Education 6.8%, Healthcare 11.8%"; "% of the Overall Budget 2026-27: $8,221,075 27% SPED; $3,427,728 11% Healthcare; $19,282,610 62% All Other Expenses (Including Instruction)". Source line: "DRA MS-27 and SAU31 Budget Report". The packet is on the district's Diligent Community board portal (agenda packet link, read with a browser). Raw: raw/money/nsd-hb1300-hearing-2026-10-27-packet.pdf (.txt); raw/money/nsd-hb1300-hearing-2026-10-27-p11-cost-drivers.png
-6. Newmarket's budgeted staff fell from 213.86 full-time equivalents in 2021-22 to 194.58 in 2026-27 (a 9% cut the district calls "right-sizing"), with 193.68 in the October 2026 draft for 2027-28; the district says non-instructional positions made up a larger share of the cuts.
-   - citation: Newmarket School District, 26-27 Budget Proposal, p. 4; FY28 Budget Workshop packet (October 17, 2026), "Newmarket School District Staffing FY22–FY28" (p. 17); HB 1300 hearing packet (October 27, 2026), "Student Enrollment and Staffing Trends" (p. 10)
-   - source: https://newmarket-k12.community.diligentoneplatform.com/document/10327
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+6. Newmarket's budgeted staff fell from 213.86 full-time equivalents in 2021-22 to 194.58 in 2026-27 (a 9% cut the district calls "right-sizing"), and the board's 2027-28 budget of November 24, 2026 has 192.93, 1.65 fewer.
+   - citation: Newmarket School District, 26-27 Budget Proposal, p. 4; 27-28 Budget Proposal (approved November 24, 2026), p. 8
+   - source: https://www.newmarket.k12.nh.us/school-board/files/documents/FINAL%20Approved%20School%20Budget%2027-28%20(1).pdf
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Newmarket
-   - note: Budget text: "since 2022 district staffing levels have been reduced from 213.86 to 194.58 in the proposed FY27 budget. This gradual change represents a 9% reduction in staff over 4 years". Hearing slide: "overall staffing levels have declined slightly to align with student needs (non-instructional positions accounted for a larger share of staffing reductions)". The FTE table shows food service staff falling from 6.71 to 0 and facilities support staff from 11.70 to 5.29, as food service and custodial work were contracted out (fact 4). See table newmarket_budgeted_staff_fte. The site's staff counts come from NH DOE and differ. Raw: raw/money/nsd-fy28-budget-workshop-2026-10-17-p17.png; raw/money/nsd-hb1300-hearing-2026-10-27-p10-enrollment-staffing.png; raw/money/nsd-fy27-approved-budget.txt
+   - note: 27-28: "The FY28 budget proposal includes 192.93 FTEs of overall staffing and 148.5 FTEs of instructional staffing. A total reduction from FY27 of 1.65 FTEs". 26-27 text: "since 2022 district staffing levels have been reduced from 213.86 to 194.58 in the proposed FY27 budget. This gradual change represents a 9% reduction in staff over 4 years". The staff table in the new document starts at 208.80 in 22-23, a different series. See table newmarket_budgeted_staff_fte (through the October draft). The site's staff counts come from NH DOE and differ. Raw: raw/update-2026-12/fy28-board-budget-approved-2026-11-24.txt; raw/money/nsd-fy27-approved-budget.txt
 7. SAU 31's central office is the Superintendent, Assistant Superintendent, Business Administrator and Director of Student Services; the district's required report to voters lists 2025-26 salaries of $171,392 for the Superintendent, $145,592 for the Assistant Superintendent, $143,969 for the high school principal and $136,986 for the special education director.
    - citation: Newmarket School District, Mandatory Report to Voters on School Expenses (RSA 189:76), 2025-26, and cover memo
    - source: https://www.newmarket.k12.nh.us/school-board/files/documents/Newmarket%20School%20District%20HB%201265%2025-26.pdf
@@ -193,13 +193,13 @@ Part of the Newmarket research (town/Newmarket). Gathered November 21, 2026.
    - review_by: 2027-11-21
    - place: district Newmarket
    - note: Read from the rendered slides: "Professional- Education Salaries $875,681 9.7% NTA CBA; Para, Tutor, & Monitor Salaries $155,882 9.8% NSSA CBA; Health Insurance/Dental $379,590 11.1% ...; Software $45,989 14.7% ...; Energy $49,472 11.7% ...; TOTAL $1,506,614"; "Total Expenses $29,420,034 $30,931,413 $32,386,556 $1,455,143 4.70%". The board's goal was no more than 4% (p. 6). This is the administration's October proposal, not the warrant figure; see fact 20. Raw: raw/money/nsd-fy28-budget-workshop-2026-10-17-p7.png; raw/money/nsd-fy28-budget-workshop-2026-10-17-p10.png; raw/money/nsd-fy28-budget-workshop-2026-10-17-packet.pdf
-20. As of November 19, 2026, Newmarket's proposed 2027-28 budget stood at $32,431,021 (4.85% over 2026-27), and the business administrator listed cuts to reach the board's 4.0% target ($262,352): reducing the assistant business administrator to 0.25 FTE, a 3.5% raise for non-union staff, cutting 1.0 unfilled program paraeducator ($47,218) and cutting one or two instructional positions ($122,500 each).
-   - citation: Newmarket School District, memo "Potential Reductions to the 2027-28 Proposed Budget," November 19, 2026, in the School Board packet for November 19, 2026 (pp. 14–15)
-   - source: https://newmarket-k12.community.diligentoneplatform.com/document/10601
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+20. On November 24, 2026 the Newmarket School Board approved a proposed 2027-28 budget of $32,215,942, up $1,284,529 or 4.15% over 2026-27 and just above its 4% goal; it cuts staff by 1.65 full-time equivalents, including 0.75 in the business office, with the rest by not filling vacant positions, and goes to the Budget Committee and then voters.
+   - citation: Newmarket School District, 27-28 Budget Proposal, approved November 24, 2026
+   - source: https://www.newmarket.k12.nh.us/school-board/files/documents/FINAL%20Approved%20School%20Budget%2027-28%20(1).pdf
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Newmarket
-   - note: Read from the rendered memo: "As of the November 5, 2026 School Board meeting, the proposed FY 2027-28 budget totaled $32,542,376, representing a 5.2% increase"; changes: an athletic trainer hire after Mass General Brigham ends its program (net +$37,518), health premiums final at 13.3% instead of 16.7% (−$112,721) and others; "bringing the current 27-28 proposed budget to $32,431,021, a 4.85% increase"; Table 2: "1 Further Reduce Assistant BA down to 0.25 FTE $23,104; 2 Set 3.5% Salary Increase for non-CBA Staff $17,448; 3 Reduce 1.0 FTE Unfilled Program Para $47,218; 4 Reduce 1.0 FTE Instructional Staff $122,500; 5 Reduce a 2nd 1.0 FTE Instructional Staff $122,500". November 5 minutes: "The board expressed a desire to keep the budget growth closer to 4.0%–4.3% given public sentiment." No decision was in the packet. Raw: raw/money/nsd-board-2026-11-19-p14-budget-memo.png; raw/money/nsd-board-2026-11-19-p15-budget-memo.png; raw/money/nsd-board-2026-11-19-packet.txt
+   - note: "Approved November 24, 2026" "Total Expenses $29,420,034 $30,931,413 $32,215,942 $1,284,529 4.15%" "While this proposal does not meet the 4% goal set by the Board" "With the exception of the reduction of 0.75 FTE in the Business Office, all remaining reductions in the FY28 proposed budget are accomplished by not filling vacant positions." The November 19 draft had been $32,431,021 (4.85%). Raw: raw/update-2026-12/fy28-board-budget-approved-2026-11-24.txt
 21. Newmarket's paraeducators and tutors (51 staff) are covered by a four-year Support Staff Association contract approved in March 2026 (851 to 211), with a 4% cost-of-living raise each year, pay differentials for advanced training and more paid holidays; the district says the salary schedule is meant to attract and keep staff.
    - citation: Newmarket School District, Deliberative Session slides (January 31, 2026), "NSSA Contract Details"; Return of Votes, March 10, 2026, Article 3; 2026 Budget Quick Reference Guide
    - source: https://www.newmarket.k12.nh.us/school-board/files/documents/DeliberativeSession1-31-26forcopying.pptx
@@ -207,6 +207,20 @@ Part of the Newmarket research (town/Newmarket). Gathered November 21, 2026.
    - review_by: 2027-11-21
    - place: district Newmarket
    - note: Slide: "The proposed contract is a 4-year agreement that represents 51 staff members. 4% COLA each year of the contract ... Introduces pay differentials for advanced training and coursework. Increases the number of paid holidays from 5 currently to 8 by year three". Guide: "The salary schedule promotes attracting and keeping the best professionals in Newmarket." Cost: $134,043 in 2026-27, then $92,135, $76,155 and $69,675. Raw: raw/money/nsd-deliberative-session-2026-01-31.txt; raw/money/nsd-election-results-2026-03-10.pdf; raw/money/nsd-budget-quick-reference-2026.txt
+22. Newmarket's draft March 2027 warrant asks for a $30,416,786 operating budget (without the SAU budget) and lists a default budget of $30,534,612, which is higher, and estimates a school tax rate of $15.52 per $1,000 if it passes or $15.58 if it fails, against $14.78 now.
+   - citation: Newmarket School District, draft 2027 school warrant, in the December 17, 2026 School Board packet
+   - source: https://newmarket-k12.community.diligentoneplatform.com/document/1e70b040-3daa-4626-ab96-2b386f47955f
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Newmarket
+   - note: "totaling $30,416,786. Should this Article be defeated, the default budget shall be $30,534,612" "new estimated tax rate of $15.52. If defeated" "new estimated tax rate of $15.58." The board and Budget Committee recommendations are still blank; figures may change. Raw: raw/update-2026-12/draft-warrant-2027.txt
+23. Newmarket's school board approved a 2027-28 SAU (central office) budget of $1,799,156 on December 17, 2026, 0.25% over 2026-27, with one business office cut of 0.75 full-time equivalent; voters decide on it as a separate article on March 9, 2027, and an adjusted budget of $1,721,303 applies if it fails.
+   - citation: Newmarket School Board minutes, December 17, 2026; HB564 SAU Operating Budget memo; draft warrant
+   - source: https://newmarket-k12.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=151
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Newmarket
+   - note: Minutes: "Approve HB564 Proposed Budget" ... "Motion Carries". Memo: "representing a 0.25% (i.e. less than 1% or $4,518) increase over the approved FY27 budget" and "includes a staffing reduction of 0.75 full-time equivalent (FTE) in the Business Office". Warrant: "adjusted budget of $1,721,303". Raw: raw/update-2026-12/school-board-minutes-2026-12-17.txt; raw/update-2026-12/hb564-sau-budget-memo-fy28.txt; raw/update-2026-12/draft-warrant-2027.txt
 
 ## district-tax-and-state-aid: Newmarket's School Tax Rate, the 2024 Revaluation and Exemptions
 
@@ -417,13 +431,20 @@ Part of the Newmarket research (town/Newmarket). Gathered November 21, 2026.
    - review_by: 2027-11-21
    - place: district Newmarket
    - note: Agenda: "Tuesday, October 27, 2026 at 7:00 PM JSHS Cafe ... C. Overview of Tax Cap 1300 - Superintendent Todd Allen; D. Public Comments and Questions about the Tax Cap". Minutes: "Board Chair Stebbins said community engagement was one of the Board goals ... Superintendent Allen suggested have a hearing on HB564 and offer community members an option to make virtual comments and questions ... Board Chair Stebbins suggested a hearing around February to discuss HB564." Raw: raw/money/nsd-hb1300-hearing-2026-10-27-packet.txt; raw/money/nsd-board-2026-11-19-packet.txt
-7. Newmarket's calendar for the 2027-28 school budget: the board's proposed budget goes to the elected Budget Committee by November 30, 2026; the Budget Committee holds its public hearing January 11, 2027 and finalizes the budget by January 19; the deliberative session is January 30, and voters decide by ballot on March 9, 2027; the SAU administrative budget will also be a separate article under HB 564.
-   - citation: Newmarket School District, "Budget Timeline for FY28," HB 1300 hearing packet (October 27, 2026), p. 7; FY28 Budget Workshop packet (October 17, 2026), "What is new in school finance for FY28?" (p. 5)
-   - source: https://newmarket-k12.community.diligentoneplatform.com/document/10474
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+7. For Newmarket's 2027-28 school budget, the elected Budget Committee was reviewing the board's proposal in December 2026, with further meetings set for January 4 and 11 and a public hearing listed for January 11, 2027 on the district's October timeline; the deliberative session is January 30 at 10 a.m. at the junior-senior high, and voters decide by ballot on March 9, 2027, with the SAU (central office) budget a separate article.
+   - citation: Newmarket School Board minutes, December 17, 2026; draft 2027 school warrant; "Budget Timeline for FY28" (October 27, 2026)
+   - source: https://newmarket-k12.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=151
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Newmarket
-   - note: Read from the rendered timeline: "30 Nov. Proposed School Board Budget presented to the Budget Committee; 11 Jan. Budget Committee Hosts Public Hearing; 19 Jan. Last day for Budget Committee to finalize proposed budget; 30 Jan. Deliberative Session (SB 2 Session 1); 9 Mar. Community Votes on Budget (SB 2 Session 2: Official Ballot vote)". Workshop slide: "HB 564 requires a separate warrant article for the SAU Administrative operating budget ... The School Board must hold a public hearing and approve a proposed administrative budget by January 1, 2027"; "The Newmarket Budget Committee is a statutory elected body that is required to have the final role in proposing the budgets of both the town and school district." State rule: library `budget-sau-budget-vote`. Dates may change. Raw: raw/money/nsd-hb1300-hearing-2026-10-27-p7-fy28-timeline.png; raw/money/nsd-fy28-budget-workshop-2026-10-17-packet.pdf
+   - note: Minutes: "the Budget Committee has met the last two Mondays, and will have additional meetings on Jan 4th and Jan 11th." Warrant: "held Saturday, January 30, 2027; at 10:00 a.m. at the Newmarket Junior Senior High School". The budget document's own timeline lists January 4 for the Budget Committee hearing and January 21 for its recommendations, while the October timeline lists January 11 and 19, so check the hearing date. The October timeline was read from the rendered page: raw/money/nsd-hb1300-hearing-2026-10-27-p7-fy28-timeline.png. The warrant is a draft. Raw: raw/update-2026-12/school-board-minutes-2026-12-17.txt; raw/update-2026-12/draft-warrant-2027.txt; raw/money/nsd-board-2026-11-19-packet.txt
+8. Newmarket's superintendent announced at the December 17, 2026 school board meeting that board member Gwen Boyd had resigned because of a change of residence, and the board discussed how to fill the seat.
+   - citation: Newmarket School Board minutes, December 17, 2026
+   - source: https://newmarket-k12.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=151
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Newmarket
+   - note: "Superintendent Allen announced the resignation of Board Member Boyd, due to a residency change." "Discussion of Board Vacancy". The draft 2027 warrant has a one-year board seat on the March 9 ballot. Raw: raw/update-2026-12/school-board-minutes-2026-12-17.txt; raw/update-2026-12/draft-warrant-2027.txt
 
 ## district-facility-use: Using Newmarket's School Gyms, Rooms and Grounds
 

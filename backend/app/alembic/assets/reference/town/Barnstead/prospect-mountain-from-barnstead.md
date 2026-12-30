@@ -507,13 +507,13 @@ This file covers Prospect Mountain High School (PMHS, site school id 28215, run 
    - review_by: 2027-11-21
    - place: district Prospect Mountain JMA
    - note: Text: "Class sizes are lower than average among New Hampshire public schools"; "A roughly 30% decline in student population over the last decade-plus has resulted in annually-increasing per pupil costs"; "Our ongoing work to address enrollment is intended to provide a stable financial future so improvements may continue, and program reductions may be avoided." The chair gives no class-size figures or source for the comparison. Raw: raw/elementary/barnstead-sd-annual-report-2023-24.txt (saved by agent 1)
-6. Prospect Mountain's superintendent reported to the JMA board in September 2026 that Pittsfield's High School Options Committee was reviewing responses from area schools about possible partnerships while weighing whether to keep Pittsfield High (about 95 students in grades 9–12) open, close it and tuition all students elsewhere, or offer families a mix of school choices, with findings due to the Pittsfield board in early December 2026.
-   - citation: Prospect Mountain JMA, Superintendent's report, September 22, 2026, "Pittsfield Update"; Barnstead School Board minutes, August 19, 2026
-   - source: https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/3643/Pmsau/03cf8ba0-d3ab-4801-a383-5a7c575073e3/PMHS-September---Superintendent.pdf
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+6. Prospect Mountain, the high school Barnstead students attend, could gain students from two towns in 2027-28: Milton's school board voted on December 16, 2026 to ask Milton voters in March to send grades 9–12 there, and after Pittsfield's December 17 vote to end its high school program, Prospect Mountain was one of five schools Pittsfield was considering, with no agreement announced by December 30.
+   - citation: Concord Monitor, "In a bittersweet decision, Pittsfield votes to end its high school program", December 18, 2026 (news)
+   - source: https://www.concordmonitor.com/2026/12/18/in-a-bittersweet-decision-pittsfield-votes-to-end-its-high-school-program/
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Prospect Mountain JMA
-   - note: Transcribed from image (OCR). Text: "The Pittsfield High School Options Committee is reviewing responses received from area schools regarding potential partnership opportunities. The committee's charge is to identify viable options for the future of Pittsfield High School, including: Remaining open as a high school. Closing the high school and tuitioning all students to another school. Providing students and families with a combination of school-choice options. The committee is expected to present its findings to the Pittsfield School Board by early December." August 19, 2026 Barnstead minutes: "Pittsfield serves approximately 95 students in grades 9-12 and 50 students in grades 7-8" (raw/money/barnstead-board-minutes-2026-08-19.ocr.txt). The report doesn't say whether Prospect Mountain responded or what any partnership would mean for its enrollment. Raw: raw/high/jma/superintendent-report-2026-09.ocr.txt (and .pdf)
+   - note: Milton (SAU 64) live feed, December 17, 2026 (https://www.sau64.org/live-feed): "sending our grades 9-12 students to Prospect Mountain on the ballot in March". Raw: raw/update-2026-12/milton-live-feed-2026-12.txt. Pittsfield: "The five schools the district is currently considering are Coe-Brown Northwood Academy, Prospect Mountain High School, Pembroke Academy, Concord High School and Merrimack Valley High School." "After negotiating with these schools, the board will bring an agreement in front of voters in March." Raw: raw/update-2026-12/pittsfield-monitor-2026-12-18.txt
 
 ## adult-education-and-workforce-training: Adult Classes and Community College Within Reach of Barnstead
 

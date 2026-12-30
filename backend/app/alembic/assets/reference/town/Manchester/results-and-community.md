@@ -188,6 +188,13 @@ Part of the Manchester research (town/Manchester). Gathered November 15, 2026.
    - review_by: 2027-11-15
    - place: district Manchester
    - note: raw/results/nhdoe-assessments-2024-manchester-and-state.csv has "Henry Wilson Elementary School" rows; the 2025 and 2026 files have none. Volunteer list: raw/results/volunteers/mansd-building-volunteer-leaders.csv (rows Bakersville through Weston, 20 schools). The site's school table marks Wilson not current (from NH DOE's 2026 school list). When and why it closed is for `enrollment-and-choices.md`.
+18. In the state's 2026 federal accountability results, as presented to Manchester's school board on November 23, 2026, Beech Street was the only Manchester school left in Comprehensive Support and Improvement (Parker-Varney left it); Gossler Park and Hillside Middle were in Targeted Support and Improvement for students with disabilities (Jewett, McLaughlin and Parkside left that group); and six elementary schools, all four middle schools and Memorial High were in Additional Targeted Support for students with disabilities.
+   - citation: Manchester Ink Link, "11 Manchester schools flagged for additional support, largely over outcomes for students with disabilities" (November 30, 2026)
+   - source: https://manchester.inklink.news/11-manchester-schools-flagged-for-additional-support-largely-over-outcomes-for-students-with-disabilities/
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Manchester
+   - note: News report of the district's presentation. "Only one school remained in CSI status", "that was Beech Street Elementary School", "Parker-Varney Elementary School was able to leave its current CSI status", "The only two schools in the district in that designation were Gossler Park Elementary School and Hillside Middle School", "six Elementary schools (Beech Street, Gossler Park, Highland-Goffe’s Falls, Jewett Street, Parker-Varney and Smyth Road) as well as all four middle schools and Manchester Memorial High School". Raw: raw/update-2026-12/inklink-2026-11-30-accountability.txt
 
 ## district-classrooms-and-staff: Teacher Experience by School in Manchester
 

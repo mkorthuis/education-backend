@@ -91,13 +91,13 @@ This file covers Epsom's side of high school: how Epsom students get to Pembroke
    - review_by: 2027-11-21
    - place: district Epsom
    - note: Text: "there seems to be many families looking into Epsom students attending Prospect Mountain High School with different messages between the School Board and the public"; "Mr. Cummings stated he wants to make sure parents understand that no tuition payments are being made to PMHS; he is saying buyer beware"; "he has heard parents say we are not allowing students to attend PMHS which is not necessarily the case. It is the tuition payments that are in limbo"; "If we were to declare we are open enrollment, that could be a breach of agreement with Pembroke." A citizen said PMHS's goal was 30 open enrollment students from any town. State law: the sending district pays at least 80% of its cost per pupil (library open-enrollment-status 4); Prospect Mountain's side is in the Alton research. Raw: raw/high/epsom-sb-minutes-2025-04-15-approved.txt
-6. The Epsom School District's business administrator estimated in November 2026 that for 2027-28 Epsom will pay for 140 students at Pembroke Academy and 11 at Prospect Mountain High School, 151 in all, against about 172 high school students budgeted for 2026-27.
-   - citation: Epsom School Board, draft minutes, November 10, 2026, FY2027-28 budget review (1100 lines)
-   - source: https://drive.google.com/file/d/1XCBV1wsiVXoQRn5Xm-jSqClH5EntWiZp/view
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+6. Epsom's school board approved its proposed 2027-28 budget on December 8, 2026 expecting 138 students at Pembroke Academy, two fewer than the November estimate of 140 (with 11 at Prospect Mountain High School), against about 172 high school students budgeted for 2026-27.
+   - citation: Epsom School Board draft minutes, November 10 and December 8, 2026
+   - source: https://drive.google.com/file/d/11Sd1e_rzaxOMngZBxWzJzAGJcFfU6DmC/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Epsom
-   - note: Draft text: "Tuition accounts for the largest change, a decrease $89,000 due to lower enrollment of students. Prospect Mountain High School tuition is included ... We estimate we will have 140 students at PA and 11 at PMHS for a total 151 students. This year we budgeted for approximately 172 high school students, and we are already well under what we budgeted for this year for tuition." The FY2026-27 line (172 students "including Alt Skills" at $18,484 and 11 at Prospect Mountain at $14,747.76) is in Pembroke's money file district-tuition-contracts 5. No Coe-Brown or Concord High tuition appears in Epsom's budget. Draft minutes. Raw: raw/high/epsom-sb-minutes-2026-11-10-draft.txt (pages 4-5); raw/high/sau53-epsom-2026-deliberative-packet.txt (page 20)
+   - note: "adjust expected high school enrollment from 140 students to 138 students at Pembroke Academy". November 10 draft (https://drive.google.com/file/d/1XCBV1wsiVXoQRn5Xm-jSqClH5EntWiZp/view): "This year we budgeted for approximately 172 high school students". Draft minutes. Raw: raw/update-2026-12/board-minutes-2026-12-08-draft.txt; raw/high/epsom-sb-minutes-2026-11-10-draft.txt
 7. Coe-Brown Northwood Academy's admissions page lists Northwood, Strafford, Nottingham, Deerfield and Barrington as the towns it serves by agreement and says "Students from towns who do not have a contracted agreement with Coe-Brown will need to apply for admission to the Academy and pay private tuition," with the registrar giving private tuition rates after acceptance; its posted 2026-27 regular education tuition is $21,617.
    - citation: Coe-Brown Northwood Academy, Admissions page ("Other Students" and "Tuition Rates"), as saved by the Barrington research on November 21, 2026
    - source: https://coebrown.org/admissions/

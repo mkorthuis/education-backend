@@ -306,13 +306,13 @@ This file covers New Hampton's side of four areas in the Newfound Area School Di
    - review_by: 2027-11-29
    - place: district Newfound Area
    - note: See table nhcs_state_test_proficiency_2023_2025. The site has no school rows for 2019 to 2022 test years and no 2026 rows for the school. A mean student growth percentile of 50 is the state's typical growth (the library's measure-student-growth-percentile 1-2); a school's federal growth score is Level 1 below 40.01 and Level 2 from 40.01 to below 50 (measure-student-growth-percentile 4). Each grade's group is small (15 to 25 students), and different grades are different children, so the grade 3 to grade 4 gap is not a decline for one class. Raw copy: raw/middle/site-database-queries-2026-11-29.txt
-3. NH DOE released spring 2026 state test results in fall 2026, the district's Curriculum Administrator plans to present them to the School Board on December 14, 2026, and as of November 29 the site's database has no 2026 test rows for the New Hampton school (or Bristol's), so 2025 is the latest school-level result found.
-   - citation: Curriculum Administrator Report, November 2026 School Board packet (November 9, 2026); the site's database, November 29, 2026
-   - source: https://drive.google.com/file/d/1Ama6Q5T7HmYmUekou-h7gjYui77yr_dG/view
-   - as_of: 2026-11-29
-   - review_by: 2026-12-31
+3. At the December 14, 2026 Newfound School Board meeting the Curriculum Administrator presented spring 2026 assessment results, the minutes recording that there had been significant growth and that many results met or exceeded the state average, with the high school slightly below average; the New Hampton school's own 2026 state test figures were not found.
+   - citation: Newfound Area School Board minutes, December 14, 2026, item XI.a
+   - source: https://drive.google.com/file/d/1j4WRTIYF0KmihG3s_y2yMC_wzwMMQ79r/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Newfound Area
-   - note: Report text: "I plan to share this BOY benchmark assessment data with the Board and our community at the December 14 Board meeting. In that presentation, I will also share our Spring 2026 New Hampshire Statewide Assessment System (SAS) and SAT School Day with Essay data, which NHED released earlier this fall". The site has 2026 rows for NMMS and Danbury but not for the New Hampton or Bristol elementary schools (raw/middle/site-database-queries-2026-11-29.txt, query 7). NH DOE's assessment data page and the 2026 data file returned HTTP 403 to automated requests (see Not retrieved). Review this fact after the December 14 meeting. Raw copy: raw/middle/board/school-board-packet-2026-11-09-curriculum-and-elementary-reports-excerpt.txt
+   - note: "there has been significant growth in the assessments made by each school, and that many have either met or exceeded the state average"; "Jason Robert discussed results being slightly below the average". The minutes give no school-by-school figures; they say the presentation is on the SAU 4 website, where it was not found. Raw: raw/update-2026-12/newfound-minutes-2026-12-14-excerpt.txt
 
 ## district-curriculum-and-assessment: The New Hampton School's Math and Reading Practices
 

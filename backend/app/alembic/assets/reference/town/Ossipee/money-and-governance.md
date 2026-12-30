@@ -208,7 +208,7 @@ No assigned question was answered wholly by earlier files; P14.3 and P18.2 rest 
 - question_type: governance_money
 - description: School board elections and meetings, how residents and tuition towns can give input, and remote or recorded meetings
 
-1. None of Governor Wentworth's sessions on the 2027-28 budget is scheduled in Ossipee: the Finance Committee met November 17–19, 2026 at Crescent Lake School in Wolfeboro, the board takes preliminary action December 7 at New Durham School, the final budget adoption hearing is January 4, 2027 at Kingswood Regional High School (6:00 p.m.) and the deliberative session, where any district voter may speak and propose amendments, is January 30, 2027 at the Kingswood Arts Center (10:00 a.m.).
+1. None of Governor Wentworth's sessions on the 2027-28 budget is scheduled in Ossipee: the Finance Committee met November 17–19, 2026 at Crescent Lake School in Wolfeboro, the board was set to take preliminary action December 7 at New Durham School, the final budget adoption hearing is January 4, 2027 at Kingswood Regional High School (6:00 p.m.) and the deliberative session, where any district voter may speak and propose amendments, is January 30, 2027 at the Kingswood Arts Center (10:00 a.m.).
    - citation: GWRSD 2026-2027 Meeting Schedule; Finance Committee agenda, November 17, 18, 19, 2026
    - source: https://gwrsd.sau49nh.gov/school-board/meeting-schedule
    - as_of: 2026-11-21
@@ -298,7 +298,7 @@ No assigned question was answered wholly by earlier files; P14.3 and P18.2 rest 
    - review_by: 2027-11-21
    - place: district Governor Wentworth Regional
    - note: October text: "Superintendent Search Mr. Deshaies reported that the selection of a consultant to guide the superintendent search will be announced at the November Board meeting." The minutes page lists only an agenda for November 2. The consultant, timeline and whether finalists will meet the public were not posted. Raw: raw/money/minutes/bm-2026-10-05.txt, bm-2026-11-02-agenda.txt; raw/money/gwrsd/meeting-minutes-page.html, .txt
-4. As of November 21, 2026 Governor Wentworth had posted no superintendent search page, survey or community forum; residents could weigh in through public comment at any board meeting, written comments to the chair one business day ahead, or a written request by the Wednesday before a meeting to put an item on the agenda, and the next board meetings were December 7, 2026 at New Durham School and January 4, 2027 at Kingswood Regional High School.
+4. As of November 21, 2026 Governor Wentworth had posted no superintendent search page, survey or community forum; residents could weigh in through public comment at any board meeting, written comments to the chair one business day ahead, or a written request by the Wednesday before a meeting to put an item on the agenda, and the board meetings then scheduled next were December 7, 2026 at New Durham School and January 4, 2027 at Kingswood Regional High School.
    - citation: GWRSD home page, Superintendent page and monthly superintendent reports (October and November 2026), Meeting Agendas and Minutes page, School Board Committees page; Policy BEDH; 2026-2027 Meeting Schedule
    - source: https://gwrsd.sau49nh.gov/about-gwrsd/superintendent
    - as_of: 2026-11-21

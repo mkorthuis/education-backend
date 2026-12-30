@@ -134,13 +134,13 @@ This file covers Thornton Central School (TCS, kindergarten to grade 8) day to d
    - review_by: 2027-11-22
    - place: town Thornton
    - note: **Derived:** centers are licensed group programs (not home-based programs, whose addresses are left out) with preschool-age children listed; the start point is the TCS school address (43.8963, -71.6637 by OpenStreetMap Nominatim). OSRM times are for a car with no traffic or snow. A test-account row in the site's data was left out. See table thornton_drive_to_preschool_options_2026. Nominatim and OSRM calls used the identifier nhfacts-research (webmaster@nhfacts.com). Raw: raw/elementary/routing-thornton-to-preschool-options.txt
-2. The site's child care data list one licensed program in Thornton, the Innovation Learning after-school program at Thornton Central School, so Thornton has no licensed infant, toddler or preschool child care; Plymouth Area Head Start, run by Tri-County Community Action, is 12.3 road miles away and serves eligible children aged 3 to 5 for 4 hours a day (derived distance).
-   - citation: NH DHHS Child Care Search data in the site's database; Tri-County Community Action Program, "Head Start" page (read in the Plymouth research)
+2. The site's child care data (loaded November 2026) listed one licensed program in Thornton, the Innovation Learning after-school program at Thornton Central School, which was reported unable to continue after the 2026 holiday break, and no licensed infant, toddler or preschool care; Plymouth Area Head Start, run by Tri-County Community Action, is 12.3 road miles away and serves eligible children aged 3 to 5 for 4 hours a day (derived distance).
+   - citation: NH DHHS Child Care Search data in the site's database; Tri-County Community Action Program, "Head Start" page; Holderness School Board minutes, December 9, 2026 (unofficial)
    - source: https://tccap.org/head-start/
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: town Thornton
-   - note: Site data: program 601, "Innovation Learning at Thornton Central School," license issued 2026-08-31 and expiring 2027-02-28, ages 60 to 156 months, open 2:45 to 5:00 p.m., $300 a month. Head Start terms are from town/Plymouth/pes-and-families.md, town-child-care 1 ("4 hours per day, 5 days a week", income at or below 100% of the federal poverty guidelines, limited slots). Distance: table thornton_drive_to_preschool_options_2026. Raw: raw/elementary/routing-thornton-to-preschool-options.txt
+   - note: Site data: program 601, "Innovation Learning at Thornton Central School," license expiring 2027-02-28. Holderness minutes: "Thornton’s after school program has pulled out and cannot continue after the holiday break." Head Start terms are from town/Plymouth/pes-and-families.md, town-child-care 1. Distance: table thornton_drive_to_preschool_options_2026. Raw: raw/update-2026-12/holderness-board-minutes-2026-12-09-unofficial.txt
 
 ## district-school-day-and-calendar: TCS School Day, After-School Care and the 2026-27 Calendar
 
@@ -155,20 +155,20 @@ This file covers Thornton Central School (TCS, kindergarten to grade 8) day to d
    - review_by: 2027-11-22
    - place: district Thornton
    - note: Text: "Students should arrive at school between 7:55 and 8:10 am. There is no supervision before 7:55 am or after 2:45 pm."; "Students staying after school must be chaperoned by a parent unless they are involved in a school-related activity."; p. 16: "Students cannot remain after school unsupervised." The newsletter of November 20, 2026 repeats the chaperone rule. Raw: raw/elementary/tcs-handbook-2026-27.txt; raw/elementary/tcs-happenings-2026-11-20-cleaned.txt
-2. Innovation Learning runs the after-school program at Thornton Central School for 2026-27, for children ages 5 to 13, on school days from 3:00 to 5:00 p.m. according to its Thornton page (its flyer says 2:40 to 5:00 p.m.), in the school's classrooms with use of the gym.
-   - citation: Innovation Learning, "Before and After School Programs at Thornton Central School" and 2026-27 flyer (printed in the TCS Happenings, November 20, 2026, p. 13); Thornton School Board minutes, June 22, 2026 (item 3)
-   - source: https://www.innovationlearning.com/locations/thornton-central-school
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+2. Innovation Learning's after-school program at Thornton Central School, which ran in fall 2026, was reported unable to continue after the holiday break (Holderness School Board minutes, December 9, 2026), and on December 21 the Thornton board heard the district could not bring a Boys & Girls Club program to the school; the club at Holderness Central had 7 Thornton students enrolled and room for about 5 more.
+   - citation: Holderness School Board minutes, December 9, 2026 (unofficial); Thornton School Board minutes, December 21, 2026
+   - source: https://docs.google.com/document/d/1Ixzq7zkm-fcanc6v4LFJ2iYMUsKTmQ8k4ic0S8PFGfM/edit
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Thornton
-   - note: Page: "PM Program: 3:00 PM - 5:00 PM". Flyer: "After School: 2:40 PM – 5:00 PM"; "Open to children ages 5-13"; "Enroll today 866.239.3661, Innovationlearning.com". Minutes: "They will use classrooms as ADAPT did in the past and have access to the gym." The board's February 2026 description was for grades K to 6. The handbook says supervision ends at 2:45 p.m., so the 2:40 start is a few minutes earlier than the page's 3:00. Raw: raw/elementary/innovation-learning-thornton.txt; raw/elementary/innovation-learning-thornton-flyer-2026-27.pdf; raw/elementary/tcs-happenings-2026-11-20-cleaned.txt; raw/elementary/thornton-board-minutes-2026-excerpts.txt
-3. Innovation Learning's 2026-27 monthly rates at Thornton Central are $180 for one or two days a week, $220 for three days, $260 for four days and $300 for five days (the printed one-day rate equals the two-day rate), with a $25 drop-in rate per afternoon, $5 more for a same-day drop-in, a $59 registration fee per child or $99 per family, and discounts of 10% for siblings, 15% for military and first responders and 50% for school-district employees.
-   - citation: Innovation Learning, Thornton Central School page and 2026-27 flyer; "About Our Rates" (rev. 7/31/2026); Innovation Learning FAQ
+   - note: Holderness (https://docs.google.com/document/d/1OD_kpEWgSlJgedh6y3sjVsCYN_TAAJSfWzQGE5Vts2c/edit): "Thornton’s after school program has pulled out and cannot continue after the holiday break." Thornton: "It was determined we are unable to bring the Boys & Girls Club program to TCS at this time."; "currently has 7 TCS students enrolled and can accommodate approximately 5 additional students from Thornton." Neither set of minutes names Innovation Learning; it is the program that had been running at the school. Raw: raw/update-2026-12/thornton-board-minutes-2026-12-21.txt; raw/update-2026-12/holderness-board-minutes-2026-12-09-unofficial.txt
+3. Before the program was reported ending after the 2026 holiday break, Innovation Learning's 2026-27 monthly rates at Thornton Central were $180 for one or two days a week, $220 for three days, $260 for four days and $300 for five days, with a $25 drop-in rate per afternoon, $5 more for a same-day drop-in, a $59 registration fee per child or $99 per family, and discounts of 10% for siblings, 15% for military and first responders and 50% for school-district employees.
+   - citation: Innovation Learning, Thornton Central School page and 2026-27 flyer (read November 2026); Holderness School Board minutes, December 9, 2026 (unofficial)
    - source: https://www.innovationlearning.com/locations/thornton-central-school
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Thornton
-   - note: Page text: "1 Day a Week Per Month - $180 2 Days a Week Per Month -$180 3 Days a Week Per Month - $220 4 Days a Week Per Month -$260 5 Days a Week Per Month -$300"; "Drop-In Rate *$25/PM *Same day drop-ins additional $5 charge"; "Registration $59-Child/$99-Family"; "Discounts: Sibling: 10% Military: 15% First Responders: 15% District/School Employee: 50%". The rate sheet says monthly plans give no credit for unused days, a flat 3% card fee applies outside Colorado, and refunds carry a 10% fee; the FAQ says a late pick-up costs $1 a minute and that "If your school closes early due to weather, Innovation Learning is Closed too." See table thornton_after_school_monthly_rates_2026_27. Raw: raw/elementary/innovation-learning-thornton.txt; raw/elementary/innovation-learning-about-our-rates-2026-07-31.pdf; raw/elementary/innovation-learning-faq.txt
+   - note: Page text (read November 22): "1 Day a Week Per Month - $180 2 Days a Week Per Month -$180 3 Days a Week Per Month - $220 4 Days a Week Per Month -$260 5 Days a Week Per Month -$300"; "Registration $59-Child/$99-Family". December 9: "cannot continue after the holiday break". Raw: raw/elementary/innovation-learning-thornton.txt; raw/update-2026-12/holderness-board-minutes-2026-12-09-unofficial.txt
 4. Innovation Learning's flyer and page say the Thornton program is "Currently pursuing licensure in New Hampshire," while the site's NH DHHS child care data (loaded November 14, 2026) list it as a licensed group program with a license issued August 31, 2026 that expires February 28, 2027, and show it as not accepting the NH Child Care Scholarship, although Innovation's page says "CCAP Accepted."
    - citation: Innovation Learning, Thornton Central School page and flyer; NH DHHS Child Care Search data in the site's database; Thornton School Board minutes, June 22, 2026
    - source: https://www.innovationlearning.com/locations/thornton-central-school
@@ -183,13 +183,13 @@ This file covers Thornton Central School (TCS, kindergarten to grade 8) day to d
    - review_by: 2027-11-22
    - place: district Thornton
    - note: October 27, 2025: "After this school year, the Campton After School Program cannot guarantee that it will continue offering after-school care for TCS students ... Permission was granted for the SAU to issue a Request for Proposals". February 16, 2026: "The cost would be $325 per month, with flexible drop-in days at $25 and same-day drop-ins at $30"; March 23, 2026: "Lynn Tilden made a motion to move forward with Innovation Learning for after school programming at Thornton Central School ... Unanimously approved." In 2025-26 Campton let Thornton students attend its program and bused them (Campton research, town/Campton/campton-elementary-and-families.md, district-school-day-and-calendar 4). Raw: raw/elementary/thornton-board-minutes-2025-excerpts.txt; raw/elementary/thornton-board-minutes-2026-excerpts.txt
-6. By June 22, 2026, 15 children had signed up for the 2026-27 program, and after it began the principal reported staffing problems on September 28, 2026, when two parents also told the board of concerns about staffing, structure, organization and communication; on November 16, 2026 the board discussed the program's costs and how it works, and the assistant superintendent said a meeting with the Boys & Girls Club was set for November 23.
-   - citation: Thornton School Board minutes, June 22, 2026 (item 3), September 28, 2026 (principal's report item 10 and Privilege of the Floor #1), October 26, 2026 (correspondence) and November 16, 2026 (discussion item 1)
-   - source: https://drive.google.com/file/d/1JoxO2uTMZ53zHpqkR_LjXPqoHejyJyO5/view
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+6. Thornton's on-site after-school program had 15 children signed up by June 22, 2026, then reported staffing problems and parent concerns in September and a board discussion of its costs and operation in November, and in December the program was reported unable to continue after the holiday break.
+   - citation: Thornton School Board minutes, June 22, September 28, October 26 and November 16, 2026; Holderness School Board minutes, December 9, 2026 (unofficial)
+   - source: https://docs.google.com/document/d/1OD_kpEWgSlJgedh6y3sjVsCYN_TAAJSfWzQGE5Vts2c/edit
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Thornton
-   - note: June 22: "There are 15 signed up for the next school year." September 28: "They are having issues with staffing that we are trying to help with."; parents "shared concerns regarding staffing, structure, organization, and communication." October 26: "Innovation Learning letter concerning program/attendance and contractual requirements." November 16: "Parents noted how the program was originally presented and how it is currently operating ... Dana Andrews shared that a meeting with the Boys & Girls Club is scheduled for the 23rd to explore potential options for the program." The minutes record concerns raised; they don't record a decision to change providers. Raw: raw/elementary/thornton-board-minutes-2026-excerpts.txt
+   - note: June 22: "There are 15 signed up for the next school year." September 28: "They are having issues with staffing that we are trying to help with." Holderness, December 9: "cannot continue after the holiday break". Earlier minutes: https://drive.google.com/file/d/1JoxO2uTMZ53zHpqkR_LjXPqoHejyJyO5/view. Raw: raw/update-2026-12/holderness-board-minutes-2026-12-09-unofficial.txt
 7. Thornton Central School posts no before-school care: supervision starts at 7:55 a.m., the cafeteria opens for breakfast then, and Innovation Learning's Thornton page lists only an afternoon program even though the page is titled "Before and After School Programs."
    - citation: TCS Parent and Student Handbook 2026-2027, "School Hours" (p. 11); Innovation Learning, Thornton Central School page
    - source: https://www.innovationlearning.com/locations/thornton-central-school
@@ -232,6 +232,13 @@ This file covers Thornton Central School (TCS, kindergarten to grade 8) day to d
    - review_by: 2027-11-22
    - place: district Thornton
    - note: Handbook: "Days "lost" by school closings will be made up at the end of the school year." Minutes: "If there are no more Snow days, the last day of school is tentatively set for June 13th." State rules: Rochester's file, remote-learning-and-snow-day-rules 1-4 (town/Rochester/getting-to-school-and-choices.md). Raw: raw/elementary/tcs-handbook-2026-27.txt; raw/elementary/thornton-board-minutes-2025-excerpts.txt
+13. Thornton families using the Boys & Girls Club at Holderness Central after school pay $80 a week for five days, $50 for three or $35 for two, for care until 5:30 p.m. as the Thornton minutes give it, plus busing: the district put it at a projected $13,892, about $8,600 of it to come from parent fees after a $5,200 grant.
+   - citation: Thornton School Board minutes, December 21, 2026
+   - source: https://docs.google.com/document/d/1Ixzq7zkm-fcanc6v4LFJ2iYMUsKTmQ8k4ic0S8PFGfM/edit
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Thornton
+   - note: Text: "The weekly cost is $80 for five days, $50 for three days, or $35 for two days, and the program runs until 5:30 PM."; "The projected cost of busing is $13,892, and after applying the anticipated grant of $5,200, approximately $8,600 would need to be covered through parent fees." The Boys & Girls Clubs page gives a 6:00 p.m. closing at Holderness Central. Raw: raw/update-2026-12/thornton-board-minutes-2026-12-21.txt
 
 ## district-transportation: TCS Buses, Pickup Times and Late Rides
 

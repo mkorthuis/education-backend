@@ -476,6 +476,13 @@ No assigned question is answered wholly by earlier files.
    - review_by: 2027-11-21
    - place: district Newmarket
    - note: Text: "We are still working on classroom placement of children for the 26-27 school year. This process will be finalized by late July. In August, you will receive a letter from your child's teacher for the 26-27 school year welcoming them to their classroom." Raw: raw/elementary/nes-newsletter-2026-06.txt
+4. Newmarket's superintendent announced at the December 17, 2026 school board meeting that Newmarket Elementary's principal, Sean Pine, is retiring, and the board's agenda took up how to fill the vacancy.
+   - citation: Newmarket School Board minutes, December 17, 2026
+   - source: https://newmarket-k12.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=151
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Newmarket
+   - note: "Superintendent Allen announced the retirement of Principal Sean Pine from the Elementary School." "Discussion of process for filling Principal Vacancy". The minutes give no retirement date. Raw: raw/update-2026-12/school-board-minutes-2026-12-17.txt
 
 ## district-preschool: Public Preschool Programs by District
 

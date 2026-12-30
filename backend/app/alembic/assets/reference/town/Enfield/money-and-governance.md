@@ -79,13 +79,13 @@ Part of the Enfield research (town/Enfield). Gathered November 22, 2026.
    - review_by: 2027-11-22
    - place: district Mascoma Valley Regional
    - note: Text: "The increase in the school budget for the 2026-2027 was $311,421 (0.96%). The warrant article for teacher salary increase amounted to $353,146. Bringing the total budgeted increase to $664,567. The impact of this increase was minimal when spread across the district, yet the increase in the local school rate for the town of Grafton is quite substantial." The report then copies each town's NH DOE adequacy aid summary for FY2026 and FY2027 (already in the site's adequacy aid data). Raw: raw/money/mvrsd-superintendent-report-2026-11-17.txt
-4. As of the superintendent's November 17, 2026 report, Canaan's 2026-27 tax rate had not been set; the report lists 2026-27 total rates of $18.85 for Grafton (up $3.02), $17.22 for Orange (down $0.18) and $16.01 for Dorchester (down $0.10).
-   - citation: Mascoma Valley Regional School District, Superintendent's Report, November 17, 2026, p. 1
-   - source: https://drive.google.com/file/d/1qiXDovjo3xHTXvfIgzVYWRcxe0UUXa3F/view
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+4. The five Mascoma towns' 2026 total tax rates per $1,000 of assessed value are $18.89 in Enfield (from $17.83 in 2025), $19.65 in Canaan (from $31.16), $18.85 in Grafton (up $3.02), $17.22 in Orange (down $0.18) and $16.01 in Dorchester (down $0.10); Enfield's local school part is $10.03 and its state education part $1.15.
+   - citation: NH Department of Revenue Administration, 2026 Completed Public Tax Rates (as of December 28, 2026); Mascoma Superintendent's Report, November 17, 2026, p. 1; Business Administrator Report, December 8, 2026
+   - source: https://www.revenue.nh.gov/sites/g/files/ehbemt736/files/documents/2026-municipal-tax-rates.pdf
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Mascoma Valley Regional
-   - note: Canaan's 2026-27 row shows dashes. November 2, 2026 budget committee minutes: "We are hoping that Canaan will see their tax rate sooner rather than later." See table mascoma_towns_tax_rates_2026. Raw: raw/money/mvrsd-superintendent-report-2026-11-17-chart-transcribed.txt; raw/money/mvrsd-bc-minutes-2026-11-02-draft.txt
+   - note: State list row: Enfield, 11/10/26, municipal $6.41, county $1.30, state ed. $1.15, local ed. $10.03, total $18.89; the 2025 rates are the site's. Raw: additional-data/raw/town/dra/2026-municipal-tax-rates-2026-12-29.pdf and 2026-municipal-tax-rates-2026-12-28.csv. Earlier: December 8: "The tax rates have been received from the DRA for all five towns." The report gives no rate figures; Canaan's 2026 rate was not found posted. November 17 figures: https://drive.google.com/file/d/1qiXDovjo3xHTXvfIgzVYWRcxe0UUXa3F/view, raw/money/mvrsd-superintendent-report-2026-11-17-chart-transcribed.txt. See table mascoma_towns_tax_rates_2026. Raw: raw/update-2026-12/mvrsd-ba-report-2026-12-08.txt
 5. On the 2026 MS-27 budget form (January 14, 2026), the Mascoma Valley Regional budget committee's 2026-27 total appropriations were $33,687,217 (operating budget $32,974,071, capital reserve articles $360,000 and the teacher contract $353,146), less $2,754,261 of estimated revenues and credits and $6,298,188 of state education tax and adequacy grants, leaving an estimated $24,634,768 to be raised by local school taxes in the five towns.
    - citation: NH DRA Form MS-27, Proposed Budget, Mascoma Valley Regional School District, 2026, pp. 4, 7–9
    - source: https://drive.google.com/file/d/1DSf9wHbFt8OxVDfwFmmoQSuhinHJ8nRk/view
@@ -275,27 +275,27 @@ Part of the Enfield research (town/Enfield). Gathered November 22, 2026.
    - review_by: 2027-11-22
    - place: district Mascoma Valley Regional
    - note: Text: "The District finished the year with a Fund Balance of $1,693,364 (5.2% of the total budget). ... The School Board voted to retain $450,000 under RSA 198:4-B, II Fund Balance Retention. They also voted to encumber $397,681.98 to complete projects. This leaves an Unassigned Fund Balance of $485,682 to be returned to the towns as a credit to their 2025-2026 apportionment. Special education had over expenditures of $283,265 for private carrier transportation". The superintendent said the retained funds are a contingency for unplanned needs (September 14, 2026 minutes). Retained fund balance rules: library school-budget-overruns-and-reserves. Raw: raw/money/mvrsd-ba-letter-fy26-closeout-2026-09-14.pdf, .txt; raw/money/mvrsd-bc-minutes-2026-09-14-draft.txt
-17. Mascoma's superintendent's proposed 2027-28 district budget (November 16, 2026) is $32,149,618, up $436,953 (1.4%) from 2026-27's $31,712,665 (which counts the $353,146 teacher contract); within it, special education is $7,793,592, the high school $6,697,085, Indian River School $4,446,814, Canaan Elementary $3,542,556, Enfield Village School $3,183,382 and district-wide costs $4,017,734.
-   - citation: MVRSD FY28 Superintendent's Proposed Budget, November 16, 2026, pp. 4–23
-   - source: https://drive.google.com/file/d/1CcXfaS35ddJe98YiNuyHpvr8fyyYCNS_/view
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+17. Mascoma's superintendent's proposed 2027-28 district budget, revised for the school board's December 8, 2026 meeting, is $32,097,979, up 1.2% from 2026-27 and below the $32,149,618 first proposed on November 16; within it, special education is $7,793,592, the high school $6,697,086, Indian River School $4,446,814, Canaan Elementary $3,542,556, Enfield Village School $3,183,382 and district-wide costs $3,966,094.
+   - citation: MVRSD FY28 Superintendent's Proposed Budget Revised; Business Administrator Report, December 8, 2026
+   - source: https://drive.google.com/file/d/1YQyjNszVXfAErveAwUKORKYpBdwYSdn7/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Mascoma Valley Regional
-   - note: Text: "DISTRICT TOTAL BUDGET: 31,055,465 31,359,519 32,149,618 FY27 TEACHER WA#7 CONTRACT 353,146 ACTUAL TOTAL BUDGET: 31,055,465 31,712,665 32,149,618 INCREASE 436,953 PERCENT 1.4%". Columns: FY26 budget, FY27 budget, FY28 superintendent. These totals leave out the SAU budget, which goes on the ballot separately for 2027-28 (district-sau-governance fact 7); the district total also includes bond payments and $1,110,000 of transfers not listed in the school totals. Posted for the November 23, 2026 budget committee work session; the committee and board vote on the complete budget November 30, 2026. Raw: raw/money/mvrsd-fy28-superintendent-proposed-budget.pdf, .txt
-18. The 2026-27 SAU budget of $1,614,552 plus Mascoma's 2026-27 district budget of $31,712,665 equals the operating budget and teacher contract voters approved ($33,327,217), so the superintendent's 2027-28 proposals, $1,660,501 for the SAU and $32,149,618 for the district, add to $33,810,119, 1.45% more (derived).
-   - citation: Derived from the FY28 Superintendent's Proposed Budget, the FY28 SAU Superintendent Budget and the 2026 warrant
-   - source: https://drive.google.com/file/d/16HjEtTa_60vXB28Y_YFfA1S6SkzcX1iD/view
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+   - note: "The total proposed budget is $32,097,979, representing a 1.2% increase over the prior year." "DISTRICT TOTAL BUDGET: 31,055,465 31,359,519 32,097,979". The SAU budget is separate (district-sau-governance fact 7). The board's and budget committee's votes on the budget were not found posted on December 30, 2026. November 16 version: https://drive.google.com/file/d/1CcXfaS35ddJe98YiNuyHpvr8fyyYCNS_/view. Raw: raw/update-2026-12/mvrsd-fy28-proposed-budget-2026-12-08-totals.txt; raw/update-2026-12/mvrsd-ba-report-2026-12-08.txt
+18. The 2026-27 SAU budget of $1,614,552 plus Mascoma's 2026-27 district budget of $31,712,665 equals the operating budget and teacher contract voters approved ($33,327,217), so the December 2026 proposals for 2027-28, $1,723,470 for the SAU and $32,097,979 for the district, add to $33,821,449, 1.48% more (derived).
+   - citation: Derived from the FY28 Superintendent's Proposed Budget (revised), the FY28 SAU proposed budget, the December 8, 2026 Business Administrator Report and the 2026 warrant
+   - source: https://drive.google.com/file/d/1_ebKWV3uMJFS39UmhKRuNNVlN17A8PxF/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Mascoma Valley Regional
-   - note: **Derived:** 31,712,665 + 1,614,552 = 33,327,217 = 32,974,071 + 353,146; 32,149,618 + 1,660,501 = 33,810,119; 33,810,119 ÷ 33,327,217 − 1 = 1.45%. These are the superintendent's proposals before the budget committee's votes; the 2027-28 operating budget article will also carry its own default budget. Raw: raw/money/mvrsd-fy28-superintendent-proposed-budget.txt; raw/money/mvrsd-fy28-sau-superintendent-budget.txt; raw/money/mvrsd-2026-warrant-final.txt
-19. For 2027-28, Mascoma budgeted a 20% health insurance increase; on November 2, 2026 the business administrator said she had not yet received the rate but expected "around a 16% increase," and in September 2026 she said fuel oil came in at $4.75 a gallon, the only bid, against $2.49 the year before.
-   - citation: Mascoma Valley Regional Budget Committee minutes, November 2, 2026 (draft); School Board minutes, September 22, 2026
-   - source: https://docs.google.com/document/d/1LTXZ8-2BmYGxZUq_aMeLY5IngTuEiK7TDPvOMdCegpk
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+   - note: "The total proposed budget is $32,097,979" and "The proposed SAU FY 2028 budget is $1,723,470." **Derived:** 31,712,665 + 1,614,552 = 33,327,217 = 32,974,071 + 353,146 (raw/money/mvrsd-2026-warrant-final.txt); 32,097,979 + 1,723,470 = 33,821,449; 33,821,449 ÷ 33,327,217 − 1 = 1.48%. These are proposals before the final votes. Raw: raw/update-2026-12/mvrsd-ba-report-2026-12-08.txt
+19. For 2027-28, Mascoma budgeted a 20% health insurance increase, and the superintendent told the budget committee on November 23, 2026 that the rate came in at 13.2%; in September 2026 the business administrator said fuel oil came in at $4.75 a gallon, the only bid, against $2.49 the year before.
+   - citation: Mascoma Valley Regional Budget Committee minutes, November 23, 2026; School Board minutes, September 22, 2026
+   - source: https://drive.google.com/file/d/1LscVBYpVTCjkR0Yrj6rNjMrG8LZUzejV/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Mascoma Valley Regional
-   - note: November 2: "Michelle Lockwood stated she has not yet received the health insurance increase. She does know we do not fall within the 35% increase so she is hopeful we will have around a 16% increase". September 22: "She mentioned the HealthCare increase is being budgeted at 20% which will increase our overall budget 3%." "approve the fuel oil bid from Irving Energy@ at $4.75/gallon totalling $57,084.00 ... is the only bid we received. Last year we paid $2.49 a gallon". Raw: raw/money/mvrsd-bc-minutes-2026-11-02-draft.txt; raw/money/mvrsd-sb-minutes-2026-09-22.pdf, .txt
+   - note: November 23: "Health insurance came in at 13.2%, other districts came in at increased rates of up to 31%, so we are grateful we budgeted the 20%". September 22: "approve the fuel oil bid from Irving Energy@ at $4.75/gallon totalling $57,084.00 ... Last year we paid $2.49 a gallon" (raw/money/mvrsd-sb-minutes-2026-09-22.txt). Raw: raw/update-2026-12/mvrsd-bc-minutes-2026-11-23-final.txt
 20. Mascoma's special education director told the budget committee in November 2026 that each out-of-district placement costs about $100,000 a year at rates the state sets, that the 2027-28 in-state tuition line rose $90,000 for one new student, and that a new Life Skills program at the high school is meant to bring students back from out-of-district placements.
    - citation: Mascoma Valley Regional Budget Committee minutes, November 2, 2026 (draft)
    - source: https://docs.google.com/document/d/1LTXZ8-2BmYGxZUq_aMeLY5IngTuEiK7TDPvOMdCegpk
@@ -373,13 +373,13 @@ Part of the Enfield research (town/Enfield). Gathered November 22, 2026.
    - review_by: 2027-11-22
    - place: district Mascoma Valley Regional
    - note: Page text: "CANAAN Wallace (Wally) Andrew (term expires 3/28) Kristen Deleault (term expires 3/27) DORCHESTER Jesse Cushing (term expires 3/29) ENFIELD Elyse Payson (term expires 3/28) Amber Bissonnette (term expires 3/27) GRAFTON Andrew Cushing (term expires 3/29) ORANGE Louis A. Shelzi, Jr. (term expires 3/29)". Members' personal email addresses were removed from the saved copy. Warrant: "two (2) members of the District Budget Committee, each to be elected at large". Valley News (news only): "the first the district has assembled under a new state law that strips the School Board representative on the district budget committee of voting power". Since August 12, 2026 a budget committee also sets the default budget (library budget-default-budget fact 6). Raw: raw/money/mvrsd-budget-committee.html, .txt; raw/money/mvrsd-2026-warrant-final.txt; raw/money/vnews-2026-01-07-mascoma-budget.txt
-7. Under HB 564, Mascoma's 2027-28 SAU budget will be a separate warrant article on the March 2027 ballot; the superintendent proposed $1,660,501, up $45,949 (2.8%) from $1,614,552, of which $1,528,062 is salaries and benefits, and the superintendent said that if the article fails, "it will be an adjusted budget and will be the same as the previous year."
-   - citation: FY28 SAU Superintendent Budget (November 16, 2026); Budget Committee minutes, November 2, 2026 (draft); Business Administrator Report, November 10, 2026
-   - source: https://drive.google.com/file/d/16HjEtTa_60vXB28Y_YFfA1S6SkzcX1iD/view
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+7. Under HB 564, Mascoma's 2027-28 SAU budget will be a separate warrant article on the March 2027 ballot: the proposal presented for the December 7, 2026 hearing is $1,723,470, up $108,918 (6.7%) from $1,614,552 (a November 16 draft was $1,660,501), and if voters reject it an adjusted budget of $1,704,559 is adopted instead.
+   - citation: FY28 SAU Budget presentation (December 7, 2026 hearing); Business Administrator Report, December 8, 2026
+   - source: https://drive.google.com/file/d/1Pr68MppBwdqDLwyPRnUCAasdLY8uX7Xe/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Mascoma Valley Regional
-   - note: Budget: "SALARY & BENEFITS TOTAL 1,450,730 1,434,265 1,528,062 ... TOTAL BUDGET: 1,638,665 1,614,552 1,660,501 INCREASE $ 45,949 PERCENT 2.8%". Minutes: "Amanda Isabelle stated the SAU budget will appear on its own as a warrant article on the March ballot and will need to be approved separately. If it is not passed it will be an adjusted budget and will be the same as the previous year." "Michelle replied there are 9 staff included in the SAU administrator line." BA report: "In accordance with HB 564, the SAU budget will be presented as a separate warrant article." The rule, including what an adjusted budget may include: library budget-sau-budget-vote facts 2–3. Raw: raw/money/mvrsd-fy28-sau-superintendent-budget.pdf, .txt; raw/money/mvrsd-bc-minutes-2026-11-02-draft.txt; raw/money/mvrsd-ba-report-2026-11-10.txt
+   - note: "Voters decide directly by secret ballot between the SAU Board's proposed budget ($1,723,470) and the adjusted budget ($1,704,559)." "TOTAL BUDGET: 1,638,665 1,614,552 1,723,470". The rule, including what an adjusted budget may include: library budget-sau-budget-vote facts 2–3. November 16 draft: https://drive.google.com/file/d/16HjEtTa_60vXB28Y_YFfA1S6SkzcX1iD/view. Raw: raw/update-2026-12/mvrsd-fy28-sau-budget-2026-12.txt
 
 ## district-board-and-public-input: Where Mascoma Posts Agendas, Minutes and Budget Numbers
 
@@ -422,13 +422,13 @@ Part of the Enfield research (town/Enfield). Gathered November 22, 2026.
    - review_by: 2027-11-22
    - place: district Mascoma Valley Regional
    - note: Contents: "Fiscal Year 2027 Proposed Warrant Articles Page 3-4 MS–27 – Proposed Budget FY27 Page 5-14 Fiscal Year 2026-2027 School District Proposed Budget & Analysis Page 15-30 ... Capital Improvement Plan FY26 Page 32 ... MS-DSB - Default Budget FY27 Page 34-37 Fiscal Year 2024 Audited Balance Sheet Page 38 ... FY 2026 – March 11, 2025 Voting Results for Warrant Articles Page 64-65". Folder listing: "03 - Annual Report - 2026 (FINAL).pdf". 2025 edition: https://www.mascomaschools.org/fs/resource-manager/view/8a199407-f9dc-4404-8a10-7e142a853f4a. Raw: raw/money/mvrsd-2026-annual-report.pdf, .txt; raw/money/mvrsd-drive-folder-listings.txt
-6. For the 2027-28 budget, Mascoma's budget committee met with the school board on Mondays at 6 p.m. in the high school library (September 14, October 5 and 19, November 2, 2026), holds a work session on Monday, November 23, 2026 (the agenda places it in the Indian River School library), and a final joint meeting on November 30, 2026, when both bodies vote on the complete budget.
-   - citation: Mascoma Valley Regional, 2026-2027 Budget Committee Calendar of Events; B.C. Agenda 11/23/26-Work Session; School Board Meetings calendar
+6. For the 2027-28 budget, Mascoma's budget committee met with the school board on Mondays at 6 p.m. from September to November 2026, with a final joint meeting set for November 30 to vote on the complete budget; the committee's schedule sets its public hearing on the budget for Wednesday, January 13, 2027 at 6 p.m. in the high school auditorium.
+   - citation: Mascoma Valley Regional, 2026-2027 Budget Committee Calendar of Events
    - source: https://docs.google.com/spreadsheets/d/1Labiza6Pw3sBDewZ3YyBqLtSlvKPT4GZ-SNo5WD-QQw
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Mascoma Valley Regional
-   - note: Calendar: "Monday Nov. 30, 2026 ... Final Meeting of School Board & Budget Committee; School Board Vote on Complete Budget; Budget Committee Vote on Complete Budget". The calendar still lists the work session on November 16; the agenda and the website calendar list November 23 ("BUDGET COMMITTEE MEETING-Work Session Monday, November 23, 2026 6:00 PM Indian River School Library"; website: "MVRHS - Library"). The website lists November 30 in the "MVRHS - Community /Room". The public hearing (January 13, 2027) and deliberative session (January 30, 2027): library district-practices budget-form-and-vote-dates fact 83. Budget committee meetings are streamed from October 2026 (September 22, 2026 board minutes). Raw: raw/money/mvrsd-budget-committee-calendar-2026-27.csv; raw/money/mvrsd-drive-folder-listings.txt; raw/money/mvrsd-board-meetings.txt; raw/money/mvrsd-sb-minutes-2026-09-22.txt
+   - note: Calendar: "Monday Nov. 30, 2026 ... Final Meeting of School Board & Budget Committee; School Board Vote on Complete Budget; Budget Committee Vote on Complete Budget" and "Wednesday Jan. 13, 2027 ... Budget Committee's Public Hearing on the Budget". The November 30 minutes are listed as a draft the owner does not let others download, so the votes are not known. Raw: raw/update-2026-12/mvrsd-budget-committee-calendar.txt
 7. Mascoma's ballot vote is held in each town: in March 2026 at the Canaan Fire Station (8 a.m.–7 p.m.), Dorchester Town Hall (11 a.m.–7 p.m.), Enfield Community Building (8 a.m.–7 p.m.), Grafton Fire & Ambulance Station (8 a.m.–7 p.m.) and Orange Town Hall (11 a.m.–7 p.m.); under SB2's schedule the 2027 vote falls on the second Tuesday in March, March 9, 2027 (derived).
    - citation: Mascoma Valley Regional 2026 Warrant Articles; library budget-official-ballot-sb2 fact 3
    - source: https://drive.google.com/file/d/1prwE8Nfvez22SwCtciWcIIeqUpwxC_rV/view

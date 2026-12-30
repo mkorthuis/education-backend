@@ -239,20 +239,20 @@ This file covers what Unity's school board has written and said about paying for
 - question_type: governance_money
 - description: School board elections and meetings, how residents and tuition towns can give input, and remote or recorded meetings
 
-1. Unity's school board page says "The Board establishes District policy, adopts the annual budget for presentation to voters, oversees the Superintendent," and lists a regular meeting on the second Wednesday of the month at 5:30 p.m. at Unity Elementary and a policy meeting on the fourth Wednesday, including December 9 (regular) and December 16, 2026 (policy).
-   - citation: Unity Elementary School, School Board page
+1. Unity's school board page says "The Board establishes District policy, adopts the annual budget for presentation to voters, oversees the Superintendent," and lists a regular meeting on the second Wednesday of the month at 5:30 p.m. at Unity Elementary and a policy meeting on the fourth Wednesday, including January 13 (regular) and January 26, 2027 (policy).
+   - citation: Unity School District, School Board page (fetched December 30, 2026)
    - source: https://sau109.org/455290_2
-   - as_of: 2026-12-05
-   - review_by: 2027-12-05
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Unity
-   - note: Text: "The Board establishes District policy, adopts the annual budget for presentation to voters, oversees the Superintendent, establishes educational priorities"; "Regular meeting the second Wednesday of the month at 5:30 p.m. Policy Meeting the fourth Wednesday of the Month at 5:30 p.m."; the dates list includes "December 9, 2026" and "December 16, 2026". Raw: raw/tuition/unity-school-board-page-2026-12-05.txt (.html)
-2. On November 23, 2026 the district posted a notice that the board "is considering a policy that would establish a maximum amount the District would pay toward high school tuition each year," that families choosing a higher-priced school "could" be required to pay the difference, that "No decision has been made," and that the board would discuss it on December 9, 2026 at 5:30 p.m. at Unity Elementary, with the proposed policy in the agenda packet and a link to the text.
-   - citation: Unity School District, "Unity School Board Invites Community Input on High School Tuition" (November 23, 2026)
+   - note: "The Board establishes District policy, adopts the annual budget for presentation to voters, oversees the Superintendent"; "Regular meeting the second Wednesday of the month at 5:30 p.m." "January 13, 2027" "January 26, 2027". Raw: raw/update-2026-12/unity-school-board-page-2026-12-30.txt; raw/tuition/unity-school-board-page-2026-12-05.txt
+2. On November 23, 2026 the district posted a notice that the board "is considering a policy that would establish a maximum amount the District would pay toward high school tuition each year," that families choosing a higher-priced school "could" be required to pay the difference and that "No decision has been made"; the December 9 agenda listed policy JFAB (High School Tuition Cap) for a second reading and action, and no result was posted by December 30, 2026.
+   - citation: Unity School District post, November 23, 2026; Unity School Board agenda and packet, December 9, 2026
    - source: https://www.sau109.org/405151_2?articleID=86613
-   - as_of: 2026-12-05
-   - review_by: 2027-12-05
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Unity
-   - note: Text: "No decision has been made, and community input is an important part of the Board’s consideration. The Board will discuss the proposal at its meeting on December 9, 2026, at Unity Elementary School beginning at 5:30 p.m.."; "The proposed policy will be available for review in advance of the meeting as part of the Board’s agenda packet." The notice was posted 16 days before the meeting (**derived**). The December 9 meeting hadn't happened on December 5. Raw: raw/tuition/sau109-news-2026-11-23-tuition-input.txt (.html)
+   - note: Post: "No decision has been made, and community input is an important part of the Board’s consideration." (raw/tuition/sau109-news-2026-11-23-tuition-input.txt). Agenda: "Policy JFAB Second Read (High School Tuition Cap)" (https://drive.google.com/file/d/1sY2yZkNtnMKCpvH2n4PzKPohoELkkMfJ/view). Raw: raw/update-2026-12/usb-packet-2026-12-09-excerpt.txt
 3. On December 2, 2026 the district posted a separate notice of a public hearing on the proposed 2027-28 SAU 109 budget at the same December 9 meeting time, 5:30 p.m. at Unity Elementary, saying it covers "the SAU Portion of the overall District Budget ONLY."
    - citation: Unity School District, "Public Hearing Re: 2027/2028 SAU 109 (SAU Budget)" (December 2, 2026)
    - source: https://www.sau109.org/405151_2?articleID=87487
@@ -260,13 +260,13 @@ This file covers what Unity's school board has written and said about paying for
    - review_by: 2027-12-05
    - place: district Unity
    - note: Text: "Date: Wednesday, December 9, 2026 Time: 5:30 p.m. Location: Unity Elementary School"; "This is for the SAU Portion of the overall District Budget ONLY." The hearing is about the SAU's budget, not high school tuition. Raw: raw/tuition/sau109-news-2026-12-02-sau-budget-hearing.txt (.html)
-4. The cap language was in the board's public packets before the November 23 notice (a first reading on the October policy meeting agenda and an action item on the November 9 agenda), members talked at the April, June and September 2026 meetings about meeting with or informing parents, no separate parent meeting before December 9 was found, the board's minutes for October 14, the October policy meeting and November 9 and an agenda for December 9 weren't in its Drive folders on December 5.
-   - citation: Unity School Board policy and agenda packets, October 2026 and November 9, 2026; minutes of April 8, June 8 and September 9, 2026; board Drive folders checked December 5, 2026
+4. The cap language was in the board's public packets before the November 23 notice (a first reading on the October policy meeting agenda and an action item on the November 9 agenda), members talked at the April, June and September 2026 meetings about meeting with or informing parents, no separate parent meeting before December 9 was found, and the board's minutes after September 9 weren't in its 2026-27 minutes folder on December 30.
+   - citation: Unity School Board minutes and agendas, April to November 2026; board Drive folders checked December 30, 2026
    - source: https://drive.google.com/file/d/143Dxar-x3ARhJ6iUcQSOebG2HRcOvrnu/view
-   - as_of: 2026-12-05
-   - review_by: 2027-12-05
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Unity
-   - note: **Derived** from the dates of the packets and the folder listings. Statements: "Atonya suggests having a meeting with parents" (April 8); "getting a parent meeting scheduled to alert parents to the possibility of capping tuition" (June 8); "We need to communicate to the public well in advance of any discussions to allow parents the opportunity to hear all ideas being considered regarding tuition caps." (September 9). The 2026-27 minutes folder listed subfolders through "5 USB 9.9.26"; the agendas folder listed "11.9.26 Agenda" and "11.18.26 Policy Packet" but no December 9 agenda. Raw: raw/tuition/usb-policy-agenda-2026-10-jfab-first-reading-excerpt.txt; raw/tuition/usb-agenda-packet-2026-11-09-excerpt.txt
+   - note: **Derived** from the dates of the packets and the folder listings. Statements: "Atonya suggests having a meeting with parents" (April 8); "getting a parent meeting scheduled to alert parents to the possibility of capping tuition" (June 8); "We need to communicate to the public well in advance of any discussions to allow parents the opportunity to hear all ideas being considered regarding tuition caps." (September 9). The newest file in the 2026-27 minutes folder was "5 USB 9.9.26" (raw/update-2026-12/usb-drive-folders-2026-12-30.txt). Raw: raw/tuition/usb-policy-agenda-2026-10-jfab-first-reading-excerpt.txt
 5. Unity's March 14, 2026 school district meeting had six articles (reports, officer pay, the $4,026,356 main budget, a deficit article, open enrollment and other business) and none was about a high school tuition cap; the main budget passed 45 to 26 on a secret ballot, and the principal told the meeting Unity is "not a SB2 town" so there is no default budget.
    - citation: Unity School District Annual Meeting Minutes, March 14, 2026
    - source: https://drive.google.com/file/d/1LtfgJmTIRgj41bpO9rOrafmC-szaaGfx/view

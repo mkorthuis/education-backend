@@ -124,6 +124,13 @@ Part of the Nottingham research (town/Nottingham). Gathered November 22, 2026.
    - review_by: 2027-11-22
    - place: district Nottingham
    - note: March 18: "There were a total of 66 employees affected due to an error in the payroll system setup when Nottingham separated from the previous SAU it was part of, resulting in either an over- or under-paying the retirement account ... Of the 66, there are 16 remaining currently to be audited and fixed". March 4: "the payment was not made in 2022-23, and was made the following fiscal year, however there was not a journal entry made for that payment. Additionally, the wrong salary scale had been sent at the time"; an IRS penalty in 2022 for late W-2s "was worked out and there is no outstanding penalty"; "the auditors are currently performing additional work, and therefore there should be anticipated additional fees." May 20: "the retirement amounts were cleared up with the IRS". The total dollar amount wasn't given in the minutes read. Raw: raw/money/board-minutes-2026-03-04.txt; raw/money/board-minutes-2026-03-18.txt; raw/money/board-minutes-2026-05-20.txt
+10. On December 2, 2026 the Nottingham School Board reviewed two versions of the SAU 107 budget: one up 11.0% ($89,806) over FY27, and one that eliminates the curriculum director position and expands contracted business help to $75,000, a net 2.4% decrease (-$19,773); the public hearing was set for December 16.
+   - citation: Nottingham School Board, approved minutes of December 2, 2026
+   - source: https://drive.google.com/file/d/14fbWK4JKEZMnwJCxbJxwHzsXVxOfE96c/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Nottingham
+   - note: "Reflected an 11.0% increase ($89,806) over FY27"; "Incorporates the elimination of the dedicated Curriculum Director position"; "net 2.4% decrease". Which version was adopted on December 16 was not found posted on December 30. Raw: raw/update-2026-12/sb-minutes-2026-12-02-excerpt.txt
 
 ## district-budget-and-cost: Nottingham's School Budget: 2026-27, the FY26 Surplus and What Cost per Pupil Covers
 
@@ -166,13 +173,13 @@ Part of the Nottingham research (town/Nottingham). Gathered November 22, 2026.
    - review_by: 2027-11-22
    - place: district Nottingham
    - note: Library: NH DOE calculates cost per pupil "by subtracting tuition and transportation from K-12 current operating expenditures and dividing by average daily membership in attendance". Derived: MS-27 FY2025 expenditure column adds to $16,278,867; resident students October 1, 2024: 770 (site); $16,278,867 ÷ 770 = $21,141. That per-resident figure includes high school tuition, buses, preschool, food service and the SAU office, so it isn't comparable with any district's NH DOE cost per pupil. Minutes: "the board typically sets a tuition rate for out-of-district students for 20% of the cost per student, which would currently amount to $3,705.50" (20% of $18,527.50). At the deliberative session one resident "clarified state cost-per-pupil methodology, compared Nottingham favorably to nearby districts" and another "offered per-pupil calculations including high schoolers". NH DOE says to compare only districts serving the same grades (measure-cost-per-pupil 7). Raw: raw/money/ms27-proposed-budget-2026-27.txt; raw/money/board-minutes-2026-03-18.txt; raw/money/board-minutes-2026-02-04-deliberative.txt
-6. In October 2026, Nottingham's draft FY28 (2027-28) default budget was 1.84% above FY27, with high school tuition rates not yet set and estimated tuition rates "down significantly"; proposed increases discussed included health insurance, athletic events, replacement carpets and tables, an elevator repair or replacement, duct cleaning and intercom and phone upgrades, and the bus contract ends in spring 2027.
-   - citation: Nottingham School Board minutes, October 21, 2026; draft minutes in the November 18, 2026 packet
-   - source: https://www.nottingham.k12.nh.us/school-board/2025-2026-apm-clone
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+6. On December 2, 2026 the Nottingham School Board was told that updated salary and benefit figures had brought the proposed FY28 (2027-28) school budget increase down from an initial 5.0% to 3.5% over FY27, with special education the main driver of growth and a $70,000 telephone and intercom replacement included; the budget then goes to the town budget committee.
+   - citation: Nottingham School Board, approved minutes of December 2, 2026
+   - source: https://drive.google.com/file/d/14fbWK4JKEZMnwJCxbJxwHzsXVxOfE96c/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Nottingham
-   - note: Text: "estimated tuition rates are down significantly currently"; "The overall percent increase for the default budget from last year was highlighted as 1.84%, with the main caveat of tuition rates not being set yet"; "There has been a quote requested for the elevator since it needs repairs, and is a safety concern if it were to stop working, and will likely need to be replaced soon as it is original to the building"; "the transportation contract is up in Spring 2027, though, too, and they will need to decide whether to renew the contract or have an RFP." The proposed FY28 total wasn't yet public on November 22, 2026. Raw: raw/money/board-minutes-2026-10-21.txt
+   - note: "reduced the overall proposed budget increase from initial 5.0% estimates down to 3.5%"; "Primary driver of budget growth due to mandated student service needs". Raw: raw/update-2026-12/sb-minutes-2026-12-02-excerpt.txt. The bus contract ending in spring 2027 and the October draft figures are in https://www.nottingham.k12.nh.us/school-board/2025-2026-apm-clone
 
 ## district-classrooms-and-staff: Nottingham's Teachers' Contract and What the Record Shows About Turnover
 
@@ -383,6 +390,13 @@ Part of the Nottingham research (town/Nottingham). Gathered November 22, 2026.
    - review_by: 2027-11-22
    - place: district Nottingham
    - note: Report: "The School District assessment is $4,220 per unit dwelling. The current Impact Fee balance for the Nottingham School is $312,806, as of September 30, 2020. These funds are available should development in town create the need for building expansion/renovation or other costs incurred by increased enrollment"; Table 2 "Single Family detached $4,220 ... Attached, 2-family or Multifamily $2,245/unit ... Manufactured Housing $4,206"; age-restricted 55+ units may be waived. October 22, 2025: "the discussion regarding use of impact fees for the modulars and additions". The current balance wasn't found. Raw: ../Northwood/raw/money/nottingham-sau-planning-report-2020-11-23.txt; raw/money/board-minutes-2025-10-22.txt; raw/money/board-minutes-2026-03-18.txt
+10. On December 2, 2026 the Nottingham School Board voted 5-0 to adopt Barker Architects' Option 2, a permanent addition to Nottingham School with four classrooms, rooms for intervention and special education, a library bump-out, a pre-K and kindergarten playground and kindergarten restrooms, and to prepare a bond warrant article for March 2027; the architect's November 17 estimate put Option 2's total project cost at $8,895,500, and the bond hearing deadline is January 19, 2027.
+   - citation: Nottingham School Board, approved minutes of December 2, 2026; Barker Architects final report (November 17, 2026) in the December 16 board packet
+   - source: https://drive.google.com/file/d/14fbWK4JKEZMnwJCxbJxwHzsXVxOfE96c/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Nottingham
+   - note: "the Board voted 5-0 to officially adopt Option 2 (Traditional Addition) as presented by Barker Architects and proceed with project engineering and warrant preparation"; "a permanent four- classroom addition"; "the mandatory bond public hearing deadline on January 19, 2027" (raw/update-2026-12/sb-minutes-2026-12-02-excerpt.txt). "Total Project Cost $8,895,500" (raw/update-2026-12/barker-option-2-cost-2026-12-16.txt); the report's option summary gives a bond cost of $9,660,000.
 
 ## district-board-and-public-input: Nottingham School Board Meetings, Recordings and the Budget Calendar
 
@@ -411,13 +425,13 @@ Part of the Nottingham research (town/Nottingham). Gathered November 22, 2026.
    - review_by: 2027-11-22
    - place: district Nottingham
    - note: Agenda text: "Per RSA 189:74 The Board shall provide 30 minutes for members of the public to comment on school district matters. If the comment period is not fully utilized the Board shall move to table the remainder of the time to the second public comment period." Deliberative session: "speaking procedures (voter cards, name and street address required), time limits (3 minutes for speakers; 5 minutes for presenters unless arranged), rules on amendments (must be in writing; no negative motions; one amendment at a time)"; "She noted citizen petitioners are allowed 10 minutes by law." State law: library gov-school-boards-and-superintendents 6; budget-deliberative-session 2. Raw: raw/money/board-packet-2026-11-18-agenda-enrollment-excerpt.txt; raw/money/board-minutes-2026-02-04-deliberative.txt
-4. For the 2027-28 (FY28) budget, Nottingham's school board reviewed draft sections at its October 21, November 4 and November 18, 2026 meetings, scheduled a public hearing on the SAU 107 budget for December 2, 2026 at 6 p.m. in the school library, and planned to deliver the budget to the town budget committee, which meets at 7 p.m. at the Town Offices, on November 25 and December 3, with the committee's final meeting before its public hearing on January 7, 2027.
-   - citation: "FY 28 Budget Development Timeline" (school board packet, October 21, 2026, pages 6–7); School Board minutes, October 21, 2026; agenda, November 18, 2026
-   - source: https://drive.google.com/file/d/1i8Bj3CaXWZHA_VU8hb7s1deOgYjNHAcd/view
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+4. For the 2027-28 (FY28) budget, Nottingham's school board set its hearing on the SAU 107 budget for December 16, 2026 (moved from December 2) and presentations of the school budget to the town budget committee on December 3 and 10; the committee's public hearing is set for January 7, 2027.
+   - citation: Nottingham School Board, approved minutes of December 2, 2026; FY28 budget timeline
+   - source: https://drive.google.com/file/d/14fbWK4JKEZMnwJCxbJxwHzsXVxOfE96c/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Nottingham
-   - note: Minutes: "look at everything together at the November 18 meeting to be ready to be delivered to the Budget Committee meeting on November 25. It will then be reviewed at the Budget Committee meeting on December 3"; "It was noted that the final Budget Committee meeting before public hearing is on January 7". Agenda: "December 2, 2026 6:00 pm Public Hearing SAU Budget, Nottingham School – Library". Timeline: "Budget Committee Meeting 7:00pm Nottingham Town Offices". Since August 18, 2026 an SAU budget is adopted after a public hearing before January 1, with an "adjusted budget" fallback (library budget-sau-budget-vote 1–3); the board's November 18 agenda lists "Proposed and Adjusted SAU Budgets". A school board member sits on the town budget committee as a voting member (School Board page). Raw: raw/money/board-packet-2026-10-21-timeline-cip-excerpt.txt; raw/money/board-minutes-2026-10-21.txt; raw/money/board-packet-2026-11-18-agenda-enrollment-excerpt.txt; raw/money/nsd-school-board_index.txt
+   - note: "Public Hearing: SAU Budget, Nottingham School Library"; "Confirmed presentation of the school operating budget to the Budget Committee on Thursday, December 10, 2026". The result of the December 16 hearing was not found posted on December 30. Raw: raw/update-2026-12/sb-minutes-2026-12-02-excerpt.txt. January 7 is from https://drive.google.com/file/d/1i8Bj3CaXWZHA_VU8hb7s1deOgYjNHAcd/view
 5. Nottingham's FY28 budget timeline lists January 12, 2027 as the deadline for petitioned warrant articles (January 8 for one proposing a bond), January 19 for budget and bond hearings, January 25 for posting the warrant and budget, February 6, 2027 as the last day for the deliberative session and March 9, 2027 as voting day.
    - citation: "FY 28 Budget Development Timeline", Informational Dates (school board packet, October 21, 2026, page 7)
    - source: https://drive.google.com/file/d/1i8Bj3CaXWZHA_VU8hb7s1deOgYjNHAcd/view

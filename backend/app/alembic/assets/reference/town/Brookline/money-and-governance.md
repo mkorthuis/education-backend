@@ -214,20 +214,20 @@ Part of the Brookline research (town/Brookline). Gathered November 21, 2026.
    - review_by: 2027-11-21
    - place: district Brookline
    - note: Text: "1200 ... Special Education Programs $ 2,418,575 $ 2,630,154 $ 211,579 $ 8.75% ... 2100 ... Student Support Services $ 930,080 $ 1,047,532 $ 117,452 $ 12.63% ... Benefits 2900 2,840,843 $ 2,868,593 $ 3,288,742 $ 420,148 $ 14.65% Health, dental, NHRS, FICA, WC, unemployment, life and LTD". These are the proposed, not the default, figures. Raw: raw/money/town/town-annual-report-2025.txt (lines 7440–7530)
-5. The Brookline School District's first FY2028 draft (October 28, 2026) totaled $15,824,316; its second (November 18, 2026) totals $14,452,291, up $250,931 (1.77%) from FY2027's $14,201,360 and $3,839 under the district's HB 1300 estimate (derived).
-   - citation: FY28 BSD Budget Round 1 and Round 2 (Brookline School Board agendas, October 28 and November 18, 2026); FY28 BSD Round 2 New Items
-   - source: https://sau41.community.highbond.com/document/f8766071-dbf0-4d95-8b11-2217bda82077
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+5. The Brookline School District's third FY2028 draft (December 22, 2026) has a $13,661,368 operating budget and $14,460,367 of total appropriations, $259,006 (1.82%) above FY27's $14,201,360 and $4,236 over the district's estimated tax cap limit of $14,456,130.
+   - citation: Brookline School Board, draft minutes, December 22, 2026
+   - source: https://sau41.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=727
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Brookline
-   - note: Totals row: "$12,269,543 $13,327,402 $14,201,360 $15,824,316 $14,452,291 $250,931 1.77%" (FY25 actual, FY26 actual, FY27 budget, Round 1, Round 2). Round 2's warrant list: operating budget $13,646,328, support staff contract $136,894, SAU $519,069, maintenance trust $125,000, special education trust $25,000, "Total $14,452,291" (raw/money/images/bsd-fy28-r2-new-items-p3.png). Round 1 was $1,622,956 (11.4%) above FY2027 (derived). A draft; the board can still change it. Raw: raw/money/diligent/bsd-fy28-r2-budget.txt; raw/money/diligent/bsd-fy28-r1-budget.txt; raw/money/diligent/bsd-fy28-r2-new-items.txt
-6. The Brookline School District's second FY2028 draft cuts an RMMS classroom teacher (−$110,295), a half-time interventionist at each school (−$55,148 each) and an RMMS case manager (−$90,000), and drops the music, art, librarian and substitute positions proposed in the first draft; employee benefits rise $367,576 (11.24%) and the health insurance line from $1,292,450 to $1,639,737 (26.87%).
-   - citation: FY28 BSD New Items, Round 1 and Round 2; FY28 BSD Budget Round 2 (Brookline School Board agenda, November 18, 2026)
-   - source: https://sau41.community.highbond.com/document/88aa67cb-7fef-408f-983c-82925bc3c719
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+   - note: "total FY28 appropriations is identified as $14,460,367, which is an increase of $259,006 or 1.82%"; "the proposed FY28 operating budget totals $13,661,368"; "The estimated maximum appropriation is $14,456,130. At this time, the amount exceeding the tax cap is $4,236." The first draft was $15,824,316 and the second $14,452,291. Not adopted; the cap is not final until DRA calculates it. Raw: raw/update-2026-12/brookline-sb-2026-12-22-minutes-excerpts.txt
+6. The Brookline School District's third FY2028 draft (December 2026) cuts an RMMS classroom teacher for enrollment reasons and one case manager position, restores the half-time interventionist at each school that the second draft had cut, and leaves out the new music, art, recess and substitute positions first requested.
+   - citation: Brookline School Board, draft minutes, December 22, 2026
+   - source: https://sau41.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=727
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Brookline
-   - note: Round 2: "Classroom teacher RIF -$110,295 MTSS Interventionist 0.5 RIF -$55,148 RIF - Case Manager -$90,000 ... CSDA MTSS Interventionist 0.5 RIF -$55,148 ... Personnel Total -$310,590". Round 1 had music and art educators ($55,147.50 each per school), a librarian move "from 0.6 to 1 FTE" ($60,819.75) and guaranteed substitutes ($22,000 per school). Budget: "Health Insurance $996,520 $1,108,611 $1,292,450 $1,639,737 $1,639,737 ... $347,288 26.87% ... Employee Benefits ... $367,576 11.24%". Health insurance rose $643,217 (64.5%) from FY2025 actual to the Round 2 draft (derived). A draft. Raw: raw/money/diligent/bsd-fy28-r2-new-items.txt; raw/money/diligent/bsd-fy28-r1-new-items.txt; raw/money/diligent/bsd-fy28-r2-budget.txt
+   - note: "Changes resulting from the Round 3 review include the reduction of a classroom teacher (based on enrollment), reinstating the MTSS position, reduction in the case manager position" and removal of positions such as "music teacher, art educator, recess assistant, and guaranteed substitute"; "The same positions were removed from the CSDA budget". Draft, not adopted. Raw: raw/update-2026-12/brookline-sb-2026-12-22-minutes-excerpts.txt
 7. The Brookline School District's mandatory report to voters (RSA 189:75–78) shows its cost per pupil, adjusted for inflation to December 2025 dollars, rising from $18,596 in 2015-16 to $20,502 in 2024-25, while its average teacher salary in the same dollars fell from $80,779 to $68,598.
    - citation: Brookline School District, Mandatory Report to Voters on School Expenses (2026), posted with the FY27 budget documents
    - source: https://www.sau41.org/fs/resource-manager/view/cc69a060-c21d-4714-8f3e-0c8a45606b23

@@ -173,6 +173,13 @@ No assigned question was answered wholly by an earlier file. Wolfeboro's file su
    - review_by: 2027-11-29
    - place: district Middleton
    - note: Results: "Article 3 failed with 97 yes votes to 134 no votes." and "Article 4 passed with 142 yes votes to 87 no votes." (the article letting the Board call one special meeting). The March ballot figures were $76,154, $50,308 and $61,006; the June ballot was transcribed from an image and shows "$66,705", "50,576" and "$60,104". Minutes (8/13/2025): "announced the successful passing of the MEA agreement by voters in June". The Board's September 2025 Q&A says the $66,705 covered "wages, FICA, NHRS and $10,000 in Professional Development". The vote count of the June 25, 2025 special meeting wasn't legible in the saved copy. Raw: raw/money/annual-meeting/annual-report-2026.ocr.txt, warrant-2025.ocr.txt; raw/money/minutes/msb-minutes-2025-08-13.txt; raw/money/qa/qa-2025-09-10.txt
+16. Middleton's initial 2027-28 budget, as proposed at December 9, 2026, is $7,392,893, with a default budget of $7,352,927; the district's rough estimate of what the new tax cap allows is $6.16 million to $6.24 million, about $1.15 million to $1.24 million less than proposed, and the state had not yet given an official cap figure.
+   - citation: SAU 69 Middleton School District, "Initial FY '28 Budget Overview" (December 2026)
+   - source: https://drive.google.com/file/d/1aA0T9Q4TCbrfhglSaRANCtXpjcEkYwQP/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Middleton
+   - note: "Proposed @ 12/09"; "Current Default Budget: $7,352,927"; "Over/(Under) Tax Cap:"; "we do not have an official tax cap calculation from the NH DRA". The cap estimates assume 3.80% or 4.00% growth and are the district's own. Raw: raw/update-2026-12/fy28-budget-overview-2026-12.txt
 
 ## district-tax-and-state-aid: School Taxes and State Aid
 
@@ -278,6 +285,13 @@ No assigned question was answered wholly by an earlier file. Wolfeboro's file su
    - review_by: 2027-11-29
    - place: district Middleton
    - note: A statement about what the sources say and don't say; the agreement text was not found on the Middleton or Governor Wentworth sites (Wolfeboro's file lists the same gap). The April 6 action concerns superintendent services only: "To permit Mr. Deshaies and Ms. Burke to meet with the Middleton School Board to offer to terminate SAU services prior to the expiration date of the agreement." Raw: raw/money/annual-meeting/warrant-2025.ocr.txt; raw/money/gwrsd/gwrsd-board-minutes-2026-04-06.txt
+9. Middleton's 2027-28 budget figures Governor Wentworth tuition at $21,721.28 for each of 48 middle school students (up 22.4%) and $20,735.65 for each of 70 high school students (up 18.0%), $2,494,116.71 in all, in the third year of a phase-in toward the state per-pupil cost rate.
+   - citation: SAU 69 Middleton School District, "Initial FY '28 Budget Overview" (December 2026)
+   - source: https://drive.google.com/file/d/1aA0T9Q4TCbrfhglSaRANCtXpjcEkYwQP/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Middleton
+   - note: "Per pupil tuition (B + E)"; "Per pupil tuition (B + E)  21,721.28  20,735.65"; "22.4% 18.0%"; "$ 2,494,116.71"; "2027-2028=Year 3". Raw: raw/update-2026-12/fy28-budget-overview-2026-12.txt
 
 ## high-school-tuition-options: High School Options for Districts Without a High School
 
@@ -488,13 +502,13 @@ No assigned question was answered wholly by an earlier file. Wolfeboro's file su
    - review_by: 2027-11-29
    - place: district Middleton
    - note: Q&A: "The Town of Middleton bills the district for the fuel used at their town pumps." and "We have no control over when the invoices are produced and mailed to us." Report: "Func: REGULAR TRANSPORTATION - 2721 $94,051.44 $0.00 $94,051.44 $3,375.09 $58,216.62 $35,834.82 $1,473.39 $34,361.43 36.53%"; "Func: SPECIAL EDUCATION TRANSPORTATION - 2722 ... ($44,981.92) -68.59%". The 2026-27 budget has $171,980.63 for regular and $147,203.99 for special education transportation. Raw: raw/money/qa/qa-2026-03-23-workshop.txt; raw/money/finance/fin-2026-06.txt, fin-2026-10.txt
-6. No bus purchase article appeared on the 2025 or 2026 warrants: the only bus articles put $5,000 (passed 192 to 42, March 2025) and $50,000 (passed 209 to 81, March 2026) into the Bus Capital Reserve Fund "up to" that sum from year-end fund balance with "no amount to be raised from taxation"; the March 2027 warrant isn't posted, and the Board's schedule has preliminary budget adoption on December 9, 2026 and the deliberative session on February 6, 2027.
-   - citation: Middleton School District 2025 and 2026 Warrants and Voting Results; 2026-2027 School Board Meeting Schedule
+6. No bus purchase article appeared on Middleton's 2025 or 2026 school warrants: the only bus articles put $5,000 (passed 192 to 42, March 2025) and $50,000 (passed 209 to 81, March 2026) into the Bus Capital Reserve Fund "up to" that sum from year-end fund balance with "no amount to be raised from taxation"; the March 2027 warrant is due to be posted by January 25, 2027, and the deliberative session is February 6, 2027.
+   - citation: Middleton School District 2025 and 2026 warrants; SAU 69 Initial FY '28 Budget Overview
    - source: https://drive.google.com/file/d/1bMACUcO6lxGLTK3XFuQ6br-HWnXwIypa/view
-   - as_of: 2026-11-29
-   - review_by: 2027-11-29
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Middleton
-   - note: 2026 warrant: "raise and appropriate up to the sum of fifty thousand dollars ($50,000) to be added to the Bus Capital Reserve Fund previously established. This sum to come from the June 30, 2026, fund balance available for transfer on July 1, 2026." Results: "ARTICLE 5 ... YES 209 NO 81"; 2025: "Article 7 passed with 192 yes votes to 42 no votes." The 2025 transfer wasn't funded because there was no unreserved fund balance (district-budget-and-cost 5); the preliminary 2025-26 result was $23,130.19 (district-budget-and-cost 2), so the 2026 transfer may be partial or not made; the sources don't say. Schedule: "December 9, 2026 ..... 6:00 PM ... Preliminary Budget Adoption"; "February 6, 2027 ..... 10:00 AM ... Deliberative Session". Raw: raw/money/annual-meeting/warrant-2026.ocr.txt, election-results-2026.txt, annual-report-2026.ocr.txt; raw/money/sau69/schedule-2026-27.txt
+   - note: Warrant figures as in the 2025 and 2026 warrants; "Last Date to Post Warrant, Budget & Default Budget" January 25, 2027 and "February 6, 2027 Deliberative Session" from https://drive.google.com/file/d/1aA0T9Q4TCbrfhglSaRANCtXpjcEkYwQP/view (raw: raw/update-2026-12/fy28-budget-overview-2026-12.txt).
 
 ## district-facilities-and-capital: School Buildings, Repairs and Capital Funds
 

@@ -155,13 +155,13 @@ Part of the Fremont research (town/Fremont). Gathered November 21, 2026.
    - review_by: 2027-11-21
    - place: district Fremont
    - note: Hearing: "The new proposal was a two year contract with a 16% raise spread out as 7% in year 1 and 9% in year 2. The new proposal lowered the cost of the first year from $$491,963.04 to $299,138.61". June 9: "Article 1: FEA CBA (estimated increase for FY27 in salaries/benefits of $299,138.61; in FY28 of $397,543.23 ... Results: 287 yes; 578 no". Deliberative: "Stack stated the teacher's salaries would freeze and no one would move from their current step." August 11: "An initial meeting with the teachers' union for negotiations was set for August 17, 2026; a meeting with the support staff union was yet to be determined." The posted 2023 contract is titled "July 1, 2023 - June 30, 2026". State rule on rejected cost items: library facts-terms-and-how-schools-work.md budget-teacher-contracts facts 3–4, 8. Raw: raw/money/budget-committee-hearing-2026-04-14.txt; raw/money/minutes-2026-06-09.txt; raw/money/minutes-2026-08-11.txt; raw/money/town-report-2025-sd-deliberative-minutes-2026.txt
-15. The Fremont School District's draft 2027-28 (FY2028) budget, reviewed on October 26, 2026, totals $14,129,295.83, $565,201.68 below the 2026-27 budget; it assumes health insurance up an average 7.3%, Pinkerton tuition up about 8%, Epping tuition up 18%, a 20% placeholder increase for Sanborn, lower state retirement rates, a 6% rise in regular transportation and one eliminated part-time custodian, and the SAU budget is to be voted separately.
-   - citation: Fremont School Board minutes, October 26, 2026 (FY28 Budget Discussion with Department Heads)
-   - source: https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/3009/Ellisschool/b4c733fe-9132-4da0-9a44-583f1e193ffb/2026.10.26-Fremont-School-Board-Minutes.pdf
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+15. On November 10, 2026 the Fremont School Board approved, 5–0, a proposed 2027-28 (FY28) budget of $13,948,116.46, $746,381.05 below the 2026-27 budget, and a default budget of $13,718,824.27; the figure was $14,129,295.83 in the October 26 draft, before Sanborn and Pinkerton tuition estimates came down, and voters still act on it.
+   - citation: Fremont School Board minutes, November 10, 2026 (FY28 Budget Update)
+   - source: https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/3009/Ellisschool/82942960-7c34-483d-9ae9-2a8c2d0b1d04/2026.11.10-Fremont-School-Board-Minutes.pdf
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Fremont
-   - note: Text: "Overall, the proposed FY28 budget is $14,129,295.83 (decrease of $565,201.68 over last year)"; "health insurance (up by an average of 7.3%) ... Pinkerton tuition up by about 8%; Epping tuition up by 18% ... NHRS decrease from 19.23% to 18.26% for teachers ... Sanborn placeholder of 20% increase; elimination of one part-time custodian position"; "The default budget is lower by around $225,000 than the proposed operational budget"; "The SAU budget will be separated out from the District operational budget and will be voted on separately." The minutes don't say whether $14,129,295.83 excludes the SAU portion. A draft; the Budget Committee was to receive the budget book by November 18, 2026 (not posted). Raw: raw/money/minutes-2026-10-26.txt
+   - note: "the FY28 proposed budget decreased from $14,129,295.83 to $13,948,116.46" "The overall decrease from the FY27 budget totaled $746,381.05 as of now." "motion to approve the FY28 proposed budget of $13,948,116.46" ... "Motion passed 5:0." "approve the FY28 default budget of $13,718,824.27". Raw: raw/update-2026-12/school-board-minutes-2026-11-10.txt
 16. The Fremont School District's budget documents are posted by fiscal year on SAU 83's Budget Information page (warrant, MS-27, default budget, line-item proposed budget and deliberative session slides), and the Town of Fremont's annual town report carries the school district's report, voter guide, deliberative minutes, actual expenditures, special education report and enrollment.
    - citation: SAU 83 Budget Information page; Town of Fremont, 2025 Town Report page
    - source: https://www.sau83.org/page/budget-information/
@@ -169,6 +169,13 @@ Part of the Fremont research (town/Fremont). Gathered November 21, 2026.
    - review_by: 2027-11-21
    - place: district Fremont
    - note: Budget page lists "FY 2027 ... FY 2015" folders; the FY2027 folder holds "FY 27 Signed MS-27, FY 27 Signed Warrant Articles, FY 27 Signed Default Budget, FY 27 Deliberative Session Presentation, FY27 CBA Slides, 2025 NHSAS Results for Deliberative Session, FY 27 Proposed Budget 1.7.26". Town report page: https://www.fremont.nh.gov/1230/_2025. Library raw copy of the budget page: additional-data/raw/districts/batch-4/fremont-budget-information.txt. Raw: raw/money/fy27-ms27.txt
+17. For 2027-28, Fremont's school district budget hearing is set for January 13, 2027 at 7:00 p.m. at Ellis School, the deliberative session for January 30 at 9:00 a.m. and voting for March 9, 2027, 7:00 a.m. to 8:00 p.m., all in the Ellis School gym.
+   - citation: SAU83 FY28 Proposed Budget Public Hearing slides, December 8, 2026
+   - source: https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/3009/Ellisschool/7ad19639-e0f3-4437-9d02-913e1d0b786d/FY28-SAU83-Budget-Hearing-Slides.pdf
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Fremont
+   - note: "District Budget Hearing January 13, 2027, 7:00pm Ellis School Gym" "Deliberative Session January 30, 2027, 9:00am Ellis School Gym" "Voting Day March 9, 2027, 7:00am - 8:00pm Ellis School Gym". The hearing dates are slide lines. Raw: raw/update-2026-12/sau83-fy28-budget-hearing-slides.txt
 
 ## district-tax-and-state-aid: School Taxes and State Aid
 
@@ -176,13 +183,13 @@ Part of the Fremont research (town/Fremont). Gathered November 21, 2026.
 - question_type: governance_money
 - description: What drives a town's school taxes, beyond the site's tax rate and adequacy aid data: how a district's budget, its state aid and the tax rate fit together locally, its own projected rates, revaluations and their reasons, and village precinct rates
 
-1. NH DRA set Fremont's 2026 property tax rate at $16.52 per $1,000 of assessed value in early October 2026, down from $16.95 in 2025; the bills were due December 1, 2026, and the town had not yet posted the split among town, local school, state school and county.
-   - citation: Town of Fremont News Flash, "Tax Bills," posted October 12, 2026
-   - source: https://www.fremont.nh.gov/CivicAlerts.aspx?AID=29
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+1. Fremont's 2026 property tax rate, set on October 8, 2026, is $16.52 per $1,000 of assessed value ($11.75 local school, $1.02 state education, $3.11 town and $0.64 county), down from $16.95 in 2025, when the local school part was $12.07; the bills were due December 1, 2026.
+   - citation: NH Department of Revenue Administration, 2026 Completed Public Tax Rates (as of December 28, 2026); Town of Fremont News Flash, "Tax Bills," October 12, 2026; Town of Fremont tax rate history
+   - source: https://www.revenue.nh.gov/sites/g/files/ehbemt736/files/documents/2026-municipal-tax-rates.pdf
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: town Fremont
-   - note: Text: "Fremont's tax rate was set by the NH Department of Revenue last week at $16.52 per thousand. This is down from $16.95 in 2025. The comparison worksheet will be placed on the website as soon as we can complete the data ... tax bills, which are due 12/01/2026." Tax year 2026 is not yet in the site's data (2014–2025). Raw: raw/money/town-news-tax-bills-2026-10-12.txt
+   - note: State list row: Fremont, 10/08/26, municipal $3.11, county $0.64, state ed. $1.02, local ed. $11.75, total $16.52; the 2025 rates are the site's. Raw: additional-data/raw/town/dra/2026-municipal-tax-rates-2026-12-29.pdf and 2026-municipal-tax-rates-2026-12-28.csv. Earlier: "Fremont’s tax rate was set by the NH Department of Revenue last week at $16.52 per thousand." "Tax bills are due 12/01/2026." History chart: "2025 $16.95 $3.28 $12.07 $1.04 $0.56" is the latest year. Raw: raw/update-2026-12/tax-bills-news-rechecked.txt; raw/update-2026-12/tax-rate-history.txt
 2. Fremont's total tax rate fell from $26.37 per $1,000 in 2024 to $16.95 in 2025, a year the town marks as a revaluation; the town's table also marks 2010, 2015 and 2020 as revaluation or recertification years.
    - citation: Town of Fremont, Historical Data: Tax Rate Breakdown (2025 Town Report)
    - source: https://www.fremont.nh.gov/DocumentCenter/View/2510/Fremont-Tax-Rate-Historical-Data
@@ -232,13 +239,13 @@ Part of the Fremont research (town/Fremont). Gathered November 21, 2026.
    - review_by: 2027-11-21
    - place: district Fremont
    - note: DIA: "The School Board will return to the Town any unassigned general fund balance at year-end to offset the next fiscal year's tax rate unless the school district legislative body authorizes the school district to retain year-end unassigned general funds in accordance with RSA 198:4-b." Hearing: "the school board has always had an understanding with the town to return any money from the Sanborn Tuition line back to the town." May 12: "minus the Sanborn tuition/gentleman's agreement amount". June 9: "The cost of Sanborn's regular education was $352,604. Special Education was $80,089." August 11: "unaudited fund balance at the end of the year of $550,446. There was savings of $432,693 for a return of $117,753." Some voters approved fund-balance transfers to trust funds (district-facilities-and-capital fact 7). Raw: raw/money/policy-DIA.txt; raw/money/budget-committee-hearing-2026-04-14.txt; raw/money/minutes-2026-05-12.txt; raw/money/minutes-2026-06-09.txt; raw/money/minutes-2026-08-11.txt
-9. Before Fremont adopted the HB 1300 school tax cap on November 3, 2026 (the site's Question 2 data), the superintendent estimated that a 3% cap on the 2026-27 levy of about $11.2 million would allow about $338,000 more for 2027-28, about $60,204 less than the contract, insurance and bus increases then expected, before tuition, special education and utilities.
-   - citation: Fremont School Board minutes, October 13, 2026 (RSA 32:5-i Board Discussion); Town of Fremont, November 3 Ballot Question Results
-   - source: https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/3009/Ellisschool/7c3c9c33-c7a7-4666-8b4c-46707761c7b7/2026.10.13-Fremont-School-Board-Minutes.pdf
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+9. Fremont voters approved the HB 1300 school tax cap by 72.53% in November 2026, limiting the school property tax levy's growth for the next two years; on November 10 the superintendent said there should be no issue for 2027-28 because the proposed budget is down significantly, but that the following year was uncertain.
+   - citation: Fremont School Board minutes, November 10, 2026 (RSA 32:5-I voting results)
+   - source: https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/3009/Ellisschool/82942960-7c34-483d-9ae9-2a8c2d0b1d04/2026.11.10-Fremont-School-Board-Minutes.pdf
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Fremont
-   - note: Minutes: "The FY27 approved budget was $14.7 million. Subtracting projected revenue (around $2.9 million) and the fund balance ($549,000), the estimated property tax levy (need to raise from taxes) is $11.2 million. Three percent is used for inflation. The most that would be able to be taxed or have allowed for FY28 is $11.6 million ... The allowable increase is $338,000 ... From these items ($399,000) the amount is about $60,204 higher than the cap would allow. Still needing to be seen is high school tuition, special education, utilities, etc." Town result image (handwritten tallies, transcribed): "Yes 1737 No 658" (72.5%, derived), matching the site's Question 2 data. The cap applies from the FY2028 budget and can be overridden by a 3/5 vote (library state-issues.md budget-hb-1300-school-tax-cap facts 5, 9, 11). The board was to discuss the result on November 10, 2026 (minutes not yet posted). Raw: raw/money/minutes-2026-10-13.txt; raw/money/town-nov3-2026-ballot-question-results.txt; raw/money/town-nov3-2026-ballot-question-results.jpg
+   - note: "Fremont had a 72.53% pass rate for question 2. This meant that for the next 2 years, The District would have a cap in how much the property tax levy could be increased." "Mr. Stack said that this year there should be no issue (the proposed budget would be down significantly) but next year was uncertain." Raw: raw/update-2026-12/school-board-minutes-2026-11-10.txt
 
 ## district-tuition-contracts: Tuition Contracts With Other Districts and Schools
 
@@ -274,13 +281,13 @@ Part of the Fremont research (town/Fremont). Gathered November 21, 2026.
    - review_by: 2027-11-21
    - place: district Fremont
    - note: Hearing: "in November, due to the way the contract was written, we are given a maximum GMR per student cost. This is the number we have to use when coming up with the School Budget. So, in November this cost was $33,000 per student. Now, April 1st we get the actual cost per student, which was $27,329 per student. This means that the Town will be receiving the surplus of $517,826 based on the 79 students that were budgeted for. Muench stated that this is what the board avoided with the new contracts". Board minutes: "The FY27 Fremont contract tuition for Sanborn would be $27,329.63 ... It was anticipated that 79 students would attend. The difference between what was budgeted and the actual number was $517,826.32." October 26: "the GMR that Sanborn provided in December 2025 was about $33,000/student and the actual rate in April 2026 was more like $27,000/student (times about 75 students)." Sanborn's side: Kingston money-and-governance.md district-tax-and-state-aid facts 3–4. Raw: raw/money/budget-committee-hearing-2026-04-14.txt; raw/money/minutes-2026-04-14.txt; raw/money/minutes-2026-10-26.txt
-5. For 2026-27 Fremont's tuition rates are $27,329.63 per student at Sanborn Regional, $19,764.55 at Epping and $17,909.87 at Pinkerton Academy; the October 2026 draft for 2027-28 budgets $32,795.56 at Sanborn, $24,222 at Epping and $19,342.66 at Pinkerton (the 2026-27 rate plus 8%).
-   - citation: Fremont School Board minutes, April 14, 2026 (FY27 Tuition Rate for Sanborn) and October 26, 2026 (FY28 budget)
-   - source: https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/3009/Ellisschool/b4c733fe-9132-4da0-9a44-583f1e193ffb/2026.10.26-Fremont-School-Board-Minutes.pdf
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+5. For 2026-27 Fremont's tuition rates are $27,329.63 per student at Sanborn Regional, $19,764.55 at Epping and $17,909.87 at Pinkerton Academy; for 2027-28 Pinkerton's general education rate is $18,612 (up 3.92%), below the $19,342.66 in Fremont's October 2026 draft, which also budgeted $32,795.56 at Sanborn and $24,222 at Epping, and by November 10 the board's estimate of Sanborn's increase had fallen from 20% to 10.2%.
+   - citation: Fremont School Board minutes, April 14, October 26 and November 10, 2026
+   - source: https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/3009/Ellisschool/82942960-7c34-483d-9ae9-2a8c2d0b1d04/2026.11.10-Fremont-School-Board-Minutes.pdf
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Fremont
-   - note: April 14: "Epping's rate would be $19,764.55 and Pinkerton's rate would be $17,909.87." October 26: "Pinkerton tuition rate = $17,909.87 this year + 8% increase = $19,342.66 (higher end). Epping tuition rate = $24,222 Sanborn tuition rate = $32,795.56". The 2027-28 figures are budget estimates. These are regular-education rates; special education is billed separately. See table fremont_hs_tuition_rate_per_student. Raw: raw/money/minutes-2026-04-14.txt; raw/money/minutes-2026-10-26.txt
+   - note: Pinkerton Academy budget presentation to the Derry School Board, November 23, 2026: "General Education Tuition: $18,612 (+3.92% increase)". Raw: raw/update-2026-12/pinkerton-budget-presentation-2026-11-23.txt. November 10: "The Sanborn tuition rate estimate was originally 20% but as of November 1st was 10.2%." "The Pinkerton tuition rate estimate was originally 8% but it was now 4.5%." October 26: "Sanborn tuition rate = $32,795.56". The 2027-28 figures are estimates, not set rates. See table fremont_hs_tuition_rate_per_student. Raw: raw/update-2026-12/school-board-minutes-2026-11-10.txt; raw/money/minutes-2026-04-14.txt; raw/money/minutes-2026-10-26.txt
 6. As the Fremont School Board described them before signing in 2024, the Pinkerton agreement has no minimum enrollment for its first five years, after which Pinkerton uses Fremont's average share of students, and Pinkerton credits Fremont the next year if actual costs come in below the tuition paid; the Epping agreement has no minimum, returns Fremont's share of any surplus, and applies a special education multiplier to the regular rate.
    - citation: Fremont School Board, "Future High School Update," January 31, 2024 (terms as of February 3, 2024)
    - source: https://5il.co/2dwq9
@@ -596,20 +603,20 @@ Part of the Fremont research (town/Fremont). Gathered November 21, 2026.
    - review_by: 2027-11-21
    - place: district Fremont
    - note: Letterhead: "Brian M. Stack Superintendent Nathan Castle Business Administrator Carla Smith Technology Director Robert Qua Special Services Administrator". Message: "In July of 2026, I began my third year as Superintendent in Fremont, and my 19th serving this community. Prior to becoming Superintendent, I spent 16 years as the Assistant Principal and Principal of Sanborn Regional High School." Raw: raw/money/sau83-superintendent.txt; raw/money/town-report-2025-sd-report-2025.txt
-6. Starting with the March 2027 ballot, the Fremont School District must present SAU 83's budget as a separate warrant article that voters cannot amend at the deliberative session; the board must adopt it after a public hearing by the end of December 2026, and if it fails a prior-year "adjusted budget" applies; in October 2026 the superintendent was asking legal counsel what belongs in it.
-   - citation: Fremont School Board minutes, October 13, 2026 (HB 564 Board Discussion) and October 26, 2026
-   - source: https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/3009/Ellisschool/7c3c9c33-c7a7-4666-8b4c-46707761c7b7/2026.10.13-Fremont-School-Board-Minutes.pdf
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+6. Starting with the March 2027 ballot, the Fremont School District presents SAU 83's budget as a separate warrant article that voters cannot amend at the deliberative session: the proposed FY28 SAU budget, set for public hearing on December 8, 2026, is $436,882.54 for 2.89 full-time-equivalent positions, and an adjusted budget of $421,226.77 takes effect if it fails.
+   - citation: SAU83 FY28 Proposed Budget Public Hearing slides, December 8, 2026
+   - source: https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/3009/Ellisschool/7ad19639-e0f3-4437-9d02-913e1d0b786d/FY28-SAU83-Budget-Hearing-Slides.pdf
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Fremont
-   - note: October 13: "HB 564, the law requiring districts to separate school district and SAU budgets. The Board had to adopt the SAU budget before January 1st and hold a separate public hearing on the budget. Mr. Stack has reached out to legal counsel as there has not been clarification on the law. The SAU budget would be a separate Warrant Article that voters would vote on. The amount in the SAU Warrant Article cannot be changed at the annual meeting ... If the SAU budget does not pass, there would be an adjusted budget that operates like a default budget". October 26: "SAU budget - will have its own default budget. Will need a public hearing by December 31, 2026." State rule: library facts-terms-and-how-schools-work.md budget-sau-budget-vote facts 2–3. Raw: raw/money/minutes-2026-10-13.txt; raw/money/minutes-2026-10-26.txt
-7. Because Fremont voters approved the HB 1300 question in November 2026, SAU 83's central office spending is capped at 6% of total school district appropriations from 2027-28; the board estimated SAU costs at about 3.1% of the budget, or about 4.7% if special education administration counts, which it was still waiting for guidance on.
-   - citation: Fremont School Board minutes, August 11, 2026 (Superintendent report) and October 13, 2026; Town of Fremont, November 3 Ballot Question Results
-   - source: https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/3009/Ellisschool/a2afa66a-ca45-4f06-9147-afa22f2f7584/2026.08.11-Fremont-School-Board-Minutes.pdf
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+   - note: "SAU Staffing - 2.89 Full Time Equivalents (FTEs)" "FY28 Proposed SAU Budget - $436,882.54". The adjusted slide reads "FY28 Proposed SAU Budget - $421,226.77" under "SAU83 Adjusted Budget Summary", and "The adjusted budget takes effect if the proposed budget does not pass." Minutes of the December 8 hearing were not posted on December 30, so the board's vote on this budget was not confirmed. Raw: raw/update-2026-12/sau83-fy28-budget-hearing-slides.txt
+7. Because Fremont voters approved the HB 1300 question in November 2026, SAU 83's central office spending is capped at 6% of total school district appropriations from 2027-28; the district's December 2026 figures put the proposed $436,882.54 SAU budget at 2.95% of proposed FY28 appropriations.
+   - citation: SAU83 FY28 Proposed Budget Public Hearing slides, December 8, 2026; Fremont School Board minutes, August 11, 2026
+   - source: https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/3009/Ellisschool/7ad19639-e0f3-4437-9d02-913e1d0b786d/FY28-SAU83-Budget-Hearing-Slides.pdf
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Fremont
-   - note: August 11: "a property tax cap and SAU office spending limit (6%). It was uncertain if Special Education costs needed to be included or not in the SAU spending limit (if it were included, 4.7% would be the percent of total appropriation). Administration was waiting to get more guidance." October 13: "Around 3.1% of the overall budget was for the SAU". Vote: 1,737 to 658 (unofficial town posting; the site has Question 2 results). State rule: library state-issues.md budget-hb-1300-school-tax-cap facts 4, 7, 11. Raw: raw/money/minutes-2026-08-11.txt; raw/money/minutes-2026-10-13.txt; raw/money/town-nov3-2026-ballot-question-results.txt
+   - note: "Share of the total proposed current FY28 district appropriations 2.95%". Earlier, on August 11, the board noted it was uncertain whether special education costs count (4.7% if they did). Raw: raw/update-2026-12/sau83-fy28-budget-hearing-slides.txt; raw/money/minutes-2026-08-11.txt
 8. Why Fremont runs its own one-district SAU was not explained in the sources found; at the January 31, 2026 deliberative session, voters discussed Brentwood's cooperative status and "Fremont's history of trying to co-op with surrounding towns," and Fremont's posted board minutes begin in September 2005.
    - citation: Fremont School District Deliberative Session minutes, January 31, 2026 (Article 02 discussion); SAU 83 Board Documents, Minutes folders
    - source: https://www.fremont.nh.gov/DocumentCenter/View/2582/2026-Fremont-School-District-Deliberative-Minutes-signed

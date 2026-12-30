@@ -432,13 +432,13 @@ Part of the Bristol research (town/Bristol). Gathered November 22, 2026.
     - review_by: 2027-11-22
     - place: district Newfound Area
     - note: MS-DSB: "5110 Debt Service - Principal $199,249 ($199,249) $0 $0 ... 5120 Debt Service - Interest $8,430 ($8,430) $0 $0" and "5110 Debt Paid Off, 5120 Debt Paid Off." MS-27: "3210 School Building Aid $97,427 $0 $0". The state's bond rules for schools are in the library's budget-school-bonds. Raw: raw/money/newfound-default-budget-ms-dsb-2026-27.txt; raw/money/newfound-ms27-proposed-budget-fy27.txt
-12. The closed Danbury Elementary building is still the district's to keep up: the state waived repayment of the school's building aid ($13,000) in June 2026, a Danbury committee said on November 19 that carrying it costs about $92,000 a year (a figure it called unverified), and the board is exploring a lease to the Danbury charter school, with the business administrator planning to ask for a warrant article.
-    - citation: Newfound Area School District, School Board minutes, May 26, June 8 and November 9, 2026; Danbury School Property Committee draft minutes, November 19, 2026
-    - source: https://drive.google.com/file/d/1QBTMX9sx7NgDQsmtOql3bMDaaF_DM46Q/view
-    - as_of: 2026-11-22
-    - review_by: 2027-11-22
+12. The closed Danbury Elementary building is still the district's to keep up: the state waived repayment of the school's building aid ($13,000) in June 2026, a Danbury committee said on November 19 that carrying it costs about $92,000 a year (a figure it called unverified), and on December 14 the board voted 4-1 to lease it to the Danbury Charter School from January 15 to March 15, 2027.
+    - citation: Newfound Area School District, School Board minutes, May 26, June 8, November 9 and December 14, 2026; Danbury School Property Committee draft minutes, November 19, 2026
+    - source: https://drive.google.com/file/d/1j4WRTIYF0KmihG3s_y2yMC_wzwMMQ79r/view
+    - as_of: 2026-12-30
+    - review_by: 2027-12-30
     - place: district Newfound Area
-    - note: June 8: "there was a question about repayment of building aid to the state. Paul wrote a request for a waiver of repayment and it was accepted." Committee minutes: "Estimated annual carrying cost discussed $92,000 Approximate figure stated during the meeting; final expense breakdown has not been verified." November 9: "Mike will suggest in the financial report that we get a warrant article because Danbury is not free to leave sitting there unused." Ownership of the building is disputed in the record (see district-sau-governance fact 2). Raw: raw/money/minutes/newfound-2026-06-08.txt; raw/money/minutes/newfound-2026-05-26.txt; raw/money/minutes/newfound-2026-11-09.txt; raw/money/minutes/newfound-2026-11-19-danbury.txt
+    - note: "enter a short term lease under the terms of January 15, 2027 to March 15, 2027, with the Danbury Charter School". The building aid waiver and upkeep cost come from the May 26 minutes (https://drive.google.com/file/d/1QBTMX9sx7NgDQsmtOql3bMDaaF_DM46Q/view) and the November 19 committee draft minutes. Raw: raw/update-2026-12/newfound-minutes-2026-12-14-excerpt.txt
 13. Voters approved adding $300,000 to the Special Education Trust Fund (Article 2, 987 to 754) and $300,000 to the Building Maintenance Trust Fund (Article 3, 997 to 747) on March 10, 2026; both were separate from the operating budget and are counted as passed on the district's results sheet.
     - citation: Newfound Area School District, 3.10.26 Election Results (Articles 2 and 3); 2026 warrant, Articles 2–3
     - source: https://drive.google.com/file/d/1GdRncguOmS3VUtJhl6YrOe_sNY6zsu17/view
@@ -502,13 +502,13 @@ Part of the Bristol research (town/Bristol). Gathered November 22, 2026.
    - review_by: 2027-11-22
    - place: district Newfound Area
    - note: Warrant: "First Session of Annual Meeting (Deliberative Session) Date: January 31, 2026 Time: 10:00 am Location: Newfound Regional High School Details: 150 Newfound Road, Auditorium"; "Alexandria: ... Town Hall, 45 Washburn Road 11 am to 7 pm ... Danbury: ... Town Hall, 23 High Street ... New Hampton: ... Town House, 86 Town House Road". The calendar sheet lists the 2026 budget hearing on January 12 (6 p.m. at the high school) and the first day to file for district positions January 21. Raw: raw/money/newfound-warrant-2026.txt; raw/money/newfound-sb2-dates-2026.pdf, .txt
-3. The district had not posted its 2027 school meeting dates or places by November 22, 2026 (its "2027 Budget Committee Meetings" page is empty), but its 2026 calendar rules (deliberative session between the first and second Saturdays after the last Monday in January, voting on the second Tuesday in March) put the 2027 session between January 30 and February 6 and the vote on March 9, 2027 (derived).
-   - citation: Newfound Area School District, 2026 Annual School District Meeting Calendar; SAU 4 "2027 Budget Committee Meetings" page (checked 2026-11-22)
-   - source: https://drive.google.com/file/d/19ARW_WlDM2vka6hbkb97J63i3zcx-wqH/view
-   - as_of: 2026-11-22
-   - review_by: 2027-03-31
+3. Newfound's 2027 school meeting dates are the budget hearing on Monday, January 11 at 5:30 p.m., petitioned articles due January 12, the first day to file for district offices January 20 and the last January 29, the deliberative session on Saturday, January 30 at 9:30 a.m. (emergency date February 1) and ballot voting on Tuesday, March 9, 2027, all meetings at Newfound Regional High School.
+   - citation: Newfound Area School District, "FY 28 School District - SB2 Calendar" (December 14, 2026 board packet)
+   - source: https://drive.google.com/file/d/1F-dZKHKYdhTJX7-JeVxRToB2MfDos3LZ/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Newfound Area
-   - note: Calendar text: "Deliberative Meeting ... Between first and second Saturdays following the last Monday in January ... January 31, 2026 (emergency date February 2, 6pm)"; "Second Session – Official Ballot Voting Second Tuesday in March March 10, 2026". **Derived:** the last Monday of January 2027 is January 25, so the Saturdays are January 30 and February 6; the second Tuesday of March 2027 is March 9. The polling place for Bristol in 2027 is not yet known. Raw: raw/money/newfound-annual-meeting-calendar-2026.pdf, .txt; raw/money/web/sau4-2027-budget-committee-page.txt
+   - note: "January 11, 2027, 5:30 pm"; "January 12, 2027, 3:30 pm"; "January 20, 2027"; "January 29, 2027"; "January 30, 2027, 9:30 am"; "March 9, 2027". The calendar lays these dates out in two columns. Raw: raw/update-2026-12/newfound-fy28-sb2-calendar.txt
 4. At the January 31, 2026 session voters moved the teachers' contract ahead of the budget and amended it to list all three years' costs, cut $378,989.08 (that contract's first-year cost) from the operating budget, then added $1,444,495 to restore athletics, co-curriculars, field trips, library books and some positions (a $28,346,133 budget), restricted reconsideration of the budget, swapped the order of the solar and heating articles, defeated amendments to zero the solar lease and pay the heating lease from the maintenance fund, and adjourned at 1:40 p.m.
    - citation: Newfound Area School District, First Deliberative Session minutes, January 31, 2026; warrant article changes memo (February 9, 2026)
    - source: https://drive.google.com/file/d/19sNQlQEEHZzykjG59vy6p4HmkBnq_a_W/view
@@ -607,6 +607,13 @@ Part of the Bristol research (town/Bristol). Gathered November 22, 2026.
    - review_by: 2027-11-22
    - place: district Newfound Area
    - note: April 13: "Paul Hoiriis effective 6/30/26. Michele motioned to accept the resignation." March 16: "Resignations- [the business administrator], District Business Administrator effective 6/30/26"; May 11: "New Hire(s) Business Administrator, [name]"; June 8: "Armand Girouard- facilities director as of 6/30/26" and August 10: "New Hire(s) ... Facilities Director" (name removed); September 8: "Melissa gave the steps to initiate a full-time superintendent search"; the July 21 minutes list "Brian Connelly, Interim Superintendent of Schools" and the August 10 and October 26 minutes "Brian Connelly, Superintendent of Schools." The website footers read "Dr. Brian Connelly, Superintendent of Schools." Mr. Connelly was listed as part of the Hill School District at the May 11 meeting. A Newfound-Hill joint board meeting was held on June 8, 2026. Raw: raw/money/minutes/newfound-2026-03-16.txt; raw/money/minutes/newfound-2026-04-13.txt; raw/money/minutes/newfound-2026-05-11.txt; raw/money/minutes/newfound-2026-06-08.txt; raw/money/minutes/newfound-2026-08-10.txt; raw/money/minutes/newfound-2026-09-08.txt; raw/money/minutes/newfound-2026-10-26-legalization.txt
+4. On December 14, 2026, after a public hearing, the Newfound board voted 5-0 to approve the 2027-28 SAU 4 budget of $1,941,024, with a default budget of $2,188,327.
+   - citation: Newfound Area School Board minutes, December 14, 2026, item XV.j
+   - source: https://drive.google.com/file/d/1j4WRTIYF0KmihG3s_y2yMC_wzwMMQ79r/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Newfound Area
+   - note: "approve the 2028 SAU Budget in the amount of $1,941,024 with a default budget of $2,188,327". As the minutes give them, the default is larger than the proposed budget. Raw: raw/update-2026-12/newfound-minutes-2026-12-14-excerpt.txt
 
 ## district-tuition-contracts: Tuition Contracts With Other Districts and Schools
 
@@ -677,13 +684,13 @@ Part of the Bristol research (town/Bristol). Gathered November 22, 2026.
    - review_by: 2027-11-22
    - place: town Bristol
    - note: Page text: "There are two tax bills each year. The first bill of the year is an estimate, based on one-half of the previous year's tax. This tax bill is mailed out near the end of May and is usually due July 1st every year. The tax rate is set in the fall of the year, after which the bill is printed. ... This bill is usually mailed at the end of October and is due by December 1st in normal tax years." FAQ: "Your first tax bill is merely a prepayment of your total tax burden and covers no defined period." Raw: raw/money/web/bristol-tax-rate-information-page.txt; raw/money/bristol-assessing-faq.txt
-2. Bristol's 2025 tax rate was set on December 12, 2025 and its 2024 rate on December 20, 2024 (the dates in the state's rate data), later than the usual end-of-October second bill, and Bristol's 2026 rates were not yet posted on the town's tax rate pages on November 22, 2026, so no 2026 school tax figure for Bristol exists yet.
-   - citation: NH DRA tax rate data as loaded in the site's database (date rate set); Town of Bristol, Property Taxes and Tax Rate Information pages
-   - source: https://www.bristolnh.gov/1221/Property-Taxes
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+2. Bristol's 2026 tax rate was set on November 25, 2026 at $14.70 per $1,000 of assessed value ($5.94 local school, $1.12 state education, $6.57 town and $1.07 county), up from $13.16 in 2025; the 2025 rate had been set on December 12, 2025 and the 2024 rate on December 20, 2024, later than the usual end-of-October second bill.
+   - citation: NH Department of Revenue Administration, 2026 Completed Public Tax Rates (as of December 28, 2026); Town of Bristol, Property Taxes and 2026 Tax Rate Poster pages; NH DRA tax rate data in the site's database
+   - source: https://www.revenue.nh.gov/sites/g/files/ehbemt736/files/documents/2026-municipal-tax-rates.pdf
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: town Bristol
-   - note: The site's town property tax table records "date_rate_set" 2025-12-12 (tax year 2025) and 2024-12-20 (tax year 2024). The town's pages list the 2025 poster and rate history through 2024 and no 2026 rate. The state's rate-setting rules are in the library's money-local-school-tax and Amherst's property-tax-bills-and-escrow facts. Raw: raw/money/web/bristol-tax-rate-information-page.txt; raw/money/web/bristol-2025-tax-rate-page.txt
+   - note: State list row: Bristol, 11/25/26, municipal $6.57, county $1.07, state ed. $1.12, local ed. $5.94, total $14.70; the 2025 rates are the site's. Raw: additional-data/raw/town/dra/2026-municipal-tax-rates-2026-12-29.pdf and 2026-municipal-tax-rates-2026-12-28.csv. Earlier: "This bill is usually mailed at the end of October and is due by December 1st". The town has a page headed "2026 Tax Rate Poster" whose text holds no figures; a browser may show an image there. Raw: raw/update-2026-12/bristol-tax-rate-pages-2026-12-30.txt
 
 ## bristol_school_tax_and_resident_students: Bristol's Local School Tax and Resident Students, Tax Years 2014–2025
 

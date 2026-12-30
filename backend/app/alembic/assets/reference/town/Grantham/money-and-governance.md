@@ -137,13 +137,13 @@ Part of the Grantham research (town/Grantham). Gathered November 22, 2026.
    - review_by: 2027-11-22
    - place: district Grantham
    - note: Report: "Seeking a 1.0 FTE Paraeducator as we had a resignation" and "Still looking for substitutes". September 1 minutes (principal's report item): "GVS is fully staffed and ready for the school year." The minutes and reports give no reasons for the resignations. The district's job page on November 22 lists three openings: a long-term substitute interventionist or elementary teacher, a full-time paraeducator and a substitute. Raw: raw/money/supt-report-2026-11.text.txt; raw/money/minutes-2026-06-02.cleaned.txt; raw/money/minutes-2026-09-01.cleaned.txt; raw/money/web-jobs.txt
-11. The first draft of the 2027-28 Grantham budget shown to the school board on November 17, 2026 is $13,559,178 for all funds, up $580,400 (4.47%) from $12,978,778, with a general fund of $13,290,591, up $592,193 (4.66%).
-   - citation: Grantham School District, FY 2027-2028 Proposed Budget, 1st Draft with SAU (November 17, 2026)
-   - source: https://drive.google.com/file/d/1PCji6fDnGwCfIjyZkl99wbUQPlQLiLPR/view
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+11. The preliminary 2027-28 Grantham budget presented to the school board on December 8, 2026 is $13,565,538 for all funds including the SAU budget, up $586,760 (4.52%) from $12,978,778, of which $13,062,829 is the proposed operating budget article and $502,709 the SAU article (a November 17 first draft was $13,559,178).
+   - citation: Grantham School District, FY 2028 Budget Overview (December 8, 2026); School Board minutes, December 8, 2026
+   - source: https://drive.google.com/file/d/1RnM4sMGOOPBGEmUCCfvRjo4DBLV9MJkf/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Grantham
-   - note: Table rows: "Total General Fund 11,310,442.00 ... 12,698,398.00 13,290,591.00 592,193.00 4.66%" and "Total Operating Budget (All Funds) ... 12,978,778.00 13,559,178.00 580,400.00 4.47%". A first draft: the board saw it in November, reviews a proposed budget in December, and holds the public hearing on February 2, 2027. Raw: raw/money/fy28-district-budget-draft1-with-sau.pdf, .text.txt
+   - note: "2027-2028 Proposed Operating Budget: $13,565,538 ○ Increase of $586,760 ○ Represents a Budget Increase of 4.52%"; "Article 3 = $13,062,829 (Proposed Operating Budget)". "This information is preliminary". The board is to keep reviewing it in January and hold the public hearing in February. November 17 first draft: https://drive.google.com/file/d/1PCji6fDnGwCfIjyZkl99wbUQPlQLiLPR/view. Raw: raw/update-2026-12/grantham-fy28-budget-overview-2026-12-08-excerpt.txt; raw/update-2026-12/grantham-board-minutes-2026-12-08-excerpt.txt
 12. The 2027-28 first draft lists increases of $417,453 for AREA tuition ("Increased student enrollment"), $249,901 for salary and benefits under the teachers' contract schedule, $208,630 for health and dental insurance (7% and 1.9% rate increases), $107,660 each to hire an occupational therapist and a speech-language pathologist in place of contracted services, and a superintendent moved from 0.8 to 1.0 of a full-time post, and decreases including $247,338 for out-of-district tuition, $63,750 for 1.8 paraeducator positions and $26,000 for a mental health counselor.
    - citation: Grantham School District, FY 2027-2028 Budget Overview, 1st Draft (November 17, 2026)
    - source: https://drive.google.com/file/d/1hF2TW2xVsOC80LgvDiXOpsQOuIg56-ft/view
@@ -284,13 +284,13 @@ Part of the Grantham research (town/Grantham). Gathered November 22, 2026.
    - review_by: 2027-11-22
    - place: district Grantham
    - note: Report: "Health Insurance: Increase of 7.0%. Historically we have had increases of 7.7% for FY26, 15.8% for FY25, and 20% for FY24." "Certified (Teacher) Rate: The rate has decreased from 19.23% to 18.26% for the period of July 1, 2027 through June 30, 2029." "Non-Certified (Employee) Rate: ... from 12.75% to 11.51%". Raw: raw/money/supt-report-2026-11.text.txt
-17. For 2027-28 the Grantham district has no school tax rate estimate yet: the budget timeline has the board reviewing the proposed budget in December 2026, a budget forum on January 7, 2027, the public hearing on February 2, 2027 (snow date February 4), the annual district meeting on March 2, 2027 (snow date March 4) and the rate set by DRA in the fall.
-   - citation: Grantham School District, 2027-2028 Budget Timeline; Grantham School Board page (meeting schedule)
-   - source: https://www.gvshawks.org/apps/pages/index.jsp?uREC_ID=3311616&type=d&pREC_ID=2373444
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+17. Grantham's December 8, 2026 budget presentation estimates a 2027-28 local school tax rate of $13.35 per $1,000 for the operating budget plus $0.65 for the new SAU article, against $12.45 in 2026-27, and a total education rate with the state tax of $15.38 (up $1.54); DRA sets the actual rate in the fall of 2027.
+   - citation: Grantham School District, FY 2028 Budget Overview (December 8, 2026), slide 32; School Board minutes, December 8, 2026
+   - source: https://drive.google.com/file/d/1RnM4sMGOOPBGEmUCCfvRjo4DBLV9MJkf/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Grantham
-   - note: Timeline: "January 2027 Budget forum ... January 7, 2027 / February 2027 Public Budget Hearing for School District Budget, 6:30 pm, GVS Café February 2, 2027 SNOW DATE: February 4, 2027 / March 2027 Annual District Meeting 6:30 pm, GVS Gym March 2, 2027 SNOW DATE: March 4, 2027". "February 10th is the last day to post warrant and budget." The 2026 pattern was a rate estimate in January, a final rate in the fall (this year's final rate was set by November 17). Library district-practices budget-form-and-vote-dates fact 47 has the same dates. Raw: raw/money/budget-timeline-2027-28.pdf, .text.txt; raw/money/web-school-board.txt
+   - note: "Local Tax Rate (Proposed Operating Budget) $12.45/ $1,000 $13.35/ $1,000 $0.90 Increase"; "(SAU Proposed Budget - new for FY 2028) $0.00/ $1,000 $0.65/ $1,000"; "Total Education Rate $13.84/ $1,000 $15.38/ $1,000 $1.54 Increase". The minutes tie the rise partly to a $442,059 (15.45%) drop in estimated revenue, including $270,000 of state special education aid. An estimate from a preliminary budget. Raw: raw/update-2026-12/grantham-fy28-budget-overview-2026-12-08-excerpt.txt; raw/update-2026-12/grantham-board-minutes-2026-12-08-excerpt.txt
 18. Lebanon's 2026 rate of $22.16 per $1,000 is not comparable with Grantham's $21.40 without each town's equalization ratio; Grantham's 2026 ratio is 70.4%, so its 2026 rate is about $15.07 per $1,000 of full market value (**derived**), and Lebanon's 2026 ratio was not retrieved.
    - citation: Town of Grantham, Assessing & GIS/Tax Map Information; City of Lebanon, "Lebanon 2026 Tax Rate Set" (in town/Lebanon/money-and-governance.md, district-tax-and-state-aid fact 1)
    - source: https://granthamnh.gov/gis-tax-map
@@ -441,13 +441,13 @@ Part of the Grantham research (town/Grantham). Gathered November 22, 2026.
    - review_by: 2027-11-22
    - place: sau 75
    - note: Page text: "Our office is located on the basement level of the Grantham Town Offices." Slide: "3 Positions - Superintendent, Business Administrator & Executive Assistant". The state's rule for single-district SAUs: library gov-sau fact 5. Raw: raw/money/web-sau75-about.txt; raw/money/sau75-budget-presentation-2026-11-17.text.txt
-2. SAU 75's budget is $489,101 in 2026-27 (3.8% of the $12,978,778 operating budget, **derived**), and for 2027-28 the proposed SAU budget is $502,709 (+2.71%) against an "adjusted" fallback budget of $497,340 (+1.68%).
-   - citation: SAU 75 Budget Presentation, Grantham School Board, November 17, 2026 (slides 9-10); MS-26 2026 (line 2320)
-   - source: https://drive.google.com/file/d/1jIbmu7RwiB5Cd41w75ykNwi6I7IKML9E/view
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+2. SAU 75's budget is $489,101 in 2026-27 (3.8% of the $12,978,778 operating budget, derived), and on December 8, 2026 the Grantham School Board voted 5-0 to put a 2027-28 SAU budget of $502,709 (+2.71%) on the warrant; if voters reject it, an adjusted budget of $497,340 (+1.68%) applies.
+   - citation: Grantham School Board minutes, December 8, 2026; SAU 75 Budget Presentation, November 17, 2026; MS-26 2026
+   - source: https://drive.google.com/file/d/1EKlNkV4HLUVGZHimwxYHwZa7izpwvF-l/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: sau 75
-   - note: Slide: "FY 27 Current Budget $489,101 / Proposed FY 28 Budget $502,709 / Adjusted FY 28 Budget $497,340 / Percent Changes 2.71% 1.68%". The proposal includes "3.5% Salary increase for all SAU personnel" and moving the superintendent to 1.0 FTE. MS-26 "SAU Management Services $489,101". Share **derived**: 489,101 ÷ 12,978,778. Other measures of the SAU's share are in district-tax-and-state-aid fact 15. Raw: raw/money/sau75-budget-presentation-2026-11-17.pdf, .text.txt; raw/money/grantham-annual-report-2026-extract.txt (MS-26)
+   - note: Minutes: "approve the proposed FY 27-28 SAU 75 Budget in the amount of $502,709 to be placed on the district warrant." "The motion passed by voice vote 5-0." "the budget will revert to the adjusted FY28 budget of $497,340, or a 1.68% increase." MS-26 "SAU Management Services $489,101" (raw/money/grantham-annual-report-2026-extract.txt). Share **derived**: 489,101 ÷ 12,978,778. Other measures of the SAU's share are in district-tax-and-state-aid fact 15. Raw: raw/update-2026-12/grantham-board-minutes-2026-12-08-excerpt.txt
 3. SAU 75's superintendent post was 0.5 of a full-time job from FY2017 to FY2021, 0.6 in FY2023, an interim 0.4 in FY2024, 0.6 in FY2025 and 0.8 in FY2026 when it was combined with the curriculum director role, and on October 6, 2026 the board voted 4–0 to make it 1.0 for 2027-28 if the budget is adopted; the business administrator has been 1.0 since FY2020.
    - citation: Grantham School District, Supplemental Explanation to Mandatory Report to Voters (RSA 189:76), February 2026; Grantham School Board minutes of October 6, 2026
    - source: https://drive.google.com/file/d/114MV0Hf1-4YmAIKXe_woYViPk3mIr3qq/view
@@ -539,13 +539,13 @@ Part of the Grantham research (town/Grantham). Gathered November 22, 2026.
    - review_by: 2027-11-22
    - place: district Grantham
    - note: Minutes list six speakers; responses by the superintendent and board chair are recorded, including that "Floor amendments remain legal but would require a 60% supermajority vote to pass if exceeding the cap." Footer: "Minutes prepared by Brenda Molloy with AI assistance (Gemini)." Names and addresses removed in the saved copy. Raw: raw/money/hearing-2026-10-20-minutes.cleaned.txt
-9. The 2027-28 budget calendar includes a Grantham public budget hearing in the school cafeteria on February 2, 2027 (snow date February 4), the annual district meeting at 6:30 p.m. in the school gym on March 2, 2027 (snow date March 4), and school district elections at Town Hall on March 9, 2027; citizen petitions for warrant articles are due February 1.
-   - citation: Grantham School District, 2027-2028 Budget Timeline; Grantham School Board page
-   - source: https://drive.google.com/file/d/1u9ADC-Igj91EHXutcdau6hysdqfl-aXw/view
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+9. Grantham's revised 2027-28 budget calendar, posted with the January 2027 board packet, has a second board review on January 20, a public budget hearing on February 10, 2027 (snow date February 11) and the annual district meeting at 6:30 p.m. in the school gym on March 2, 2027, with school district elections at Town Hall on March 9.
+   - citation: Grantham School District, 2027-2028 Budget Timeline (revised January 5, 2027); Superintendent's January 5, 2027 report
+   - source: https://docs.google.com/document/d/1gQbS0QLevGKTzS1l9SSBSIxMjUF2v4u-9zhrkq1vXDo
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Grantham
-   - note: Timeline: "February 1st is the last day for citizen petitioned warrant article submission. February 10th is the last day to post warrant and budget for annual meeting." Board page: "March 9, 2027 - School District Elections, Grantham Town Hall". Library district-practices budget-form-and-vote-dates fact 47 has the same dates. Raw: raw/money/budget-timeline-2027-28.text.txt; raw/money/web-school-board.txt
+   - note: Timeline: "January 20, 2027", "February 10, 2027 SNOW DATE: February 11, 2027", "March 2, 2027"; February 1 is the last day for citizen petitioned warrant articles. The superintendent's report: "The election for School District Officers will be held on Tuesday, March 9, 2027, at the Grantham Town Hall". An earlier version had the hearing on February 2. Raw: raw/update-2026-12/grantham-budget-timeline-2027-28-revised-2027-01-05.txt
 10. Grantham and Plainfield each have one non-voting seat on Lebanon's Education Committee and its Facilities and Finance Committee and no vote on Lebanon's budget, and Grantham's board and superintendent take part in the three joint AREA meetings a year (one Grantham board member and the Grantham superintendent attended in May 2025).
    - citation: AREA Agreement, sections I and J; AREA Meeting Minutes, May 20, 2025
    - source: https://drive.google.com/file/d/13sT2xVrOX0vKHX6omKxCrwYTvVZ1X0uq/view
@@ -616,13 +616,13 @@ Part of the Grantham research (town/Grantham). Gathered November 22, 2026.
    - review_by: 2027-11-22
    - place: district Grantham
    - note: Slide: "The 5-Year Contract Extension Includes: Contract Increase 14.5% increase in year 1, 6% per year for years 2 through 5, New 77 Passenger School Buses, PA System, Two-Way Radios ... Cameras - 3 Ceiling and 1 Outside Rear of the Bus ... Van Driver for the Special Ed Van". The contractor's name, driver pay and the contract text were not found, and the documents do not say whether the drivers work for the contractor or the district. The 2026-27 budget's largest transportation line is "Trans Bus Lease $380,610". Raw: raw/money/budget-presentation-2025-26.text.txt; raw/money/budget-presentation-2026-03-03.ocr.txt; raw/money/board-approved-budget-2026-27.text.txt
-2. Grantham's transportation budget is $390,796 for 2026-27 (up 5.75% from $369,540) and $412,456 in the first 2027-28 draft (up 5.54%), which adds $18,330 for regular buses (pending the extended school year) and $3,543 for the van driver, and 2025-26 pupil transportation ran $49,211.66 over its budget line.
-   - citation: Grantham School District, FY 2026-2027 Board Approved Budget (account 2700); FY 2027-2028 Budget Overview, 1st Draft; Board minutes of September 1, 2026
-   - source: https://drive.google.com/file/d/1ZgczAtrpZ7EkGIANEH5a6bz92Zr24GSE/view
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+2. Grantham's transportation budget is $390,796 for 2026-27 (up 5.75% from $369,540) and $418,816 in the December 8, 2026 proposed 2027-28 budget (up 7.17%), with contracted increases for buses and the van driver; 2025-26 pupil transportation ran $49,211.66 over its budget line.
+   - citation: Grantham School District, FY 2026-2027 Board Approved Budget; FY 2028 Budget Overview (December 8, 2026); Board minutes of September 1, 2026
+   - source: https://drive.google.com/file/d/1RnM4sMGOOPBGEmUCCfvRjo4DBLV9MJkf/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Grantham
-   - note: Budget: "2700 Total - Transportation ... 369,540.00 390,796.00 21,256.00 5.75%"; draft: "412,456.00 21,660.00 5.54%". Overview: "Regular Buses- $18,330 (**pending ESY)" and "Van Driver- $3,543". Sept 1: "Unanticipated Line-Item Expenditures: ... Pupil Transportation: $49,211.66". The minutes do not say why. Raw: raw/money/board-approved-budget-2026-27.text.txt; raw/money/fy28-district-budget-draft1-with-sau.text.txt; raw/money/fy28-budget-overview-draft1.text.txt; raw/money/minutes-2026-09-01.cleaned.txt
+   - note: December 8: "2700 Transportation $390,796 $418,816 $28,020 7.17%" and "Contracted annual increase for buses & van driver". 2026-27 budget: "2700 Total - Transportation ... 369,540.00 390,796.00 21,256.00 5.75%" (raw/money/board-approved-budget-2026-27.text.txt). Sept 1: "Pupil Transportation: $49,211.66" over (raw/money/minutes-2026-09-01.cleaned.txt); the minutes do not say why. Raw: raw/update-2026-12/grantham-fy28-budget-overview-2026-12-08-excerpt.txt
 3. The Grantham School District's job page on November 22, 2026 listed three openings, a long-term substitute interventionist or elementary teacher, a full-time paraeducator and a substitute, and no bus driver, and none of the board minutes or reports read for 2026 mentions a driver shortage or combined bus routes.
    - citation: Grantham Village School, Employment Opportunities
    - source: https://www.gvshawks.org/apps/jobs/

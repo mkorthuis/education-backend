@@ -53,13 +53,13 @@ Covers the middle grades at Hinsdale Middle High School (HMHS, grades 6–12, on
 - question_type: comparison
 - description: How a district's schools compare on state test proficiency and growth, the share of low-income students and English learners at each, state ratings and improvement designations, and what the comparisons can and can't show (added from the Manchester research)
 
-1. Hinsdale's superintendent told the school board on November 10, 2026 that NH DOE would announce on November 12 that Hinsdale Middle School is on its new list of Comprehensive Support and Improvement (CSI) schools, because it was among the lowest-performing 5% of Title I schools in the state based on NH SAS achievement, growth and equity results.
-   - citation: Hinsdale School District, Superintendent's Report, November 10, 2026, "What is CSI Status?"; Hinsdale School Board minutes (draft), November 10, 2026
-   - source: https://www.hnhsd.org/wp-content/uploads/2026/11/Hinsdale-School-District-11-10-2026.pdf
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+1. NH DOE has identified Hinsdale Middle School as a Comprehensive Support and Improvement (CSI) school because of low academic performance, particularly on the state tests; Hinsdale's superintendent wrote on December 9, 2026 that the state rating placed it among the lowest-performing 5% of New Hampshire schools receiving federal Title I funds, and that a school improvement plan will be developed with an outside turnaround firm.
+   - citation: Hinsdale Superintendent's Report, December 9, 2026
+   - source: https://www.hnhsd.org/wp-content/uploads/2026/12/Hinsdale-School-District-12-9-2026.pdf
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Hinsdale
-   - note: Report text: "On November 12, the NH Education Department will be announcing the latest list of NH public schools that have been identified as a Comprehensive Support and Improvement School, and we were informed recently that the middle school will be included on the list." "The middle school was in the lowest 5% of all Title 1 schools in the state, based on NHSAS scores for achievement, growth, equity, and if the school has English learners, English language proficiency as well." Draft minutes list "CSI Status for HMS" among the report's topics. NH DOE's own list could not be opened (HTTP 403; see Not retrieved). How schools are identified and how they exit: library measure-essa-school-designations 1–3, 7, 9–10 (2026 is an identification year). Raw: raw/middle/board/packet-2026-11-10-excerpt.txt (page 16); raw/middle/board/HSD-Minutes-11-10-2026-Draft-.txt
+   - note: Report: "recently identified Hinsdale Middle School as a Comprehensive Support and Improvement (CSI) school" and "among the lowest-performing 5% of schools in New Hampshire that receive federal Title I funding." Raw: raw/update-2026-12/superintendent-report-2026-12-09.txt
 2. The Hinsdale superintendent wrote in November 2026 that the district would "unpack the data" to learn which scores led to the CSI identification as part of a required comprehensive needs assessment, that CSI brings guidance and funding from NH DOE with technical help from the education organization WestEd, and that staff had to attend a required webinar on November 17, 2026.
    - citation: Hinsdale School District, Superintendent's Report, November 10, 2026
    - source: https://www.hnhsd.org/wp-content/uploads/2026/11/Hinsdale-School-District-11-10-2026.pdf
@@ -604,13 +604,13 @@ Covers the middle grades at Hinsdale Middle High School (HMHS, grades 6–12, on
    - review_by: 2027-11-22
    - place: district Hinsdale
    - note: Minutes: "Discussed the positive impact on the Drama Club of the OSTCP funding and new collaborations, including those with MoCo Arts". April report: "The HMHS HASP Drama Club production of Beetlejuice Jr. was amazing!" Brochure: "HASP's Drama Club ... Grades 3-8 (through HASP)". OSTCP is New Hampshire's out-of-school-time grant program (not checked further). Raw: raw/middle/board/HSD-Minutes-3-11-2026-.txt; raw/middle/board/packet-2026-04-08-excerpt.txt (page 49); raw/middle/web/hsd-middle-school-hasp.txt
-6. As of the Hinsdale School Board's November 10, 2026 meeting, no cuts to arts or other programs for 2027-28 had been voted; the board set budget meetings for December 14, 17 and 21, 2026.
-   - citation: Hinsdale School Board minutes (draft), November 10, 2026; minutes of February 2025 to November 2026 (searched for band, music, chorus and art)
-   - source: https://www.hnhsd.org/wp-content/uploads/2026/11/HSD-Minutes-11-10-2026-Draft-.pdf
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+6. As of December 30, 2026, Hinsdale had published no decision to cut arts or other programs for 2027-28; on December 9 the superintendent wrote that the district faced a gap of about $1.9 million, that the administration's priorities included keeping programs required by state minimum standards and special education law, and that there would be vigorous debate about what was being identified for reduction.
+   - citation: Hinsdale Superintendent's Report, December 9, 2026
+   - source: https://www.hnhsd.org/wp-content/uploads/2026/12/Hinsdale-School-District-12-9-2026.pdf
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Hinsdale
-   - note: Minutes: "The Board scheduled Budget Meetings for: Monday, Dec. 14th, 5:00 PM; Thursday, Dec. 17th, 5:00 PM; Monday, Dec. 21st, 5:00 PM". The district budget is decided at the annual meeting in March. Budget questions: agent 4's file. Raw: raw/middle/board/HSD-Minutes-11-10-2026-Draft-.txt
+   - note: Report: "Maintaining academic programs/offerings that are required under NH Ed306 Minimum Academic Standards and special education law" and "We understand that there will be vigorous debate in our meetings and in the community about what is being identified for reduction". Raw: raw/update-2026-12/superintendent-report-2026-12-09.txt
 7. After Hinsdale voters approved the HB 1300 school tax cap question in November 2026, the superintendent wrote that the budget process would continue as usual but that the district "will be making more impactful reductions to accommodate the loss of revenue," without naming programs.
    - citation: Hinsdale School District, Superintendent's Report, November 10, 2026, "HB1300 and Public Discussion"
    - source: https://www.hnhsd.org/wp-content/uploads/2026/11/Hinsdale-School-District-11-10-2026.pdf

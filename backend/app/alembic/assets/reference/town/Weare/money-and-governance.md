@@ -260,6 +260,20 @@ Part of the Weare research (town/Weare). Gathered November 21, 2026.
    - review_by: 2027-11-21
    - place: district John Stark Regional
    - note: Warrant: "$111,000 ... for the purpose of paying tuition associated with increasing the number of students attending the Concord Regional Technical Center". Transcribed tally "YES 1004 NO 670"; Monitor "7: CRTC payment 1,460/826". Board report: "This year, we were not able to honor requests for more than 20 students who wanted to attend CRTC. We currently have 35 students in the program." A board member said the state currently pays 38% of CRTC tuition (Concord Monitor, February 8, 2026). CRTC programs: Concord high-school-and-pathways.md. Raw: raw/money/john-stark/jsrsd-warrant-2026.txt; raw/money/town/weare-2026-jsrsd-ballot-results-transcribed.txt; raw/money/sau24/annual-report-2025.txt (page 38); raw/money/news/cm-362252.txt
+20. The Weare School District's draft 2027-28 operating budget, at its December 15, 2026 work session, was $21,800,572, up $743,346 (3.53%) from 2026-27's $21,057,226, with a draft default budget of $21,821,259; the public hearing is January 13, 2027 at Weare Middle School.
+   - citation: Weare School District, Draft 2027-28 Proposed Object Summary and Default Calculation (December 15, 2026); SAU 24 public notice (December 18, 2026)
+   - source: https://drive.google.com/file/d/109rwAcQjY_E8v2Z9WY79-TEe3KXDhjG6/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Weare
+   - note: "$20,615,177 $19,781,813 $21,057,226 $21,800,572 $743,346 3.53"; "$21,057,224 $21,821,259 $764,035 3.63". Both are drafts that may change before the warrant. The hearing notice: https://www.sau24.org/news/1834791/weare-school-district-public-notice-of-bond-and-budget-hearings. Raw: raw/update-2026-12/weare-draft-27-28-object-summary-2026-12-15.txt; raw/update-2026-12/weare-draft-27-28-default-2026-12-15.txt; raw/update-2026-12/weare-bond-and-budget-hearing-notice.txt
+21. John Stark Regional's draft 2027-28 operating budget, dated December 9, 2026, was $16,171,551, down $122,169 (0.75%) from 2026-27's $16,293,720, mainly from lower salaries while purchased services rise 25%; its public hearing is January 14, 2027 at 7:00 p.m. in the school cafeteria.
+   - citation: John Stark Regional, Draft 27-28 Proposed Object Summary (December 9, 2026); SAU 24 calendar
+   - source: https://drive.google.com/file/d/1KleySUANpzeEmCyWPmQpU36VkAYzhPlA/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district John Stark Regional
+   - note: "$15,515,737 $14,600,820 $16,293,720 $16,171,551 ($122,169) (0.75)"; salaries "$6,389,780 $6,003,955 ($385,825) (6.04)"; purchased services "$1,663,320 $2,080,306 $416,986 25.07". A draft: the default calculation printed earlier the same day shows a default of $16,124,986.27 against a proposed $16,283,737.59. Hearing: https://www.sau24.org/calendar/9573967/henniker-school-board-meeting-public-hearing-clone. Raw: raw/update-2026-12/john-stark-draft-27-28-object-summary-2026-12-09.txt; raw/update-2026-12/john-stark-draft-27-28-default-2026-12-09.txt
 
 ## district-classrooms-and-staff: Classrooms, Grade Groupings and Staff
 
@@ -407,6 +421,13 @@ Part of the Weare research (town/Weare). Gathered November 21, 2026.
    - review_by: 2027-11-21
    - place: district John Stark Regional
    - note: Weare's articles 1–7 and John Stark's 1–8 (raw texts) include no bond or deposit; both include closing old reserves (facts 2 and 8). John Stark default calculation: "DEBT SERVICE $108,402 $109,486". Bonds need a three-fifths vote: library budget-school-bonds. Raw: raw/money/weare-sd/weare-warrant-2026.txt; raw/money/john-stark/jsrsd-warrant-2026.txt; raw/money/john-stark/jsrsd-default-calc.txt
+11. The Weare School Board will hold a public hearing on Wednesday, January 13, 2027 at 6:00 p.m. at Weare Middle School on borrowing $4,300,000 by bond for heating and ventilation (HVAC) and roof repairs and replacement at Weare Middle School, followed by the 2027-28 budget hearing.
+   - citation: Weare School District Public Notice of Bond and Budget Hearings (posted December 18, 2026)
+   - source: https://www.sau24.org/news/1834791/weare-school-district-public-notice-of-bond-and-budget-hearings
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Weare
+   - note: "financing HVAC and roof repairs and replacement at Weare Middle School with a bond amount of $4,300,000." Raw: raw/update-2026-12/weare-bond-and-budget-hearing-notice.txt
 
 ## district-board-and-public-input: School Board Meetings and Public Input
 

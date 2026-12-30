@@ -164,13 +164,13 @@ Part of the Hollis research (town/Hollis). Gathered November 21, 2026.
    - review_by: 2027-11-21
    - place: district Hollis
    - note: Text: "Gina- portables are very expensive"; "portables were easier to hook up at CSDA, for example, because of the location of utility structures, but much more expensive to set them up at HPS ... Then there is the ongoing cost of renting unless we buy". The March 2026 FAQ lists portables among options the earlier committee considered and rejected. Draft minutes. Raw: raw/money/hrec/hrec-2026-11-16-draft-minutes.txt
-16. As of November 21, 2026, no new Hollis Primary School project had been placed on a warrant: HREC planned to refine Option 1 at its November 30 meeting before the School Board's December 2 meeting, the Town Budget Committee's October 13 minutes say no decision had been made on a March ballot, and the town's capital improvement plan lists placeholders of $10 million for the building and $1.29 million for septic work in FY2029.
-   - citation: HREC Draft Minutes, November 16, 2026, Closing; Town of Hollis Budget Committee, Minutes, October 13, 2026, lines 39–54
-   - source: https://www.hollisnh.gov/AgendaCenter/ViewFile/Minutes/_10132026-363
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+16. On December 2, 2026 the Hollis School Board voted 5–0 to table the Hollis Primary School renovation and expansion for fiscal 2028 "until an appropriate time to do so", so no bond for it is being put forward for March 2027; its advisory committee had recommended an $8.9 million option (8–1–1) and a $3.98 million option (5–4–1).
+   - citation: Hollis School Board, draft minutes, December 2, 2026 (HREC update and motion)
+   - source: https://sau41.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=717
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Hollis
-   - note: Budget Committee text: "A $10 million placeholder for the building expansion and a $1.29 million placeholder for the septic system have been added to the FY2029 CIP. The two items are expected to be proposed as a single bond but are listed separately"; "A decision has not yet been made regarding whether the project will appear on the March ballot." HREC: "Next Scheduled HREC Meeting: RESCHEDULED from Tuesday, December 1st to Monday, November 30th"; "Next HSB regular meeting: Wednesday, December 2". A bond needs a public hearing and a three-fifths vote (library budget-school-bonds 1, 3). Raw: raw/money/town/town-budcom-minutes_10132026-363.txt; raw/money/hrec/hrec-2026-11-16-draft-minutes.txt
+   - note: Draft minutes: "THAT, FOR FISCAL YEAR 2028, THE BOARD TABLE ACTION ON THE RENOVATION AND EXPANSION OF THE HOLLIS PRIMARY SCHOOL UNTIL AN APPROPRIATE TIME TO DO SO", "MOTION CARRIED" 5-0-0; "Option 1 - $8.9 million", "on a vote of 8-1-1", "Option #3 - $3.98 million", "recommended to the School Board with a vote of 5-4-1". Raw: raw/update-2026-12/hollis-sb-2026-12-02-minutes-excerpts.txt
 17. The Hollis School District is paying off three energy-efficiency bonds for its schools, HSTEP, HSMART and HCAP, scheduled to end in FY2027, FY2030 and FY2033; the Town Budget Committee's chair wrote that HSTEP's end removes about $324,000 from the school tax effort and HSMART's last payment another $317,000, so FY2031 school debt payments will be about $641,000 below FY2027's.
    - citation: SAU 41, "HPS Proposed Renovation" page (Financials); letter from the Hollis Budget Committee Chair to HREC (email of November 6, 2026), posted with the HREC November 16, 2026 agenda
    - source: https://docs.google.com/document/d/1lU-90xLSqdyR8UQTSGyxu4WiSwJB0oPyRfGhs1Zb8UM/edit
@@ -304,20 +304,20 @@ Part of the Hollis research (town/Hollis). Gathered November 21, 2026.
    - review_by: 2027-11-21
    - place: district Hollis-Brookline Cooperative
    - note: **Derived:** sums of all 10.1200 accounts in each document (our script). Out-of-district tuition lines: "10.1200.560.03 Tuition - OOD" (middle school) and "10.1200.560.04" (high school): FY25 $0 and $1,308,073.74; FY26 actual $326,548 and $483,135; FY27 $403,698 and $702,930. Related services, therapies, case management and special education transportation sit in other functions, so this is not total special education spending. Raw: raw/money/coop/coop-fy27-budget-3.0.txt; raw/money/diligent/coop-fy28-budget-r2-taxcap.txt
-7. In the cooperative's FY2028 draft budget (Round 2, November 18, 2026), total spending rises $1,211,493 (3.62%) to $34,705,330; special education instruction rises $938,760 to $5,232,422, and out-of-district tuition nearly doubles to $2,131,500, with the middle school's line up $800,302 (to $1,204,000) and the high school's up $224,570 (to $927,500).
-   - citation: FY28 COOP Budget R2-TaxCap, presented to the COOP School Board November 18, 2026
-   - source: https://sau41.community.highbond.com/document/a09b83d5-87b3-4bf3-b0f1-d14f5e697494
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+7. The Hollis-Brookline Cooperative's Round 3.1 FY2028 budget (December 2026) puts total appropriations at $34,378,310 if voters override the tax cap, $884,473 (2.64%) above FY27's $33,493,837, against $32,910,258 under the cap, which is $1,468,053 less than the override budget; overriding the cap takes 60% of voters at the annual meeting.
+   - citation: Hollis Brookline Cooperative Budget Committee, draft minutes, December 22, 2026
+   - source: https://sau41.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=764
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Hollis-Brookline Cooperative
-   - note: Text: "Totals $28,798,385 $29,150,174 $33,493,837 $36,820,437 $34,705,330 $32,911,082 $1,211,493 3.62%" (FY25 actual, FY26 actual, FY27 budget, FY28 Round 1, Round 2, Tax Cap); "10.1200.560.03 Tuition - OOD $0 $326,548 $403,698 $1,204,000 $1,204,000 $1,204,000 $800,302 198.24%"; ".04 ... $1,308,074 $483,135 $702,930 $927,500 ... $224,570 31.95%". **Derived:** function 1200 sum and the $938,760 change. The budget was still in development; Round 1 was $36,820,437. Raw: raw/money/diligent/coop-fy28-budget-r2-taxcap.txt
-8. A FY2028 version of the cooperative's budget built to fit the new school tax cap totals $32,911,082, just under the cap's estimated maximum of $32,914,395; to get there it removes $1,151,541 for "Athletics, Performing Arts & Extra Curricular Activities" and lists job reductions totaling $1,628,827, including English, science, math, social studies, health, music, physical education, French, library, special education and administrative positions.
-   - citation: FY28 COOP New Items R2-TaxCap and FY28 COOP Tax Cap Estimation, presented to the COOP School Board November 18, 2026 (agenda item "Address Question 2 Results and Next Steps")
-   - source: https://sau41.community.highbond.com/document/a687067b-4da9-45f0-8d66-88d9a58bd3dd
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+   - note: "total FY28 appropriations is identified as $34,378,310, which is an increase of $884,473 or 2.64%"; "The tax cap total appropriation is $32,910,258"; "the amount exceeding the tax cap is $1,468,053"; "Exceeding the tax cap would require 60% voter approval at the Annual Meeting." The second draft (November 18) had totaled $34,705,330. Drafts, not adopted. Raw: raw/update-2026-12/coop-budget-committee-2026-12-22-minutes-excerpts.txt
+8. To fit the new school tax cap, the cooperative's December 2026 FY2028 budget would eliminate all athletics, performing arts and extracurricular activities (about $1.15 million, including the athletic director) and make about $315,512 of further net personnel cuts, including half a French and half a health teacher at the middle school; band and chorus classes would remain.
+   - citation: Hollis Brookline Cooperative Budget Committee, draft minutes, December 22, 2026
+   - source: https://sau41.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=764
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Hollis-Brookline Cooperative
-   - note: New items, "Tax Cap Compliant" column: "Athletics, Performing Arts & Extra Curricular Activities -$1,151,541"; "Personnel Total ... -$1,628,827"; RIF lines include "RIF - English Teacher (2) -$228,131", "RIF - Science Teacher", "RIF - Music", "RIF - Health Teacher", "RIF - Science/Math Teacher", "RIF - English/Social Studies Teacher", "RIF 0.5 French Teacher", "RIF - 0.6 PE", "RIF - SPED", "RIF - Building Administrator -$130,000". Tax cap estimate: "HB1300 Maximum FY28 Total Appropriations $32,914,395". These are working budget versions, not adopted; the board, budget committee and voters act later. The cap applies to the cooperative because Question 2 passed there (district-tax-and-state-aid 10). Raw: raw/money/diligent/coop-fy28-new-items-r2-taxcap.txt; raw/money/diligent/coop-fy28-tax-cap-estimation-2026-11-18.txt; raw/money/diligent/agenda-706.txt
+   - note: "Elimination of athletics, performing arts & extracurricular activities (Function 1400) $1,152,541" (the same minutes elsewhere give $1,151,541); "Net additional personnel reductions 315,512"; "HBMS 0.5 French Teacher & 0.5 Health Teacher"; band and chorus classes "will still exist" and the athletic director's position "is gone" in the cap budget. A working budget, not adopted. Raw: raw/update-2026-12/coop-budget-committee-2026-12-22-minutes-excerpts.txt; raw/money/diligent/coop-fy28-new-items-r2-taxcap.txt
 9. At its March 2026 annual meeting the cooperative compared NH DOE's FY2025 cost per pupil for itself ($23,444) with the state average ($22,700) and nearby districts, including Souhegan ($25,841), Exeter Region ($24,141), Oyster River ($23,922), Windham ($22,085), Nashua ($19,690), Bedford ($19,651) and Milford ($18,376), and said 100 of 162 communities had a higher cost per pupil.
    - citation: Hollis Brookline Cooperative School District, 2026 Annual Meeting presentation, slide 53 ("Comparative CPP")
    - source: https://www.sau41.org/fs/resource-manager/view/e5f30d50-9d26-42fd-b7f5-97e53498b76a
@@ -416,6 +416,13 @@ Part of the Hollis research (town/Hollis). Gathered November 21, 2026.
    - review_by: 2027-11-21
    - place: district Hollis
    - note: Nashua text: "FY26-27 ... Instructional INT 19.01 19.42 ... 26.26". **Derived:** $19.01 − $18.14 = $0.87; $26.26 − $21.67 = $4.59; $19.01 − $18.22 = $0.79; $26.26 − $24.27 = $1.99. Hourly rates only; hours, benefits and steps differ. Massachusetts rates were not gathered. Raw: raw/money/nashua/nashua-para-contract-2025-2028.txt (copy of town/Nashua/raw/pathways/para-contract-2025-2028.txt)
+23. The Hollis School District's second-round FY2028 operating budget (December 2, 2026) is $18,389,902, $27,563 (0.15%) below FY27's $18,417,466, and $251,371 above the town Budget Committee's preliminary guidance; with the separate warrant articles it totals $19,653,551.
+   - citation: Hollis School Board, draft minutes, December 2, 2026, "FY28 Budget - Round 2"
+   - source: https://sau41.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=717
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Hollis
+   - note: "The final result of the Round 2 review is a proposed operating budget of $18,389,902, which represents a reduction of $27,563 or 0.15% from the FY27 approved budget", "the total of $19,653,551", "That is still $251,371 above preliminary guidance". Not adopted. Raw: raw/update-2026-12/hollis-sb-2026-12-02-minutes-excerpts.txt
 
 ## district-tax-and-state-aid: School Taxes and State Aid
 
@@ -486,13 +493,13 @@ Part of the Hollis research (town/Hollis). Gathered November 21, 2026.
    - review_by: 2027-11-21
    - place: district Hollis
    - note: Text: "Adjustments were made to allow funds to be used for tax relief. Special education costs and miscellaneous encumbrances contributed to a surplus of $465,000. Revenues also increased. After funding the Maintenance Trust Fund and SAU Building Trust, the remaining fund balance available to reduce FY2026 taxes is $333,781." The minutes say "FY2026 taxes"; the money would be applied in the fall 2026 tax rate. The cooperative said its own FY2026 tax effort came in lower than estimated "due to budget underruns" (COOP hearing slide 7). Raw: raw/money/town/town-budcom-minutes_10132026-363.txt
-10. On Question 2, the school tax cap, Hollis voted 2,878 yes to 1,974 no on November 3, 2026, or 59.3% of yes and no votes (derived), short of the 60% needed, so by the unofficial count the cap does not apply to the Hollis School District; with Brookline's votes the cooperative passed 60%, so it applies there from the FY2028 budget, and on November 10 Hollis's moderator posted that a recount of Hollis's Question 2 vote had been requested but would wait until the state returned the ballots.
-   - citation: Town of Hollis, 2026 General Election Results; Town of Hollis, "Ballot Question 2 Recount Information" (November 10, 2026); site's Question 2 data
-   - source: https://www.hollisnh.gov/CivicAlerts.aspx?AID=106
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+10. On Question 2, the school tax cap, Hollis voted 2,878 yes to 1,974 no on November 3, 2026, or 59.3% of yes and no votes (derived from the unofficial count), and after a November 30 recount the cap still does not apply to the Hollis School District; the Hollis-Brookline Cooperative is under the cap from the FY2028 budget.
+   - citation: Town of Hollis, 2026 General Election Results; Hollis School Board recount agenda, November 30, 2026; Hollis School Board draft minutes, December 2, 2026; Cooperative School Board draft minutes, December 9, 2026
+   - source: https://sau41.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=717
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Hollis
-   - note: Results PDF: "Constitutional Amendment Question 2 ... Yes 2,878 ... No 1,974". **Derived:** 2,878 ÷ 4,852 = 59.3%. Notice: "There has been a request to recount the votes in Hollis for ballot question 2, the tax cap ... The recount for district 45 is being done by the Secretary of State's office and takes priority over the recount for question 2 ... We have no information when they will be returned." The site's data has 59.3% for Hollis and 61.1% for the cooperative (unofficial). How the cap works: library budget-hb-1300-school-tax-cap 4, 5, 11; recounts: budget-question-2-2026-results 6. Raw: raw/money/town/town-2026-general-election-results.txt; raw/money/town/town-q2-recount-news.txt
+   - note: Results: "Yes 2,878 ... No 1,974"; 59.3% derived. December 2 draft minutes: "having been at the recount on Monday"; a member says residents "almost voted us under a separate school budget tax cap" and that the cooperative "is now under a tax cap". December 9 cooperative draft minutes: "Since that time, the voters passed the tax cap." The recounted numbers were not found posted. Raw: raw/update-2026-12/hollis-sb-2026-12-02-minutes-excerpts.txt; raw/update-2026-12/coop-sb-2026-12-09-minutes-excerpts.txt; raw/money/town/town-2026-general-election-results.txt
 11. The cooperative's November 18, 2026 estimate of its FY2028 tax cap starts from a FY2027 levy of $23,328,300 excluding $1,155,263 of bond payments, adds 3.60% for Northeast inflation and 0% for new taxable property (marked unknown), and gives a maximum FY2028 levy of $25,303,816 including bonds and maximum total appropriations of $32,914,395.
    - citation: FY28 COOP Tax Cap Estimation, presented to the COOP School Board November 18, 2026
    - source: https://sau41.community.highbond.com/document/6391a77f-daac-43b4-b287-5a89848ab832
@@ -500,13 +507,13 @@ Part of the Hollis research (town/Hollis). Gathered November 21, 2026.
    - review_by: 2027-11-21
    - place: district Hollis-Brookline Cooperative
    - note: Text: "Adjusted FY27 Baseline $23,328,300 Northeast CPI-U March 2027* 3.60% ... Net New Taxable Property Growth 0.00% ??Unknown Maximum FY28 Tax Levy, excluding bonds $24,168,119 ... Maximum FY28 Tax Levy, including bonds $25,303,816 ... Estimated FY28 Revenues $1,806,206 Estimated FY28 Aid $5,804,373 Maximum FY28 Total Appropriations $32,914,395". An estimate; DRA certifies the cap. The formula is library budget-hb-1300-school-tax-cap 5–6. Raw: raw/money/diligent/coop-fy28-tax-cap-estimation-2026-11-18.txt
-12. Hollis's 2026 property tax bills were posted online on November 13, 2026, to be mailed the next week with a due date of December 21, 2026; the Select Board's November 9 agenda listed the "2026 Property Tax Rate," but the town's assessing page still showed 2025 ($18.90) as the latest rate on November 21.
-   - citation: Town of Hollis, "Property Tax Bills Now Available Online" (November 13, 2026); Select Board agenda, November 9, 2026; Assessing page
-   - source: https://www.hollisnh.gov/CivicAlerts.aspx?AID=109
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+12. Hollis's 2026 property tax rate is $19.33 per $1,000 of assessed value, up from $18.90 in 2025 (2.3%), after the town used fund balance to lower it; tax bills were posted on November 13, 2026 with a due date of December 21, 2026.
+   - citation: Town of Hollis Budget Committee minutes, November 10 and December 8, 2026; Town of Hollis, "Property Tax Bills Now Available Online" (November 13, 2026)
+   - source: https://www.hollisnh.gov/AgendaCenter/ViewFile/Minutes/_12082026-397
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: town Hollis
-   - note: Text: "The property tax bills are now available to view and pay online at www.hollisnh.gov/taxes . Bills will be mailed next week with a due date of December 21, 2026." Agenda: "a. 2026 Property Tax Rate". Assessing page: "2025 | $18.90 | TBD |". The town says the December bill uses the current year's rate on the April 1 assessment minus the July payment. Raw: raw/money/town/tax-bills-news.txt; raw/money/town/town-sb-packet_11092026-379.txt; raw/money/town/town-assessing.txt; raw/money/town/town-property-tax-info.txt
+   - note: November 10 minutes: "The 2026 tax rate has been finalized at $19.33, representing a 2.3% increase over the prior year." December 8 minutes: "D. Mann reviewed a chart comparing the 2025 tax rate of $18.90 with the estimated 2026 tax rate of" $19.85 "following Town Meeting, and the final 2026 tax rate of $19.33." Bills: "Bills will be mailed next week with a due date of December 21, 2026." Raw: raw/update-2026-12/hollis-budget-committee-2026-11-10-excerpts.txt; raw/update-2026-12/hollis-budget-committee-2026-12-08-excerpts.txt; raw/money/town/tax-bills-news.txt
 13. Homes make up almost all of Hollis's tax base: in 2025 residential property was 95.73% of the town's $2,344,195,601 taxable assessed value, commercial, industrial and utility property 4.24%, and vacant land in current use, assessed at its use value, $817,887 (0.03%); the median assessment was $626,200.
    - citation: Town of Hollis 2025 Annual Report, Assessment Statistics, page 123
    - source: https://www.hollisnh.gov/DocumentCenter/View/5576/2025-PDF
@@ -598,13 +605,13 @@ Part of the Hollis research (town/Hollis). Gathered November 21, 2026.
    - review_by: 2027-11-21
    - place: sau 41
    - note: COOP minutes: "Total votes for all three districts combined. Yes – 895 NO – 1026 NOT CARRIED by ballot vote." The district lines are printed "YES – 202 NO – 240 Co-op YES – 217 NO – 190 Hollis YES – 476 NO – 596 Brookline" and the Hollis minutes give "YES – 217 NO – 198 407 voters", so the per-district figures don't all agree; the combined totals are as printed. Adjusted budget amounts are from the warrant articles. The rule is library budget-sau-budget-vote 2–3. Raw: raw/money/coop/coop-2026-annual-meeting-minutes.txt; raw/money/hollis-sd/hsd-2026-annual-meeting-minutes.txt
-4. SAU 41's proposed FY2028 budget is $2,595,347, up 1.99%, with a 4% salary increase and a higher snow removal line offset by lower retirement, custodial and health insurance costs; the business administrator told the Town Budget Committee the SAU board would revisit it with the September inflation figure before its December public hearing.
-   - citation: Town of Hollis Budget Committee, Minutes, October 13, 2026, lines 22–30
-   - source: https://www.hollisnh.gov/AgendaCenter/ViewFile/Minutes/_10132026-363
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+4. SAU 41's proposed FY2028 budget is $2,595,347, $50,705 (1.99%) above FY27, with a 4% salary increase and a higher snow removal line offset by lower retirement, custodial and health insurance costs; it was still at that amount after the SAU Governing Board's December 10, 2026 public hearing.
+   - citation: Town of Hollis Budget Committee, Minutes, October 13, 2026; Cooperative Budget Committee draft minutes, December 22, 2026
+   - source: https://sau41.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=764
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: sau 41
-   - note: Text: "Fiscal Year 2027's adopted budget has been finalized at $2,544,642. Fiscal Year 2028's proposed budget is $2,595,347, which is an increase of 1.99% over last year. The increase is due to a 4% salary increase and an adjusted snow removal budget line. Decreases in are seen in NHRS, custodial & health insurance budget lines"; "the SAU subcommittee and the Governing Board would review the September CPI before the December public hearing". The $2,544,642 is the adjusted budget before $4,000 of revenue. Raw: raw/money/town/town-budcom-minutes_10132026-363.txt
+   - note: December 22: "To highlight the public hearing from the SAU Governing Board meeting, the budget stands at the amount presented, which is in total $2,595,347 or an increase of $50,705 or 1.99% over the FY27 budget." October 13 minutes give the drivers: "a 4% salary increase and an adjusted snow removal budget line. Decreases in are seen in NHRS, custodial & health insurance budget lines". Raw: raw/update-2026-12/coop-budget-committee-2026-12-22-minutes-excerpts.txt; raw/money/town/town-budcom-minutes_10132026-363.txt
 5. SAU 41 approved a retained fund balance of $324,456 for FY2027 and expected about $300,000 to be returned to taxpayers, the Hollis School Board's representative told the Town Budget Committee on September 9, 2026.
    - citation: Town of Hollis Budget Committee, Minutes, September 9, 2026, lines 41–42
    - source: https://www.hollisnh.gov/AgendaCenter/ViewFile/Minutes/_09092026-341

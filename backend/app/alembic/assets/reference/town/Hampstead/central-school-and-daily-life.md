@@ -114,13 +114,13 @@ None of the 14 questions is answered wholly by earlier files. P1.1 and P18.3 are
    - place: district Hampstead
    - note: Slide text: "Current Enrollment (26-27) ... Kindergarten 76 5 15-16 ... Grade 1 74 4 18-19 ... Grade 2 84 5 16-17 ... Grade 3 80 4 20-21 ... Grade 4 100 5 20 ... TOTAL 449 25". Page 12 labels the 26-27 column "(actual)". The site's own class-size data (October 1, 2025) has HCS grades 1–2 averaging 18.7 and grades 3–4 19.5. Linked from the 2027-28 budget site (raw/elementary/pages/budget-2027-28-home.txt). Raw: raw/elementary/budget/budget-presentation-2026-11-10.txt.
 
-2. For 2027-28 the district projects 429 HCS students in the same 25 classrooms: kindergarten 76 in 5 (15–16), grade 1 80 in 4 (20), grade 2 74 in 4 (18–19), grade 3 84 in 5 (16–17) and grade 4 80 in 5 (16), and its proposed HCS staffing, which it says is no change from current levels, includes 5 kindergarten teachers and 5 kindergarten paraprofessionals.
-   - citation: Hampstead School District, Budget Presentation Fiscal Year 2027-2028, November 10, 2026, pages 15 and 17
+2. Hampstead's revised 2027-28 budget projects 429 students at Hampstead Central School in 24 classrooms, one fewer than in 2026-27: kindergarten 76 in 5 (15–16), grade 1 80 in 4 (20), grade 2 74 in 4 (18–19), grade 3 84 in 5 (16–17) and grade 4 80 in 4 (20), all expected to be at or below the School Board's class size limits.
+   - citation: Hampstead School District, Budget Presentation Fiscal Year 2027-2028, November 10, 2026, pages 15 and 17; Hampstead 2027-2028 Revised Budget Presentation, November 24, 2026
    - source: https://drive.google.com/file/d/1YsA20aQEk0IOjV9Y9p3T670aOd-wcsYj/view
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Hampstead
-   - note: Slide text: "Projected Enrollment (27-28) ... Kindergarten 76 5 15-16 ... Grade 1 80 4 20 ... TOTAL 429 25". Page 17: "Kindergarten Teachers 5 ... Kindergarten Paras 5 ... This represents no change in staffing levels." The slides don't say whether 2027-28 kindergarten will be full or half day. Raw: raw/elementary/budget/budget-presentation-2026-11-10.txt.
+   - note: Slide text: "Projected Enrollment (27-28) ... Kindergarten 76 5 15-16 ... Grade 1 80 4 20 ... TOTAL 429 25". Page 17: "Kindergarten Teachers 5 ... Kindergarten Paras 5 ... This represents no change in staffing levels." The slides don't say whether 2027-28 kindergarten will be full or half day. Raw: raw/elementary/budget/budget-presentation-2026-11-10.txt. Checked December 30, 2026: "Includes a reduction of one classroom position"; "TOTAL 429 24" (https://drive.google.com/file/d/1ZCknhgf6ZhjBYMmpw6UHnKkBjVjxSGbZ/view?usp=sharing). Raw: raw/update-2026-12/district-budget-presentation-2026-11-24.txt
 
 3. Hampstead School Board policy IIB (revised February 11, 2025) recommends general education class sizes of no more than 18 students per teacher in kindergarten, 20 in grades 1–2, 23 in grades 3–5 and 25 in grades 6–8 (against state maximums of 25 and 30), lets the board exceed them up to the state maximum by vote, and says no new staff will be added for classes of fewer than 10 students.
    - citation: Hampstead School District Policy IIB, Class Size (revised 02-11-25)
@@ -130,13 +130,13 @@ None of the 14 questions is answered wholly by earlier files. P1.1 and P18.3 are
    - place: district Hampstead
    - note: Policy text: "Kindergarten Not to exceed 18:1 25:1 / Grades 1 and 2 Not to exceed 20:1 25:1 / Grades 3 through 5 Not to exceed 23:1 30:1". The timeline: principals recommend teacher numbers in the fall budget from NESDEC projections; in April the administration presents preliminary fall enrollment; at the first August meeting it recommends the number of teachers for September. Policy is in the board's Section I Drive folder, linked from https://www.hampsteadschools.net/page/policies-procedures (library raw/districts/batch-8/hampstead-policies.txt). Raw: raw/elementary/policies/IIB.txt.
 
-4. The district's proposed 2027-28 staffing for Hampstead Central School, which it describes as no change in staffing levels, lists 51.5 professional staff, 38 support and Title I staff and 6 administrative and office staff, including 1 counselor, a half-time social worker, a half-time ESOL teacher, 1 Ventures (gifted) teacher, 2.5 reading specialists, 3 intervention paraprofessionals and 1 Title I tutor.
-   - citation: Hampstead School District, Budget Presentation Fiscal Year 2027-2028, November 10, 2026, "Proposed Hampstead Central School Staff" (page 17)
+4. The district's November 10, 2026 proposal for Hampstead Central School listed 51.5 professional staff, 38 support and Title I staff and 6 administrative and office staff, including 1 counselor, a half-time social worker, a half-time ESOL teacher, 1 Ventures (gifted) teacher, 2.5 reading specialists, 3 intervention paraprofessionals and 1 Title I tutor; the November 24 revision removes one classroom teaching position.
+   - citation: Hampstead School District, Budget Presentation Fiscal Year 2027-2028, November 10, 2026, "Proposed Hampstead Central School Staff" (page 17); Hampstead 2027-2028 Revised Budget Presentation, November 24, 2026
    - source: https://drive.google.com/file/d/1YsA20aQEk0IOjV9Y9p3T670aOd-wcsYj/view
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Hampstead
-   - note: Slide text: "Counselor 1 ... Social Worker .5 ... ESOL Teacher .5 ... Ventures Teacher 1 ... Reading Specialists 2.5 ... Intervention Paras 3 ... Title I Tutor 1 ... HCS Professional Staff 51.5 HCS Support Staff/Title I 38 HCS Administrative/Office Staff 6". Special education staff are listed separately (district-special-education-services fact 3). Raw: raw/elementary/budget/budget-presentation-2026-11-10.txt.
+   - note: Slide text: "Counselor 1 ... Social Worker .5 ... ESOL Teacher .5 ... Ventures Teacher 1 ... Reading Specialists 2.5 ... Intervention Paras 3 ... Title I Tutor 1 ... HCS Professional Staff 51.5 HCS Support Staff/Title I 38 HCS Administrative/Office Staff 6". Special education staff are listed separately (district-special-education-services fact 3). Raw: raw/elementary/budget/budget-presentation-2026-11-10.txt. Checked December 30, 2026: "Reduction of one (1) teaching position at Hampstead Central School" (https://drive.google.com/file/d/1ZCknhgf6ZhjBYMmpw6UHnKkBjVjxSGbZ/view?usp=sharing). Raw: raw/update-2026-12/district-budget-presentation-2026-11-24.txt
 
 ## district-preschool: Public Preschool Programs by District
 

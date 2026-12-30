@@ -263,6 +263,13 @@ Part of the Wilton research (town/Wilton). Gathered November 22, 2026.
    - review_by: 2027-11-22
    - place: district Wilton-Lyndeborough Cooperative
    - note: Table: "Original Results ... Wilton 1102 759 ... Lyndeborough 524 331 ... Total 1626 1090 ... 59.87% 40.13% | Recount Results Wilton 1105 761 ... Lyndeborough 522 335 ... Total 1627 1096 ... 59.75% 40.25%". News post: "Recount on HB 1300 Question 2 Tax Cap from November 3, 2026 has been completed. Article 2 did not pass." Minutes: the board appointed Walter Holland as moderator "to oversee the process of the recount today, November 17, 2026." **Derived:** 1,105 ÷ 1,866 = 59.2%; 522 ÷ 857 = 60.9%. The district's forum estimated that a cap would have limited the 2027-28 increase to about $443,485 (2.63%). Raw: raw/money/wlc-question2-recount-results-2026-11.txt; raw/money/sau63-news-2026-11-22.txt; raw/money/board/sb-nonpublic-minutes-2026-11-17-draft.txt; raw/money/wlc-hb1300-forum-slides-2026-10-26.txt
+10. Wilton's 2026 tax rate is $19.22 per $1,000 of assessed value, down more than $7, after a revaluation raised the town's total value about 46% to more than $833.5 million; the lower rate does not by itself mean a lower bill, according to the figures in the Monadnock Ledger-Transcript (derived).
+   - citation: Monadnock Ledger-Transcript, December 2026
+   - source: https://ledgertranscript.com/2026/12/18/wilton-property-tax-rate-decreased/
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: town Wilton
+   - note: "set at $19.22 per $1,000 of value this year"; "total property value rose about 46%, to more than $833.5 million". The local school rate fell 31%. News is the only source read. Raw: raw/update-2026-12/lt-wilton-rate.txt
 
 ## district-facilities-and-capital: School Buildings, Repairs and Capital Funds
 

@@ -214,13 +214,13 @@ Answered wholly by earlier files or the site's data: 1 (P14.1, data only).
    - review_by: 2027-05-21
    - place: district Claremont
    - note: Minutes text: "Ms. Taylor stated that she does not have the actual fund balance number and it is somewhat inflated, so that number is not real"; the superintendent added that encumbrances had to be cleaned up. Report footnote: "May change due to possible FY23-24, FY24-25, and FY25-26 Audit adjustments". Raw: raw/money/csd-fy27-budget-to-actual-2026-11-04.txt; raw/money/csb-minutes-2026-11-04-draft.txt
-24. The Claremont School District's FY2028 (2027–28) budget schedule, revised November 5, 2026, builds the budget from the payroll system to get a first accurate count of vacant positions, with finance committee workshops on November 21 and December 12, 2026, a first public presentation on December 16, a board vote on January 6, 2027 and the public hearing on January 20, 2027.
-   - citation: Claremont School District, FY28 Budget Development Schedule (revised November 5, 2026)
-   - source: https://drive.google.com/file/d/1Ix3VxLCzm9HGMZmMKmc1fa_iOzNgTumM/view
-   - as_of: 2026-11-21
-   - review_by: 2027-03-31
+24. The Claremont School District's FY2028 (2027–28) budget work included a finance committee workshop on a first draft on December 12, 2026 and an initial budget presentation on the school board's December 16 agenda; the board is to hear the operating budget recommendation on January 6, 2027, and the revised schedule sets the public hearing for January 20.
+   - citation: Claremont School Board Finance Committee draft minutes, December 12, 2026; board agenda, December 16, 2026; FY28 Budget Development Schedule, revised November 5, 2026
+   - source: https://drive.google.com/file/d/1PLPnUI1OwSQIKNj1XLXe5x9m8susHXPH3f8z0nld3l8/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Claremont
-   - note: Text: "This will provide our first accurate estimate of 'vacant positions' that should be included in the FY28 budget - We anticipate that this may result in a reduction from Pre-FY25 budgets". The November 21 workshop agenda includes "Personnel Summary", the special education budget and space plans. Raw: raw/money/csd-fy28-budget-development-schedule.txt
+   - note: Agenda: "Initial FY28 Budget Presentation" and, under future dates, "January 6: Regular School Board Meeting * FY28 Operating Budget Presentation & Recommendation". Draft minutes, December 12: "reviewing the first draft of the FY28 operating budget". No December 16 minutes or budget figures were posted on December 30. The January 20 hearing date is from the revised schedule (https://drive.google.com/file/d/1Ix3VxLCzm9HGMZmMKmc1fa_iOzNgTumM/view). Raw: raw/update-2026-12/csb-agenda-2026-12-16.txt; raw/update-2026-12/csb-finance-minutes-2026-12-12-draft-excerpt.txt
 
 ## district-tax-and-state-aid: School Taxes and State Aid
 
@@ -263,13 +263,13 @@ Answered wholly by earlier files or the site's data: 1 (P14.1, data only).
    - review_by: 2027-11-21
    - place: district Claremont
    - note: Text: "for every $100,000 increase in the school budget, the tax impact is approximately $0.08 per $1,000 of assessed property value" and "A $300,000 home would see an increase of about $24 for each $100,000 added to the budget." The superintendent's October 2026 tax cap presentation repeats the $24 figure. Raw: raw/money/sau6-news-budget-faq.txt; raw/money/sau6-news-understanding-budget.txt
-6. In January 2026 the Claremont School District projected a combined school tax rate of $19.91 per $1,000 for its highest 2026–27 budget option and $18.80 for the grade-aligned option, compared with $17.45 for 2025–26; voters later passed a lower budget ($42,957,713), and no tax rate for 2026–27 (tax year 2026) had been found published as of November 21, 2026.
-   - citation: SAU 6 news, "Two Budgets Advance to Public Hearing on January 20, 2026" (January 9, 2026)
-   - source: https://www.sau6.org/357684_2?articleID=47112
-   - as_of: 2026-11-21
-   - review_by: 2027-05-21
+6. Claremont's 2026 tax rate, set on December 10, 2026, is $30.82 per $1,000 of assessed value ($15.80 local school, $1.27 state education, $11.13 city and $2.62 county), up from $30.54 in 2025, and its combined school rate of $17.07 (**derived**) is below the $17.45 of 2025 and below the $19.91 and $18.80 the school district had projected in January 2026 for its two higher budget options; voters later passed a lower budget ($42,957,713).
+   - citation: NH Department of Revenue Administration, 2026 Completed Public Tax Rates (as of December 28, 2026); SAU 6 news, "Two Budgets Advance to Public Hearing on January 20, 2026" (January 9, 2026)
+   - source: https://www.revenue.nh.gov/sites/g/files/ehbemt736/files/documents/2026-municipal-tax-rates.pdf
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Claremont
-   - note: Text: "Tax Rate (Local + State): $19.91 ... +14.10%" and "Tax Rate (Local + State): $18.80 ... + 7.74%". These were projections for budgets above the one adopted. The DRA's rate pages refused automated requests (see Not retrieved); the site's tax data runs through tax year 2025. Raw: raw/money/sau6-news-two-budgets-advance.txt
+   - note: State list row: Claremont, 12/10/26, municipal $11.13, county $2.62, state ed. $1.27, local ed. $15.80, total $30.82; the 2025 rates are the site's. Raw: additional-data/raw/town/dra/2026-municipal-tax-rates-2026-12-29.pdf and 2026-municipal-tax-rates-2026-12-28.csv. Earlier: Text: "Tax Rate (Local + State): $19.91 ... +14.10%" and "Tax Rate (Local + State): $18.80 ... + 7.74%". These were projections for budgets above the one adopted. The DRA's rate pages refused automated requests (see Not retrieved); the site's tax data runs through tax year 2025. Raw: raw/money/sau6-news-two-budgets-advance.txt
 7. Claremont School District leaders expect less state aid ahead: the December 2025 budget presentation said declining enrollment would mean "less State Aid for our students, starting in 2027," the interim business administrator said in January 2026 that the hold harmless grant would "kick in" and he expected a drop in state aid the following year, and the September 2026 finance subcommittee noted "a reduction in State Aid is coming."
    - citation: Claremont School District, FY2026-27 Budget Presentation (December 17, 2025), slide 3; school board minutes of January 7, 2026; finance subcommittee minutes of September 15, 2026
    - source: https://drive.google.com/file/d/16P60w3DRYfjq3AGkBLVeVk5-eoYHHiXa/view
@@ -305,13 +305,13 @@ Answered wholly by earlier files or the site's data: 1 (P14.1, data only).
    - review_by: 2027-08-15
    - place: district Claremont
    - note: Bill text: "There is hereby appropriated to the Claremont School District $5,000,000 for the purpose of reimbursing the district for part of the cost of the renovations to Stevens High School completed in 2015 during the building aid moratorium. The funds shall be withdrawn from the revenue stabilization reserve account". Docket: "Majority Committee Report: Inexpedient to Legislate 02/20/2026 (Vote 14-11; RC)"; status "DIED, SESSION ENDED". Raw: raw/money/hb1399-2026-billinfo.txt; raw/money/hb1399-2026-introduced.txt
-12. The City of Claremont's posted results for the November 3, 2026 election show Question 2, the school tax cap, at 2,507 yes and 1,618 no; because the Claremont School District has been the only district in SAU 6 since July 1, 2026 and votes by official ballot, a certified three-fifths "yes" would cap its local school tax levy starting with the 2027–28 (FY2028) budget, and voters could override the cap by a three-fifths ballot vote.
-   - citation: City of Claremont, General Election November 3, 2026 results; RSA 32:5-i, VI, X and XII (library budget-hb-1300-school-tax-cap facts 4, 9, 11)
+12. The City of Claremont's posted results for the November 3, 2026 election show Question 2, the school tax cap, passing with 2,507 yes and 1,618 no, and in December 2026 the superintendent was treating the cap as applying to the 2027–28 (FY2028) budget; it limits the local school tax levy, and voters can override it by a three-fifths ballot vote.
+   - citation: City of Claremont, General Election November 3, 2026 results; Claremont School Board Finance Committee draft minutes, December 12, 2026; RSA 32:5-i
    - source: https://www.claremontnh.com/index.php?section=press-room&prrid=915
-   - as_of: 2026-11-21
-   - review_by: 2027-05-21
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Claremont
-   - note: Derived: 2,507 ÷ (2,507 + 1,618) = 60.8%, above the 60% needed; the site's Question 2 data has the same counts, marked unofficial. Whether DRA has certified the result was not found. Results PDF: raw/money/city-general-election-2026-11-03.txt ("STATUTORY QUESTION #2 Yes 733 951 823 2507 No 442 650 526 1618"). The district's SB2 voting: 2026 warrant (raw/money/csd-fy27-warrant.pdf) and library budget-form-and-vote-dates fact 21.
+   - note: Derived: 2,507 ÷ (2,507 + 1,618) = 60.8%, above the 60% needed. December 12 draft minutes: "the statutory tax cap applies to the local property tax assessment". The override rule: library budget-hb-1300-school-tax-cap. Results PDF: raw/money/city-general-election-2026-11-03.txt ("STATUTORY QUESTION #2 Yes 733 951 823 2507 No 442 650 526 1618"). Raw: raw/update-2026-12/csb-finance-minutes-2026-12-12-draft-excerpt.txt
 13. Claremont's superintendent told the school board in October 2026 that SAU 6's central office spending was about 5.5% of the budget, under the 6% SAU cap in Question 2; the office then had four business office staff, one in human resources, four in special education and student services, one curriculum person, one registrar and one IT person.
    - citation: Claremont School Board, approved minutes of October 21, 2026 (Public Forum on the HB1300 November ballot question)
    - source: https://drive.google.com/file/d/1tpKwZcbVoH564p_IAziTHtYvKRWhoX6d/view
@@ -319,6 +319,13 @@ Answered wholly by earlier files or the site's data: 1 (P14.1, data only).
    - review_by: 2027-11-21
    - place: district Claremont
    - note: Text: "Dr. Broadrick noted that the SAU office expenses are less than 6% (the proposed cap percentage), at an estimated 5.5%". The superintendent's slide deck: raw/money/csd-hb1300-tax-cap-guide-2026-10-21.txt. Raw: raw/money/csb-minutes-2026-10-21-approved.txt
+14. Claremont's superintendent told the finance committee on December 12, 2026 that with an estimated $1.621 million drop in state adequacy and differentiated aid for 2027-28 and an illustrative 3.6%–3.7% tax cap increase, writing a budget to fit the cap now could mean cutting about $900,000 too early, because the inflation figure, city valuation and final state aid were not yet known.
+   - citation: Claremont School Board Finance Committee draft minutes, December 12, 2026
+   - source: https://drive.google.com/file/d/1PSCAr7nQJkDKRbeBuqyBAc296Ha1MIl0bbRycF0SRb4/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Claremont
+   - note: Draft minutes: "Using an illustrative 3.6%–3.7% cap increase alongside an estimated  $1.621 million  reduction in state adequacy and differentiated aid" and "might imply cutting roughly  $900,000  prematurely"; the committee agreed to build a needs-based budget first. The cap limits the local property tax amount ($20,013,568 on the December 2 cover sheet), not the operating budget. Raw: raw/update-2026-12/csb-finance-minutes-2026-12-12-draft-excerpt.txt
 
 ## district-tuition-contracts: Tuition Contracts With Other Districts and Schools
 
@@ -347,13 +354,13 @@ Answered wholly by earlier files or the site's data: 1 (P14.1, data only).
    - review_by: 2027-11-21
    - place: district Claremont
    - note: Text: "In this area, tuition rates of $15,000 to $17,000 are not unusual, and some of the agreements I've reviewed shift all the sending districts' responsibility for special education case management to receiving districts without increasing tuition, while the sending district receives and keeps state differentiated aid for disabled students." Raw: raw/money/csd-supt-report-2026-11-18.txt
-4. On November 4, 2026, after a nonpublic session, the Claremont School Board voted unanimously for the superintendent to send updated tuition agreements to Cornish, Croydon, Unity, Lempster, Goshen and Weathersfield.
-   - citation: Claremont School Board, draft minutes of November 4, 2026, item V.3
-   - source: https://drive.google.com/file/d/1ysUeT7HnkOAV27lQaXz7Ldim8ye52W_p/view
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+4. After the Claremont School Board voted on November 4, 2026 for the superintendent to send updated tuition agreements to Cornish, Croydon, Unity, Lempster, Goshen and Weathersfield, he reported on December 2 that he had written those sending districts that they would be invoiced at the board's approved rates, and projected $436,640.07 in tuition revenue for 2026-27.
+   - citation: Claremont Superintendent's Report to the School Board, December 2, 2026; board minutes, November 4, 2026
+   - source: https://drive.google.com/file/d/1QUS51NLItup2_jVEVQSs6viVFiujM37g/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Claremont
-   - note: Text: "Heather Whitney made a motion for Dr. Broadrick to send out updated tuition agreements to Cornish, Croydon, Unity, Lempster, Goshen, and Weathersfield as outlined". The agreement terms were discussed in nonpublic session (RSA 91-A:3, II(k)); the draft agreement PDF in the packet is a scan that was not read. Raw: raw/money/csb-minutes-2026-11-04-draft.txt
+   - note: December 2: "This week, I sent letters to the superintendents of those districts, notifying them of the students from their catchment areas that our records show are enrolled in Claremont schools." "At this time, I project revenues of $436,640.07 in tuition payments this year." The report does not list the six districts by name; they are the six in fact 1. November 4 vote: draft minutes of that meeting (raw/money/csb-minutes-2026-11-04-draft.txt). Raw: raw/update-2026-12/csb-superintendent-report-2026-12-02-excerpt.txt
 5. The Claremont School Board set 2026–27 tuition for students from other districts at $15,000 for elementary school, $15,500 for middle school and $17,000 for high school, and the FY2027 budget counts on $400,000 in in-state tuition revenue.
    - citation: Claremont School Board, approved minutes of February 4, 2026, item 2; FY27 Budget vs Actual report as of October 31, 2026 (line 1312)
    - source: https://docs.google.com/document/d/1RhkF2DM6mxfwsnYJXe-W2TZKeOZ2YydYJ0mNkSj8-qs
@@ -683,13 +690,13 @@ Answered wholly by earlier files or the site's data: 1 (P14.1, data only).
    - review_by: 2027-11-21
    - place: district Claremont
    - note: Scanned; transcribed from image. Finding titles include "2022-002 Budgeting and Use of Unassigned Fund Balance in Setting Tax Rate (Material Weakness)", "2022-004 Systemic Lack of Records for Audit (Material Weakness)", "2022-010 Grants Management (Material Weakness)", "2022-017 Purchasing and Bidding Process (Significant Deficiency)", "2022-018 Inability to Test Compliance and Adequacy of Federal Grant Expenditures (Material Weakness)". New purchasing rules require three quotes from $5,000 to $20,000 and RFPs above $20,000. Motion passed unanimously. Raw: raw/money/csd-audit-corrective-action-plan-draft-2026-11.pdf; raw/money/csb-minutes-2026-11-04-draft.txt
-6. As of November 4, 2026, the Claremont School District's FY2022 audit awaited a signed legal document, the FY2023 audit was close to final, the FY2024 and FY2025 audits were planned within a couple of months with the same findings expected, and the priority was a verified bottom line for FY2026; the FY2026 DOE-25 financial report was due November 14, 2026.
-   - citation: Claremont School Board, draft minutes of November 4, 2026 (Finance Report)
-   - source: https://drive.google.com/file/d/1ysUeT7HnkOAV27lQaXz7Ldim8ye52W_p/view
-   - as_of: 2026-11-21
-   - review_by: 2027-05-21
+6. Claremont's superintendent reported on December 2, 2026 that the district had received the final FY2022 and FY2023 audit reports, with corrective actions and management letters, and that a retired business administrator was helping the auditors on the FY2024 and FY2025 audits.
+   - citation: Claremont Superintendent's Report to the School Board, December 2, 2026
+   - source: https://drive.google.com/file/d/1QUS51NLItup2_jVEVQSs6viVFiujM37g/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Claremont
-   - note: Text: "The FY23 audit still has some forms and documents that need to be finished", "FY24 and FY25 will be about the plan to complete those ... within a couple of months", "the priority is to get to FY26 with a bottom line", "reports are due November 14th and she still has work to do on FY26". Raw: raw/money/csb-minutes-2026-11-04-draft.txt
+   - note: "We have received the final audit reports including corrective actions and management letters for these two years." "Retired business administrator John Aubin has joined us a few days each week to help respond to records requests from Plodzik & Sanderson." Earlier status (November 4 draft minutes): FY22 awaited a signed legal document and FY23 was close to final (https://drive.google.com/file/d/1ysUeT7HnkOAV27lQaXz7Ldim8ye52W_p/view). Raw: raw/update-2026-12/csb-superintendent-report-2026-12-02-excerpt.txt
 7. The Claremont School District's outside auditor told residents in August 2025 that the firm's unfinished FY2022 and FY2023 audits did not support claims that the problems began then, that he believed but could not yet prove they arose mainly in FY2024 and FY2025, and that a forensic audit was not worth the time and money at that point.
    - citation: Claremont School Board, approved minutes of August 20, 2025, item 2
    - source: https://drive.google.com/file/d/1QzzSoY2A4xT_e9k_hsIEjep9Oo8bY3bw/view

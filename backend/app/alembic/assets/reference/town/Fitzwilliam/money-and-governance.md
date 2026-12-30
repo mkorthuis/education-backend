@@ -254,13 +254,13 @@ Part of the Fitzwilliam research (town/Fitzwilliam). Gathered November 29, 2026.
    - review_by: 2027-11-29
    - place: town Fitzwilliam
    - note: Town page text: "The Equalization Ratio for 2025 is 87.9% of Market Value."; the page's table ends "Equalization Ratio: ... 87.9% 90% 77.1%". The library's town-figures.md says rates per $1,000 of assessed value are not comparable across towns when ratios differ, and points to DRA's full value rate or DOE's equalized rates instead; in 2025 DRA's full value total rate was $14.67 for Fitzwilliam (site data). Compare table fitzwilliam_rindge_school_tax_compared_2025_26. Raw: raw/money/town/fz-tax-collector.txt, raw/money/db/site-town-property-tax-2018-2025.csv
-5. As of November 29, 2026 Fitzwilliam's tax collector page showed 2025 as the latest tax rate ($19.22), and the site's data shows the 2025 rate was not set until January 22, 2026; Swanzey's 2026 rate was set November 10, 2026, so no Fitzwilliam figure for the first year after Cutler closed was found.
-   - citation: Town of Fitzwilliam, Tax Collector page; NH DRA tax rates (date rate set) as loaded in the site's database
-   - source: https://fitzwilliam-nh.gov/tax-collector
-   - as_of: 2026-11-29
-   - review_by: 2027-03-01
+5. Fitzwilliam's 2026 tax rate, for the first tax year after Cutler School closed, is $20.83 per $1,000 of assessed value, up $1.61 (about 8.4%) from $19.22 in 2025; the local school part rose from $11.94 to $12.49, the state school part fell from $1.26 to $1.14, the town part rose from $3.65 to $4.54 and the county part from $2.37 to $2.66.
+   - citation: Town of Fitzwilliam, Understanding the 2026 Fitzwilliam Tax Rate (posted December 3, 2026)
+   - source: https://fitzwilliam-nh.gov/vertical/sites/%7B5152AF08-0D8E-4832-8682-9F3DC8413E4B%7D/uploads/Understanding_the_2026_Fitzwilliam_Tax_Rate.pdf
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: town Fitzwilliam
-   - note: Page text: "The 2025 Fitzwiliam Tax Rate has been set at $19.22. per $1,000.00 of assessed valuation." Site data: Fitzwilliam 2025 "date_rate_set" 2026-01-22 (raw/money/db/site-town-property-tax-2018-2025.csv); Swanzey's 2026 rate is in town/Swanzey/money-and-governance.md (table swanzey_2026_tax_rate). Fitzwilliam bills twice a year: an estimate bill in May "based on one half of the total previous year's tax," due on or after July 1, and a final bill in October or November (tax collector page). Raw: raw/money/town/fz-tax-collector.txt
+   - note: Text: "2026 tax rate is $20.83 per $1,000 of assessed property valuation," and "Local Education $11.94 $12.49 +$0.55". The town page does not say what caused the school change. Raw: raw/update-2026-12/2026-tax-rate.txt
 
 ## district-sau-governance: Fitzwilliam's Share, Seats and Votes in Monadnock Regional
 
@@ -352,13 +352,13 @@ Part of the Fitzwilliam research (town/Fitzwilliam). Gathered November 29, 2026.
    - review_by: 2027-03-01
    - place: district Monadnock Regional
    - note: 2025 page: "Fitzwilliam "SAMPLE" Ballot", "February 1st, 2025 Deliberative Minutes"; 2026 page: "February 7th, 2026 Deliberative Minutes", "February 7th, 2026 Deliberative Session Presentation", "March 10th, 2026 Sample Ballots (All Towns)". Warrant: "You are hereby notified to meet at the Monadnock Regional Middle/High School on Saturday, the 7th day of February, 2026 at 10:00 o'clock in the forenoon". The 2027 pages were not posted on November 29, 2026; the likely 2027 dates are in Swanzey's district-board-and-public-input fact 7. Raw: raw/money/mrsd/mrsd-budget-voting.txt, mrsd-vote-2025-deliberative-election-information.txt, mrsd-2026-27-warrant-page1-transcription.txt, mrsd-board-packets.txt
-2. On November 10, 2026 Monadnock Regional's board put its draft March 2027 articles in this order: Article One the SAU budget, Two the operating budget, Three the specialists' contract, Four the roof project, Five the parking lot project, Six the special education expendable trust, Seven the vehicle trust, Eight the school grounds trust, Nine the school building maintenance trust and Ten the Cutler article; the December 1, 2026 agenda lists "Finalize Warrant Articles" and "Budget Strategy (Adequacy, Tax Cap, Joint Meeting)" for action, with the SAU budget hearing and a joint board and budget committee meeting on December 15.
-   - citation: MRSD School Board minutes, November 10, 2026, items 4a and 5c; MRSD School Board agenda, December 1, 2026, items 5a, 5b and 6
-   - source: https://resources.finalsite.net/images/v1795549683/mrsdorg/zawhjwexdzguh1ditd4g/12012026BoardPacket.pdf
-   - as_of: 2026-11-29
-   - review_by: 2027-03-31
+2. As of December 15, 2026 Monadnock Regional's draft March 2027 articles were: One the SAU budget, Two the specialists' three-year contract, Three the operating budget, Four a $150,000 roof repair (over the tax cap, so it needs three-fifths), Five the special education trust, Six the vehicle trust, Seven the buildings and grounds trust, Eight the school maintenance trust and Nine the sale of Cutler; the parking lot project was dropped, and the board was to vote on the articles on January 5, 2027.
+   - citation: MRSD School Board minutes, December 1, 2026 (Not Yet Approved); MRSD SAU budget hearing and joint meeting minutes, December 15, 2026 (Not Yet Approved)
+   - source: https://resources.finalsite.net/images/v1798647566/mrsdorg/xdmaoqh7xcufyqpovilm/010527BoardPacket.pdf
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Monadnock Regional
-   - note: Minutes: "The Board decided to list the warrant articles on the Ballot in the order as follows: Article One SAU Proposed Budget, Article Two Proposed Operating Budget, Article Three The Specialist's Contract, Article Four roof project, Article Five parking lot project."; "Article Ten the Cutler Article." Agenda: "a. * Budget Strategy (Adequacy, Tax Cap, Joint Meeting)", "b. * Finalize Warrant Articles", "a. December 15, 2026 @ 6:00 PM SAU 93 FY27-28 Budget Hearing". Meetings are in person with Zoom for the public (agenda: "The public is encouraged & welcome to attend either in person or through Zoom"). The December 1 outcome was not yet known on November 29. Swanzey's district-budget-and-cost facts 15 to 19 give the cap math. Raw: raw/money/mrsd/mrsd-board-packet-2026-12-01.txt, raw/money/minutes/mrsd-board-2026-11-10.txt
+   - note: "Article Four-Roof Repair: This $150,000 will exceed the tax cap and would need to pass by ⅗ vote". December 1: "Finance and Facilities decided not to put any more new funds toward the repair of the parking lot." Raw: raw/update-2026-12/mrsd-minutes-2026-12-15.txt; raw/update-2026-12/mrsd-minutes-2026-12-01.txt. Earlier: Minutes: "The Board decided to list the warrant articles on the Ballot in the order as follows: Article One SAU Proposed Budget, Article Two Proposed Operating Budget, Article Three The Specialist's Contract, Article Four roof project, Article Five parking lot project."; "Article Ten the Cutler Article." Agenda: "a. * Budget Strategy (Adequacy, Tax Cap, Joint Meeting)", "b. * Finalize Warrant Articles", "a. December 15, 2026 @ 6:00 PM SAU 93 FY27-28 Budget Hearing". Meetings are in person with Zoom for the public (agenda: "The public is encouraged & welcome to attend either in person or through Zoom"). The December 1 outcome was not yet known on November 29. Swanzey's district-budget-and-cost facts 15 to 19 give the cap math. Raw: raw/money/mrsd/mrsd-board-packet-2026-12-01.txt, raw/money/minutes/mrsd-board-2026-11-10.txt
 
 ## town-government-and-civic-spaces: Voting in Fitzwilliam
 

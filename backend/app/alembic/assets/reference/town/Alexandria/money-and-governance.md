@@ -115,13 +115,13 @@ Part of the Alexandria research (town/Alexandria). Gathered November 29, 2026.
    - review_by: 2027-11-29
    - place: town Alexandria
    - note: Text: "Taxes are based on the combined budgets for the Town, school, and county. The tax rate is determined by taking the total of those budgets divided by the overall value of the Town to arrive at a tax rate to “pay the bills”." and "That process takes place in the fall, usually in October, with the Town’s tax rate the result." The town's newsletters of May and June 2026 repeat the notice. The January 20, 2026 town budget hearing minutes say "the town will be undergoing a town-wide revaluation that is required by the state every five years." Raw: raw/alexandria-town/alexandria-revaluation-notice-avitar-2026.pdf, .txt; raw/alexandria-town/alexandria-today-newsletter-excerpts-2026.txt; raw/alexandria-town/alexandria-town-budget-hearing-2026-01-20-transcribed.txt
-9. Alexandria's last townwide update cut its rate from $27.92 in 2020 to $18.82 in 2021 as its net assessed valuation rose from $198,181,477 to $288,719,358 (+45.7%, derived), and as of November 29, 2026 no 2026 tax rate, 2026 valuation or posting date had been found on the town's site, in its December 2026 newsletter or in the site's data.
-   - citation: Town of Alexandria, 2025 Annual Report, "Tax Rate History" (printed p. 45); Town of Alexandria, Assessing page
-   - source: https://alexandrianh.com/departments/selectmens-office/assessing/
-   - as_of: 2026-11-29
-   - review_by: 2027-11-29
+9. Alexandria's 2026 tax rate, set on December 2, 2026, is $13.50 per $1,000 of assessed value ($7.10 local school, $0.89 state education, $4.50 town and $1.01 county), down from $19.87 in 2025 as the town's assessed value rose from $303 million to $522 million, so a lower rate does not by itself mean a lower bill; the town's last townwide update before that cut its rate from $27.92 in 2020 to $18.82 in 2021 as its net assessed valuation rose from $198,181,477 to $288,719,358 (+45.7%, derived).
+   - citation: NH Department of Revenue Administration, 2026 Completed Public Tax Rates (as of December 28, 2026); Town of Alexandria, 2025 Annual Report, "Tax Rate History" (printed p. 45); Town of Alexandria, Assessing page
+   - source: https://www.revenue.nh.gov/sites/g/files/ehbemt736/files/documents/2026-municipal-tax-rates.pdf
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: town Alexandria
-   - note: Town report rows: "2021 $18.82 $5.71 $10.29 $1.44 $1.38 $288,719,358" and "2020 $27.92 $9.32 $14.41 $2.20 $1.38 $198,181,477". The Assessing page lists an "Alexandria 2021 Update Manual" and the "Alexandria 2026 Assessing Update Manual". Bristol's 2025 revaluation had the same effect on its rate ($23.62 to $13.16; Bristol's district-tax-and-state-aid 1). A rate falls when the tax base grows faster than the money raised; each bill depends on how that property's value moved. Raw: raw/alexandria-town/alexandria-2025-annual-report-excerpt.txt; raw/alexandria-town/alexandria-assessing-page.txt
+   - note: State list row: Alexandria, 12/02/26, municipal $4.50, county $1.01, state ed. $0.89, local ed. $7.10, total $13.50; the 2025 rates are the site's. Assessed value with utilities: 2025 $302,996,738 (site data), 2026 $522,103,028 (state list). Raw: additional-data/raw/town/dra/2026-municipal-tax-rates-2026-12-29.pdf and 2026-municipal-tax-rates-2026-12-28.csv. Earlier: Town report rows: "2021 $18.82 $5.71 $10.29 $1.44 $1.38 $288,719,358" and "2020 $27.92 $9.32 $14.41 $2.20 $1.38 $198,181,477". The Assessing page lists an "Alexandria 2021 Update Manual" and the "Alexandria 2026 Assessing Update Manual". Bristol's 2025 revaluation had the same effect on its rate ($23.62 to $13.16; Bristol's district-tax-and-state-aid 1). A rate falls when the tax base grows faster than the money raised; each bill depends on how that property's value moved. Raw: raw/alexandria-town/alexandria-2025-annual-report-excerpt.txt; raw/alexandria-town/alexandria-assessing-page.txt
 10. Alexandria's 2026 revaluation values Newfound Lake waterfront from a base of $1,250,000 (the same base as in Hebron) and lake water access at $420,000, with a 25% reduction where the house is across the road from the water, and because Alexandria had no lake sales in the preliminary analysis the assessor used four Bristol lake sales (average $1,256,448, median $1,309,457).
     - citation: Avitar Associates, Alexandria 2026 Final USPAP Report, Section 7 ("Newfound Lake Base WF Value" and "Newfound Lake Water Access") and Section 8 (property specific adjustment guidelines)
     - source: http://alexandrianh.com/wp-content/uploads/2026/09/Alexandria-2026-Final-USPAP-Report-1-compressed.pdf
@@ -206,13 +206,13 @@ Part of the Alexandria research (town/Alexandria). Gathered November 29, 2026.
    - review_by: 2027-11-29
    - place: town Alexandria
    - note: Text: "The Town semiannually, usually in May and October, bills and collects its own property taxes for its fiscal year which begins January 1, as well as taxes for Grafton County, State of NH education and Newfound Area School District."; "Property taxes are due 30 days after the date of mailing."; "If the taxes are not paid by the following March, a lien is recorded on the property at the Registry of Deeds." The tax collector's office is at 47 Washburn Road (Monday, Wednesday and Thursday 9 to 4, Tuesday 9 to 7). Two-bill system as in Bristol's property-tax-bills-and-escrow 1 and Ashland's property-tax-bills-and-escrow 1. Raw: raw/alexandria-town/alexandria-property-taxes-page.txt, .html
-2. Alexandria's tax rate was set on November 3 in 2022, November 14 in 2023, December 18 in 2024 and December 16 in 2025, and its Select Board reviewed and signed the "Property Tax Warrant 2025 2nd Issue Taxes" at its December 16, 2025 meeting, the same day.
-   - citation: NH DRA tax rate data (date rate set) in the site's database; Town of Alexandria, Select Board minutes, December 16, 2025 (Items Reviewed and Signed)
-   - source: http://alexandrianh.com/wp-content/uploads/2025/12/BOS-12-16-2025-MINUTES.pdf
-   - as_of: 2026-11-29
-   - review_by: 2027-11-29
+2. Alexandria's tax rate was set on November 3 in 2022, November 14 in 2023, December 18 in 2024, December 16 in 2025 and December 2 in 2026, the day after the Select Board voted to use $200,000 of fund balance to lower the state's preliminary 2026 rate.
+   - citation: NH Department of Revenue Administration, 2026 Completed Public Tax Rates (as of December 28, 2026); Town of Alexandria, Select Board minutes, December 1, 2026; NH DRA tax rate data (date rate set) in the site's database
+   - source: https://www.revenue.nh.gov/sites/g/files/ehbemt736/files/documents/2026-municipal-tax-rates.pdf
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: town Alexandria
-   - note: Minutes: "Property Tax Warrant 2025 2nd Issue Taxes". The dates are the site's date_rate_set values (raw/db/query-3-rate-set-dates.csv). The second bill cannot go out before the rate is set; its mailing date and due date were not found. Raw: raw/alexandria-town/alexandria-select-board-minutes-excerpts-2025.txt; raw/db/query-3-rate-set-dates.csv
+   - note: State list row: Alexandria, 12/02/26, municipal $4.50, county $1.01, state ed. $0.89, local ed. $7.10, total $13.50; the 2025 rates are the site's. Raw: additional-data/raw/town/dra/2026-municipal-tax-rates-2026-12-29.pdf and 2026-municipal-tax-rates-2026-12-28.csv. Earlier: "The Select Board discussed the preliminary tax rate provided by DRA and voted to use $200,000 of the unassigned fund balance to off set the tax rate". Earlier years are the site's date_rate_set values (raw/db/query-3-rate-set-dates.csv). The December 15 minutes record no rate. Raw: raw/update-2026-12/alexandria-select-board-2026-12-01-excerpt.txt; raw/db/query-3-rate-set-dates.csv
 3. The seven Newfound member towns' 2024 rates were all set between December 17 and 20, 2024 (Bridgewater the 17th; Alexandria, Danbury and Groton the 18th; Hebron the 19th; Bristol and New Hampton the 20th), six months before the split took effect, and the 2025 rates were set between November 26 and December 16, 2025 (Bristol December 12, Danbury and New Hampton December 15, Alexandria December 16).
    - citation: NH DRA tax rate data (date rate set) in the site's database, tax years 2022 to 2025
    - source: https://www.revenue.nh.gov/about-dra/municipal-and-property-division/municipal-and-property-reports/municipal-and-village
@@ -373,13 +373,13 @@ Part of the Alexandria research (town/Alexandria). Gathered November 29, 2026.
    - review_by: 2027-11-29
    - place: district Newfound Area
    - note: Text: "Officially declared the Danbury School Building unused; authorized SAU to obtain quotes for an appraisal for potential sale or lease." Danbury Elementary closed before 2026-27 after the board's March 16, 2026 vote, and the November 9 and 19 discussions of a charter school lease are in Bristol's district-consolidation items (district-facilities-and-capital 12; district-sau-governance 2). Raw: raw/newfound/nasd-newsletter-2026-11.pdf, .txt
-4. The Newfound Building Committee's October 1, 2026 meeting "discussed need for clarity of committee's goals and next action steps in light of changes in district leadership, budget, and needs of community in terms of buildings and consolidation", and on October 26, 2026 the board approved the membership of a superintendent search committee.
-   - citation: Newfound Area School District, NASD Newsletter, November 2026 (Building Committee 10.01.26; School Board Meeting 10.26.26)
-   - source: https://drive.google.com/file/d/1I29zVRJcnBqF9KkL6GBKujF9ZXSo3KFh/view
-   - as_of: 2026-11-29
-   - review_by: 2027-11-29
+4. The Newfound Building Committee discussed clarifying its goals on October 1, 2026, and the board heard on December 14 that the committee had met to discuss future goals and the Danbury school building and was assessing its own scope and purpose before meeting again.
+   - citation: Newfound Area School Board minutes, December 14, 2026, item XII.e; NASD Newsletter, November 2026
+   - source: https://drive.google.com/file/d/1j4WRTIYF0KmihG3s_y2yMC_wzwMMQ79r/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Newfound Area
-   - note: Text: "Discussed need for clarity of committee’s goals and next action steps in light of changes in district leadership, budget, and needs of community in terms of buildings and consolidation." and "Approved superintendent search committee membership (see minutes for names)." The next board meetings listed are December 3 (Building Committee) and December 14, 2026 at 6:30 pm. Raw: raw/newfound/nasd-newsletter-2026-11.pdf, .txt
+   - note: "the committee met to discuss future goals and the DES building. The committee is taking time to assess the scope and purpose of the committee itself before reconvening". The October 1 meeting is from the newsletter: https://drive.google.com/file/d/1I29zVRJcnBqF9KkL6GBKujF9ZXSo3KFh/view. Raw: raw/update-2026-12/newfound-minutes-2026-12-14-excerpt.txt
 5. Newfound's March 30, 2026 consolidation update, made after Danbury Elementary's closing, set the elementary schools as New Hampton Community School (preschool to grade 4) and Bristol Elementary (kindergarten to grade 4) feeding Newfound Memorial Middle School (grades 5 to 8) and Newfound Regional High School (grades 9 to 12), and lists as a benefit that it would "Maintain current, purposeful plan for future consolidation".
    - citation: Newfound Area School District, "NASD Consolidation Plan Update," March 30, 2026 (slides 1, 2 and 5)
    - source: https://www.sau4.org/district/school-consolidation-study
@@ -422,13 +422,13 @@ Part of the Alexandria research (town/Alexandria). Gathered November 29, 2026.
    - review_by: 2027-11-29
    - place: district Newfound Area
    - note: Text: "Public Hearing: Article 9 – Open Enrollment ... February 19, 2026 5:30 PM Location: Alexandria Town Hall"; "Paul Hoiriis answered that RSA postings are in Town Halls. No mailings went out."; "Joe answered that it was posted on SAU4.org website." The board's February 9 minutes list the four hearings (New Hampton February 12, Danbury February 16, Alexandria February 19, Bristol February 9). Names of the residents who spoke are left out. Raw: raw/newfound/newfound-alexandria-hearing-2026-02-19-article-9.txt; raw/newfound/newfound-alexandria-hearing-2026-02-19-article-10.txt; raw/newfound/newfound-alexandria-hearing-2025-02-18.txt; raw/newfound/minutes-newfound-2026-02-09.txt; raw/newfound/newfound-sb2-dates-2026.txt
-4. The district had not posted its 2027 budget hearing, session or voting dates by November 29, 2026 (its "2027 Budget Committee Meetings" page is empty), but the same SB2 rules put the 2027 petition deadline on January 12, the budget hearing by January 19 and the warrant and budget posting by January 25, the deliberative session between January 30 and February 6, and ballot voting on Tuesday, March 9, 2027 (all derived).
-   - citation: RSA 40:13, II-a to II-c, III and VII (library budget-official-ballot-sb2 2–3); Newfound "SB2 Meeting Dates and Deadlines" (2026 schedule); SAU 4 website, 2027 Budget Committee Meetings page
-   - source: https://www.sau4.org/school-board/budget-committee/2027-budget-committee-meetings
-   - as_of: 2026-11-29
-   - review_by: 2027-08-15
+4. Newfound's calendar for the 2027-28 budget puts petitioned warrant articles due at 3:30 p.m. on January 12, the budget hearing at 5:30 p.m. on January 11 (emergency date January 19), the warrant and budget posting on January 20, the deliberative session on Saturday, January 30 at 9:30 a.m. and ballot voting on March 9, 2027, with meetings at Newfound Regional High School.
+   - citation: Newfound Area School District, "FY 28 School District - SB2 Calendar" (December 14, 2026 board packet)
+   - source: https://drive.google.com/file/d/1F-dZKHKYdhTJX7-JeVxRToB2MfDos3LZ/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Newfound Area
-   - note: Derived from the district's 2026 dates (petitions January 13, hearing January 12, session January 31, vote March 10) and the rule's wording (third Tuesday in January, second Tuesday, last Monday in January, second Tuesday in March); in 2027 the last Monday in January is January 25 and the second Tuesday in March is March 9. The next regular board meeting listed is December 14, 2026 at 6:30 pm. Bristol's district-board-and-public-input 3 gives the session and vote dates. Raw: raw/newfound/sau4-2027-budget-committee-page-2026-11-29.txt; raw/newfound/sau4-annual-budget-process-page-2026-11-29.txt; raw/newfound/nasd-newsletter-2026-11.txt
+   - note: "Budget Hearing on FY28 Budget"; "January 11, 2027, 5:30 pm"; "January 12, 2027, 3:30 pm"; "January 30, 2027, 9:30 am"; "March 9, 2027"; "All meetings will take place at Newfound Regional High School." The calendar lays these dates out in two columns. Raw: raw/update-2026-12/newfound-fy28-sb2-calendar.txt
 5. Alexandria has set its own 2027 town meeting dates: a public hearing on the proposed 2027 budget on Tuesday, January 12, 2027 at 6:00 pm at the Municipal Building (47 Washburn Road), the deliberative session on Saturday, February 6, 2027 at 10:00 am and voting on Tuesday, March 9, 2027 from 11:00 am to 7:00 pm, both at Town Hall (45 Washburn Road), with the warrant and budget posted by January 25, 2027.
    - citation: Town of Alexandria, "Alexandria Today," December 2026 edition (Select Board Office)
    - source: http://alexandrianh.com/wp-content/uploads/2026/11/ALEXANDRIA-TODAY-DECEMBER-2026.pdf

@@ -149,13 +149,13 @@ Part of the Lisbon research (town/Lisbon). Gathered December 5, 2026.
 - question_type: governance_money
 - description: What drives a town's school taxes, beyond the site's tax rate and adequacy aid data: how a district's budget, its state aid and the tax rate fit together locally, its own projected rates, revaluations and their reasons, and village precinct rates
 
-1. The Town of Lisbon's 2026 property tax rate is $22.07 per $1,000 of assessed value, set for bills mailed December 3, 2026 and due December 31, 2026, which is $0.77 (3.6%) above the 2025 total of $21.30 (**derived** from the site's DRA data); the school, town, county and state education parts of the 2026 rate were not found.
-   - citation: Town of Lisbon, News and Announcements, "Property Tax Bills Have Been Mailed" (posted December 3, 2026); site database (NH DRA tax rates, tax year 2025)
-   - source: https://www.lisbon.nh.gov/CivicAlerts.aspx?AID=73
-   - as_of: 2026-12-05
-   - review_by: 2027-12-05
+1. The Town of Lisbon's 2026 property tax rate is $22.07 per $1,000 of assessed value, set for bills mailed December 3, 2026 and due December 31, 2026, which is $0.77 (3.6%) above the 2025 total of $21.30 (**derived** from the site's DRA data); its parts are $12.13 local school, $1.07 state education, $7.73 town and $1.14 county.
+   - citation: NH Department of Revenue Administration, 2026 Completed Public Tax Rates (as of December 28, 2026); Town of Lisbon, News and Announcements, "Property Tax Bills Have Been Mailed" (posted December 3, 2026); site database (NH DRA tax rates, tax year 2025)
+   - source: https://www.revenue.nh.gov/sites/g/files/ehbemt736/files/documents/2026-municipal-tax-rates.pdf
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: town Lisbon
-   - note: Page text: "2026 Tax Rate: $22.07 per $1,000 of assessed property value". The site's 2025 rates were municipal $7.44, county $1.06, local school $11.71 and state education $1.09, total $21.30. DRA's 2026 rate sheet was not read (earlier towns found it blocked). Raw: raw/money/pages/lisbon-town-news-2026-tax-rate.txt; raw/money/state/site-db-queries-2026-12-05.txt (query 3).
+   - note: State list row: Lisbon, 11/24/26, municipal $7.73, county $1.14, state ed. $1.07, local ed. $12.13, total $22.07; the 2025 rates are the site's. Raw: additional-data/raw/town/dra/2026-municipal-tax-rates-2026-12-29.pdf and 2026-municipal-tax-rates-2026-12-28.csv. Earlier: Page text: "2026 Tax Rate: $22.07 per $1,000 of assessed property value". The site's 2025 rates were municipal $7.44, county $1.06, local school $11.71 and state education $1.09, total $21.30. DRA's 2026 rate sheet was not read (earlier towns found it blocked). Raw: raw/money/pages/lisbon-town-news-2026-tax-rate.txt; raw/money/state/site-db-queries-2026-12-05.txt (query 3).
 2. The school part of each tax year's rate pays for the school year that starts that July, so Lisbon's 2026 rate is the first to pay for a school year (2026-27) that includes SAU 110 (**derived**): Lisbon's and Lyman's 2024 local education taxes ($2,488,996 and $906,964) add to $3,395,960, exactly the district's FY2025 "Current Appropriation" revenue.
    - citation: Site database (NH DOE school taxes by town, tax year 2024; DOE-25 revenue account 1111, FY2025)
    - source: https://nhfacts.com

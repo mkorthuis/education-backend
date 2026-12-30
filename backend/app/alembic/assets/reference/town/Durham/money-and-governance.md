@@ -264,35 +264,35 @@ Part of the Durham research (town/Durham). Gathered November 21, 2026.
    - review_by: 2027-11-21
    - place: district Oyster River Coop
    - note: Page text: "The average cost-per-pupil for the preceding year as calculated in accordance with RSA 189:75,I(a) is $24,268. ELA Proficiency: 75%; Math Proficiency: 65%; Science Proficiency: 61%". The site's NH DOE cost per pupil for FY2025 is $23,921, a different calculation; the site also has Dover ($19,315), Portsmouth ($27,609) and the state ($22,699). Raw: raw/money/orcsd-march-10-2026-voting-results.txt
-10. Oyster River's first draft of the 2027-28 (FY28) general fund, presented at an October 28, 2026 budget workshop, is $66,201,619, up $5,261,127 or 8.63% from the FY27 adopted $60,940,492, with a draft default budget of $62,194,472; the district says the materials are preliminary and subject to revision.
-   - citation: ORCSD, FY2028 Proposed Budget – October 28, 2026 Workshop Materials (general fund summary and p. 32 of 32); Budget Documents page
+10. On December 16, 2026 the Oyster River school board approved its 2027-28 (FY28) district budget 6–0, up 3.49% over the FY27 adopted budget (up 3.85% in the amount apportioned to the three towns), down from a first draft of October 28 that was $66,201,619, or 8.63% over the FY27 adopted general fund of $60,940,492; voters act on it at the February 2, 2027 deliberative session and the March 9 ballot.
+   - citation: ORCSD School Board, Regular Meeting Minutes, December 16, 2026 (draft); FY2028 Proposed Budget workshop materials, October 28, 2026
+   - source: https://www.orcsd.org/school-board/files/documents/2026-2027%20SB%20Meetings/12%2016%2026%20Regular%20Meeting/12%2016%2026%20Regular%20Meeting%20Minutes.pdf
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Oyster River Coop
+   - note: "the FY28 budget reflected a 3.49% increase over the FY27 adopted budget, with the amount apportioned to the towns representing a 3.85% increase." "Heather Smith made a motion to approve the FY28 District Budget, 2nd by Sean Harrison. Motion passed 6-0." The figures do not yet include collective bargaining agreements. October draft text: "TOTAL GENERAL FUND $54,526,594.33 $57,090,153.52 $60,940,492.00 $62,194,472.37 $1,253,980.37 $66,201,619.31 $5,261,127.31". Raw: raw/update-2026-12/orcsd-minutes-2026-12-16.txt; raw/money/orcsd-fy28-proposed-budget-workshop-2026-10-28-fulltext.txt; table oyster_river_fy28_draft_general_fund_by_area is the October draft
+11. In Oyster River's first (October 28, 2026) FY28 draft, salaries and wages rose $1,190,458 to $32,438,523, benefits $891,263 to $16,863,196, purchased services $688,706 and capital (land and building improvements) $2,356,739 to $3,597,089, while bond payments fell $151,438 to $2,640,351; the board later cut the increase from 8.63% to 3.49% and moved the turf and track project to a proposed bond.
+   - citation: ORCSD FY2028 Proposed Budget workshop materials, October 28, 2026; School Board draft minutes, December 2 and 16, 2026
    - source: https://www.orcsd.org/departments/business-office/files/documents/FY28%20Proposed%20Budget/FY2028%20Proposed%20Budget%20-10.28.2026%20Workshop%20Materials.pdf
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Oyster River Coop
-   - note: Text: "TOTAL GENERAL FUND $54,526,594.33 $57,090,153.52 $60,940,492.00 $62,194,472.37 $1,253,980.37 $66,201,619.31 $5,261,127.31" (FY25 actual, FY26 actual, FY27 adopted, FY28 draft default, difference, FY28 proposed, difference). Budget Documents page: "These materials are preliminary and are being shared for informational purposes only. The budget remains under review and is subject to revision". See table oyster_river_fy28_draft_general_fund_by_area. Raw: raw/money/orcsd-fy28-proposed-budget-workshop-2026-10-28-pages-1-2-27-35.pdf; full text raw/money/orcsd-fy28-proposed-budget-workshop-2026-10-28-fulltext.txt; raw/money/orcsd-budget-documents-page.txt
-11. In Oyster River's FY28 draft, salaries and wages rise $1,190,458 to $32,438,523, benefits $891,263 to $16,863,196, purchased services $688,706 and capital (land and building improvements) $2,356,739 to $3,597,089, while bond payments fall $151,438 to $2,640,351.
-   - citation: ORCSD, FY2028 Proposed Budget – October 28, 2026 Workshop Materials, p. 32 of 32 (object summary)
-   - source: https://www.orcsd.org/departments/business-office/files/documents/FY28%20Proposed%20Budget/FY2028%20Proposed%20Budget%20-10.28.2026%20Workshop%20Materials.pdf
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+   - note: "Salaries & Wages ... $31,248,064.79 ... $32,438,522.66 $1,190,457.87 Benefits ... $15,971,933.82 ... $16,863,196.45 $891,262.63". December 2 minutes: "the proposed operating budget increase had been reduced from the original 8.63% to 3.49%, or $2,129,247 over the adopted FY27 budget". Amounts rounded to the dollar. Raw: raw/money/orcsd-fy28-proposed-budget-workshop-2026-10-28-fulltext.txt; raw/update-2026-12/orcsd-minutes-2026-12-02.txt
+12. Oyster River's business administrator named the October 2026 FY28 draft's drivers as contract salaries and benefits, with health insurance projected to rise about 10.1% ($816,085 across the general and food service funds), inflation in operating costs, keeping current programs, and building maintenance and capital projects; the budget the board approved on December 16 still did not include the costs of contracts under negotiation.
+   - citation: ORCSD School Board, Budget Workshop Minutes, October 28, 2026 (draft); Regular Meeting Minutes, December 16, 2026 (draft)
+   - source: https://www.orcsd.org/school-board/files/documents/2026-2027%20SB%20Meetings/12%2016%2026%20Regular%20Meeting/12%2016%2026%20Regular%20Meeting%20Minutes.pdf
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Oyster River Coop
-   - note: Text: "Salaries & Wages ... $31,248,064.79 ... $32,438,522.66 $1,190,457.87 Benefits ... $15,971,933.82 ... $16,863,196.45 $891,262.63 Purchased Services ... $688,706.27 ... Bonds ... $2,791,789.00 ... $2,640,351.26 -($151,437.74) ... Capital $0.00 $559,451.30 $1,240,350.00 $837,200.00 -($403,150.00) $3,597,089.00 $2,356,739.00". Amounts rounded to the dollar. Raw: raw/money/orcsd-fy28-proposed-budget-workshop-2026-10-28-fulltext.txt (PDF page 34)
-12. Oyster River's business administrator named the FY28 draft's drivers as contract salaries and benefits, with health insurance projected to rise about 10.1% ($816,085 across the general and food service funds), inflation in operating costs, keeping current programs, and building maintenance and capital projects; costs of contracts being negotiated with three bargaining units are not yet included, and the draft makes no cuts to programs.
-   - citation: ORCSD School Board, Budget Workshop Meeting Minutes, October 28, 2026 (draft)
-   - source: https://www.orcsd.org/departments/business-office/files/documents/Budget%20FY%2027-28/10%2028%2026%20Budget%20Workshop%20Meeting%20Minutes.pdf
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+   - note: October 28: "health insurance costs that are projected to increase approximately 10.1% or ($816,085) across all funds". December 16: "The figures did not include collective bargaining agreements since negotiations are ongoing." and "The figures reflected the current budget and did not include collective bargaining agreements." Raw: raw/money/orcsd-budget-workshop-minutes-2026-10-28.txt; raw/update-2026-12/orcsd-minutes-2026-12-16.txt
+13. Oyster River's October 2026 FY28 draft included $1.745 million for the high school track and field in the operating budget and $461,040 in facilities improvements at Mast Way; in December the school board instead put the $1,745,000 turf, track and tennis project into a separate 5-year bond article for the March 2027 ballot, which it recommends and which needs a 3/5 vote.
+   - citation: ORCSD FY2028 Proposed Budget, October 28, 2026 (superintendent's letter); ORCSD, draft 2027 School Warrant, in the School Board packet for January 6, 2027
+   - source: https://www.orcsd.org/school-board/files/documents/2026-2027%20SB%20Meetings/01%2006%2027%20Regular%20Meeting/01%2006%2027%20Agenda%20%26%20Back%20up.pdf
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Oyster River Coop
-   - note: Text: "health insurance costs that are projected to increase approximately 10.1% or ($816,085) across all funds ... the District is currently in negotiations with three bargaining units and these costs have not been included in the FY28 proposed budget ... The proposed budget does not include any reductions to programs and services." Offsets named: lower NHRS employer rates (12.75% to 11.51% for employees, 19.23% to 18.26% for teachers) and the last track and field bond payment (about $155,000) made in FY27. Raw: raw/money/orcsd-budget-workshop-minutes-2026-10-28.txt
-13. Oyster River's interim superintendent wrote with the FY28 draft that most budget drivers are contractual and mandated (special education, leases, bonds and contracts), that the draft adds $1.745 million to replace the high school track and field and $461,040 in facilities improvements at Mast Way, and that any contracts needing voter approval will appear on the March ballot.
-   - citation: ORCSD, FY2028 Proposed Budget – October 28, 2026 Workshop Materials, p. 2 (Interim Superintendent's letter)
-   - source: https://www.orcsd.org/departments/business-office/files/documents/FY28%20Proposed%20Budget/FY2028%20Proposed%20Budget%20-10.28.2026%20Workshop%20Materials.pdf
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
-   - place: district Oyster River Coop
-   - note: Transcribed from image: "The majority of our budget drivers are the contractual and mandated requirements for the district which includes but is not limited to: special education costs, leases, bonds, and CBAs. There are additional costs in the proposed budget for ORHS track and field replacement at $1.745 million as well as needed facilities improvements at Mast Way that totals $461,040." Raw: raw/money/img/orcsd-fy28-workshop-p2-interim-supt-letter.png
-14. By department, the largest dollar increase in Oyster River's FY28 draft is facilities, up $2,712,451 (41.82%) to $9,198,761, followed by special education (+$755,077, 6.05%), the high school (+$680,675), the middle school (+$464,988) and transportation (+$431,360, 15.13%); general administration falls $252,310; the $1,745,000 track and turf line alone is about a third of the total increase, and salaries and benefits together add about $2.08 million (derived).
+   - note: Draft warrant: "ARTICLE 3: Track and Turf Field and Tennis Resurfacing Project Shall the District vote to raise and appropriate the sum of $1,745,000 (gross budget)" ... "The School Board recommends this Article. (3/5 ballot vote required)". December 2 minutes: keeping the project in the operating budget "would increase the proposed budget to approximately 6.36%". The warrant is a draft awaiting state review. Raw: raw/update-2026-12/orcsd-2027-draft-warrant-calendar.txt; raw/update-2026-12/orcsd-minutes-2026-12-02.txt; raw/money/img/orcsd-fy28-workshop-p2-interim-supt-letter.png
+14. By department, the largest dollar increase in Oyster River's first (October 2026) FY28 draft was facilities, up $2,712,451 (41.82%) to $9,198,761, followed by special education (+$755,077, 6.05%), the high school (+$680,675), the middle school (+$464,988) and transportation (+$431,360, 15.13%); general administration fell $252,310; the $1,745,000 track and turf line, since moved to a proposed bond, was about a third of the total increase, and salaries and benefits together added about $2.08 million (derived).
    - citation: ORCSD, 2027-28 General Fund Proposed Budget summary by department, printed October 20, 2026, in the October 28, 2026 Workshop Materials
    - source: https://www.orcsd.org/departments/business-office/files/documents/FY28%20Proposed%20Budget/FY2028%20Proposed%20Budget%20-10.28.2026%20Workshop%20Materials.pdf
    - as_of: 2026-11-21
@@ -313,7 +313,7 @@ Part of the Durham research (town/Durham). Gathered November 21, 2026.
    - review_by: 2027-11-21
    - place: district Oyster River Coop
    - note: Text: "language effective July 1,2027, under the ORESPA CBA includes the district funding 75% of the cost of the 2-person premium for employees who select either a two-person or family plan. The Board expressed concern and asked what this would look like." Raw: raw/money/orcsd-budget-workshop-minutes-2026-10-28.txt
-17. In the FY28 draft, Oyster River's special education budget rises with out-of-district placements (the special education director reported four students placed out of district and three elsewhere), the middle school adds fees to join NHIAA sports, the high school prepares for a 2027-28 NEASC accreditation visit, and the food service fund, its balance used up, may need a meal price review in spring 2027.
+17. At the October 28, 2026 budget workshop on the first FY28 draft, Oyster River heard that special education costs were rising with out-of-district placements (the director reported four students placed out of district and three elsewhere), the middle school would add fees to join NHIAA sports, the high school was preparing for a 2027-28 NEASC accreditation visit, and the food service fund, its balance used up, might need a meal price review in spring 2027.
    - citation: ORCSD School Board, Budget Workshop Meeting Minutes, October 28, 2026 (draft)
    - source: https://www.orcsd.org/departments/business-office/files/documents/Budget%20FY%2027-28/10%2028%2026%20Budget%20Workshop%20Meeting%20Minutes.pdf
    - as_of: 2026-11-21
@@ -383,13 +383,13 @@ Part of the Durham research (town/Durham). Gathered November 21, 2026.
    - review_by: 2027-11-21
    - place: district Oyster River Coop
    - note: August 19: "Develop a multi-year capital plan addressing building needs, educational spaces, enrollment changes, and projects affected by the unsuccessful bond proposal. Understand space and enrollment variations by establishing a Building committee." July 22: "the elementary expansion proposal was developed, but voters did not approve the warrant article. He said they will continue to address the building needs that prompted the proposal." The last part of the statement is from what was read (FY28 workshop materials, October–November minutes and the November 18 packet); the deadline for petitioned articles is January 12, 2027. Raw: raw/money/orcsd-board-minutes-2026-08-19.txt; raw/money/orcsd-board-minutes-2026-07-22.txt
-9. Oyster River's FY28 draft raises building improvements at Mast Way to $461,040 (from $65,000; noted as annual maintenance, masonry restoration) and at Moharimet to $186,849 (fire alarm control, site work and flooring), and adds $1,745,000 for high school turf, track and fencing, $862,200 for high school HVAC and roof work and $250,000 for the SAU office building.
-   - citation: ORCSD, FY2028 Proposed Budget – October 28, 2026 Workshop Materials, p. 25 of 32 (Facilities, Land and Building Improvements)
-   - source: https://www.orcsd.org/departments/business-office/files/documents/FY28%20Proposed%20Budget/FY2028%20Proposed%20Budget%20-10.28.2026%20Workshop%20Materials.pdf
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+9. Oyster River's first (October 2026) FY28 draft raised building improvements at Mast Way to $461,040 (from $65,000; noted as annual maintenance, masonry restoration) and at Moharimet to $186,849 (fire alarm control, site work and flooring), and listed $1,745,000 for high school turf, track and fencing, since moved to a proposed bond, $862,200 for high school HVAC and roof work and $250,000 for the SAU office building; the board then removed some facility repairs to hold down the increase.
+   - citation: ORCSD FY2028 Proposed Budget workshop materials, October 28, 2026, p. 25 of 32; School Board draft minutes, December 16, 2026
+   - source: https://www.orcsd.org/school-board/files/documents/2026-2027%20SB%20Meetings/12%2016%2026%20Regular%20Meeting/12%2016%2026%20Regular%20Meeting%20Minutes.pdf
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Oyster River Coop
-   - note: Text: "Building Improvements - Mast Wa $0.00 $85,350.00 $65,000.00 $50,000.00 -($15,000.00) $461,040.00 $396,040.00 (default) Annual maint. schedule (Masonry restoration)"; "Building Improvements - Moharim ... $186,849.00 $122,849.00 Fire Alarm Control, Site Work, Flooring (new request)"; "Land Improvements - High School ... $1,745,000.00 $1,745,000.00 Turf & Track, fencing (new request)"; "Building Improvements - High Sch ... $862,200.00 ... (default) Annual maintenance schedule (HVAC & Roof)"; "Building Improvements - SAU ... $250,000.00 ... SAU building". Raw: raw/money/orcsd-fy28-proposed-budget-workshop-2026-10-28-pages-1-2-27-35.pdf (PDF page 27); full text raw/money/orcsd-fy28-proposed-budget-workshop-2026-10-28-fulltext.txt
+   - note: December 16: "Denise raised concerns about facility repairs and replacements that had been removed from the budget." October lines: "Building Improvements - Mast Wa $0.00 $85,350.00 $65,000.00 $50,000.00 -($15,000.00) $461,040.00"; the minutes do not list which building lines changed. Raw: raw/update-2026-12/orcsd-minutes-2026-12-16.txt; raw/money/orcsd-fy28-proposed-budget-workshop-2026-10-28-fulltext.txt
 10. At the October 28, 2026 budget workshop, the elementary principals said Moharimet may add an 18th classroom if kindergarten numbers rise (the FY28 draft adds $24,000 in furniture for a "potential additional classroom"), and that moving families between the two schools or using a music room as a classroom were other options; on October 1, 2026 the district had 130 kindergartners, the same as the year before, and about 14 fewer students overall.
    - citation: ORCSD School Board, Budget Workshop Meeting Minutes, October 28, 2026; Regular Meeting Minutes, October 7, 2026 (October 1 enrollment)
    - source: https://www.orcsd.org/departments/business-office/files/documents/Budget%20FY%2027-28/10%2028%2026%20Budget%20Workshop%20Meeting%20Minutes.pdf
@@ -481,13 +481,13 @@ Part of the Durham research (town/Durham). Gathered November 21, 2026.
    - review_by: 2027-11-21
    - place: district Oyster River Coop
    - note: Agenda: "III. PUBLIC COMMENTS (Total allotted time for public comment is 30 minutes~3 minutes per speaker) ... X. PUBLIC COMMENTS"; "Visitors should not expect a Board response to their comments or questions ... The ORCSD School Board will meet in regular session on the first and third Wednesdays of the month". Meeting Schedule page: "Watch a School Board Meeting on YouTube", "Morse Recital Hall - Oyster River Middle School". Raw: raw/money/orcsd-board-2026-11-18-backup-pages-1-11-45-47.pdf (pp. 1–2); raw/money/orcsd-board-meeting-schedule-page.txt
-9. Oyster River's 2027-28 budget calendar (October 29, 2026) sets a board budget workshop November 23 (6 p.m., high school library), the board setting the budget December 2, an SAU budget hearing December 16, town budget forums in Madbury (January 8, 9 a.m.), Durham (January 11, 7 p.m., Town Hall) and Lee (January 19, 6:30 p.m.), the petition and contract deadline January 12, the budget public hearing January 13 (snow date January 14), the deliberative session February 2 and ballot voting March 9, 2027.
-   - citation: ORCSD, Budget Process Calendar, Budget Year 2027-28 (10/29/2026)
-   - source: https://www.orcsd.org/departments/business-office/files/documents/FY28%20Proposed%20Budget/FY28%20Budget%20Schedule%20Calendar.pdf
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+9. Oyster River's 2027-28 budget calendar, revised December 9, 2026, lists town budget forums in Madbury (January 8, 9 a.m.), Durham (January 11, 7 p.m., Town Hall) and Lee (January 19, Safety Complex, 6 p.m.), the petition and contract deadline January 12, the budget and bond public hearing January 13 (snow date January 14), the deliberative session February 2 and ballot voting March 9, 2027; the board approved the budget on December 16, 2026.
+   - citation: ORCSD Budget Process Calendar 2027-28 (revised 12/09/26); ORCSD School Board, Regular Meeting Minutes, December 16, 2026 (draft)
+   - source: https://www.orcsd.org/departments/business-office/files/documents/FY28%20Proposed%20Budget/FY28%20Budget%20Schedule%20Calendar%20-Revised%2012%2009%2026.pdf
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Oyster River Coop
-   - note: Text: "November 23 Budget Workshop with Board 6:00 HS Library December 2 Regular Board Meeting Set Budget, 7:00 PM, Middle School Recital Hall December 16 Public Hearing for SAU Budget ... January 8 Town Budget Forums – Madbury Town Hall – 9:00 AM January 11 Town Budget Forum –Durham Town Hall – 7:00 PM January 12* Deadline Petition Warrant Article/Negotiated Contract Agreement January 13 Budget Public Hearing- 7:00 Middle School Recital Hall –{Snow Date January 14} January 19 Town Budget Forums – Lee Safety Complex - 6:30 PM February 2 First Session /Deliberative Session 7:00 Middle School Recital Hall March 9 Second Session /Voting by Ballot". "Town dates are subject to change." Raw: raw/money/orcsd-fy28-budget-calendar.txt
+   - note: Calendar: "January 19 Town Budget Forums – Lee Safety Complex - 6:30 PM 6:00 PM"; the district says it was updated "to reflect a change in the Town of Lee's January 19, 2027, meeting start time", so 6:00 is the new time. "January 13 Budget Public Hearing- 7:00 Middle School Recital Hall". The December 16 minutes list "January 13, 2027 – Public Budget Hearing"; the January 6 agenda gives 6:30 PM for it, so check the time. Raw: raw/update-2026-12/orcsd-budget-calendar-rev-2026-12-09.txt; raw/update-2026-12/orcsd-minutes-2026-12-16.txt; raw/update-2026-12/orcsd-budget-documents-page.txt
 10. The Oyster River board's finance committee is three board members who go through the budget line by line and meet in public before bringing options to the full board, a board member told the 2026 deliberative session; the board's 2026-27 goals include recording budget workshops, clarifying committee information on the website, posting committee minutes on time and inviting state legislators to brief the public.
    - citation: ORCSD, February 3, 2026 Deliberative Session Meeting Minutes, p. 6; School Board Regular Meeting Minutes, August 19, 2026 (Board goals)
    - source: https://www.orcsd.org/school-board/files/documents/2026-2027%20SB%20Meetings/08%2019%2026%20Regular%20Meeting/08%2019%2026%20Regular%20Meeting%20Minutes%20-%20REVISED.pdf
@@ -537,13 +537,13 @@ Part of the Durham research (town/Durham). Gathered November 21, 2026.
    - review_by: 2027-11-21
    - place: district Oyster River Coop
    - note: Page text: "The ORCSD School Board appointed Suzanne Filippone as interim superintendent for the 2026-2027 school year." Letter (transcribed from image): "Having served this district in many roles over the years, including student, parent, principal, assistant superintendent, and now interim superintendent". Raw: raw/money/orcsd-news-interim-superintendent-2026-08-10.txt; raw/money/img/orcsd-fy28-workshop-p2-interim-supt-letter.png
-4. Oyster River's search for a permanent superintendent began October 23, 2026 with internal candidates only (applications due October 30); one application came in, from the interim superintendent, and the board advanced her to interviews by a 5–0 vote on November 4, 2026; the board said an external search would begin in December 2026 if the internal search is not successful.
-   - citation: ORCSD, Superintendent Search page (updated November 19, 2026); School Board Regular and Nonpublic Meeting Minutes, November 4, 2026
-   - source: https://www.orcsd.org/school-board/superintendent-search
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+4. On December 16, 2026 the Oyster River school board voted 6–0 to hire Interim Superintendent Suzanne Filippone as superintendent for two years and six months at $195,000 a year; she was the one applicant in the internal search that began October 23, so no external search was needed.
+   - citation: ORCSD School Board, Regular Meeting Minutes, December 16, 2026 (draft); ORCSD Superintendent Search page (updated December 17, 2026)
+   - source: https://www.orcsd.org/school-board/files/documents/2026-2027%20SB%20Meetings/12%2016%2026%20Regular%20Meeting/12%2016%2026%20Regular%20Meeting%20Minutes.pdf
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Oyster River Coop
-   - note: Page text: "The School Board has begun the search process for ORCSD's next superintendent and will first consider applications from internal candidates ... Applications are due on October 30 ... If the internal search is not successful, an external search will be initiated in December 2026." Minutes: "the internal application period closed on October 30th and one application was submitted. The committee recommended Suzanne Filippone to advance to the interview process." Nonpublic minutes: "motion to move Suzanne Filippone forward as a candidate for Superintendent of Schools ... passed 5-0." Raw: raw/money/orcsd-superintendent-search-page.txt; raw/money/orcsd-board-minutes-2026-11-04.txt; raw/money/orcsd-board-2026-11-18-backup-fulltext.txt
+   - note: "Heather Smith made a motion to approve the hiring of Suzanne Filippone as Superintendent for a term of two years six months at an annual salary of $195,000" ... "Motion passed 6-0." "an internal search was initiated and resulted in one applicant, Suzanne Filippone." That no external search was needed is derived: the board had said one would follow only if the internal search failed. Raw: raw/update-2026-12/orcsd-minutes-2026-12-16.txt; Raw: raw/update-2026-12/orcsd-superintendent-search.txt
 5. For the 2026 superintendent interviews, Oyster River used a stakeholder panel of three board members, administrators, three teachers chosen by the teachers' guild, a support staff member, two parents chosen by the PTOs and Durham's police chief as community member; a public candidate forum was held November 10 (in person only, not recorded), an online feedback form ran November 9–15, and on November 18 the board finished interviews and began deliberating.
    - citation: ORCSD, Superintendent Search page (updated November 19, 2026); School Board Regular Meeting Minutes, November 4, 2026
    - source: https://www.orcsd.org/school-board/superintendent-search
@@ -572,13 +572,13 @@ Part of the Durham research (town/Durham). Gathered November 21, 2026.
    - review_by: 2027-11-21
    - place: district Oyster River Coop
    - note: Page text: "we will be conducting a comprehensive assessment of the building and its potential future needs. The findings will help inform future Capital Improvement Plan (CIP) discussions ... Service Building (33 Coe Dr, Durham) Human Resources ... District Registrar Business Office ORMS (1 Coe Dr, Durham) Superintendent's Office Student Services Director of Communications Curriculum Coordinator". The FY28 draft has $250,000 for the SAU building (district-facilities-and-capital 9). Raw: raw/money/orcsd-news-sau-relocating-2026-09-02.txt
-9. In the FY28 draft budget the district's superintendent salary is budgeted at the current $220,000 and the assistant superintendent's at a 3.5% increase, and the former SAU heading is now part of General Administration, which falls $252,310 from FY27, partly because an assistant business administrator was not hired.
-   - citation: ORCSD School Board, Budget Workshop Meeting Minutes, October 28, 2026 (draft)
-   - source: https://www.orcsd.org/departments/business-office/files/documents/Budget%20FY%2027-28/10%2028%2026%20Budget%20Workshop%20Meeting%20Minutes.pdf
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+9. Oyster River's first FY28 draft (October 2026) budgeted the superintendent's salary at the then-current $220,000; on December 16, 2026 the board set the new superintendent's salary at $195,000, and the former SAU budget heading is now part of General Administration, with the central office also voted as a separate SAU budget of $1,811,879.
+   - citation: ORCSD Budget Workshop Minutes, October 28, 2026; Regular Meeting Minutes, December 16, 2026 (drafts)
+   - source: https://www.orcsd.org/school-board/files/documents/2026-2027%20SB%20Meetings/12%2016%2026%20Regular%20Meeting/12%2016%2026%20Regular%20Meeting%20Minutes.pdf
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Oyster River Coop
-   - note: Text: "the superintendent position is based on the current $220K figure and the assistant superintendent is based on a 3.5% increase ... the SAU heading from previous years has been reclassified under General Administration ... there was a savings with not hiring an assistant business administrator and instead redirecting a portion of those funds to support district operations by hiring a program support specialist". The $252,310 is from the department summary (table oyster_river_fy28_draft_general_fund_by_area). Raw: raw/money/orcsd-budget-workshop-minutes-2026-10-28.txt
+   - note: October 28: "the superintendent position is based on the current $220K figure" and "the SAU heading from previous years has been reclassified under General Administration". December 16: "at an annual salary of $195,000" and "approve the SAU Budget per HB564 for a total amount of $1,811,879". Raw: raw/money/orcsd-budget-workshop-minutes-2026-10-28.txt; raw/update-2026-12/orcsd-minutes-2026-12-16.txt
 
 ## district-goals-and-performance-reporting: District Goals, Performance Measures and Public Reports
 

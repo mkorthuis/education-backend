@@ -157,13 +157,13 @@ This file covers what happens to Madison students after Madison Elementary Schoo
    - review_by: 2027-11-13
    - place: district Conway
    - note: Text: "may be eligible to earn Running Start college credit, which allows high school students to earn college credits (at a reduced tuition rate) transferable to many two- and four-year colleges across the country and/or articulation credit agreements with NH and Maine community and four-year colleges" and "This means if students enroll in these programs, their Career Tech courses can count for college credit. Some KHS students graduate with the equivalent of one year's worth of college credit at no cost to them." CCSNH says acceptance is up to the receiving college (library early-college-at-your-high-school 7). Raw copy: ../sau9/raw/from-jackson/khs-program-of-studies-2026-27.txt (lines 662, 2155)
-16. Madison's grades 7–12 arrangement after 2026-27 was still being negotiated in November 2026: in October 2026 the business administrator told the board that "Negotiations for Middle & High School are ongoing," and in October 2024 the board had asked the superintendent to contact the Governor Wentworth and Moultonborough districts about school choice contracts.
-   - citation: Madison School Board minutes, October 5, 2026 (approved), Budget Discussion; October 7, 2024 (approved)
-   - source: https://drive.google.com/file/d/1WyF6kj-vpCHSJ7hlH0ki2gbDXfM_8kxf/view
-   - as_of: 2026-11-13
-   - review_by: 2027-11-13
+16. Madison's grades 7–12 arrangement after 2026-27 was still being negotiated into December 2026, and on December 14 the school board voted 5-0 to approve contracts for Kennett Middle School and Kennett High School, subject to voters appropriating the money.
+   - citation: Madison School Board special meeting minutes (draft), December 14, 2026
+   - source: https://drive.google.com/file/d/17IVbDBlBQEKQbs5KJyK0t7NFjtv_HOin/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Madison
-   - note: October 5, 2026 text: "Regular Education expenses are up 11.92% due to Middle & High School costs. Negotiations for Middle & High School are ongoing." October 7, 2024 text: "The board directed Superintendent Dr. Michael Whaland to reach out to Governor Wentworth School District and Moultonborough School District regarding school choice contracts and memorandum of understanding of agreement." Conway's November 2026 discussion of a Governor Wentworth contract presented by SAU 13 is in the Conway file money-and-governance.md, fact 8. Contract terms belong to the money file. Raw copies: raw/kennett/minutes/madison-october-5-2026-public-approved-minutes.txt (line 228); raw/kennett/minutes/madison-october-7-2024-approved-minutes.txt
+   - note: Draft minutes: "Cheri Stackpole motioned to approve Kennett Middle School contract subject to appropriations"; "approve the Kennett High School contract subject to appropriations"; "The motion passed unanimously 5-0-0." Governor Wentworth and Moultonborough had also made offers. Raw: raw/update-2026-12/sb-2026-12-14-kms.txt
 
 ## district-enrichment-and-advanced-learners: Languages, Band, Choir and Acceleration at KMS for Madison Students
 

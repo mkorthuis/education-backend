@@ -150,13 +150,13 @@ This file covers Belmont Middle School (BMS, grades 5–8, 38 School Street) and
    - review_by: 2027-11-21
    - place: district Shaker Regional
    - note: Text: "This included a list of potential cuts totaling $3.1 million ... Mr. Tursi made it clear he provided the list because the Board asked for it, and not because he is in favor of such cuts"; "Principal Pope provided information and support for the 5th/6th and 7th/8th Grade Math and ELA Lab positions. Belmont Middle School is no longer a school in need of additional support (NH DOE). Mr. Pope stated these additional positions may have contributed to this improvement." The list itself is not posted on the district's FY 2027-2028 budget page (checked 2026-11-21). Raw: raw/middle/minutes-2026-11-03-Meeting.pdf (.txt).
-14. At the Shaker Regional School Board's November 10, 2026 meeting, the superintendent said a revised list of potential 2027-28 cuts would keep Belmont Middle School's 5th/6th grade math and ELA lab positions but would eliminate the two 7th/8th grade lab positions; no vote on the list appears in the minutes.
-   - citation: Shaker Regional School Board, minutes of November 10, 2026 (posted as a draft)
-   - source: https://www.sau80.org/common/pages/GetFile.ashx?key=MUZTAp27
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+14. On December 1, 2026 the Shaker Regional School Board voted unanimously in its 2027-28 budget work to eliminate two of Belmont Middle School's math and ELA lab positions; on November 10 the superintendent had described a potential cut that kept the 5th/6th grade lab positions and removed the two 7th/8th grade ones.
+   - citation: Shaker Regional School Board minutes, November 10 (draft) and December 1, 2026 (final)
+   - source: https://www.sau80.org/common/pages/GetFile.ashx?key=UIlTAvx0
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Shaker Regional
-   - note: Text: "Superintendent Tursi explained that the BMS 5th/6th Grade Math and ELA Lab positions would remain; however, the potential cut on the list being discussed tonight would eliminate the two positions at the 7th/8th Grade levels." These minutes were posted as a draft ("11.10.2026 SRSB DRAFT Public Meeting Minutes"); check the approved minutes and the 2027 warrant before relying on this. Recheck after the March 2027 school district vote. Raw: raw/middle/minutes-2026-11-10-Meeting.pdf (.txt).
+   - note: December 1: "to eliminate two of the ELA and Math Lab positions at BMS. The motion passed by unanimous vote." The motion does not name the grades. November 10 (https://www.sau80.org/common/pages/GetFile.ashx?key=MUZTAp27): "eliminate the two positions at the 7th/8th Grade levels". The budget still goes to a hearing and the March 2027 vote. Raw: raw/update-2026-12/shaker-board-minutes-2026-12-01.txt; raw/middle/
 
 ## district-technology-and-phones: Phones and Chromebooks at Belmont Middle School
 
@@ -241,13 +241,13 @@ This file covers Belmont Middle School (BMS, grades 5–8, 38 School Street) and
    - review_by: 2027-11-21
    - place: district Shaker Regional
    - note: Text: "If a student is assessed below a 2.0 proficiency level on any learning standard and in any Habits of Work, the student will be declared ineligible to participate in athletic and/or co-curricular activities until they demonstrate evidence of reaching this minimum level of proficiency"; "may not participate ... for a period of 5 school days"; "Students that do not meet the academic and independent reading expectations at the end of the school year will be declared ineligible for the start of the fall athletic program. Students are encouraged to participate in our Summer Recovery program". Dates: "Grade Report #1 October 15, 2026 ... #2 December 3, 2026 ... #3 January 26, 2027 ... #4 March 18, 2027 ... #5 May 6, 2027". Students serving detentions must finish them before practice, and suspended students may not play on those days. Policy JJIC leaves middle school eligibility to the principal. Raw: raw/middle/bms-handbook-2026-27.txt; raw/middle/policy-jjic.txt.
-5. At a November 3, 2026 budget work session, Shaker Regional's athletics director told the board that the reductions in athletics money on the superintendent's list of potential 2027-28 cuts would eliminate, among other things, all sports at Canterbury and Belmont elementary schools, all Belmont Middle School "B team" programs, the 5th and 6th grade sports programs and junior varsity sports at Belmont High; on November 10 the revised list showed a proposed athletics cut of $76,665, and no vote was recorded.
-   - citation: Shaker Regional School Board, minutes of November 3, 2026 (budget work session) and November 10, 2026 (posted as a draft)
-   - source: https://www.sau80.org/common/pages/GetFile.ashx?key=LUZTAoG7
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+5. Shaker Regional's athletics director said on November 3, 2026 that the athletics reductions then listed for 2027-28 would end elementary sports, all Belmont Middle School "B team" programs, 5th and 6th grade sports and junior varsity sports at Belmont High; the board's December 1 cuts included the athletic trainer, and no vote to end those teams appears in its November 17 or December 1 minutes.
+   - citation: Shaker Regional School Board minutes, November 3, November 10 (draft), November 17 and December 1, 2026
+   - source: https://www.sau80.org/common/pages/GetFile.ashx?key=UIlTAvx0
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Shaker Regional
-   - note: November 3: "Cayman Belyea, Athletics Director, explained what the proposed reductions in funds for Athletics would mean across the district. He stated it would eliminate all sports offered at CES and BES, all BMS B team programs, the elimination of 5th & 6th grade sports programs, and JV sports at BHS, as examples." November 10 (https://www.sau80.org/common/pages/GetFile.ashx?key=MUZTAp27, posted as a draft): "He provided details on the Athletics line which has a proposed cut of $76,665." The superintendent said he prepared the list because the board asked, not because he favors it. Check the 2027 warrant and vote. Raw: raw/middle/minutes-2026-11-03-Meeting.txt; raw/middle/minutes-2026-11-10-Meeting.txt.
+   - note: November 3 (https://www.sau80.org/common/pages/GetFile.ashx?key=LUZTAoG7): "it would eliminate all sports offered at CES and BES, all BMS B team programs, the elimination of 5th & 6th grade sports programs, and JV sports at BHS". December 1: "eliminate the Athletic Trainer position". The budget can still change before the March 2027 vote. Raw: raw/update-2026-12/shaker-board-minutes-2026-12-01.txt; raw/update-2026-12/shaker-board-minutes-2026-11-17.txt
 6. Shaker Regional policy JJI says athletics are part of the district's co-curricular program, that participation "is a privilege, not a right," that elementary and middle school athletics follow rules and procedures published by the superintendent, and that high school interscholastic athletics follow New Hampshire Interscholastic Athletic Association (NHIAA) rules.
    - citation: Shaker Regional School District Policy JJI, Athletics (amended March 27, 2008; reviewed May 21, 2012)
    - source: https://www.sau80.org/UserFiles/Servers/Server_318793/File/School%20Board/Policies/Policy%20Section%20J/JJI.pdf
@@ -318,13 +318,13 @@ This file covers Belmont Middle School (BMS, grades 5–8, 38 School Street) and
    - review_by: 2027-11-21
    - place: district Shaker Regional
    - note: Text: "This model also works for our students that may need more advanced programming. Several students work with our enrichment teacher, some take online classes and others are provided with a more rigorous program." No written procedure for testing into a higher grade's math class or a gifted program was found on the BMS site or in the handbook. The state's yearly gifted-and-talented report requirement is in Goffstown's elementary-and-special-education.md (gifted-and-talented-rules 1–3). Raw: raw/middle/annual-report-2025-26.txt (PDF page 19).
-2. Belmont Middle School's 2026-27 staff list places an enrichment teacher on its Unified Arts team, and on November 3, 2026 the board heard that the enrichment teacher shared by Belmont Elementary, Canterbury Elementary and BMS was covering a Belmont Elementary 4th grade class during a long-term leave; the principals spoke in favor of keeping the enrichment position, which was on the list of potential 2027-28 cuts.
-   - citation: Belmont Middle School 2026-27 Student & Parent Handbook, staff list p. 10; Shaker Regional School Board minutes of November 3, 2026
-   - source: https://www.sau80.org/common/pages/GetFile.ashx?key=LUZTAoG7
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+2. Belmont Middle School's 2026-27 staff list places an enrichment teacher on its Unified Arts team, a post shared with Belmont and Canterbury elementary schools that the principals asked to keep; on November 17, 2026 the School Board voted unanimously to eliminate it for 2027-28.
+   - citation: Belmont Middle School 2026-27 Student & Parent Handbook, staff list p. 10; Shaker Regional School Board minutes, November 3 and November 17, 2026
+   - source: https://www.sau80.org/common/pages/GetFile.ashx?key=TolTAuJ0
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Shaker Regional
-   - note: Handbook: "Unified Arts Team ... Enrichment". Minutes: "The BES/CES/BMS Enrichment Teacher is currently acting as a BES Grade 4 Teacher to cover for a long-term leave. The principals provided information to support keeping the Enrichment Teacher position." Check the 2027 warrant. Raw: raw/middle/bms-handbook-2026-27.txt; raw/middle/minutes-2026-11-03-Meeting.txt.
+   - note: November 17: "to eliminate the BES/CES/BMS Enrichment Teacher position for the 2027-2028 school year. The motion passed by unanimous vote." November 3 (https://www.sau80.org/common/pages/GetFile.ashx?key=LUZTAoG7): "The principals provided information to support keeping the Enrichment Teacher position." The budget still goes to the March 2027 vote. Raw: raw/update-2026-12/shaker-board-minutes-2026-11-17.txt; raw/middle/bms-handbook-2026-27.txt
 3. Shaker Regional policy IMBD lets 7th and 8th graders take advanced courses and count them toward high school graduation if the course matches the content of the related high school course and the student meets its standards, but only if the high school principal approves the course and credit before the student enrolls.
    - citation: Shaker Regional School District Policy IMBD, High School Credit for 7th and 8th Grade Advanced Course Work (adopted January 8, 2009; reviewed May 18, 2016)
    - source: https://www.sau80.org/UserFiles/Servers/Server_318793/File/School%20Board/Policies/Policy%20Section%20I/IMBD.pdf
@@ -374,13 +374,13 @@ This file covers Belmont Middle School (BMS, grades 5–8, 38 School Street) and
    - review_by: 2027-11-21
    - place: district Shaker Regional
    - note: September 22: "He mentioned he has a good candidate for World Language, however, is still searching for replacements for a Physical Education/Health Teacher and a Music Teacher." July 14: "He spoke of the challenges to fill the open World Language position, and the Music Teacher position shared between CES and BMS." April 14: "Nomination - BMS/CES Music Teacher ... The motion passed by unanimous vote." August 11: "Nomination - BMS 6th Grade Social Studies Teacher BMS/CES Music Teacher BMS Special Education Teacher ... passed by unanimous vote." October 13: "Nomination - BMS French & Spanish Teacher ... passed by unanimous vote." No music teacher nomination appears in minutes from September 22 through November 10, 2026; SAU 80's SchoolSpring job list on November 21, 2026 showed no music opening (raw/middle/schoolspring-jobs.txt). Whether the music post is now filled was not found. Raw: raw/middle/minutes-2026-04-14-Meeting.txt; minutes-2026-07-14-Meeting.txt; minutes-2026-08-11-Meeting.txt; minutes-2026-09-22-Meeting.txt; minutes-2026-10-13-Meeting.txt.
-10. On the list of potential 2027-28 cuts discussed on November 3, 2026, Belmont Middle School's world language position (which the principal said teaches both French and Spanish) and its media specialist position were among the items reviewed; on November 10 a board member noted that BMS music classes are held on the top floor of the SAU building; no vote on the cuts was recorded.
-   - citation: Shaker Regional School Board, minutes of November 3, 2026 and November 10, 2026 (posted as a draft)
-   - source: https://www.sau80.org/common/pages/GetFile.ashx?key=LUZTAoG7
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+10. On December 1, 2026 the Shaker Regional School Board voted unanimously not to fill the vacant media specialist position at Belmont Middle School; its world language position, taught in French and Spanish, was among items reviewed on November 3, and no vote to cut it appears in the November 17 or December 1 minutes.
+   - citation: Shaker Regional School Board minutes, November 3, November 17 and December 1, 2026
+   - source: https://www.sau80.org/common/pages/GetFile.ashx?key=UIlTAvx0
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Shaker Regional
-   - note: November 3: "Principal Pope answered a question regarding the BMS World Language position, stating the individual teaches both French and Spanish languages"; "Superintendent Tursi explained the duties of the BMS Media Specialist position." November 10 (https://www.sau80.org/common/pages/GetFile.ashx?key=MUZTAp27): "Ben Hill, BES Principal, stated there are no empty classrooms at BES. BMS Music classes are held on the top floor at the SAU." Check the approved minutes and the 2027 warrant. Raw: raw/middle/minutes-2026-11-03-Meeting.txt; raw/middle/minutes-2026-11-10-Meeting.txt.
+   - note: December 1: "to not fill the vacant Media Specialist position at Belmont Middle School. The motion passed by unanimous vote." November 3 (https://www.sau80.org/common/pages/GetFile.ashx?key=LUZTAoG7): "the individual teaches both French and Spanish languages". On December 1 a board member suggested cutting the BMS World Language Teacher; no motion on it is recorded. Raw: raw/update-2026-12/shaker-board-minutes-2026-12-01.txt; raw/update-2026-12/shaker-board-minutes-2026-11-17.txt
 11. Shaker Regional's 2026-27 needs assessment reports that participation in the Belmont Middle School band program rose 11% from 2024-25 to 2025-26 and that 19% of Belmont High students took band, chorus or other music classes in each of those years; stakeholders prioritized continued support for co-curriculars and the arts, such as band and robotics.
    - citation: Shaker Regional School District, 2026-2027 SRSD Comprehensive Needs Assessment, sheet "VI. Well Rounded," row 7
    - source: https://www.sau80.org/common/pages/GetFile.ashx?key=gmpQAi2X

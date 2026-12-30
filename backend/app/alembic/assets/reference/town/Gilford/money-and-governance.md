@@ -170,6 +170,13 @@ Part of the Gilford research (town/Gilford). Gathered November 21, 2026.
    - review_by: 2027-11-21
    - place: district Gilford
    - note: Page links include the capital plan, "AREA Agreement with Gilmanton", "2025 Deliberative Session & Warrant", "Monthly Financial Reports", "Budget Information" (folders 2021–2026). The 2026 folder holds "2026 Deliberative Session Handout.pdf", "CIP Projection.pdf", "MS 27 and 2026 Warrant.pdf", "Report to Voters on School Expenses.pdf" and "School Board's Proposed Budget 2026-2027.pdf". The 2026-27 monthly reports run through "October 2026 Financials.pdf". Raw: raw/money/drive-folder-listings.txt; library raw additional-data/raw/districts/batch-6/gilford-budget.txt
+16. The Gilford School Board's proposed 2027-28 budget, posted December 18, 2026, totals $34,259,738 including capital accounts, up $1,163,301 (3.5%), with a general fund of $31,918,026, the SAU budget of $906,708 shown separately, and enrollment estimated at 1,019 against 1,026 in 2026-27.
+   - citation: Gilford School District, "2027-2028 School Board's Proposed Budget"
+   - source: https://drive.google.com/file/d/14rJyAetQXuRf0TAgHB9HEYLTbU504HLN/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Gilford
+   - note: Table: "Total $33,096,437 $34,259,738 $1,163,301 3.5%"; "General Fund $31,501,027 $31,918,026"; enrollment "1126 1156 1130 1119 1127 1092 1063 1041 1026 1019" (2018-19 to 2027-28). Current-year figures have no separate SAU line, so compare the totals. The budget goes to hearing and the March 2027 vote. Raw: raw/update-2026-12/gilford-school-board-proposed-budget-2027-28.txt
 
 ## district-tax-and-state-aid: School Taxes and State Aid
 
@@ -324,13 +331,13 @@ Part of the Gilford research (town/Gilford). Gathered November 21, 2026.
    - review_by: 2027-11-21
    - place: district Gilford
    - note: Text: "The district is comprised of a grade K-4 elementary school, grade 5-8 middle school and grade 9-12 high school. Students from the neighboring community of Gilmanton also attend our high school. School district services and the Superintendent of School's offices are located at 2 Belknap Mountain Road." The page's "approximately 1150 students" figure is older than the district's October 2025 count of 1,026. Raw: raw/money/sau73-home.txt
-2. The Gilford School Board will hold a public hearing on the SAU 73 budget for 2027-28 on Monday, December 7, 2026 at 6:00 p.m. at Gilford High School; the proposed SAU budget, covering administrators' and SAU staff salaries and benefits and the SAU office, is $906,708, and the "adjusted budget" is $875,892.
-   - citation: Gilford School District, "Public Hearing Regarding SAU Administrative Budget" (news, November 20, 2026); Gilford School Board minutes, September 14, 2026
-   - source: https://sau73nh.gov/en-US
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+2. The Gilford School Board set a public hearing on the SAU 73 budget for 2027-28 for December 7, 2026; the school board's proposed budget posted on December 18 carries an SAU budget of $906,708 as its own warrant article, with an adjusted budget of $875,892 if voters reject it.
+   - citation: Gilford School District, "2027-2028 School Board's Proposed Budget" (posted December 18, 2026); board agenda for January 4, 2027
+   - source: https://drive.google.com/file/d/14rJyAetQXuRf0TAgHB9HEYLTbU504HLN/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Gilford
-   - note: Notice: "The Gilford School Board will hold a Public Hearing on the School Administrative Unit Budget for Fiscal Year 2028. The Public Hearing will be held Monday, December 7th at 6:00 p.m. at Gilford High School ... The Proposed SAU Budget is made up of the salaries and benefits for the Administrators, the salaries and benefits of the support staff for the Administrative Unit as well as general operating expenses of the SAU office. The proposed SAU Budget is $906,708 and the Adjusted Budget is $875,892." Minutes September 14, 2026: the superintendent "suggested holding the required public hearing on the proposed SAU budget prior to the December 7th school board meeting. This requirement is part of the new legislation HB 564," and asked to present the SAU budget to the Budget Committee on November 5. Rules, including the adjusted budget and the separate SAU budget article: library budget-sau-budget-vote facts 1–3. Raw: raw/money/sau73-home.html; raw/money/minutes-2026-09-14.txt
+   - note: Draft warrant: "adopt a School Administrative Unit (SAU) budget of $906,708"; "This years adjusted budget of $875,892". The January 4 agenda lists approval of the December 7 minutes, which were not posted on December 30. Raw: raw/update-2026-12/gilford-school-board-proposed-budget-2027-28.txt; raw/update-2026-12/gilford-board-agenda-2027-01-04.txt
 3. The Gilford School District is hiring a Superintendent of Schools to start July 1, 2027; applications through SchoolSpring are due December 11, 2026, and the post was listed on October 21, 2026.
    - citation: Gilford School District, "We're Hiring – Superintendent of Schools" (news item and poster, October 28, 2026); SchoolSpring, Gilford School District postings
    - source: https://sau73nh.gov/en-US

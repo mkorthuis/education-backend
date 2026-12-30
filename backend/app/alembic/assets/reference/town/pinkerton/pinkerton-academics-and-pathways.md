@@ -427,7 +427,7 @@ This file covers Pinkerton Academy's course levels and how incoming 9th graders 
    - place: district Pinkerton Academy
    - note: Text: "Additional points are added to earned grades in designated academic classes in English, Social Studies, Mathematics, Science, and World Language classes along with the Advanced Placement Fine Arts and CTE classes. All other courses are unweighted"; "Career and Technical Education Concentration- Complete a Career and Technical Education Program, earning a grade of 90% or higher in each course." The GPA factors are Honors/AP 9, A level 6, B level 3 and others 0; how much weight CTE courses get is not stated. Raw copy: raw/academics/pinkerton-catalog-2026-27.txt (PDF pages 31, 35).
 
-19. Pinkerton holds a Career Awareness Program (CAP) Night for 8th graders and current students and their families, on November 19, 2026, with displays from CTE and JROTC and talks by current CTE students, and its CTE office points students to NH Construction Career Days each October.
+19. Pinkerton's Career Awareness Program (CAP) Night for 8th graders and current students and their families was scheduled for November 19, 2026, with displays from CTE and JROTC and talks by current CTE students, and its CTE office points students to NH Construction Career Days each October.
    - citation: Pinkerton Academy, CTE Events page; Current 8th Graders page
    - source: https://www.pinkertonacademy.org/academics/departments/career-technical-education/events
    - as_of: 2026-11-15

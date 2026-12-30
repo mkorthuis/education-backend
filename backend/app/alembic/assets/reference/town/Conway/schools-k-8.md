@@ -319,13 +319,13 @@ This file covers the Conway School District's own schools below high school: Pin
    - review_by: 2027-11-13
    - place: district Conway
    - note: Minutes text: "we had 5th graders to do a tour, we've done trips to the middle school so that will help transition our current 5th to 6th. We've been to Freedom and Madison and those students will come to tour the building in the next couple of weeks – they will be our incoming 7th graders." Newsletter: "our Camp Cody team field trips, where students spent time in nature, built teamwork skills, and got to know one another as we came together as new teams, including our incoming Grade 6 students and new friends from Freedom and Madison." Raw copies: raw/schools/minutes/conway-sb-minutes-2025-05-27.txt; ../sau9/raw/sau9/sau9-fall-annual-report-2025-26.txt
-8. In November 2026 Conway board members discussed the possibility that SAU 13 towns might stop sending students to KMS: a member reported that SAU 13 had presented a tuition contract with Governor Wentworth, another understood Madison planned to present Conway's offer to its community, and members disagreed on how much tuition income to budget.
-   - citation: Draft minutes of the Conway School Board special meeting (budget review), November 5, 2026
-   - source: https://drive.google.com/file/d/1nnBOX0aNn_Toc_nQQllAc-taAjVlwl6T/view
-   - as_of: 2026-11-13
-   - review_by: 2027-11-13
+8. Whether SAU 13 students will keep coming to Kennett Middle School after 2026-27 was partly answered in December 2026: Madison's board voted 5-0 on December 14 to approve a Kennett Middle School contract, subject to voters' funding, while Tamworth's board chair said on December 15 that Madison was no longer considering sending middle school students to Tamworth; Freedom had not chosen.
+   - citation: Madison School Board special meeting minutes (draft), December 14, 2026; Tamworth School Board minutes (draft), December 15, 2026
+   - source: https://drive.google.com/file/d/17IVbDBlBQEKQbs5KJyK0t7NFjtv_HOin/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Conway
-   - note: Draft minutes: "Randy Davison stated that if SAU #13 towns do not send to KMS, the Conway sixth grade costs will not need to be separate. ... He stated that on Monday night, SAU #13 presented a tuition contract with Governor Wentworth. Megan Beckwith stated that she feels it is appropriate for a district to present multiple options to their communities. It is her understanding that Madison plans to present Conway's offer to their community". These are draft minutes and statements at a meeting; no SAU 13 decision was found. Raw copy: raw/schools/minutes/conway-sb-minutes-2026-11-05-draft.txt
+   - note: Madison draft: "Cheri Stackpole motioned to approve Kennett Middle School contract subject to appropriations"; "The motion passed unanimously 5-0-0". Tamworth draft (https://drive.google.com/file/d/1vHwjeuSKUoP01zbX1Xf5SWeoDX9UHmVb/view): "Madison School District is no longer considering sending middle school students to Tamworth." In November Conway board members had discussed the possibility that SAU 13 towns would stop sending. Raw: raw/update-2026-12/madison-sb-2026-12-14-draft.txt; raw/update-2026-12/tamworth-sb-2026-12-15-middle.txt
 9. Conway keeps grade 6 in a separate budget unit from KMS's grades 7–8 because the sending towns' tuition covers grades 7–8, and the finance director said shared KMS costs such as fuel are split in proportion to student numbers.
    - citation: Draft minutes of the Conway School Board special meeting (budget review), November 5, 2026
    - source: https://drive.google.com/file/d/1nnBOX0aNn_Toc_nQQllAc-taAjVlwl6T/view

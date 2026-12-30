@@ -105,13 +105,13 @@ This file covers Hinsdale Elementary School (HES, preschool to grade 5) and the 
    - review_by: 2027-11-22
    - place: district Hinsdale
    - note: Text: "2025-2026 budget $15,469,017 compared to the 2026-2027 budget $15,068,262 which is a decrease of $400,755 or -2.59%. Those numbers do not include transfers, which are food services and grants." The same minutes print Article One as "$15,967,262"; the January 22, 2026 board minutes give the article as $15,068,262 (raw/elementary/minutes/HSD-Minutes-1-22-2026-.txt). Flagged for agent 4. Raw: raw/elementary/minutes/2026-HSD-Annual-Meeting-Minutes.txt
-8. As of its November 10, 2026 meeting, the Hinsdale School Board had scheduled budget meetings for 2027-28 on December 14, 17 and 21, 2026; the public minutes from August 2025 through November 10, 2026 do not mention a $1.6 million cut, though the board discussed an expected decrease in state adequacy aid on September 1, 2026.
-   - citation: Hinsdale School Board minutes, November 10, 2026 (draft) and September 1, 2026
-   - source: https://www.hnhsd.org/wp-content/uploads/2026/11/HSD-Minutes-11-10-2026-Draft-.pdf
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+8. Hinsdale's superintendent put the district's 2027-28 budget gap at about $1.63 million in November 2026 and at about $1.9 million, a reduction of nearly 12%, in December; the school board held budget work sessions on December 14, 17 and 21, mostly in non-public session, and set another for January 4, 2027, and no list of cuts to classes or staff was in the December minutes.
+   - citation: MyKeeneNow, November 20, 2026; Hinsdale Superintendent's Report, December 9, 2026; school board budget work session minutes (draft), December 14, 17 and 21, 2026
+   - source: https://www.hnhsd.org/wp-content/uploads/2026/12/Hinsdale-School-District-12-9-2026.pdf
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Hinsdale
-   - note: November 10: "The Board scheduled Budget Meetings for: Monday, Dec. 14th, 5:00 PM; Thursday, Dec. 17th, 5:00 PM; Monday, Dec. 21st, 5:00 PM." September 1, 2026: "Discussed the anticipated decrease in adequacy funding from the state" (raw/elementary/minutes/HSD-Minutes-9-1-2026-.txt). On September 9, 2026 the business administrator "Anticipates a tax decrease on the school side" (raw/elementary/minutes/HSD-Minutes-9-9-2026-.txt). Searched all 2025-2026 public minutes for "1.6", "million", "cut", "reduction" and "RIF". Raw: raw/elementary/minutes/HSD-Minutes-11-10-2026-Draft-.txt
+   - note: Report: "The district is facing a projected budget gap of approximately $1.9 million for the 2027–2028" and "nearly 12% reduction". News (the only source for the November figure): "leaving a projected shortfall of approximately $1.63 million." December 21: "Scheduled a Budget Meeting for January 4, 2027". Raw: raw/update-2026-12/superintendent-report-2026-12-09.txt; raw/update-2026-12/mykeenenow-budget-gap-2026-11-20.txt; raw/update-2026-12/minutes-2026-12-14.txt; raw/update-2026-12/minutes-2026-12-17.txt; raw/update-2026-12/minutes-2026-12-21.txt
 9. At the February 17, 2026 budget forum a resident asked how the proposed decreases would affect Hinsdale Elementary class sizes, and the principal "shared the class size projections and the resulting number of classes"; a budget committee member said the committee had not asked for staffing decreases, and the board had cut another $32,000 at the committee's request.
    - citation: Hinsdale School Board Public Budget Forum minutes, February 17, 2026
    - source: https://www.hnhsd.org/wp-content/uploads/2026/03/HSD-Public-Budget-Forum-Minutes-2-17-2026-.pdf

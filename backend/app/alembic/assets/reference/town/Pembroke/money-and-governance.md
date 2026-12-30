@@ -467,6 +467,13 @@ Part of the Pembroke research (town/Pembroke). Gathered November 21, 2026.
    - review_by: 2027-11-21
    - place: district Pembroke
    - note: Warrant: "establish a Tuition Expendable Trust Fund under the provisions of RSA 198:20-c for the purpose of covering future unanticipated tuition costs for students attending elementary or high school in and out of district". Minutes (OCR): "ARTICLE #5 ADOPTED ... ARTICLE #6 ADOPTED". December 9, 2025 minutes: "Tuition Expendable Trust - regarding Open Enrollment to act as buffer for catastrophic tuition due to unpredictability." Minutes: https://drive.google.com/file/d/17cs20cw0tibRZ4zNQKrI6gL8Cvk8kXNW/view. Raw: raw/money/public-hearing-packet-2026-27.txt; raw/money/sd-meeting-minutes-2026-ocr.txt; raw/money/board-minutes-2025-12-09.txt
+16. Pembroke Academy is one of five high schools Pittsfield was considering for its grades 9–12 students from 2027-28, after Pittsfield voters ended their high school program on December 17, 2026; no agreement had been announced by December 30, and Pittsfield's voters were to decide on one in March 2027.
+   - citation: Concord Monitor, "In a bittersweet decision, Pittsfield votes to end its high school program", December 18, 2026 (news)
+   - source: https://www.concordmonitor.com/2026/12/18/in-a-bittersweet-decision-pittsfield-votes-to-end-its-high-school-program/
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Pembroke
+   - note: "voted 183-101 to discontinue Pittsfield’s high school and send students in grades 9-12 to another school district." "The five schools the district is currently considering are Coe-Brown Northwood Academy, Prospect Mountain High School, Pembroke Academy, Concord High School and Merrimack Valley High School." "the board will bring an agreement in front of voters in March." News is the only source read. Raw: raw/update-2026-12/pittsfield-monitor-2026-12-18.txt
 
 ## pembroke_academy_budgeted_tuition_students_2026_27: Pembroke Academy Students Budgeted by Sending Districts, 2026-27
 

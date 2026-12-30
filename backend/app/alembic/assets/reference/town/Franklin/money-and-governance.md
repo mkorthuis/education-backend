@@ -221,6 +221,20 @@ Part of the Franklin research (town/Franklin). Gathered November 21, 2026.
    - review_by: 2027-11-21
    - place: district Franklin
    - note: Guidance footnote: "As used here, "school district" includes a municipality whose school district budget is a component of its municipal budget. For those municipalities, DRA still calculates a school district tax rate which is expressed as a separate component of the property tax bill." Guidance: "For March 2026, the published rate of inflation is 3.6%." Site data: Franklin 1,947 yes, 1,169 no (62.50%), not official. On October 19, 2026 the School Board voted unanimously "to take a general stance to not supporting question 2." How the two caps interact was not addressed in any Franklin source found. Raw: raw/money/school-board-packet-2026-11-16.txt (pages 10, 17–20); raw/money/city-fy27-adopted-budget.txt (PDF page 123)
+16. Franklin's tax rate approved by the NH Department of Revenue Administration for 2026 is $18.03 per $1,000 of assessed value, up from $17.63 (2.2%), the city manager reported on December 7, 2026.
+   - citation: Franklin City Council minutes, December 7, 2026 (draft), City Manager report
+   - source: https://franklinnh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=466,plainText=false)
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: town Franklin
+   - note: Text: "The NH Department of Revenue Administration approved a tax rate of $18.03 per thousand, up from $17.63 (a 2.2% increase). Bills are expected to go out by Friday". The school part of the rate is not given. Raw: raw/update-2026-12/council-minutes-2026-12-07-draft.txt
+17. Franklin's school business administrator told the School Board on November 16, 2026 that the state's estimate of adequacy aid for FY2028 is $1,311,819 below FY2027, $1,408,112 with a lower statewide education property tax, and that budgeting at 95% of the estimate would take off $339,351 more, $1,747,463 in all; the school budget then showed a $138,547 deficit.
+   - citation: Franklin School Board minutes, November 16, 2026 (draft, in the December 21 board packet), Financial Report
+   - source: https://franklinnh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=473,plainText=false)
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Franklin
+   - note: Text: "The estimate reflects a $1,311,819 reduction from what we are receiving for FY27."; "for a total of $1,408,112 reduction. If we decide to go with the 95% of the estimate to budget from then, we are looking at an additional reduction of $339,351"; "That would bring the total reduction down to $1,747,463 for next year."; "The budget currently reflects a $138,547 deficit." On December 7 the superintendent said the district would receive $80,572 more in special education aid than reported before. Raw: raw/update-2026-12/school-board-packet-2026-12-21.txt; raw/update-2026-12/council-minutes-2026-12-07-draft.txt
 
 ## district-budget-and-cost: School Budget, Costs and Pay
 
@@ -354,6 +368,13 @@ Part of the Franklin research (town/Franklin). Gathered November 21, 2026.
    - review_by: 2027-11-21
    - place: district Franklin
    - note: Text: "Superintendent LeGallo described six areas in which the School District's current tax-cap budget does not meet the state's Education 306 minimum standards: library media specialist services (reduced from one district-wide position to none), a reading specialist (previously shared between two schools, now eliminated), a computer teacher, and art and music positions ... He stated the District files annual compliance reports with the state Department of Education and has not been cited for deficiencies to date, and that the high school has been on accreditation probation for approximately ten years due to budget-related deficiencies". The accrediting body (NEASC) visited in November 2026 (district-school-results-compared 3). Raw: raw/money/council-minutes-2026-07-21.txt (page 5)
+19. On December 7, 2026 Franklin's superintendent told the City Council that the school district would get $80,572 more in special education aid than previously reported, covering most of the FY2027 fund balance shortfall, and that high school football had been cancelled for lack of players, freeing that money for new basketball coaching posts.
+   - citation: Franklin City Council minutes, December 7, 2026 (draft), School Board Update
+   - source: https://franklinnh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=466,plainText=false)
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Franklin
+   - note: Text: "The district will receive $80,572 more in special education aid than previously reported, covering most of the FY27 fund balance shortfall."; "Superintendent LeGallo said high school football was cancelled for lack of players, freeing those funds." Raw: raw/update-2026-12/council-minutes-2026-12-07-draft.txt
 
 ## district-classrooms-and-staff: Classrooms, Grade Groupings and Staff
 
@@ -634,13 +655,13 @@ Part of the Franklin research (town/Franklin). Gathered November 21, 2026.
    - review_by: 2027-11-21
    - place: district Franklin
    - note: Text: "State Assessment Scores: Our spring assessment scores have been released and I have provided them to you. Our students continue to struggle in math and reading in comparison to state averages. Accountability designations have not yet been released but I anticipate that all 3 schools will continue to be designated as schools in need of improvement." The site has the scores by school. Raw: raw/money/council-minutes-2025-11-03.txt (page 7)
-2. In November 2026 Franklin's superintendent reported that Paul A. Smith School had been removed from the state's Comprehensive School Improvement (CSI) list and was in good standing for the next three-year cycle based on the latest state tests, that Franklin Middle School had been re-identified as a CSI school, and that the high school's status was not yet known.
-   - citation: Superintendent's Update to the Franklin School Board, November 16, 2026, item 8
-   - source: https://franklinnh.portal.civicclerk.com/event/223/files
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+2. In November 2026 Franklin's superintendent reported that Paul A. Smith School had been removed from the state's Comprehensive School Improvement (CSI) list and was in good standing for the next three-year cycle, that Franklin Middle School had been identified again as a CSI school, and that Franklin High School had been removed from Targeted Improvement status and was in good standing.
+   - citation: Franklin School Board minutes, November 16, 2026 (draft, in the December 21 board packet)
+   - source: https://franklinnh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=473,plainText=false)
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Franklin
-   - note: Text: "School Accountability: I am pleased to share that Paul A. Smith Elementary School has been removed from the Comprehensive School Improvement list and is in good standing for the next 3 year cycle based on the last state testing results. The Middle School has been reidentified as a CSI school. We are waiting to hear the status of Franklin High School." CSI is the federal accountability label for a state's lowest-performing schools; NH DOE's own list was not checked. Raw: raw/money/school-board-packet-2026-11-16.txt (page 13)
+   - note: Text: "Paul A. Smith Elementary School has been removed from the Comprehensive School Improvement list and is in good standing for the next 3- year cycle"; "The Middle School has been reidentified as a CSI school. Franklin High School has been removed from Targeted Improvement status and is in good standing." CSI is the federal accountability label for a state's lowest-performing schools; NH DOE's own list was not checked. Raw: raw/update-2026-12/school-board-packet-2026-12-21.txt
 3. Franklin High School had its ten-year accreditation visit in November 2026; the superintendent reported that the visiting team commended its "strong culture and climate and student connectedness to staff" and that "lack of resources continue to be an area of concern for the visiting team."
    - citation: Superintendent's Update to the Franklin School Board, November 16, 2026, item 7
    - source: https://franklinnh.portal.civicclerk.com/event/223/files
@@ -662,13 +683,13 @@ Part of the Franklin research (town/Franklin). Gathered November 21, 2026.
 - question_type: help
 - description: Private, charter and other schools families in a town use, with distance and tuition, and EFA use
 
-1. Franklin's updated Open Enrollment Plan, on the School Board's November 16, 2026 agenda, makes Franklin High, Franklin Middle and Paul A. Smith schools open enrollment schools for 2026-27 and 2027-28, accepting up to 5 outside students per grade (K–12) chosen "on the basis of high academic achievement and aptitude," with no transportation, the sending district paying 80% of Franklin's average cost per pupil and all special education costs, and "no more than zero (0%)" of Franklin's own residents allowed to attend open enrollment schools elsewhere.
-   - citation: SAU 18, Franklin School District Open Enrollment Plan (pursuant to RSA 194-D), draft for the November 16, 2026 board vote
-   - source: https://franklinnh.portal.civicclerk.com/event/223/files
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+1. Franklin's School Board adopted an Open Enrollment Plan on November 16, 2026 and then amended it to include the elementary school, so that the district could accept up to five students per grade, K–12, from other towns; the City Council, which must also approve it, set a public hearing for January 4, 2027.
+   - citation: Franklin City Council minutes, December 7, 2026 (draft); Franklin School District Open Enrollment Plan (November 2026)
+   - source: https://franklinnh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=466,plainText=false)
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Franklin
-   - note: Text: "(1) The Franklin School District will accept up to 5 students per grade K-12 under this Open Enrollment Plan ... (4) Neither the sending school district nor the Franklin School District shall be obligated to provide transportation services ... (6) The Franklin School District will select pupils on the basis of high academic achievement and aptitude ... (8) ... the pupil's resident district shall pay to the Franklin School District 80% of the district's average cost per pupil ... (10) ... the Franklin School District has determined that no more than zero (0%) of the then current resident pupils shall be allowed to attend open enrollment school outside of the Franklin School District". Superintendent's update: "Once the Board approves the updated plan, I will submit it to the City Council for their approval and then submit to the New Hampshire Department of Education." The board's vote was after this check. State rules: library open-enrollment-status 1–7. Raw: raw/money/school-board-packet-2026-11-16.txt (pages 12, 15–16)
+   - note: Text: "The School Board passed an amended Open Enrollment Plan that extends open enrollment to the elementary school. The district could accept up to five students per grade, K–12, from other towns."; "A public hearing on Resolution 13-27 will be held on January 4, 2027." The November 16 draft plan (https://franklinnh.portal.civicclerk.com/event/223/files) had the sending district pay 80% of Franklin's average cost per pupil and all special education costs, with no transportation. Raw: raw/update-2026-12/council-minutes-2026-12-07-draft.txt; raw/money/
 2. Franklin's superintendent told the City Council in November 2025 that under open enrollment a sending district pays 80% of its average tuition, which "for Franklin would mean $17,170.95 per student," and that in July 2025 the State Board of Education had determined that a district does not have to vote to adopt open enrollment "to be responsible for the tuition of its students to other schools and districts"; in October 2026 the business administrator said the district had no open enrollment restrictions for elementary grades, so it would pay 80% of its cost per pupil for any elementary student who went to another district.
    - citation: City Council minutes, November 3, 2025 (Superintendent's report, "Concept Corner: Open Enrollment"); School Board minutes, October 19, 2026, Item 10.1
    - source: https://franklinnh.portal.civicclerk.com/event/40/files

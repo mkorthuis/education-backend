@@ -319,13 +319,13 @@ Covers Pittsfield Middle High School (PMHS) for agent 2's questions: middle scho
    - review_by: 2027-11-22
    - place: district Pittsfield
    - note: Text: "Students who have 10 or more unexcused absences (habitual truancy) for a full year course, 5 or more for a half-year course will have an AF (Attendance Failure) indicated on their report card. The student may still earn credit for the class as long as they are passing all competencies." "(GPA is applicable to High School only)". Raw: raw/middle/pages/pmhs-handbook-2026-27.pdf.txt (pages 17–18, 57)
-8. On November 12, 2026 the Pittsfield policy committee reviewed attendance policy JH, its three procedures and the police agreement, added language from Concord's policy on attendance-incentive programs that reward good or improved attendance, and sent JH to the board for a December 3, 2026 vote.
-   - citation: Pittsfield School Board Policy Committee minutes, November 12, 2026
-   - source: https://sau51.org/board/wp-content/uploads/sites/2/2026/11/11.12.26-Policy-Committee-Minutes.pdf
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+8. On December 3, 2026 the Pittsfield School Board approved, 5 to 0, a revised attendance policy JH that adds strategies for reducing chronic absence and an attendance incentive, balancing encouragement with consequences.
+   - citation: Pittsfield School Board draft minutes, December 3, 2026 (Policies, second reading)
+   - source: https://sau51.org/board/wp-content/uploads/sites/2/2026/12/Dec-3-2026-DRAFT-School-Board-minutes.pdf
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Pittsfield
-   - note: Text: "We reviewed our student attendance policy- JH and the accompanying R (1,2,3) and JH MOU. We added language from Concord's policy relative to attendance-incentive programs at school sites that reward and celebrate good attendance and significant improvements in attendance. JH will be brought to the Dec. 3rd board meeting as a Second Reading for adoption." The committee also listed JH under HB 1573 (2026) for an update when NHSBA revises its model. Raw: raw/middle/board/policy-committee-2026-11-12.txt
+   - note: "JH, student attendance: The revision adds strategies for reducing chronic absenteeism and an attendance incentive, balancing encouragement with consequences. The board approved it as amended". Raw: raw/update-2026-12/board-minutes-2026-12-03-draft.txt
 
 ## research-chronic-absence: What Happens When Students Are Chronically Absent, and What Helps?
 
@@ -416,13 +416,13 @@ Covers Pittsfield Middle High School (PMHS) for agent 2's questions: middle scho
    - review_by: 2027-11-22
    - place: district Pittsfield
    - note: May 7: "approve 3 safety and security projects: the PMHS Push-Arm Exterior Door Alarms at an estimated cost of $12,000; the Rekeying of PMHS Interior and Exterior Doors at an estimated cost of $30,000; and Technology Building Fob Access, Video Intercom, and Door Monitoring System at an estimated cost of $10,000 granted to Oak Security. The projects are covered by Safety grant money." June 25 (https://www.sau51.org/download/06.25.26-Special-School-Board-meeting-minutes.pdf): "$86,544 to replace perimeter doors at PMHS"; also PES access controls/vestibules $3,700, PES playground fence $23,875.00 and PES push-arm alarms $7,432.32. October 1: PES exterior and vestibule doors "for an amount not to exceed $74,255". Raw: raw/middle/board/sb-minutes-2026-05-07.txt; sb-special-minutes-2026-06-25.txt; sb-minutes-2026-10-01-draft.txt
-3. By the Pittsfield facilities committee's October 28, 2026 report, the PMHS rekeying and the former SAU/technology building security upgrade were complete, the PMHS exterior door replacement was "nearly completed," and the PMHS push-arm door alarms were awaiting the door work.
-   - citation: Pittsfield School Board Facilities Committee Meeting Summary Report, October 28, 2026, item 5, "SAFE grant projects status"
-   - source: https://sau51.org/board/wp-content/uploads/sites/2/2026/11/Facilities-Meeting-Summary-report-10-28-2026.pdf
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+3. By the Pittsfield facilities committee's November 24, 2026 report, the PMHS rekeying, the former SAU/technology building security upgrade and one PMHS project by Integrated Door Solutions were complete, while the PMHS push-arm door alarms were still waiting for the door work.
+   - citation: Pittsfield School Board Facilities Committee Meeting Summary Report, November 24, 2026, item 1
+   - source: https://sau51.org/board/wp-content/uploads/sites/2/2026/11/Facilities-Meeting-Summary-report-11-24-2026.docx.pdf
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Pittsfield
-   - note: Text: "PMHS 1- Integrated Door Solutions has made significant progress-nearly completed, including follow-up for adjustments"; "PMHS 4- Push-arm door alarms- awarded to Oak Security- waiting until door slab and exterior door replacement work is completed- Invoice sent on 10/29/2026"; "PMHS 5- Rekeying building- Oak Security- Completed"; "Former SAU/Tech Bldg- Security upgrade-Oak Security- Completed". The report does not say whether the systems have been tested. Raw: raw/middle/board/facilities-2026-10-28.txt
+   - note: "PMHS 1- Integrated Door Solutions- Completed"; "PMHS 4- Push-arm door alarms- awarded to Oak Security- waiting until door slab and exterior door replacement work is completed- Invoice sent on 10/29/2026"; "PMHS 5- Rekeying building- Oak Security- Completed". Raw: raw/update-2026-12/facilities-committee-2026-11-24.txt
 4. At Pittsfield Elementary School, the Safe Grant push-arm door alarms and playground fence were complete by October 28, 2026, and the exterior door replacement was approved to be done outside school hours, as far as possible before the holidays.
    - citation: Pittsfield School Board Facilities Committee Meeting Summary Report, October 28, 2026; School Board minutes (draft), November 5, 2026, "Facilities and CIP Updates"
    - source: https://sau51.org/board/wp-content/uploads/sites/2/2026/11/Facilities-Meeting-Summary-report-10-28-2026.pdf

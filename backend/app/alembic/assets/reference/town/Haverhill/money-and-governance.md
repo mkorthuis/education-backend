@@ -226,20 +226,20 @@ Several facts cite the first version ("Draft # 1") of the FY2028 budget, which t
    - review_by: 2027-11-22
    - place: district Haverhill Cooperative
    - note: Text: "Cuts to classroom, student support and administrative staff, and athletic director position / Reduction in access to CTE programming / Elimination of programs not required by NH state education regulations, such as / Before and after school programs / Reduction in athletic programming, especially middle school athletics / Reduction in co-curricular activities / Family & Consumer Science / Universal preschool programming". This is a list of possibilities written before the vote, not a decision; paraeducators, library aides, art and music are not named. A board member said at the October 14 hearing that "it is difficult to determine what cuts would need to be made, though they could be significant." Transcribed from image. Raw: raw/money/packets/hcsb-2026-10-14-packet-hb1300-finance-supt.ocr.txt; raw/money/minutes/hcsb-2026-10-14-minutes.txt.
-11. As of the November 9, 2026 meeting, Haverhill Cooperative had not decided any FY2028 cuts: its facilities director listed items he did not want cut to keep the budget under the cap, the superintendent said a "cut" list might be revisited in the spring if money remained, and a board member suggested a separate meeting just for the budget.
-   - citation: Haverhill Cooperative School Board minutes, November 9, 2026
-   - source: https://drive.google.com/file/d/195GXD8d7I-DLhbhsHq3PVWB_fKmRFohG/view
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+11. On December 7, 2026 Haverhill Cooperative's business administrator reported a FY2028 tax levy cap of $11,518,334, about $450,000 more room than before; the school board restored two full-time-equivalent positions, voted to collapse two bus routes (about $142,000 in savings) and kept the rest of the draft budget without cutting more positions for now.
+   - citation: Haverhill Cooperative School Board minutes, December 7, 2026
+   - source: https://docs.google.com/document/d/1FPXgGsw_wfoAdPDS0vQ9SMx0GUXx1qmu43x0USeRDR4/edit
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Haverhill Cooperative
-   - note: Text: "Highlighted things he would like to not see get cut based on keeping the budget under the cap. D. Fox noted that in the spring it may be possible to revisit a 'cut' list if there are funds still available"; "S. Brown noted it may be a good idea to have a separate board meeting strictly for the budget." The next meeting was set for November 30 at 6:30 PM at Woodsville High. A resident's budget suggestions handed out at the meeting (pages 6–21 of the posted file) are scanned and were not read. Raw: raw/money/minutes/hcsb-2026-11-09-minutes.pdf, .txt.
-12. Superintendent Dolores Fox told the SAU 23 board in October 2026 that, with Question 2 and HB 564 pending, it should not approve salary increases until budgets are approved, and SAU 23 was hiring a part-time receptionist instead of filling its office manager position "due to HB1300 question."
-   - citation: SAU 23 School Board minutes, October 29, 2026
-   - source: https://docs.google.com/document/d/1lxbdQrxJnivvUQZD5ACnIuTxktuXT_q9tGQG1f1NAOI
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+   - note: Minutes: "The FY28 tax levy cap was reported as $11,518,334.00, resulting in approximately $450,000 in additional budget capacity"; "Brown moved to collapse two bus routes ... approximately $142,000 identified as a budget reduction"; "Robinson moved to add two full-time equivalent (FTE) positions back into the budget. Daniels seconded. The motion passed unanimously"; "Brown recommended keeping the budget as presented and not reducing additional positions at that time." Superintendent said the state would advise in March whether the district was under or over the cap. On November 30 the board had reviewed possible cuts, including middle school sports ($98,258). Raw: raw/update-2026-12/hcsb-2026-12-07.txt; raw/update-2026-12/hcsb-2026-11-30.txt
+12. On December 16, 2026 the SAU 23 board adopted its 2027-28 budget 8-1, with one recusal, after removing the social worker position and a requested technology position; the budget carries no salary increases for SAU staff and was described as about $150,000 below the year before.
+   - citation: SAU 23 Board meeting minutes, December 16, 2026
+   - source: https://docs.google.com/document/d/1xw0_X1ZhzW2bXr_e37Of510H28rgtb_pDt2G-4Z3mcA/edit
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: sau 23
-   - note: Text: "Supt Fox recommended that with Ballot Question #2 and Hb564 that the board not approve salary increases until after budget approval"; "Supt Fox will be advertising for a part-time receptionist to assist with clerical duties in the office instead of filling the Office Manager position at this time due to HB1300 question." Raw: raw/money/minutes/sau-2026-10-29-minutes.txt.
+   - note: Minutes: "Social Worker position removed from the budget"; "The current proposed budget does not include salary increases for SAU staff"; "Current proposed budget is $150K less than the previous year budget"; "Motion carries: 8 Yes, 1 No, 1 Recusal"; public input: "Requested addition to IT department has been removed from current budget draft. SAU Office receptionist/assistant position remains at part-time." Raw: raw/update-2026-12/sau23-2026-12-16.txt
 13. In 2025-26 Haverhill Cooperative's building operations, grounds and equipment ran about $241,000 over budget and special education transportation about $30,000 over, but the year ended with a $106,710 surplus because salaries and benefits came in about $581,000 under budget, partly from unfilled positions.
    - citation: Haverhill Cooperative School District Financial Summary, June 30, 2026 (August 10, 2026 board packet)
    - source: https://drive.google.com/file/d/1ttMdrn1UHZWXhKnDutYjrIPrbmQIYg16/view
@@ -310,13 +310,13 @@ Several facts cite the first version ("Draft # 1") of the FY2028 budget, which t
    - review_by: 2027-11-22
    - place: sau 23
    - note: Text: "Superintendent Salary Bath $ 17,261 12.79% Benton $ 2,634 1.95% Haverhill Cooperative $ 87,779 65.02% Piermont $ 12,849 9.52% Warren $ 14,476 10.72% TOTAL $135,000"; "Business Administrator Salary ... Haverhill Cooperative $ 78,248 65.02% ... TOTAL $120,342". For FY2024 the salaries were $142,768 and $115,713, with Haverhill at 64.17%. Raw: raw/money/reports/hcsd-annual-report-2025-excerpt.txt; raw/money/reports/haverhill-town-report-2024-school-district-pages.txt.
-6. Because SAU 23's voters across its five towns approved the 6% SAU cap, SAU 23's central office spending is limited from FY2028, and in October 2026 Superintendent Dolores Fox told the SAU board there was "no general consensus or guidance from the state" on whether 6% is measured against the districts' budgets or appropriations.
-   - citation: SAU 23 School Board minutes, October 29, 2026
-   - source: https://docs.google.com/document/d/1lxbdQrxJnivvUQZD5ACnIuTxktuXT_q9tGQG1f1NAOI
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+6. Because SAU 23's voters across its five towns approved the 6% SAU cap, SAU 23's central office spending is limited from FY2028; a December 10, 2026 budget note put central office expenses subject to the cap at $1,289,566, $405,491 below the maximum.
+   - citation: SAU 23 board packet, December 16, 2026, FY2028 budget assumptions
+   - source: https://drive.google.com/file/d/1gid744YP8frvvFp_zmnduaPgwOWBcKYa/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: sau 23
-   - note: Text: "Discussion around the possibility that board interpretation of the 6% cap amoutn presented in HB1300 was inaccurate. Supt Fox shared that some interpretations of the RSA use the budget and not appropriations, but there is no general consensus or guidance from the state." The SAU-wide vote result is in the site's data. What the cap covers (central office functions, not school-based staff, special education or transportation): library budget-hb-1300-school-tax-cap fact 7. Raw: raw/money/minutes/sau-2026-10-29-minutes.txt.
+   - note: Packet, December 10 entry: "Central Office expenses subject to the 6% cap is $1,289,566, $405,491 below the max. Updated for MS-22 R report from DRA." In October the superintendent had said there was no guidance on whether 6% is measured against budgets or appropriations (https://docs.google.com/document/d/1lxbdQrxJnivvUQZD5ACnIuTxktuXT_q9tGQG1f1NAOI). Raw: raw/update-2026-12/sau23-packet-assumptions.txt
 7. SAU 23's superintendent told its board in October 2026 that technology support could be argued to be classroom support outside the 6% cap, and that the French Pond and King Street programs, which NH DOE treats as Haverhill Cooperative programs, are paid for by tuition; Haverhill's assessment is 6.8% of its own FY2027 general fund, but the cap compares SAU central office costs with all five districts' appropriations.
    - citation: SAU 23 board minutes, October 29 and August 26, 2026; 2025 annual report, budget summary
    - source: https://docs.google.com/document/d/1lxbdQrxJnivvUQZD5ACnIuTxktuXT_q9tGQG1f1NAOI
@@ -527,20 +527,20 @@ Several facts cite the first version ("Draft # 1") of the FY2028 budget, which t
 - question_type: governance_money
 - description: School board elections and meetings, how residents and tuition towns can give input, and remote or recorded meetings
 
-1. The Haverhill Cooperative School Board's 2026-27 schedule puts its FY2028 budget hearing on Monday, February 1, 2027 at Haverhill Cooperative Middle School, with the annual school district meeting in March 2027 (date to be set) at the same school; regular meetings are on Mondays or Wednesdays at 6 PM, after a 5:30 PM nonpublic session.
-   - citation: Haverhill Cooperative School Board, Proposed Meeting Dates for SY 2026-2027
-   - source: https://docs.google.com/document/d/1Oenaiz1lKAPHfLZqpmUbVkeaNf2wuVyts4YO4SG8nnI
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+1. The Haverhill Cooperative School Board's 2026-27 schedule puts its FY2028 budget hearing on Monday, February 1, 2027 at Haverhill Cooperative Middle School; in December 2026 the board proposed Saturday, March 13, 2027 for the annual school district meeting, subject to talking with the town, and it meets next on January 11 at Woodsville Elementary.
+   - citation: Haverhill Cooperative School Board minutes, December 7, 2026; Proposed Meeting Dates for SY 2026-2027
+   - source: https://docs.google.com/document/d/1FPXgGsw_wfoAdPDS0vQ9SMx0GUXx1qmu43x0USeRDR4/edit
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Haverhill Cooperative
-   - note: Text: "Meetings to be Held at 5:30 pm (non-public); 6:00 pm (public) (Please look at www.sau23.org calendar for the most current updates) ... Monday, December 7, 2026 / Monday, January 11, 2027 / Monday, February 1, 2027, @ HCMS (Budget Hearing) / March TBD, 2027, @ HCMS (Annual School District Meeting) / Monday, March 29, 2027 / Monday, April 12, 2027 / Monday, May 10, 2027 / Monday, June 7, or June 14, 2027". The November 9 minutes set an added meeting for November 30 at 6:30 PM at Woodsville High. Raw: raw/money/minutes/hcsb-2627-meeting-dates.txt; raw/money/minutes/hcsb-2026-11-09-minutes.txt.
-2. SAU 23's budget hearing for 2027-28 was set for December 16, 2026 at 5:30 PM, after a December 1 board meeting at 5:30 PM at Haverhill Cooperative Middle School; the board empowered its executive board to approve the budget that night if a quorum is lacking.
-   - citation: SAU 23 School Board minutes, October 29, 2026 (item 15)
-   - source: https://docs.google.com/document/d/1lxbdQrxJnivvUQZD5ACnIuTxktuXT_q9tGQG1f1NAOI
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+   - note: Minutes: "The Board proposed Saturday, March 13, as the school district meeting date, subject to discussion with the town"; "The tentative budget hearing was scheduled for February 1"; "January 11, 2027, at 6:00 p.m. at WES." Schedule: https://docs.google.com/document/d/1Oenaiz1lKAPHfLZqpmUbVkeaNf2wuVyts4YO4SG8nnI. Raw: raw/update-2026-12/hcsb-2026-12-07.txt; raw/money/minutes/hcsb-2627-meeting-dates.txt
+2. SAU 23 held its 2027-28 budget hearing on December 16, 2026 at Haverhill Cooperative Middle School, and the board voted that evening to adopt the budget; its next meeting was set for January 5, 2027 at 5:30 PM at the same school.
+   - citation: SAU 23 Board meeting minutes, December 16, 2026
+   - source: https://docs.google.com/document/d/1xw0_X1ZhzW2bXr_e37Of510H28rgtb_pDt2G-4Z3mcA/edit
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: sau 23
-   - note: Text: "Next Meeting Date: _Dec 1__, 2026 @ 5:30 PM - HCMS PUblic Hearing for Budget on Dec 16, 2026, at 5:30 PM Request to empower the executive board to approve the budget if a quorum is not available Dec 16, 2026 ... Vote: Yes - 10 No: 0". The minutes do not name the hearing's location. Raw: raw/money/minutes/sau-2026-10-29-minutes.txt.
+   - note: Minutes: "Motion to open Budget Hearing @ 6:07 pm"; "Motion carries: 8 Yes, 1 No, 1 Recusal"; "Next Meeting Date: JANUARY 5, 2027 @ 5:30 PM - HCMS". Raw: raw/update-2026-12/sau23-2026-12-16.txt
 3. Haverhill Cooperative's policy DBGA requires a public budget hearing at least 30 days before the annual district meeting, at which the board must be ready to explain every proposed account and take public input.
    - citation: SAU 23 Board Policies, Section D, Policy DBGA, Public Budget Hearing (Haverhill)
    - source: https://docs.google.com/document/d/1NhO0ztHU05A_JmJQZYAx26L3lpgxZnx0h-htJevc9gs
@@ -611,13 +611,13 @@ Several facts cite the first version ("Draft # 1") of the FY2028 budget, which t
    - review_by: 2027-11-22
    - place: district Haverhill Cooperative
    - note: Jan. 12: "A. Palm noted that she believes that this was originally brought up as a staff-centered decision as opposed to a student-centered one"; "D. LoCascio did not believe that it was initially presented that it was student oriented because there was not enough staff to properly teach the students"; "A. Daniels noted ... decisions that are good for staff are often good for students as well". Dec. 8: "C. Bandy noted that a few years ago the board was looking to expand space at the elementary school and that now we're looking to bring students back to it. He also wondered what extracurriculars the 4th graders might be losing". Raw: raw/money/minutes/hcsb-2026-01-12-minutes.txt; raw/money/packets/hcsb-2026-01-12-packet-dec8-minutes.ocr.txt.
-4. Haverhill Cooperative's facilities committee recommended in October 2026 that the district further explore housing grades K–6 at the middle school, after looking at K–8 or K–6 there as enrollment falls; no decision has been made.
-   - citation: HCSD Facilities Committee minutes, October 26, 2026 (November 9, 2026 packet)
-   - source: https://drive.google.com/file/d/15YGqEMG0YScF9mVxf20wT6RXxFxd93-_/view
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+4. Haverhill Cooperative's facilities committee recommended in October 2026 that the district further explore housing grades K–6 at the middle school, and on December 7 it reported it had reviewed putting K–6 in the current middle school building and grades 7–8 at the high school, with other uses for the third building; no decision has been made.
+   - citation: Haverhill Cooperative School Board minutes, December 7, 2026; HCSD Facilities Committee minutes, October 26, 2026
+   - source: https://docs.google.com/document/d/1FPXgGsw_wfoAdPDS0vQ9SMx0GUXx1qmu43x0USeRDR4/edit
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Haverhill Cooperative
-   - note: Text: "Possibilities of reconfiguring HCMS - the committee reviewed the feasibility of exploring housing K-8 or K-6 students at HCMS. The committee recommended further exploration into the possibility of housing K-6 students at HCMS. The committee is also looking at other possible uses of space." No source found explains why the district originally chose a PreK–3 and 4–8 split rather than K–5 and 6–8. See district-facilities-and-capital fact 8. Raw: raw/money/packets/hcsb-2026-11-09-packet-budget-facilities-supt.txt (packet page 108).
+   - note: Minutes, December 7: "the committee reviewed the possibility of serving grades K–6 in the current middle school building and grades 7–8 in the high school, along with potential future uses of the third building. The committee will continue exploring options". Raw: raw/update-2026-12/hcsb-2026-12-07.txt; raw/money/packets/hcsb-2026-11-09-packet-budget-facilities-supt.txt
 5. Haverhill Cooperative Middle School opened 2025-26 with 235 students in grades 4–8, its largest class grade 8 with 53 and its smallest grades 4 and 7 with 42 each.
    - citation: 2025 annual report, Haverhill Cooperative Middle School Principal's Report, p. 20
    - source: https://drive.google.com/file/d/1FS_4CMPe-Ah8caOyfmRXoH1ze31G09qr/view

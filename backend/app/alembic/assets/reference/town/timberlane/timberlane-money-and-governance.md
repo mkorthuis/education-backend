@@ -538,7 +538,7 @@ Shared research for every Timberlane Regional member town (Atkinson, Danville, P
    - review_by: 2027-11-21
    - place: district Timberlane Regional
    - note: Articles: "There shall be nine members of the cooperative school board ... The pre-existing districts of Atkinson, Danville and Sandown shall be entitled to two members and the pre-existing district of Plaistow, three members." Presentation slide 4 lists the Budget Committee by town and "School Board Representative Katie Knutsen". Raw: raw/money/trsd-articles-of-agreement.txt; raw/money/trsd-fy27-deliberative-presentation.txt.
-3. Because of HB 564, Timberlane must for the first time adopt a separate SAU budget, covering the expenses needed to run the SAU, as its own warrant article (Article 3 in the draft 2027 warrant); the board must hold a public hearing (set for December 3, 2026) and adopt it before January 1, 2027, the article cannot be amended at the deliberative session, and if voters reject it an "adjusted budget" takes effect.
+3. Because of HB 564, Timberlane must for the first time adopt a separate SAU budget, covering the expenses needed to run the SAU, as its own warrant article (Article 3 in the draft 2027 warrant); the board set a public hearing for December 3, 2026 and has to adopt it before January 1, 2027, the article cannot be amended at the deliberative session, and if voters reject it an "adjusted budget" takes effect.
    - citation: Timberlane Regional School Board minutes, October 15, 2026 (item i, 2027 Legal Calendar) and draft minutes November 5, 2026; draft 2027 warrant Article 3
    - source: https://www.timberlane.net/fs/resource-manager/view/0a777dbf-c732-4973-aae4-539ed6b8f2f7
    - as_of: 2026-11-21

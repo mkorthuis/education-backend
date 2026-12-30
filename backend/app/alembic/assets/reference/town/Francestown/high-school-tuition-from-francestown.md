@@ -76,13 +76,13 @@ This file covers what Francestown's students in grades 6 to 12 will attend after
    - review_by: 2027-12-05
    - place: town Francestown
    - note: Text: "3. Negotiations - General Update a. One middle school tuition agreement has been reached with Amherst. Agreement is non-exclusive. b. Next negotiation meeting with ConVal is October 28th". The minutes don't define "non-exclusive"; read with the plan's "multiple tuition agreements," it most likely means FISD may also place grade 6 to 8 students elsewhere (**derived** reading). Unapproved minutes. Raw copy: raw/high/fisd/fin-neg-minutes-2026-10-27.txt (.pdf)
-5. At FISD's November 18, 2026 board meeting, Souhegan's school board chair and the SAU 39 superintendent "welcomed the Souhegan tuition agreement, which covers an initial three years and will go to their legislative body in March."
-   - citation: FISD Board Meeting Minutes, November 18, 2026 (draft), item 2 (Presentation: SAU 39 and Souhegan Cooperative School District)
+5. At FISD's November 18, 2026 board meeting, Souhegan's school board chair and the SAU 39 superintendent "welcomed the Souhegan tuition agreement, which covers an initial three years and will go to their legislative body in March", though the agreement signed November 17 gives a four-year term.
+   - citation: FISD board minutes, November 18, 2026; Souhegan tuition agreement
    - source: https://drive.google.com/file/d/1kolFGU8HAkyAfAnWlUjZ3YqGtiZ9sNEJ/view
-   - as_of: 2026-12-05
-   - review_by: 2027-12-05
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: town Francestown
-   - note: Text: "Steve O'Keefe and Superintendent Mike Berry welcomed the Souhegan tuition agreement, which covers an initial three years and will go to their legislative body in March. They described Souhegan High School's student-centered model and Community Council, the Amherst Middle School structure (lower school grades 5-6, upper school grades 7-8, organized in grade-level teams)". "Initial three years" does not say which school years or what follows; Souhegan's "legislative body" is its voters, who decide its articles by official ballot in Amherst and Mont Vernon (its 2026 voter guide has a sample ballot for each town). The FISD minutes also say "Pat Troy said the Board plans to hold a community forum to introduce the agreement to parents and residents." Unapproved minutes. Raw copy: raw/high/fisd/fisd-minutes-2026-11-18.txt (.pdf)
+   - note: "period of four (4) years commencing". The minutes quote is from https://drive.google.com/file/d/1kolFGU8HAkyAfAnWlUjZ3YqGtiZ9sNEJ/view Raw: raw/update-2026-12/souhegan-agreement.txt
 6. At that meeting Souhegan's superintendent said "there is no firm enrollment deadline at the high school, which has capacity in grades 10-12," and Souhegan's board chair said an early decision "helps students with transportation, summer programs, and athletics."
    - citation: FISD Board Meeting Minutes, November 18, 2026 (draft), item 2
    - source: https://drive.google.com/file/d/1kolFGU8HAkyAfAnWlUjZ3YqGtiZ9sNEJ/view
@@ -90,13 +90,13 @@ This file covers what Francestown's students in grades 6 to 12 will attend after
    - review_by: 2027-12-05
    - place: district Souhegan Cooperative
    - note: Text: "In response to Kevin Pobst, Mr. Berry said there is no firm enrollment deadline at the high school, which has capacity in grades 10-12; Mr. O'Keefe noted that an early decision helps students with transportation, summer programs, and athletics." The minutes do not say why grade 9 is not listed, or how many students Souhegan could take. Souhegan voted in March 2026 to take up to 2% outside students under open enrollment (high-school-tuition-options 12). Raw copy: raw/high/fisd/fisd-minutes-2026-11-18.txt
-7. The November 18, 2026 FISD minutes also record that the Wilton-Lyndeborough superintendent "has asked to discuss a possible tuition agreement" (the finance chair was to meet him the next week), that ConVal's agreement negotiations "are with the attorneys," that tuition, "about half the budget, remains the major unknown," and that after the December 12 meeting FISD will hold a public hearing "to present the tuition agreements (three, potentially four)."
-   - citation: FISD Board Meeting Minutes, November 18, 2026 (draft), item 9 (Committee Reports: Finance and Negotiations; Communications and Community Engagement)
-   - source: https://drive.google.com/file/d/1kolFGU8HAkyAfAnWlUjZ3YqGtiZ9sNEJ/view
-   - as_of: 2026-12-05
-   - review_by: 2027-12-05
+7. The November 18, 2026 FISD minutes record that the Wilton-Lyndeborough superintendent "has asked to discuss a possible tuition agreement" and that three or potentially four agreements would go to a public hearing; by the December 2 meeting no signed ConVal agreement was ready, and the finance chair said the two sides were close.
+   - citation: FISD minutes, November 18 and (draft) December 2, 2026
+   - source: https://drive.google.com/file/d/1bMjM_T33dB7fQRHlfKb-oduRFGeVhSYZ/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: town Francestown
-   - note: Text: "ConVal tuition agreement negotiations are with the attorneys. The committee will finalize its budget deliverable on November 24 and send it to Dr. Forrest and Neal Cass, then to Steve Chamberlain; tuition, about half the budget, remains the major unknown. The Wilton-Lyndeborough superintendent has asked to discuss a possible tuition agreement, and Mr. Troy will meet with him next week."; "Next priorities are plain-language guides on the tuition agreements and planning forums at which each partner district presents to families. Following the December 12 special meeting and vote, a separate public hearing will be held to present the tuition agreements (three, potentially four)." Counting Amherst, Souhegan and ConVal gives three; the minutes do not name the fourth, which may be Wilton-Lyndeborough (**derived**). Unapproved minutes. Raw copy: raw/high/fisd/fisd-minutes-2026-11-18.txt
+   - note: "the parties are close, but a signed"; "tuition agreement may not be ready for a hearing on December 12". November 18 minutes: https://drive.google.com/file/d/1kolFGU8HAkyAfAnWlUjZ3YqGtiZ9sNEJ/view Raw: raw/update-2026-12/fisd-minutes-2026-12-02.txt
 8. ConVal's business administrator told the Selectmen's Advisory Committee on November 19, 2026 that "Two years have been spent into a withdrawal plan with the thought that Francestown would tuition their students in. Since then, they have signed tuition agreements in Amherst for middle school and with Souhegan High School," and that the revenue "will not be known from a tuition agreement, if voted in by their voters."
    - citation: ConVal School Board, Selectmen's Advisory Committee minutes, November 19, 2026, item 3 (School Board Updates)
    - source: https://drive.google.com/file/d/1zdCbWfLaxr9N2QjEawiJizouhgOPhQ6l/view
@@ -153,6 +153,13 @@ This file covers what Francestown's students in grades 6 to 12 will attend after
    - review_by: 2027-12-05
    - place: town Francestown
    - note: **Derived.** Free-flow car times from the school building (OpenStreetMap point 42.9809756, -71.8014829) to each school; no traffic, stops or loading, so bus rides are longer. Only school names and school addresses were sent to the services, identified as nhfacts-research (webmaster@nhfacts.com). Miles = meters / 1,609.344. Souhegan is in Amherst; Mascenic is the Region 14 automotive site (Antrim's cte-center-programs 1). Raw copy: raw/high/geo/ (nom-*.json, osrm-fes-to-*.json, results.json, README-distances.txt)
+16. FISD's high school tuition agreement with the Souhegan Cooperative School District, signed by both board chairs on November 17, 2026 and still subject to the voters of both districts and the Department of Education, runs four years from July 1, 2027 with a possible three-year extension, sets tuition from Souhegan High's per-pupil cost of two years before (rising no more than 5% a year, at 95% for 5 to 9 students and 90% for 10 or more) and makes FISD pay all transportation.
+   - citation: Tuition Agreement between Francestown Independent and Souhegan Cooperative School Districts, November 17, 2026
+   - source: https://drive.google.com/file/d/15xOADK-7qTmH29RUMHMISLb6_pFGssVf/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: town Francestown
+   - note: "Upon ratification by the voters of the Francestown Independent School"; "period of four (4) years commencing"; "This tuition payment shall not exceed"; "the sole financial responsibility of the Francestown Independent School District". FISD minutes of November 18 had described an initial term of three years; the signed text says four. Raw: raw/update-2026-12/souhegan-agreement.txt
 
 ## district-tuition-contracts: How the Agreements Are Being Negotiated, Approved and Written
 
@@ -181,20 +188,20 @@ This file covers what Francestown's students in grades 6 to 12 will attend after
    - review_by: 2027-12-05
    - place: district Contoocook Valley
    - note: October 8: "Mike Hoyt moved to seal the minutes of Non-Public Session for a period of one year. Charlie Pyle seconded. Mike amended to seal until the tuition agreement is agreed upon."; "Tuition agreement language will be proposed" was an agenda item for the next meeting. October 28: "Patrick Troy motioned to seal the minutes of Non-Public Session until December 1st."; "Unsealing nonpublic minutes was discussed. The next phase will be for each board to hold a public hearing on the tuition agreement and release the minutes and final draft of the agreement."; "Patrick Troy moved to seal the minutes of all non-public meetings in accordance with 91:A:3(k) until the board is required to release them."; "None. No further meetings will be scheduled." The October 8 and 28 minutes are copies saved by Peterborough's research (the 2026-27 archive page lists only the July 29 negotiation minutes). FISD's own board met in closed session on tuition on September 30 and November 18 (FISD minutes). Raw copy: raw/high/conval/neg-2026-10-08-minutes.txt; raw/high/conval/neg-2026-10-28-minutes.txt; raw/high/fisd/neg-2026-09-23-agenda.txt (.pdf)
-4. As of the latest minutes and agendas posted by December 5, 2026, the ConVal agreement was still unsigned: ConVal's board minutes of November 3 say "Negotiating a tuition agreement is still underway," those of November 17 say "The tuition agreement is still under negotiation" and sealed its closed session "until a tuition agreement has been reached," and FISD's November 18 minutes say the negotiations "are with the attorneys"; no draft or final agreement text has been posted by either district, and FISD's December 2 agenda still lists an "Update on CV Negotiations."
-   - citation: ConVal School Board minutes, November 3 (item 5f) and November 17, 2026 (items 5c and 12); FISD Board Meeting Minutes, November 18, 2026; FISD agenda, December 2, 2026, item 6a
-   - source: https://drive.google.com/file/d/1GVR7fRgLb1EXbuIT1508-v7QQVMNWq0I/view
-   - as_of: 2026-12-05
-   - review_by: 2027-12-05
+4. The ConVal tuition agreement was on the agenda for a ConVal board vote on December 15, 2026 and a FISD board vote on December 19, with a text dated November 19 posted by both districts, and no minutes showing the result of either vote had been posted by December 30.
+   - citation: ConVal School Board agenda, December 15, 2026; FISD agenda, December 19, 2026
+   - source: https://drive.google.com/file/d/1LemldFpBgdYr1E3A_yj0Bge5ocgnMQZ0/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Contoocook Valley
-   - note: November 3: "Mike Hoyt shared that the meetings have concluded and the agreement on the sale of the building has wrapped up ... Negotiating a tuition agreement is still underway; updates will follow." November 17: "Mike Hoyt reported that there are no new updates. The tuition agreement is still under negotiation."; "Tom Burgess motioned to seal the minutes of Non-Public Session until a tuition agreement has been reached." FISD October 21: "ConVal received the latest tuition agreement drafts on Monday and is due to return comments by Friday under the agreed schedule." The December 1 ConVal meeting and December 2 FISD meeting minutes were not posted by December 5. The ConVal and FISD drives were listed on December 5. Raw copy: raw/high/other/conval-board-minutes-2026-11-03-excerpt.txt; raw/high/conval/sb-2026-11-17-minutes-excerpt.txt; raw/high/fisd/fisd-minutes-2026-11-18.txt; raw/high/fisd/fisd-agenda-2026-12-02.txt (.pdf); raw/high/conval/board-agenda-2026-12-01.txt (.pdf)
-5. ConVal's proposed 2027-28 budget summary sheets, presented at the December 1, 2026 board meeting (revision of November 23), list "Francestown Tuition" of $1,200,000 as local revenue for 2027-28, against nothing in 2026-27, within total tuition revenue of $1,425,000; the sheets give no student count or rate.
-   - citation: Contoocook Valley School District, 2027-2028 Budget Summary Sheets & Default Budget (December 1, 2026), revenue page (PDF p. 11)
-   - source: https://drive.google.com/file/d/1zm71S8ButqOw_T5yoT3yMtgOzYuy4lkt/view
-   - as_of: 2026-12-05
-   - review_by: 2027-12-05
+   - note: "Middle and High School Tuition Agreement between Francestown Independent"; "Middle & High School Tuition Agreement with ConVal School District" Raw: raw/update-2026-12/conval-agenda-2026-12-15.txt, raw/update-2026-12/fisd-agenda-2026-12-19.txt
+5. ConVal's 2027-28 revenue estimate dated December 14, 2026 lists $1,850,000 of "Francestown Tuition", up from the $1,200,000 in the sheets presented on December 1, and nothing in 2026-27; the sheet gives no student count or rate.
+   - citation: ConVal revenue estimate, December 14, 2026; ConVal budget summary sheets, December 1, 2026
+   - source: https://drive.google.com/file/d/1PEmj0DAdr4Kfwx2nDa_crM2ly3Hxa_ih/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Contoocook Valley
-   - note: Transcribed from image (checked on the rendered page): "Francestown Tuition $ 1,200,000 | $ - | $1,200,000 | 100.00%"; "Total Tuition 1,425,000 | 225,000 | $1,200,000 | 533.33%"; "11/23/2026 Rev 1". The proposed expense side says "INCLUDES SAU BUDGET (Francestown in 26-27 Approved Budget)." **Derived** for scale only: $1,200,000 divided by ConVal's FY2025 high school cost per pupil of $25,114 is about 48 students; divided by the 46 Francestown students at ConVal High in 2025-26 it is about $26,087 each; divided by the 80 Francestown residents expected in grades 6 to 12 in 2027-28 it is $15,000 each (table francestown_resident_students_2025_26). The board had not voted on the budget by December 5; the November 17 minutes set the vote for the December 15 meeting. See also district-tuition-contracts 6. Raw copy: raw/high/conval/conval-fy28-budget-summary-sheets-2026-12-01.pdf; raw/high/conval/conval-fy28-budget-summary-sheets-2026-12-01-ocr.txt; raw/high/conval/conval-fy28-budget-summary-p11-revenue.png
+   - note: "Francestown Tuition $ 1,850,000". The $1,200,000 figure is from https://drive.google.com/file/d/1zm71S8ButqOw_T5yoT3yMtgOzYuy4lkt/view Raw: raw/update-2026-12/conval-revenue-2027-28.txt
 6. At ConVal's November 14, 2026 budget work session the business administrator said the year was "very unique in that Francestown is withdrawing which requires consideration of expenses not in the budget and tuition revenue unknown," and the board chair said "There is a revenue deficit that needs to be made up for. The tuition agreement is unknown."
    - citation: ConVal School Board Budget Work Session minutes, November 14, 2026, pp. 1 and 3
    - source: https://drive.google.com/file/d/1qeYVeLLJi37qQ_5K7gKQY8-nuLd1lQ-h/view
@@ -223,13 +230,13 @@ This file covers what Francestown's students in grades 6 to 12 will attend after
    - review_by: 2027-12-05
    - place: town Francestown
    - note: Text: "5. Transportation. FISD will arrange transportation for Francestown resident students attending the receiving district attended by the majority of Francestown students. The Superintendent and Business Administrator will oversee transportation contracts, routes, schedules, regulatory compliance, billing and coordination with receiving schools." Goffstown's policy says it provides no buses to nonresident students (high-school-tuition-options 13); the grades 5 to 8 buses and a late bus are in `grades-5-8-and-buses-from-francestown.md`. Raw copy: raw/high/plan/fisd-sau-plan-2026-10-excerpt.txt
-10. FISD's board minutes say each signed agreement "becomes public and requires a posted public hearing and a separate warrant article for the district meeting," its action items call for a warrant article for each "for the March district meeting," and the December 12, 2026 special meeting's warrant has one article, on withdrawing from SAU 1 and organizing a one-district SAU, so that meeting does not vote on any tuition agreement.
-   - citation: FISD Board Meeting Minutes, October 21, 2026, item 6; FISD Action Items, October 21, 2026, item 4; FISD Special School District Meeting Warrant, December 12, 2026
-   - source: https://drive.google.com/file/d/1bzJw4PNU44z25vZTfF_lBuElgAnPCxPy/view
-   - as_of: 2026-12-05
-   - review_by: 2027-12-05
+10. Each tuition agreement takes a public hearing and its own warrant article at the FISD district meeting, set for March 16, 2027; the December 12, 2026 special meeting voted only on leaving SAU 1, not on any tuition agreement.
+   - citation: FISD draft minutes, December 2 and December 12, 2026
+   - source: https://drive.google.com/file/d/1bMjM_T33dB7fQRHlfKb-oduRFGeVhSYZ/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: town Francestown
-   - note: Minutes: "Once signed, each agreement becomes public and requires a posted public hearing and a separate warrant article for the district meeting." Action item 4: "Once each agreement is signed, post a public hearing for each (may be held the same night) and prepare a separate warrant article for each for the March district meeting." Warrant: "Article 1: Withdrawal from SAU 1 and Organization of New Single District SAU ... Majority vote required." FISD's November 18 minutes: "Following the December 12 special meeting and vote, a separate public hearing will be held to present the tuition agreements." The date of the March annual meeting was still to be set (November 18 action items); FISD is a traditional meeting district, ConVal an official ballot (SB2) one (July 29 negotiation minutes). The December 12 vote itself is covered in the FISD finance file (`money-and-fisd-finances.md`). Raw copy: raw/high/fisd/fisd-minutes-2026-10-21.txt; raw/high/fisd/fisd-actions-2026-10-21.txt; raw/high/fisd/fisd-warrant-2026-12-12.txt (.pdf)
+   - note: "Tuesday, March 16, 2027 at 7:00 PM at Francestown Elementary School"; "Shall the school district accept the provisions of RSA 194-C". The hearing and warrant article rule is from the October 21 minutes: https://drive.google.com/file/d/1FpuFbn4KbCt6P5suPTTHK3cQlUQg48TG/view Raw: raw/update-2026-12/fisd-minutes-2026-12-02.txt, raw/update-2026-12/fisd-special-meeting-2026-12-12.txt
 11. The State Board of Education's one-page final order of November 17, 2026 "approves the Withdrawal and Reorganization Plan of the Francestown Independent School District and authorizes its submission to the voters," and says nothing about receiving schools, tuition or what happens without an agreement.
    - citation: New Hampshire State Board of Education, Final Order, Francestown Independent School District SAU Withdrawal and Reorganization Plan, November 17, 2026
    - source: https://drive.google.com/file/d/1aNpn2Boem-iDeu6wsNI2C864nPsBzJgI/view
@@ -258,6 +265,13 @@ This file covers what Francestown's students in grades 6 to 12 will attend after
    - review_by: 2027-12-05
    - place: district Contoocook Valley
    - note: **Derived** from read-only queries of the site's district_cost_per_pupil table (high school level): ConVal 25,286 / 25,624 / 25,114; Souhegan 24,264 / 24,899 / 25,841; Goffstown 16,501 / 16,816 / 17,913; Hillsboro-Deering 24,229 / 24,632 / 27,662; Wilton-Lyndeborough 20,626 / 23,396 / 24,077 (FY2023 / FY2024 / FY2025). Tuition by contract can be set by another formula: Mont Vernon's agreement with Amherst uses 60% of one school's cost per pupil and 40% of the other's, from two years earlier, with a cap of 4% on the yearly rise (Mont Vernon's `money-and-governance.md` district-tuition-contracts 2; excerpt in raw/high/other/amherst-mont-vernon-tuition-agreement-2026-excerpt.txt), and Hillsboro-Deering charges Windsor its prior-year cost per pupil. No Francestown agreement's formula or cap is public (district-tuition-contracts 4, 7). Raw copy: raw/high/data/site-database-queries-2026-12-05.txt
+15. The tuition agreement between ConVal and FISD posted in December 2026 (dated November 19, not signed in the posted copy) would run from July 1, 2027 to June 30, 2030 with a possible five-year renewal, name Great Brook School and ConVal High as schools of record for grades 6 to 12, charge ConVal's own per-pupil cost for middle or high school raised by inflation or the budget increase, add a stabilization fee of 2% to 8% of base tuition (higher when fewer Francestown students attend ConVal) and $1,000 per student with an IEP or 504 plan, leave all transportation to FISD, and take effect only after both school boards, Francestown's school district meeting and the State Board of Education approve it.
+   - citation: Middle School and High School Tuition Agreement, FISD and ConVal, posted for the ConVal board's December 15, 2026 meeting
+   - source: https://drive.google.com/file/d/1kmhz1Q7hmQA9ZSz_oUBA62joZX_GeSp7/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Contoocook Valley
+   - note: "The term of this Agreement shall be for three (3) years"; "Great Brook School shall be a designated Middle School of record"; "FISD shall be responsible for all FISD student transportation."; "binding after its approval by the Francestown Independent School Board, the" Raw: raw/update-2026-12/conval-fisd-agreement.txt
 
 ## district-pe-outdoor-and-athletics: Sports and Clubs for Tuition Students
 

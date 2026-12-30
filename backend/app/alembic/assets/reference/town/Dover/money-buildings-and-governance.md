@@ -275,13 +275,13 @@ Part of the Dover research (town/Dover). Gathered November 15, 2026.
    - review_by: 2027-11-15
    - place: town Dover
    - note: Derived by reading the two city documents together: line A is "Prior Fiscal Year Net Amount Raised by Taxes (Preliminary FY2026 Tax Levy): ... $63,394,250" and the FY2026 override row shows the school portion "$1,762,571" over. No city document states this as a rule in words. Raw: raw/money/city-fy2027-final-tax-cap-calc-2026-01-19.txt; raw/money/city-tax-cap-override-history-fy2009-fy2026.txt
-8. Dover's City Council expected the adopted FY2027 budget to bring a property tax rate of about $20.21 per $1,000 of assessed value, 53 cents more than the $19.68 rate of tax year 2025, or about $278 more for a home at the city's average value of $527,204; the state Department of Revenue Administration certifies the rate later in the year (it certified tax year 2025's on December 5, 2025).
-   - citation: City of Dover news, "City Council adopts FY2027 budget" (4/3/2026) and "State certifies Dover’s tax rate; tax bills to be mailed soon" (12/9/2025)
-   - source: https://www.dover.nh.gov/services/online-services/news-events/news-2026/city-council-adopts-fy2027-budget.html
-   - as_of: 2026-11-15
-   - review_by: 2027-11-15
+8. Dover's 2026 property tax rate, set on December 23, 2026, is $20.60 per $1,000 of assessed value ($10.25 local school, $1.13 state education, $7.28 city and $1.94 county), up from $19.68 in 2025 and above the $20.21 the City Council had expected from the adopted FY2027 budget; the city expected the first half of the bills to be due 30 days after mailing and the second on June 1, 2027.
+   - citation: NH Department of Revenue Administration, 2026 Completed Public Tax Rates (as of December 28, 2026); City of Dover news, "Tax rate not yet set; city expects it soon" (December 18, 2026); FY2027 budget figures from the adopted budget
+   - source: https://www.revenue.nh.gov/sites/g/files/ehbemt736/files/documents/2026-municipal-tax-rates.pdf
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: town Dover
-   - note: Text: "The adopted budget is projected to result in a property tax rate of $20.21 per $1,000 of assessed valuation, an increase of 53 cents over the current rate of $19.68. A homeowner in Dover with a property valued at the city’s average of $527,204 would see a property tax increase of about $278. The official tax rate will be certified by the New Hampshire Department of Revenue Administration later this year." 2025: "set at $19.68 per $1,000 of assessed valuation by the New Hampshire Department of Revenue on Dec. 5". The tax year 2026 rate was not posted as of November 15, 2026; the site's tax data covers tax years through 2025. Raw: raw/money/dover-city-council-adopts-fy2027.txt; raw/money/news-tax-rate-2025.txt
+   - note: State list row: Dover, 12/23/26, municipal $7.28, county $1.94, state ed. $1.13, local ed. $10.25, total $20.60; the 2025 rates are the site's. Raw: additional-data/raw/town/dra/2026-municipal-tax-rates-2026-12-29.pdf and 2026-municipal-tax-rates-2026-12-28.csv. Earlier: "The city cannot send tax bills until the New Hampshire Department of Revenue reviews the forms the city and school submitted in October and certifies the tax rate." Raw: raw/update-2026-12/tax-rate-not-yet-set-2026-12-18.txt. The $20.21 and $19.68 figures are from the earlier adopted-budget source this fact cited.
 9. Dover's February 2026 estimates show what going over the cap meant for an average home ($527,204): the proposed budget, over the cap, gave an estimated rate of $20.37 and a bill of $10,739 ($6,063 of it school), while a tax-cap budget gave $20.24 and $10,670 ($5,910 school), a difference of $69 on the whole bill and $153 on the school part (**derived**).
    - citation: City of Dover, FY2027 Proposed Budget presentation by the City Manager, February 11, 2026, pp. 21–22 and 25–26
    - source: https://www.dover.nh.gov/Assets/government/open-government/budget-revealed/FY2027-documents/citycouncil-documents/FY2027%20Budget%20Presentation,%20City%20Manager.pdf
@@ -394,20 +394,20 @@ Part of the Dover research (town/Dover). Gathered November 15, 2026.
    - review_by: 2027-11-15
    - place: district Dover
    - note: Text: "authorize bonding $2,433,068 for the Dover Middle School geothermal HVAC upgrades and parking lot repairs ... install geothermal well technology, a rooftop solar installation, and flat roof restoration work ... The City Council has authorized $7,854,980 for the project in previous resolutions ... estimated to be eligible for $3,442,279 in rebate and incentive revenues ... The City Council will vote on the resolution at its Wednesday, June 24 meeting." CIP: "Middle School - HVAC Upgrades/Geothermal/Parking 3,530,000 3,573,980 7,103,980" (FY24 and FY27 authorizations). The June 24 vote result was not looked up. In January the board weighed dropping the geothermal part (district-budget-and-cost fact 4). Raw: raw/money/news-dms-hvac-hearing.txt; raw/money/city-cip-fy2028-2033-proposed-extract.txt
-9. Dover's proposed FY2028–2033 Capital Improvements Program adds $2,500,000 of borrowing in FY2028 for phase 2 of Dover Middle School's HVAC project, which would bring geothermal heating and cooling to the whole building and replace the 28-year-old parking lot, with energy costs offset by the solar array installed in phase one.
+9. Dover's FY2028–2033 Capital Improvements Program, adopted by the City Council on December 9, 2026, was proposed with $2,500,000 of borrowing in FY2028 for phase 2 of Dover Middle School's HVAC project, which would bring geothermal heating and cooling to the whole building and replace the 28-year-old parking lot, with energy costs offset by the solar array installed in phase one.
    - citation: City of Dover, CIP FY2028–2033 (proposed), project page "DMS Geothermal HVAC Upgrades & Parking Lot Improvements," p. 107 (PDF p. 110)
    - source: https://publicrecords.dover.nh.gov/FileDownload/3298/Financial_Information/3
-   - as_of: 2026-11-15
-   - review_by: 2027-11-15
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Dover
-   - note: Text: "This represents phase 2 of the middle school HVAC upgrade. It takes advantage of an estimated $3.263,845 Federal rebates to provide geothermal heating and cooling to the entire billing. This price tag also includes a full replacement of the 28-year-old parking lot. The geothermal energy costs will be offset by the solar array installed during the FY26 phase one portion of this project bringing the building to zero emissions with no net increase in annual utility charges ... 2028 $2,500,000 Debt Financing"; priority "High"; project history "FY27: $6,073,980". The rebate figure differs from the June news ($3,442,279). Raw: raw/money/city-cip-fy2028-2033-proposed-extract.pdf/.txt
-10. Dover's proposed CIP would borrow $900,000 in FY2028 for structural work at Woodman Park School, built in 1952 for $875,000 and renovated in 2006 for about $13 million: the railing and exterior windows around the gymnasium balcony, untouched in 2006, are now temporarily supported by wood framing.
+   - note: Text: "This represents phase 2 of the middle school HVAC upgrade. It takes advantage of an estimated $3.263,845 Federal rebates to provide geothermal heating and cooling to the entire billing. This price tag also includes a full replacement of the 28-year-old parking lot. The geothermal energy costs will be offset by the solar array installed during the FY26 phase one portion of this project bringing the building to zero emissions with no net increase in annual utility charges ... 2028 $2,500,000 Debt Financing"; priority "High"; project history "FY27: $6,073,980". The rebate figure differs from the June news ($3,442,279). Raw: raw/money/city-cip-fy2028-2033-proposed-extract.pdf/.txt Adoption on December 9, 2026 is from the city's Capital Improvements Program page (raw/update-2026-12/cip-adopted-2026-12-09.txt); project amounts are the proposal's.
+10. The capital plan Dover's City Council adopted on December 9, 2026 had been proposed with $900,000 of borrowing in FY2028 for structural work at Woodman Park School, built in 1952 for $875,000 and renovated in 2006 for about $13 million, where the railing and exterior windows around the gymnasium balcony, untouched in 2006, were temporarily supported by wood framing.
     - citation: City of Dover, CIP FY2028–2033 (proposed), project page "Woodman Park School Structural Improvements," p. 108 (PDF p. 111)
     - source: https://publicrecords.dover.nh.gov/FileDownload/3298/Financial_Information/3
-    - as_of: 2026-11-15
-    - review_by: 2027-11-15
+    - as_of: 2026-12-30
+    - review_by: 2027-12-30
     - place: district Dover
-    - note: Text: "This Elementary School was built in 1952 for $875,000; this school was last renovated in 2006 for approximately $13M. Not touched in the renovation was the balcony surrounding the school’s gymnasium. The District facilities team is researching strategies to replace the railing system and exterior windows around the balcony which are now being temporarily supported by wood framing ... 2028 $900,000 ... Debt Financing"; "Project introduced in CIP FY27 with funding for FY28"; priority "High". Raw: raw/money/city-cip-fy2028-2033-proposed-extract.txt
+    - note: Text: "This Elementary School was built in 1952 for $875,000; this school was last renovated in 2006 for approximately $13M. Not touched in the renovation was the balcony surrounding the school’s gymnasium. The District facilities team is researching strategies to replace the railing system and exterior windows around the balcony which are now being temporarily supported by wood framing ... 2028 $900,000 ... Debt Financing"; "Project introduced in CIP FY27 with funding for FY28"; priority "High". Raw: raw/money/city-cip-fy2028-2033-proposed-extract.txt Adoption on December 9, 2026 is from the city's Capital Improvements Program page (raw/update-2026-12/cip-adopted-2026-12-09.txt); project amounts are the proposal's.
 11. Dover's proposed CIP plans $16,500,000 of borrowing in FY2030 for Garrison Elementary School: an emergency generator, accessibility upgrades, an administrative addition with a new main entrance and renovation, and a rebuilt bus loop; the CIP lists earlier Garrison funding of $6,900,000 (FY2016), $1,200,000 (FY2018) and $240,000 (FY2021).
     - citation: City of Dover, CIP FY2028–2033 (proposed), project page "Garrison Elementary School Improvements," p. 109 (PDF p. 112)
     - source: https://publicrecords.dover.nh.gov/FileDownload/3298/Financial_Information/3
@@ -415,20 +415,20 @@ Part of the Dover research (town/Dover). Gathered November 15, 2026.
     - review_by: 2027-11-15
     - place: district Dover
     - note: Text: "FY16: $6,900,000; FY18: $1,200,000; FY21: $240,000 ... Emergency generator to provide emergency power to Garrison Elementary School in the vent of a long duration power outage. Upgrade accessibility standards Admin Addition with new main entrance and renovation Bus Loop-Address site needs ... 2030 $16,500,000 Debt Financing"; priority "Medium"; estimate source "Harvey Construction & Harriman Architects for upgrade; Generator pending estimate". Years after FY2028 are a plan, revisited each year. Raw: raw/money/city-cip-fy2028-2033-proposed-extract.txt
-12. The proposed Dover CIP for FY2028–2033 lists $27,627,000 for education over six years ($4,717,000 in FY2028), including yearly transfers to school reserves, technology, curriculum and furniture replacement and a $300,000 solar panel purchase at Dover High; besides the solar panels it has no Dover High building project.
+12. The Dover capital plan for FY2028–2033, adopted on December 9, 2026, was proposed with $27,627,000 for education over six years ($4,717,000 in FY2028), including yearly transfers to school reserves, technology, curriculum and furniture replacement and a $300,000 solar panel purchase at Dover High, and no other Dover High building project.
     - citation: City of Dover, CIP FY2028–2033 (proposed), project list by department, p. 25 (PDF p. 29)
     - source: https://publicrecords.dover.nh.gov/FileDownload/3298/Financial_Information/3
-    - as_of: 2026-11-15
-    - review_by: 2027-11-15
+    - as_of: 2026-12-30
+    - review_by: 2027-12-30
     - place: district Dover
-    - note: Text: "EDUCATION Transfer to Capital Reserve - Athletics 20,000 ... Transfer to Capital Reserve - Facilities 250,000 ... Furniture Replacement 102,000 ... Information Technology Replacement and Upgrade 370,000 ... DHS Solar Panel Purchase 100,000 100,000 100,000 300,000 RF ... DMS Geothermal HVAC Upgrade & Parking Lot Replacement 2,500,000 ... Woodman Park School Structural Improvements 900,000 ... Garrison Elementary School Renovations 16,500,000 ... TOTAL EDUCATION 4,717,000 1,317,000 17,817,000 1,342,000 1,217,000 1,217,000 27,627,000". Special revenue items (McConnell Center improvements, cafeteria repairs, school vehicles) are listed separately. "No Dover High building project" is a reading of the list. Raw: raw/money/city-cip-fy2028-2033-proposed-extract.txt
-13. Dover's proposed FY2028–2033 CIP totals $243,018,282 over six years, with $30,645,418 for FY2028; the Planning Board recommended it unanimously, and the City Council set a public hearing for November 18, 2026 and an adoption vote for December 9, 2026, funding only the first year.
-    - citation: City of Dover, Capital Improvements Program page; City of Dover news, "CIP before joint session of City Council, Planning Board on Wednesday" (10/5/2026)
+    - note: Text: "EDUCATION Transfer to Capital Reserve - Athletics 20,000 ... Transfer to Capital Reserve - Facilities 250,000 ... Furniture Replacement 102,000 ... Information Technology Replacement and Upgrade 370,000 ... DHS Solar Panel Purchase 100,000 100,000 100,000 300,000 RF ... DMS Geothermal HVAC Upgrade & Parking Lot Replacement 2,500,000 ... Woodman Park School Structural Improvements 900,000 ... Garrison Elementary School Renovations 16,500,000 ... TOTAL EDUCATION 4,717,000 1,317,000 17,817,000 1,342,000 1,217,000 1,217,000 27,627,000". Special revenue items (McConnell Center improvements, cafeteria repairs, school vehicles) are listed separately. "No Dover High building project" is a reading of the list. Raw: raw/money/city-cip-fy2028-2033-proposed-extract.txt Adoption on December 9, 2026 is from the city's Capital Improvements Program page (raw/update-2026-12/cip-adopted-2026-12-09.txt); project amounts are the proposal's.
+13. Dover's City Council adopted the FY2028–2033 Capital Improvements Program on December 9, 2026 and authorized financing for the first-year projects, which go into the proposed FY2028 budget due to the council in February 2027; as proposed, the program totaled $243,018,282 over six years, $30,645,418 of it in FY2028.
+    - citation: City of Dover, Capital Improvements Program page
     - source: https://www.dover.nh.gov/government/city-operations/planning/special-projects/cip/
-    - as_of: 2026-11-15
-    - review_by: 2027-11-15
+    - as_of: 2026-12-30
+    - review_by: 2027-12-30
     - place: town Dover
-    - note: Text: "The Planning Board reviewed the CIP on Oct. 13 and Oct. 27 and voted unanimously to recommend it to the City Council ... The Council will hold a public hearing on Nov. 18, with an adoption vote anticipated for Dec. 9 ... it will approve funding only for the first year of the program: $30,645,418 for FY2028"; news: "outlines $243,018,282 in total overall project funding over six years". The CIP covers capital items of $25,000 or more with a useful life of three years or longer. Raw: raw/money/city-cip.txt; raw/money/news-cip-joint-2026.txt
+    - note: "The City Council adopted the FY28-33 Capital Improvements Program at its Dec. 9, 2026 regular meeting. The City Council also authorized non-debt and debt financing for the first year projects" (Raw: raw/update-2026-12/cip-adopted-2026-12-09.txt). The totals are those of the proposal; whether the council amended them was not checked.
 14. Dover's FY2027 school budget included $510,000 to replace furniture at Dover Middle School, offset by $408,000 transferred in from capital reserves; during budget review a board member asked how urgent it was and whether it could wait a year.
     - citation: City of Dover, FY2027 School Department Budget Request, February 18, 2026, p. 5; Dover School District, "Staffing Information and Budget Questions," December 1, 2025, p. 8 (scanned)
     - source: https://www.dover.nh.gov/Assets/government/open-government/budget-revealed/FY2027-documents/citycouncil-documents/FY2027%20Budget%20Presentation,%20Education.pdf
@@ -506,13 +506,13 @@ Part of the Dover research (town/Dover). Gathered November 15, 2026.
    - review_by: 2027-11-15
    - place: district Dover
    - note: Text (each): "Taxpayers, Business owners, and Residents are invited to speak on the subject matter of the Workshop. Statements shall be limited to five minutes. The Mayor, seeing no one wishing to speak, closed the Public Forum." The February 25 school budget hearing minutes were not read, and the School Board's workshop minutes were not checked for speakers; the data can't show how residents' views shape decisions. Raw: raw/money/cc-sb-2025-12-03-ws-minutes.pdf/.txt; raw/money/cc-2026-04-01-ws-minutes.txt; raw/money/cc-2026-04-01-sm-minutes.txt
-9. On November 9, 2026, Dover's School Board voted 7–0 to hold a public hearing on its fiscal 2028 (2027-28) draft budget on December 14, 2026.
-   - citation: Dover School Board minutes, Regular Meeting #11, November 9, 2026, item O.2
-   - source: https://publicrecords.dover.nh.gov/FileDownload/133458/Public_Meetings/0
-   - as_of: 2026-11-15
-   - review_by: 2027-11-15
+9. Dover's School Board scheduled a public hearing for December 14, 2026 on the fiscal 2028 SAU (central office) budget, proposed at $3,433,893, up 3.1% from FY2027; it is part of the school general fund budget, not extra spending, and by state law must be adopted before January 1.
+   - citation: City of Dover news, "School Board holds public hearing, vote on SAU portion of budget on Monday" (December 11, 2026)
+   - source: https://www.dover.nh.gov/services/online-services/news-events/news-2026/school-board-holds-public-hearing-vote-on-sau-portion-of-budget-on-monday.html
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Dover
-   - note: Text: "Request for December 14, 2026 Public Hearing Regarding the Dover School District Fiscal Year 2028 Draft Budget Brian Cisneros reviewed the reasoning for the public hearing and requested the Board approve the date of December 14th ... An Oral Vote PASSED 7/0." Brian Cisneros is the district's chief financial officer. Raw: raw/money/sb-2026-11-09-minutes.txt
+   - note: "The proposed fiscal year 2028 SAU budget is $3,433,893, an increase of 3.1% from the FY2027 budget"; "Adopting the SAU budget does not change the General Fund total or the amount to be raised by taxes." The result of the December 14 vote was not found posted on December 30. The November 9 vote to hold the hearing is in https://publicrecords.dover.nh.gov/FileDownload/133458/Public_Meetings/0. Raw: raw/update-2026-12/sau-budget-hearing-2026-12-11.txt
 10. Before the November 2026 election, Dover's School Board held a public hearing on October 26, 2026 at City Hall where members reviewed Question 2 (HB 1300, the school tax cap) and took residents' comments, and in a special session that evening voted 6–0 to adopt a statement on its stance on HB 1300.
     - citation: Dover School Board, Public Hearing and Special Session minutes, October 26, 2026
     - source: https://publicrecords.dover.nh.gov/FileDownload/133419/Public_Meetings/0
@@ -534,13 +534,13 @@ Part of the Dover research (town/Dover). Gathered November 15, 2026.
 - question_type: governance_money
 - description: How a town is governed (select board, town meeting, town offices, village districts, town funding of local programs) and where elections, town meeting, school sessions and community events are held (added from the November 13, 2026 towns)
 
-1. Dover's City Council is a mayor and eight councilors (one from each of six wards and two at large), all elected for two-year terms; for 2026–2027 the mayor is Dennis Shanahan, and the City Manager, J. Michael Joyal, Jr., prepares the city budget, which includes the School Board's.
-   - citation: City of Dover, FY2027 Budget Narrative, City Council section; City of Dover news, "Inauguration of newly elected City Council and School Board is Monday" (1/2/2026); City Manager's transmittal letter, February 11, 2026
-   - source: https://www.dover.nh.gov/services/online-services/news-events/news-2026/inauguration-of-newly-elected-city-council-and-school-board-is-monday.html
-   - as_of: 2026-11-15
-   - review_by: 2027-11-15
+1. Dover's City Council is a mayor and eight councilors (one from each of six wards and two at large), all elected for two-year terms; for 2026–2027 the mayor is Dennis Shanahan, and City Manager J. Michael Joyal, Jr., who prepared the city budget, including the School Board's, retires December 31, 2026, succeeded on January 1, 2027 by Deputy City Manager Christopher G. Parker.
+   - citation: City of Dover news: inauguration of the council (1/2/2026), council selects next city manager (10/9/2026) and Dover Download (12/18/2026)
+   - source: https://www.dover.nh.gov/services/online-services/news-events/news-2026/council-selects-christopher-parker-as-dover-s-next-city-manager.html
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: town Dover
-   - note: News: "Those elected to serve on the 2026-2027 Dover City Council are: Mayor Dennis Shanahan At Large – Lindsey Williams At Large – Bret Carmichael Ward 1 – S. April Richer Ward 2 – Lucas Veitch Ward 3 – Anthony “Tony” Retrosi Ward 4 – Timothy Granfield Ward 5 – Richard L. Robison, Jr. Ward 6 – Fergus Cullen". Letter: "The sources and uses of funds proposed within this budget include the School Board’s most recent approved recommendation for the School Department". City news of October 2026 says the council selected Christopher Parker as the next city manager (title only; not read). Raw: raw/money/news-inauguration.txt; raw/money/city-fy27-budget-summary.txt
+   - note: "The Dover City Council has selected Deputy City Manager Christopher G. Parker as Dover’s next city manager, effective Jan. 1, 2027." (Raw: raw/update-2026-12/next-city-manager-2026-10-09.txt); Joyal "retires Dec. 31" (raw/update-2026-12/city-manager-retires-2026-12-18.txt). Council membership: "Mayor Dennis Shanahan At Large" (raw/money/news-inauguration.txt).
 2. Dover's City Council holds public forums at its workshops where taxpayers, business owners and residents may speak for up to five minutes on the subject of the workshop, and its budget workshops end with a menu of suggested line-item changes, each showing its estimated effect on the tax rate and the average residential bill.
    - citation: City Council workshop minutes, April 1, 2026; City of Dover news, "Council to hold final budget workshop Wednesday, may vote on FY2027 plan" (3/30/2026)
    - source: https://www.dover.nh.gov/services/online-services/news-events/news-2026/council-to-hold-final-budget-workshop-wednesday-may-vote-on-fy2027-plan.html

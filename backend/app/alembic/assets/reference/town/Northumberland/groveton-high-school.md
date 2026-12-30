@@ -77,13 +77,13 @@ This file covers Groveton High School (GHS), which runs grades 6 through 12 in o
    - review_by: 2027-11-29
    - place: district Northumberland
    - note: Handbook: "Report cards for high school students are issued four times a year in the high school and three times a year in the middle school and are distributed to families promptly upon completion." and "Report cards for middle school students will be issued at the end of each trimester as well, remembering middle school students are using rolling grades." The handbook does not define "rolling grades." Raw: raw/high/ghs-student-handbook-2026-27.txt
-4. At its November 10, 2026 meeting the Northumberland School Board heard that splitting the district's grades as K-6 and 7-12 is one option the administration is looking at as it prepares 2027-28 budget options under the new tax cap law (HB 1300), and the minutes, which are marked draft, record no decision.
-   - citation: Northumberland School Board DRAFT minutes, November 10, 2026, sections VII.A and X.A
-   - source: https://drive.google.com/file/d/1vpP6DpqcVx1F0_nwcn1o58sYe7KLNNSU/view
-   - as_of: 2026-11-29
-   - review_by: 2027-11-29
+4. Northumberland is preparing its 2027-28 budget under the new tax cap: in November 2026 splitting the grades as K-6 and 7-12 was one option the administration was looking at, and on December 8 the board confirmed it wants a budget under the cap, with clubs and extracurriculars possibly on separate warrant articles; no reductions had been named.
+   - citation: Northumberland School Board minutes, November 10, 2026; draft minutes, December 8, 2026
+   - source: https://drive.google.com/file/d/191PGZ6aL2_UDzyAz163Ywj-dm4DIgpfz/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Northumberland
-   - note: Draft minutes: "Theresa Mercier discussed restructuring as an option (K-6, 7-12). Discussed middle school model. Discussed how that may or may not save money. Discussed how teaching positions may be eliminated. The program of studies would also be looked at." Also: "The budget is up over $400,000.00, this will need to be addressed with the new regulation (HB 1300)." The principal said "We are going to have to reduce." and asked the board for a range. Minutes are DRAFT until the board approves them; check the December minutes. Budget details belong to the money file. Raw: raw/high/minutes-2026-11-10-draft.txt
+   - note: December 8 draft minutes: "The administrative team is not in the position to say what the reductions will be"; "Patty Brown clarified that we are working under the assumption that we are creating a budget under tax cap"; "There will be separate articles (warrants) for additional things (e.g., clubs, extracurricular activities)." November 10 minutes: https://drive.google.com/file/d/1vpP6DpqcVx1F0_nwcn1o58sYe7KLNNSU/view. Raw: raw/update-2026-12/sb-2026-12-08-draft.txt
 
 ## district-school-day-and-calendar: Groveton High School's Day, Attendance Limits and Truancy
 

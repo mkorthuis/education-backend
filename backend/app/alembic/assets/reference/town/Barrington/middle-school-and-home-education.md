@@ -210,13 +210,13 @@ This file covers Barrington Middle School (BMS, grades 5–8, 51 Haley Drive) an
    - review_by: 2027-11-21
    - place: district Barrington
    - note: Transcribed from image (OCR, scanned packet). Math: "Increase District-Wide of 8% ... Above state average in grades 3 and 8 ... The 8th grade cohort moved from 39% proficiency in 7th grade to 49% proficient this year ... Lowest proficiency: Grades 6 and 7 at 42%." ELA: "Increase District-Wide of 4% ... Above state average in grades 3, 5, 7,8 ... Highest proficiency: Grades 3, 5, 7, and 8-all 58% and higher." i-Ready (district's own test): math "Lowest: 7th and 8th (21%)". The "8%" and "4%" are the district's words; they appear to be percentage points. The site's own test data (BMS and the comparison districts) is the source for comparisons. Raw: raw/middle/board/workshop-2026-07-15-packet-p1-3-8-9-34.pdf and -ocr.txt
-7. In 2026-27 Barrington Middle School is working with math consultants from Demonstrated Success, starts a "Math success" block on December 1, 2026 aimed at standards chosen from i-Ready data, and has proposed adding a math interventionist in the 2027-28 budget, a job a board member said had been posted for three years with few qualified candidates.
-   - citation: Curriculum Coordinator Report, October 7, 2026 packet; BMS Principal Report, November 18, 2026 (packet p. 21); Budget Workshop minutes, October 28, 2026 (marked draft), November 4, 2026 packet, p. 10
-   - source: https://drive.google.com/file/d/18NkYbfggA7W3W1VaM1FnqjBlY6W3m37Q/view
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+7. In 2026-27 Barrington Middle School is working with math consultants from Demonstrated Success and planned a "Math success" block from December 1, 2026 aimed at standards chosen from i-Ready data; on December 2 the School Board voted to include a middle school math interventionist in the proposed 2027-28 operating budget, a job a board member had said was posted for three years with few qualified candidates.
+   - citation: Barrington School Board, minutes of December 2, 2026 (in the December 16 packet); math consultant report of fall 2026
+   - source: https://drive.google.com/file/d/1W88SPeqltAXlOLYkwVYa6ISaLA0ieck1/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Barrington
-   - note: Transcribed from image. Principal report: "The Math department used iReady Math data to decide which standards to focus on for Math success which will begin 12/1." Minutes: "BMS - Mrs. Talon shared: We are humbly proposing a math interventionist ... Mrs. Neill: Math interventionist was posted for three years, with very few qualified candidates. I am in support of adding the position." Curriculum report (October 7 packet, p. 74, not kept in the excerpt): "the consultants spent a half day working directly with BMS math teachers and administrators. They will continue to focus on BMS over the next few months." Raw: raw/middle/board/board-2026-11-18-packet-p1-5-21-22.pdf; raw/middle/board/board-2026-11-04-packet-p4-10.pdf
+   - note: "Mr. Baker made a motion to include the middle school math interventionist in the operating budget and was seconded by Ms. Neill; all in favor." (OCR, raw/update-2026-12/sb-minutes-2026-12-02-excerpt.txt). Consultants and the December 1 block are from https://drive.google.com/file/d/18NkYbfggA7W3W1VaM1FnqjBlY6W3m37Q/view
 
 ## district-technology-and-phones: Chromebooks and the Bell-to-Bell Phone Rule at Barrington Middle School
 

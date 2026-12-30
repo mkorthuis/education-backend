@@ -563,13 +563,13 @@ None of the 18 questions is answered wholly by earlier files; P19.3 comes closes
    - review_by: 2027-11-21
    - place: district Stratham
    - note: Handbook: "Preschool students are dropped off and picked up in the loop directly in front of the Health Office entrance ... Monday - Friday 3 year-olds are 8:30 - 11:00 am 4 year-olds are 8:30 - 1:30 pm." Flyer: "Three year olds will have snack with their peers and four year olds will eat lunch together." Raw: raw/elementary/sms-family-handbook-2026-27.txt; raw/elementary/sms-preschool-flyer-2025-26.transcription.txt
-3. Stratham Memorial School's 2025-26 preschool cost $2,700 a year for the 3-year-old program and $3,800 for the 4-year-old program, payable in September and February; no 2026-27 price was posted on November 21, 2026.
-   - citation: SMS 2025-26 Preschool flyer, "COST"
-   - source: https://drive.google.com/file/d/1BegBJJgql0o1kMsWZESXh9cughpJRZ-2/view
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+3. Stratham Memorial School's preschool cost $2,700 a year for the 3-year-old program and $3,800 for the 4-year-old program in 2025-26, and on December 16, 2026 the school board voted 3-0 to raise tuition for 2027-28 to $3,000 for 3-year-olds (who stay until 11 a.m.) and $4,000 for 4-year-olds (until 1:30 p.m.).
+   - citation: Stratham School Board draft minutes, December 16, 2026
+   - source: https://drive.google.com/file/d/1L_UJwk7l9Etf-X1ASCkyDtk3_-pEYjM-/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Stratham
-   - note: Transcribed from image: "COST: Three (3) Year Old Program: $2,700. Four (4) Year Old Program: $3,800. Payments can be made in September and February." Preschool services under an IEP are free to the family (library early-supports-to-preschool-special-ed 7). Exeter's preschool charges $2,000 a year (Exeter's elementary-schools-and-families.md, district-preschool 3). Raw: raw/elementary/sms-preschool-flyer-2025-26.transcription.txt
+   - note: Draft minutes: "They are looking to increase the rates" to "$3,000 (for 3 year old students - stay until 11 am) and $4,000 (for 4 year old students - they". Raw: raw/update-2026-12/stratham-board-2026-12-16.txt Earlier note: Transcribed from image: "COST: Three (3) Year Old Program: $2,700. Four (4) Year Old Program: $3,800. Payments can be made in September and February." Preschool services under an IEP are free to the family (library early-supports-to-preschool-special-ed 7). Exeter's preschool charges $2,000 a year (Exeter's elementary-schools-and-families.md, district-preschool 3). Raw: raw/elementary/sms-preschool-flyer-2025-26.transcription.txt
 4. Families get an application for the Stratham Memorial School preschool at the SMS main office or by email, and the 2025-26 flyer said applications were taken until the program was full, on a first-come, first-served basis, with written confirmation within two weeks.
    - citation: SMS 2025-26 Preschool flyer, "How do I apply?" and "When will admission decisions be made?"
    - source: https://drive.google.com/file/d/1BegBJJgql0o1kMsWZESXh9cughpJRZ-2/view

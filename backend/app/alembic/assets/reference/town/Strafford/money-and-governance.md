@@ -63,13 +63,13 @@ Part of the Strafford research (town/Strafford). Gathered November 22, 2026.
 - question_type: governance_money
 - description: A district's budget and its trend, what drives increases, what its cost per pupil covers, salary schedules and contracts, and where to find budget documents
 
-1. The Strafford School District's proposed FY28 (2027-28) budget, as published November 18, 2026, totals $15,841,849, up $1,389,109 (9.6%) from the $14,452,740 adopted for FY27, which includes the $239,414 first-year cost of the 2026–2029 teachers' and paraprofessionals' contract; the board calls it "a working proposal" that may change before the budget hearing and the annual meeting.
-   - citation: Strafford School District, "Proposed FY28 Budget (2027-28 School Year)", budget planning snapshot published November 18, 2026
-   - source: https://drive.google.com/file/d/1ic4sXcbpk0a6r6bnYzDqqRmuKdALcjk5/view
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+1. The Strafford School District's proposed FY28 (2027-28) budget was $15,841,849 as published November 18, 2026, up $1,389,109 (9.6%) from the $14,452,740 adopted for FY27, and $15,952,032 in the board's December 4, 2026 budget binder; the board has not yet settled the figure it will propose to voters.
+   - citation: Strafford FY28 budget proposal (November 18, 2026); School Board Budget Binder printed December 4, 2026
+   - source: https://drive.google.com/file/d/1MC9aL_dtT7WSRX6DwvNQ66Zzx1OFSvGz/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Strafford
-   - note: Text: "District total $14,452,740 $15,841,849 +$1,389,109 9.6%"; "Teacher and para contract, 2026-2029, first year (March 2026 warrant, voted apart from the operating budget) $239,414"; "It is a working proposal: the School Board continues to review it, and the figures may change before the Annual Budget Hearing and the Annual District Meeting." At the October 28, 2026 meeting the first draft was "an increase of approximately 12%, or $1.7 million" (raw/money/board-packet-2026-11-18.txt, page 24). The snapshot is linked from the SAU's School Board page ("FY'28 - Budget Planning Snapshot - As of last board meeting"). See table strafford_fy28_budget_by_department. Raw: raw/money/fy28-budget-planning-snapshot.txt
+   - note: "$15,952,032 FY28 Proposed, $1,486,116 over the tax cap" (raw/update-2026-12/fy28-budget-binder-2026-12-04.txt). The November 18 figures are from the earlier proposal this fact cited: https://drive.google.com/file/d/1QBCdLqe_2FGPVemad-OzmlFCN6K7KCzK/view
 2. In Strafford's proposed FY28 budget, Coe-Brown Northwood Academy tuition rises $557,854 to $3,822,021 (171 students at $22,351, up 3.4%, including 5 extra seats for students who may move in), special education programs rise $545,259 (paraprofessionals for 27 full-time and 1 part-time aides and 5.5 at Coe-Brown, per students' IEPs), and special education transportation rises $182,882; together these three rise by an amount equal to about 93% of the $1,389,109 net increase, since other lines fell (**derived**).
    - citation: Strafford School District, Proposed FY28 Budget snapshot (November 18, 2026), lines 5563 (Tuition - Coe Brown), 1200 subtotal, 2722 subtotal
    - source: https://drive.google.com/file/d/1ic4sXcbpk0a6r6bnYzDqqRmuKdALcjk5/view
@@ -168,13 +168,13 @@ Part of the Strafford research (town/Strafford). Gathered November 22, 2026.
    - review_by: 2027-11-22
    - place: district Strafford
    - note: Site rows: 1,413 yes, 874 no, 61.80%, passed true, is_official false (district and SAU 105). October 28 minutes: "Each question requires a three-fifths majority vote for approval and, if passed, would take effect beginning with the FY28 budget." Because Strafford is a single-district SAU without an SAU board secretary, the board named the district clerk to certify the results to NH DRA (same minutes). A resident's November 12 letter to the board gives "62% support". Results are final once certified. Raw: raw/money/board-packet-2026-11-18.txt (pages 22–23, 124)
-2. Under the cap, Strafford's FY28 local school property tax levy may grow over FY27's by 3.6% (the state-confirmed inflation figure) plus net new construction, which NH DRA had not yet certified on November 10, 2026; 3.6% of the district's February 2026 estimate of the FY27 levy (about $10.76 million, or about $11.0 million with the teachers' contract) is about $390,000 to $400,000, against a proposed budget increase of $1,389,109 (**derived**).
-   - citation: Strafford School Board minutes, November 10, 2026 (unapproved), I.A; 2025 Strafford Town Report, "Estimated Local School Tax Impact, Fiscal Year 2027"; library state-issues.md budget-hb-1300-school-tax-cap 5–6
-   - source: https://drive.google.com/file/d/1QBCdLqe_2FGPVemad-OzmlFCN6K7KCzK/view
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+2. Under the cap, Strafford's FY28 local school tax levy may grow by 3.6% inflation plus new construction: at the December 2, 2026 hearing the allowable increase was put at $399,362 on an FY27 levy of about $10,625,000, and because other revenue is projected to fall, the budget itself could rise only about $13,000.
+   - citation: Strafford School Board, draft minutes of the December 2, 2026 budget hearing
+   - source: https://drive.google.com/file/d/1215BwygsnQzIkdafEBc-QY664wDOU1g4/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Strafford
-   - note: Minutes: "The state-confirmed cap percentage is 3.6%; the added property valuation for the town isn't yet known and won't be available until the Department of Revenue Administration (DRA) provides it."; "open enrollment unknowns could affect the tax cap calculation". Town report: "Projected Local School Appropriations $ 10,756,372"; Article 3 (contract) "$0.33" per $1,000 on $736,371,100. **Derived:** $10,756,372 × 0.036 = $387,229; ($10,756,372 + 0.33 × $736,371.1) × 0.036 = $395,977. The FY27 levy DRA actually set (after $169,732 of surplus was applied) wasn't retrieved, so this is approximate. The cap limits the levy, not total spending: "the tax cap applies to the amount raised through property taxation, rather than the district's total operating budget" (October 28 minutes). Raw: raw/money/board-packet-2026-11-18.txt (pages 23, 32–33); raw/money/town-report-2025-excerpt.txt (=== page 105)
+   - note: "the FY27 levy of approximately $10,625,000, less $384,983 in bond payments, for an allowable increase of $399,362"; "the budget can increase by only about $13,000". The minutes add that the DRA was still reviewing how much new construction counts. Raw: raw/update-2026-12/sb-minutes-2026-12-02-excerpt.txt
 3. Strafford's hold-harmless state grant, $790,883 in FY2025 and $632,706 (80%) in FY2026 and FY2027, falls under state law to 60% of the FY2025 amount, about $474,530, in FY2028, about $158,000 less, and because the cap limits the levy, lost state aid can't simply be replaced by raising more in property taxes (**derived**).
    - citation: Site database, town_adequacy_aid (NH DOE), Strafford, FY2025–FY2027; library facts-terms-and-how-schools-work.md money-hold-harmless-grants 2; library state-issues.md budget-hb-1300-school-tax-cap 5 and 10
    - source: https://nhfacts.com
@@ -224,13 +224,13 @@ Part of the Strafford research (town/Strafford). Gathered November 22, 2026.
    - review_by: 2027-11-22
    - place: town Strafford
    - note: **Derived:** ($8.85 + $1.02) ÷ $14.12 = 69.9%; $2.62 ÷ $14.12 = 18.6%; $1.63 ÷ $14.12 = 11.5%. 2025: ($12.73 + $1.65) ÷ $20.96 = 68.6% (the site's data has 2014–2025). Town report chart: "Town 3.91 18% School - Local 12.73 61% County 2.67 13% School-State 1.65 8%". Roads and police are inside the town share (town-government-and-civic-spaces 1). Raw: raw/money/town-tax-rate.txt; raw/money/town-report-2025-excerpt.txt (=== page 48)
-10. If Strafford keeps its FY28 school levy within the cap, the $1.25 million the board says must come out of the administration's proposal equals about $1.70 per $1,000 of 2025 assessed value, about $509 for a home assessed at $300,000 in 2025 whose share of the town's value didn't change in the 2026 revaluation; that is a comparison with the first proposal, not with this year's bill, since the capped levy may still rise 3.6% plus new construction and town and county taxes aren't capped (**derived**).
-    - citation: Strafford School Board minutes, November 10, 2026; 2025 Strafford Town Report, school tax impact page ("Assessed Value for Tax Rate - School $736,371,100"); library state-issues.md budget-hb-1300-school-tax-cap 2–6
-    - source: https://drive.google.com/file/d/1QBCdLqe_2FGPVemad-OzmlFCN6K7KCzK/view
-    - as_of: 2026-11-22
-    - review_by: 2027-11-22
+10. Strafford's budget binder of December 4, 2026 puts the administration's FY28 proposal at $15,952,032, a version that meets the tax cap at $14,465,916 ($1,486,116 less) and a "Middle Ground" version at $15,165,802, which is $699,886 over the cap and would need a three-fifths vote at the March 2027 meeting; the board had not voted on a proposal as of its December 2 hearing.
+    - citation: Strafford School District, School Board Budget Binder FY28, printed December 4, 2026
+    - source: https://drive.google.com/file/d/1MC9aL_dtT7WSRX6DwvNQ66Zzx1OFSvGz/view
+    - as_of: 2026-12-30
+    - review_by: 2027-12-30
     - place: district Strafford
-    - note: **Derived:** $1,250,000 ÷ $736,371.1 thousand = $1.70 per $1,000; $1,250,000 × $300,000 ÷ $736,371,100 = $509 ($679 at $400,000). A home's share of the school levy is its assessed value divided by the town's total, so a home whose value moved with the town average in the 2026 revaluation keeps the same share. The FY28 levy is billed in tax year 2027. The administration's proposal may itself change, and the revaluation's gains don't count as "growth" under the cap (library budget-hb-1300-school-tax-cap 6). Raw: raw/money/board-packet-2026-11-18.txt (page 33); raw/money/town-report-2025-excerpt.txt (=== page 105)
+    - note: "Meets the tax cap: -$1,486,116 from FY28 Proposed, $0 over the tax cap"; "Middle Ground: -$786,230 from FY28 Proposed, $699,886 over the tax cap". Raw: raw/update-2026-12/fy28-budget-binder-2026-12-04.txt
 
 ## district-board-and-public-input: Strafford's Board Meetings, the December Hearing and the Annual Meeting
 
@@ -245,20 +245,20 @@ Part of the Strafford research (town/Strafford). Gathered November 22, 2026.
    - review_by: 2027-11-22
    - place: district Strafford
    - note: Text: "The Strafford School Board meets regularly (at least once per month except for July) ... typically held in the Strafford School library/media center and typically start at 6:00 pm for non-public and at 7:00 pm for public."; minutes: "Public comment opened at 7:12 for thirty minutes."; "Public comment was opened at 9:30 for thirty minutes." The page asks residents with a concern to contact the superintendent first; he can add them to an agenda with "at least 10 days notice" or help them email the board, and "Emails are reviewed at the next school board meeting." Board, 2026-27: Katrina Labrecque (chair), Jessica Grant (vice chair), Eric Almanzan, Jeffrey Hamilton, Michelle Wangerin. Raw: raw/money/sau-school-board.txt; raw/money/board-packet-2026-11-18.txt
-2. The Strafford School Board will hold a Preliminary Budget Hearing, a regular board meeting run in budget hearing format, at 6:00 p.m. on Wednesday, December 2, 2026 in the Strafford School cafeteria, livestreamed, to present the district's budget position, the $1.25 million reduction the tax cap requires from the administration's proposal, a cap-compliant scenario and an option above the cap, and to take residents' questions.
-   - citation: Strafford School Board minutes, November 10, 2026 (unapproved), I.A; November 18, 2026 agenda, X "Set Future Board Meetings"
-   - source: https://drive.google.com/file/d/1QBCdLqe_2FGPVemad-OzmlFCN6K7KCzK/view
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+2. At its December 2, 2026 preliminary budget hearing the Strafford School Board presented an administration budget that meets the tax cap, and was told about $1.5 million must be cut from the administration's original proposal to do so; residents spoke both for staying within the cap and for going above it, the board took no votes, and the superintendent recommended proposing a budget about $700,000 above the cap because of the rise in Coe-Brown tuition.
+   - citation: Strafford School Board, draft minutes of the December 2, 2026 budget hearing
+   - source: https://drive.google.com/file/d/1215BwygsnQzIkdafEBc-QY664wDOU1g4/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Strafford
-   - note: Text: "the board settled on holding a Preliminary Budget Hearing — a regular board meeting held in a budget hearing format — in the school cafeteria at 6:00 p.m. on Wednesday, December 2, 2026. It will give the board a chance to present the district's current budget position, the impact of HB 1300's $1.25 million tax cap reduction ... and the hearing will be livestreamed."; "The approach will include presenting both a cap-compliant scenario and a fiscally responsible option above the cap that protects students, to educate the public while gathering community input on creative solutions." The November 18 agenda item is titled "Special Budget Hearing Prep". This is not the statutory budget hearing (fact 3). Raw: raw/money/board-packet-2026-11-18.txt (pages 3, 33)
-3. Strafford's 2026-27 budget calendar sets a budget question-and-answer board meeting on December 9, 2026, a 4:00 p.m. December 21 deadline for budget questions to the superintendent, the Annual Budget Hearing at 6:00 p.m. on January 27, 2027 in the school cafeteria (followed by the board's final budget and warrant votes), a 4:00 p.m. February 3 deadline for petition warrant articles, and the Annual District Meeting at 9:00 a.m. on Saturday, March 6, 2027 in the school gymnasium.
-   - citation: Strafford School District, "School Board Meeting and Budget Calendar FY 2026-27"
+   - note: "approximately $1.5 million must be cut from the administration's original proposal to meet the cap"; "No votes were taken." Public comment summarized from the same draft minutes. Raw: raw/update-2026-12/sb-minutes-2026-12-02-excerpt.txt
+3. Strafford's 2026-27 budget calendar set a question-and-answer board meeting for December 9, 2026 and a December 21 deadline for budget questions; still ahead are board budget meetings on January 13 and 20, 2027, the Annual Budget Hearing at 6:00 p.m. on January 27, 2027 (followed by the board's final budget and warrant votes), a February 3 deadline for petition warrant articles, and the Annual District Meeting at 9:00 a.m. on Saturday, March 6, 2027 in the school gymnasium.
+   - citation: Strafford School District 2026-27 budget calendar; School Board draft minutes of December 2, 2026
    - source: https://drive.google.com/file/d/1YJmPQnPtSbZLXl0f7dFv0lq8iPQy0GCK/view
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Strafford
-   - note: Text: "December 9 Board Meeting - Budget Q+A"; "December 21 Deadline: Please have all budget questions submitted to the Superintendent by 4:00 p.m."; "January 27 Annual Budget Hearing - Strafford School cafeteria - 6:00 pm (Not later than 25 days prior to annual meeting)"; "February 3 Deadline: Last day for petition warrant articles - by 4:00 p.m."; "February 26 Deadline: Annual Report with budget made available to voters online with hard copies in key locations"; "March 6 Annual District Meeting - Strafford School gymnasium - 9:00 am". "The School Board reserves the right to alter dates as needed." School board elections are by ballot on town election day (March 10 in 2026). Raw: raw/money/board-budget-timeline-2026-27.txt
+   - note: "budget meetings on January 13 and January 20, 2027, ahead of the budget hearing on January 27, 2027" (December 2 draft minutes, raw/update-2026-12/sb-minutes-2026-12-02-excerpt.txt). The December 9, December 21, February 3 and March 6 dates are from the budget calendar.
 4. In November 2026 the Strafford School District opened a public budget portal where residents can review the proposed budget and submit questions, which the superintendent reported were already being asked and answered, and it posts printable "budget snapshots" of the FY27 actuals and the FY28 proposal on the School Board page.
    - citation: Ongoing and Completed Board Meeting Task Items, November 12, 2026, and Superintendent's Report, November 13, 2026 (November 18, 2026 board packet, pages 36 and 53); SAU 105 School Board page, "Budget Snapshots"
    - source: https://drive.google.com/file/d/1QBCdLqe_2FGPVemad-OzmlFCN6K7KCzK/view
@@ -294,6 +294,13 @@ Part of the Strafford research (town/Strafford). Gathered November 22, 2026.
    - review_by: 2027-11-22
    - place: district Strafford
    - note: **Derived:** 91 + 51 = 142; 1,413 + 874 = 2,287. Return of Votes (transcribed from image): "Total Number of School Ballots Cast 665". The three votes are different questions on different days, so the counts aren't a measure of anything beyond turnout. The Return of Votes PDF (https://drive.google.com/file/d/1eRcTbflDOZuiMsKvPdbXFuy0sLyKd-Tn/view) isn't saved: its write-in page lists residents' names. Raw: raw/money/school-district-annual-meeting-minutes-2026-03-07.txt
+9. A petition with 75 certified signatures, received December 7, 2026, asks the March 6, 2027 Strafford School District meeting whether to move to official ballot voting (SB 2), with a deliberative session and a separate vote at the polls; adopting it takes a three-fifths majority.
+   - citation: Superintendent's memo to the Strafford School Board on the petitioned warrant article, December 9, 2026
+   - source: https://drive.google.com/file/d/1nySiJxcvjEljeqlxXowr6TSSDDt0eeqY/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Strafford
+   - note: "Adoption of RSA 40:13 would move the District from its current single- session floor- vote meeting format to a two- session format"; "Combined, this is 75 certified signatures." Raw: raw/update-2026-12/sb2-petition-memo-2026-12-09.txt
 
 ## district-sau-governance: SAU 105: Why Strafford Left SAU 44 and What Its Own SAU Costs
 

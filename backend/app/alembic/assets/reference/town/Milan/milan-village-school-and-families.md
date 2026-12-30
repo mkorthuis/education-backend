@@ -683,7 +683,7 @@ Questions answered wholly by earlier files: 0 of 16. The site's data supplies en
 - question_type: local_practice
 - description: Costs families may pay: sports, field trips, supplies, technology, instruments and other fees, and help with them
 
-1. Milan Village School families can buy Wildcat Mountain student ski passes for $180 for 2026-27 by returning two application forms to the school by December 11, 2026, join the Great Glen Trails Bill Koch League club for grades 1 to 8 on Sundays from January 3 to March 7, 2027 for dues of $49 for the first child and $39 for each additional child (plus $5 a session for a trail pass and $5 for rentals), and pay a fee for the school's downhill Learn to Ski program.
+1. Milan Village School families could buy Wildcat Mountain student ski passes for $180 for 2026-27 by returning two application forms to the school by December 11, 2026, can join the Great Glen Trails Bill Koch League club for grades 1 to 8 on Sundays from January 3 to March 7, 2027 for dues of $49 for the first child and $39 for each additional child (plus $5 a session for a trail pass and $5 for rentals), and pay a fee for the school's downhill Learn to Ski program.
    - citation: Milan Village School news posts, October 22 and November 18, 2026; Milan Village School Student/Parent Manual 2026-2027, Learn To Ski Program
    - source: https://www.mvsnh.org/
    - as_of: 2026-12-05

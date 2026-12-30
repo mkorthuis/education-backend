@@ -176,6 +176,13 @@ Part of the North Hampton research (town/North Hampton). Gathered November 21, 2
    - review_by: 2027-11-21
    - place: district North Hampton
    - note: **Derived** comparison of the site's database (district_teacher_average_salary, year 2026). Report: "Two new faculty members also joined our team this year. Matina Goulakos is teaching 7th and 8th Grade Math, and Grace Bernatchez is our School Psychologist. Hannah Cyr, Angie Lombard, Grace Mckeen, Misako Moore, Mary Souther, and Jackie White joined our EA staff. We are grateful to be fully staffed". The superintendent's report lists two North Hampton retirements in 2024-25 (a teacher of 37 years and the principal). Averages reflect staff experience and degrees as well as pay scales; within SAU 21 all five districts share one teacher salary schedule (fact 13). No source says where departing teachers go. Raw: raw/money/nhsd-2025-26-annual-report-ocr.txt (pages 9, 11)
+17. North Hampton's proposed FY2028 operating budget, posted by SAU 21 in December 2026, is $10,320,157, $247,157 (2.34%) less than FY2027's and $169,353 above the default of $10,150,804; adding the separate SAU ($356,028) and teacher contract ($171,040) articles gives $10,847,225, 2.65% more, and a $145,000 elevator repair article is also proposed.
+   - citation: North Hampton School District FY28 proposed budget presentation, SAU 21
+   - source: https://www.sau21.nh.gov/departments/business/files/documents/Budgets/2027-28/North%20Hampton/NHS%20FY28%20Budget%20Presentation_Budget%20Committee.pdf
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district North Hampton
+   - note: Slides: "FY28 proposed total with SAU and CBA warrant articles". "Proposed above default $169,353 (1.67%)". Largest increases include special education tuition +$179,761. Raw: raw/update-2026-12/nhs-fy28-budget-presentation.txt
 
 ## district-tax-and-state-aid: School Taxes and State Aid
 

@@ -574,13 +574,13 @@ What's covered: which MSAD 72 schools and grades Chatham children attend, and ho
    - review_by: 2027-11-13
    - place: maine MSAD 72
    - note: Row: "Fryeburg Charles A Snow School RSU 72/MSAD 72 2017 PK 5 Lack of Need". Chatham 2017 (OCR, p. 1): "K-5 Charles A. Snow School, Fryeburg ... 6-8 Molly Ockett Middle School, Fryeburg". The 2018 report (OCR, p. 1) lists "K-8 Molly Ockett School, Fryeburg". News reports say the buildings were later sold for senior housing; not used as a fact. Raw: raw/msad72/mainedoe-public-schools-closed-fy16-fy26.pdf (+ .txt); chatham-sd-annual-report-2017.pdf (+ -p1.ocr.txt); chatham-sd-annual-report-2018.pdf (+ -p1.ocr.txt)
-2. On August 26, 2026, MSAD 72's board created an ad hoc committee to study the long-term future of Brownfield-Denmark Elementary School, charged with a fact-based recommendation by December 2026 on options from keeping current operations to "significant restructuring or closure."
-   - citation: MSAD 72 "Future of BDES" page; School Board Q&A (updated 9/11/2026)
-   - source: https://www.msad72.org/information/school-board/future-of-bdes
-   - as_of: 2026-11-13
-   - review_by: 2027-11-13
+2. On August 26, 2026, MSAD 72's board created an ad hoc committee to study the long-term future of Brownfield-Denmark Elementary School, on options from keeping current operations to "significant restructuring or closure"; its recommendation was due by December 2026, but by November 18 the committee had decided to postpone it beyond December.
+   - citation: MSAD 72 "Future of BDES" page; MSAD 72 Board minutes, November 18, 2026
+   - source: https://drive.google.com/file/d/1ua3nyp8jJvTEKrmOS2Ldghpq1R1jUbTc/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: maine MSAD 72
-   - note: Page text: "The evaluation is centered on six critical pillars: enrollment trends, educational impact, financial implications, facility utilization, transportation, and community impact." The board chair's message: "This is an investigative committee. No determinations have been made at this time". Raw: raw/msad72/future-of-bdes.txt; doc-school-board-qa-2026-09-11.txt
+   - note: Minutes, November 18: "Decided to postpone making a decision regarding their recommendation beyond December. They have scheduled two additional meetings on November 30th and December 14th." Page (https://www.msad72.org/information/school-board/future-of-bdes): "providing a fact-based recommendation by December 2026". Raw: raw/update-2026-12/msad72-minutes-2026-11-18.txt; raw/msad72/future-of-bdes.txt
 3. The committee's charge says it "will not make the final decision regarding school closure" but will give the board a written report and recommendation; it has two Denmark board members, one Brownfield board member, three other board members and three administrators, and met on seven dates from September 14 to November 16, 2026.
    - citation: MSAD 72, "Ad Hoc Committee to Explore the Future of BDES" (board copy)
    - source: https://docs.google.com/document/d/1heIdILpdXnYn_YzL6NGwFbGB5GEooMncsRv-T_wB3XQ/edit
@@ -651,6 +651,13 @@ What's covered: which MSAD 72 schools and grades Chatham children attend, and ho
    - review_by: 2027-11-13
    - place: maine MSAD 72
    - note: Rows: "Brownfield Denmark Elementary School,82.0,77.0,73.0,74.0,71.0,71.0,85.0,86.0,81.0"; "Molly Ockett School,176.0,181.0,...,153.0"; "New Suncook School,88.0,86.0,...,113.0" (2025-26 back to 2017-18). The sheet does not say these are K–4 counts; the Molly Ockett figures match its K–4 counts in the annual report's mobility table (181 in June 2025). Raw: raw/msad72/bdes-oct1-student-counts-17-26--sheet1.csv
+13. In the BDES study's family survey, presented to the committee on November 30, 2026, 178 of 238 families (74.8%) ranked keeping all three MSAD 72 schools as their top choice; the same slides said that moving Brownfield-Denmark pupils elsewhere while the building keeps some students needs no public vote, while closing the building takes a referendum of the town where it is, which likely could not be held before next school year.
+   - citation: MSAD 72 Ad Hoc Committee on the Future of BDES, slides, November 30, 2026
+   - source: https://docs.google.com/presentation/d/1rUlVMkY6lCTvNYxLZhxMWjk49v16xMwoKc6IAyqjb4w/edit
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: maine MSAD 72
+   - note: Slides: "178 out of 238 families selected Option 3 (Maintain current 3 schools) as their top choice"; "If board determines current BDES students should be educated elsewhere, determination can be made at any point without a public vote, provided some students remain educated at BDES post-consolidation"; "Likely not enough time at present to fulfill process obligations and hold a referendum prior to next school year." No December 14 result was posted. Raw: raw/update-2026-12/bdes-slides-2026-11-30.txt
 
 ## district-board-and-public-input: MSAD 72's Board, Budget Meeting and Public Input
 

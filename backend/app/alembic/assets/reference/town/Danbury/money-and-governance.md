@@ -131,13 +131,13 @@ Part of the Danbury research (town/Danbury). Gathered December 5, 2026.
    - review_by: 2027-03-31
    - place: district Newfound Area
    - note: Nov 19: "The favored warrant to have Danbury obtain ownership of the building and lease directly to the charter school. Danbury would place a warrant on their ballot that if the building goes back to Danbury it would automatically be leased to the Danbury Public Chartered School"; "Members discussed the need for a lease lasting five years and nine months"; the charter school's duties "General building maintenance. Necessary renovations and upgrades. Roof replacement when needed. Septic system repairs or replacement"; options "Selling the property at fair market value. Transferring the property to the town." and "Selling or transferring the property for a nominal amount, such as $1."; "Members emphasized that their objective was not to generate revenue from the building"; follow-up to "Verify the current New Hampshire charter school lease aid requirements." The minutes are working minutes and "The ownership, deed restrictions, and lease aid questions will need independent confirmation." The board formed the committee on November 9 ("Jacob Corneau and Dana Torsey volunteered to be the two board members"); the district's committee page calls it the "Danbury School Committee." Names of residents are removed. Raw: raw/money/minutes/newfound-2026-11-19-danbury-committee-minutes.txt; raw/money/minutes/newfound-danbury-committee-agendas-2026.txt; raw/money/minutes/newfound-2026-11-09-excerpt.txt
-10. Next steps on the building are a Building Committee meeting on December 3, 2026 (agenda item "Discuss Implications for Consolidation Plan"), a Danbury School Committee meeting at Danbury Elementary on December 5 at 9:00 a.m. with a "Tour of Facility" and a "Discussion related to building and possible trans[fer]" (the agenda text is cut off), a regular School Board meeting on December 14, and a district warrant article for the 2027 meeting, which the district's rules put on March 9, 2027 (derived).
-   - citation: Newfound Area School District, Building Committee agenda, December 3, 2026; Danbury School Committee agenda, December 5, 2026; NASD Newsletter, November 2026 (as in Alexandria's district-consolidation-history 4); School Board minutes, October 5 and November 9, 2026
-   - source: https://drive.google.com/file/d/1qE5x_MBgRBNa2krF4wAAHe3724GqK4eX/view
-   - as_of: 2026-12-05
-   - review_by: 2027-03-31
+10. On December 14, 2026 the Newfound board voted 4-1 to enter a short-term lease giving the Danbury Charter School access to the former Danbury Elementary School from January 15 to March 15, 2027; a board member proposed putting the building's future on the March 2027 ballot, and the board chair said there is no long-term building plan.
+   - citation: Newfound Area School Board minutes, December 14, 2026, item XV.h
+   - source: https://drive.google.com/file/d/1j4WRTIYF0KmihG3s_y2yMC_wzwMMQ79r/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Newfound Area
-   - note: December 5 agenda: "Time 9:00 AM Place Danbury Elementary School ... IV. Tour of Facility V. Discussion related to building and possible trans ... VI. Public Comment." December 3 agenda: "5. Discuss Implications for Consolidation Plan-Michael Limanni." The December 14 date is from Alexandria's district-consolidation-history 4 (the board's next meeting, 6:30 pm). The district's 2027 meeting dates were not posted on December 5; March 9, 2027 follows the second-Tuesday rule in Bristol's district-board-and-public-input 3. On November 9 the business administrator said he "will suggest in the financial report that we get a warrant article because Danbury is not free to leave sitting there unused." Raw: raw/money/minutes/newfound-building-committee-2026-excerpts.txt; raw/money/minutes/newfound-danbury-committee-agendas-2026.txt; raw/money/minutes/newfound-2026-11-09-excerpt.txt
+   - note: "enter a short term lease under the terms of January 15, 2027 to March 15, 2027, with the Danbury Charter School to access the Danbury Elementary School."; "Vote 4-1-0-0"; "Dana proposed putting the Danbury Elementary School on the ballot in March 2027 for the voters to decide"; "there is no long term building plan in place". At the December 5 committee meeting the charter school group offered $5,000 a month and to pay heat, electricity and plowing (packet: https://drive.google.com/file/d/1F-dZKHKYdhTJX7-JeVxRToB2MfDos3LZ/view); the minutes of December 14 do not give the lease's payment terms. Raw: raw/update-2026-12/newfound-minutes-2026-12-14-excerpt.txt
 
 ## unused-school-building-rules: What the Law Says About a District's Unused School Building
 
@@ -189,13 +189,13 @@ Part of the Danbury research (town/Danbury). Gathered December 5, 2026.
 - question_type: help
 - description: Private, charter and other schools families in a town use, with distance and tuition, and EFA use
 
-1. Danbury's proposed charter school was told it "cannot be approved by the state until December" and so could not open before the 2027-28 school year, the selectmen sent it a letter of support in June 2026 (after asking on May 20 to remove references to the school building), and no state approval was found as of December 5, 2026.
-   - citation: Town of Danbury, Board of Selectmen approved minutes, April 1, May 20 and June 3, 2026
-   - source: https://townofdanburynh.com/site/assets/files/1756/04-01-2026_approved_meeting_minutes.pdf
-   - as_of: 2026-12-05
-   - review_by: 2027-03-31
+1. The Newfound board chair called the Danbury Charter School "newly approved" on December 14, 2026 and said it is looking to prepare soon to begin classes in the fall of 2027.
+   - citation: Newfound Area School Board minutes, December 14, 2026, item XV.h
+   - source: https://drive.google.com/file/d/1j4WRTIYF0KmihG3s_y2yMC_wzwMMQ79r/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: town Danbury
-   - note: April 1: "She advised that a charter cannot be approved by the state until December so a charter school would not open until the 27-28 school year. She has a meeting with state on 4/2/2026 to discuss the requirements of opening the charter school and is working to create a board to create the charter and get the process started." May 20: "The Selectmen reviewed the proposed charter school support letter and requested revisions removing references to the Danbury Elementary School building." June 3: "Letter of Support for the proposed charter school - revised" was approved with the consent items. The timeline is the resident's account in the minutes, not a state source. The November 19 committee minutes call it "the Danbury Public Chartered School" and say "The charter school has been established and has pursued grant funding" and that a meeting with "the Executive Commissioner" was set for the next day; no State Board approval, agenda item or decision was found (the Department of Education's pages returned HTTP 403). Raw: raw/money/minutes/danbury-selectmen-minutes-2026-excerpts.txt; raw/money/minutes/newfound-2026-11-19-danbury-committee-minutes.txt
+   - note: "the newly approved Danbury Charter School is requesting access to the school to assess and evaluate building space, noting the school is looking to prepare soon in order to begin classes in the fall of 2027." The State Board of Education's own record of the approval was not read (NH DOE pages refuse automated requests). The selectmen sent the group a letter of support in June 2026. Raw: raw/update-2026-12/newfound-minutes-2026-12-14-excerpt.txt
 2. The group says it plans a school for kindergarten to grade 4 and "then middle school" in the Danbury building, with an "agricultural" focus according to the board chair on June 8, a five-year charter, a $300,000 state grant application for repairs and accessibility, and a lease in which it would carry the building's upkeep.
    - citation: Newfound School Board minutes, June 8 and November 9, 2026 (public comment); Danbury School Property Committee draft minutes, November 19, 2026
    - source: https://drive.google.com/file/d/1O7sCHAAILOqLrwVXF90ASfgGfwIMw7jc/view
@@ -238,13 +238,13 @@ Part of the Danbury research (town/Danbury). Gathered December 5, 2026.
    - review_by: 2027-03-31
    - place: town Danbury
    - note: Page text: "Danbury's last town-wide revaluation was completed in 2021, making this assessment update necessary for 2026"; "When the overall assessed value of Danbury increases, the tax rate generally decreases because the amount of taxes to be raised is distributed across a greater total assessed value"; "The actual 2026 tax rate will not be known until the assessment process is finalized and the Town, School District, and County budgets have been established." Preliminary values are posted by map and lot and by owner (not saved here), and owners can book a telephone appointment with the assessors. Nov 4 selectmen minutes: "Email from CNP regarding time frame for revaluation completion" and a $15,000 payment from the Property Revaluation Cap Reserve; the town also adds $7,000 a year to that reserve (2026 warrant Article 13). The final values and the 2026 rate were not available on December 5, 2026. Raw: raw/money/web/danbury-town-home-2026-12-05.txt; raw/money/minutes/danbury-selectmen-minutes-2026-excerpts.txt
-5. Danbury's 2025 tax rate was set on December 15, 2025, three months before the board voted on March 16, 2026 to close Danbury Elementary, so the rise from $22.00 to $23.70 did not come from the closing, and Danbury's 2026 rate, the first that can reflect it, had not been set or posted on December 5, 2026.
-   - citation: NH DRA tax rate data as loaded in the site's database (date_rate_set); Town of Danbury, Property Tax Rates page; Newfound School Board minutes, March 16, 2026 (as in Bristol's district-budget-and-cost 10)
-   - source: https://townofdanburynh.com/resources/property-tax-rate-tax-maps/
-   - as_of: 2026-12-05
-   - review_by: 2027-03-31
+5. Danbury's 2026 tax rate, the first set after Danbury Elementary closed and after the town revalued property for 2026, is $17.00 per $1,000 of assessed value ($8.05 local school, $0.99 state education, $6.23 town and $1.73 county), set on December 4, 2026; the 2025 rate of $23.70 (up from $22.00) was set on December 15, 2025, before the board voted on March 16, 2026 to close the school, so the closing did not cause that rise, and the lower 2026 rate does not by itself mean a lower bill.
+   - citation: NH Department of Revenue Administration, 2026 Completed Public Tax Rates (as of December 28, 2026); Town of Danbury, revaluation news release (home page, read December 30, 2026); NH DRA tax rate data in the site's database
+   - source: https://www.revenue.nh.gov/sites/g/files/ehbemt736/files/documents/2026-municipal-tax-rates.pdf
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: town Danbury
-   - note: The database records date_rate_set 2025-12-15 for tax year 2025 and 2024-12-18 for 2024; its latest tax year is 2025. The town's own rate page lists rates only through 2020 and no 2026 rate. The school year the closing affects, 2026-27, is paid for in the 2026 tax year. The sources give no figure for what the closing will do to Danbury's 2026 school tax (see fact 8). Raw: raw/money/derived/q1-danbury-property-tax-2014-2025.csv; raw/money/web/danbury-property-tax-rates-page.txt
+   - note: State list row: Danbury, 12/04/26, municipal $6.23, county $1.73, state ed. $0.99, local ed. $8.05, total $17.00; the 2025 rates are the site's. Raw: additional-data/raw/town/dra/2026-municipal-tax-rates-2026-12-29.pdf and 2026-municipal-tax-rates-2026-12-28.csv. Earlier: "Please do not use the 2025 tax rate to estimate your 2026 property taxes. The actual 2026 tax rate will not be known until the assessment process is finalized". The 2025 dates and rates are from the site's database (raw/money/derived/q1-danbury-property-tax-2014-2025.csv). Raw: raw/update-2026-12/danbury-2026-revaluation-notice.txt
 6. Newfound's January 2026 estimate put Danbury's share of the tax-capped 2026-27 local assessment at $2,346,857, which is 14.17% of the dollars for 15.25% of the district's average daily membership (140.67 of 922.50), 5.2% or $116,862 above Danbury's 2025 local school tax of $2,229,995 (derived), made before the operating budget failed on March 10, 2026.
    - citation: Newfound Area School District, Budget Hearing presentation, January 12, 2026, slide "Budget Revenue" (PDF page 15); NH DRA 2025 local school tax as loaded in the site's database
    - source: https://drive.google.com/file/d/13BB4DkVYKhcPIjdQN3LAzvPZBoRNV2wJ/view
@@ -406,13 +406,13 @@ Part of the Danbury research (town/Danbury). Gathered December 5, 2026.
 - question_type: local_practice
 - description: Community use of school buildings and fields: who may use gyms, auditoriums and fields, fees and exempt groups, insurance and how to apply
 
-1. No source read shows any group using the closed Danbury school: the board declared it unused on October 5, 2026, a speaker was told on August 24 that "security plans can't be discussed," and the first public use found is the Danbury School Committee's December 5 meeting and tour, while the district's community-use policy KG covers its open buildings (applications to the principal, insurance of $1,000,000, no fee for non-profit and youth groups).
-   - citation: Newfound School Board minutes, August 24 and October 5, 2026; Danbury School Committee agenda, December 5, 2026; Newfound Area School Board Policies KG and KG-R (as in Bristol's district-facility-use 1-3, town/Bristol/families-and-community.md)
-   - source: https://drive.google.com/file/d/1dcvX-w3r0NvVyVmTO3StkLv4iWHSAxcm/view
-   - as_of: 2026-12-05
-   - review_by: 2027-03-31
+1. The Danbury Charter School was voted a short-term lease of the closed Danbury school for January 15 to March 15, 2027, to assess the space; before that the first public use found was the Danbury School Committee's December 5, 2026 meeting and tour, while the district's community-use policy KG covers its open buildings (applications to the principal, insurance of $1,000,000, no fee for non-profit and youth groups).
+   - citation: Newfound Area School Board minutes, December 14, 2026; Newfound School Board minutes, August 24 and October 5, 2026; Newfound Area School Board Policies KG and KG-R
+   - source: https://drive.google.com/file/d/1j4WRTIYF0KmihG3s_y2yMC_wzwMMQ79r/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Newfound Area
-   - note: Aug 24: a speaker "asked about the security in place for the Danbury building that may be vacant for a year and a half. The response was that security plans can't be discussed." (The speaker's name is removed in the saved copy.) Policy KG: "Student-related activities will be given priority over community-based activities and related activities." Earlier in 2026 a Danbury Elementary teacher asked about touring Danbury Town Hall (selectmen, March 18), but no public or town use of the empty building after June was found. The town's own spaces are the Danbury Community Center and library (town-recreation-and-summer 1; town-library-services 1). Raw: raw/money/minutes/newfound-2026-08-24-excerpt.txt; raw/money/minutes/newfound-danbury-committee-agendas-2026.txt; raw/money/web/sau4-policy-KG-community-use.txt; raw/money/web/sau4-policy-KG-R-use-regulations.txt
+   - note: "Vote 4-1-0-0 Motion Passed" on the short-term lease. Policy KG: "Student-related activities will be given priority over community-based activities and related activities." Raw: raw/update-2026-12/newfound-minutes-2026-12-14-excerpt.txt; raw/money/web/sau4-policy-KG-community-use.txt; raw/money/web/sau4-policy-KG-R-use-regulations.txt
 
 ## district-consolidation-history: Consolidation and Cooperative District Studies
 

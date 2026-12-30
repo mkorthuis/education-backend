@@ -201,6 +201,13 @@ Part of the Moultonborough research (town/Moultonborough). Gathered November 22,
    - review_by: 2027-11-22
    - place: district Moultonborough
    - note: Text: "General Fund $3,102,294 $3,412,628 / IDEA $ 140,046 $ 138,670 / PreSchool $ 4,536 $ 4,539 / Sub Total $3,246,876 $3,555,837 / Revenue: Special Education Aid $ 0 $ 0 ... Net Cost for Special Education $3,101,593 $3,412,628." NH DOE's catastrophic aid figures in the site's data show $134,202 paid for FY2024 and none listed for FY2025, so the district may book that aid differently or in another year; no source explains it. The district's Special Education expendable trust held $484,317 on June 30, 2025 (audit MD&A, p. 7). Raw: raw/money/msd-annual-report-2026.txt (page 36); raw/money/budget/audit-2025.txt; raw/money/site-db-queries-2026-11-22.txt
+20. On December 8, 2026 the Moultonborough School Board voted unanimously to put a 2027-28 SAU budget of $904,089 on the warrant as its own article, with an adjusted budget of $890,753 if voters reject it; the figure moves the curriculum director, human resources and superintendent salaries into the superintendent's line and includes a 3.5% cost-of-living raise for SAU staff.
+   - citation: Moultonborough School District, Public Hearing Preliminary SAU Budget minutes, December 8, 2026
+   - source: https://drive.google.com/file/d/120vPHX2qBUbfnrVOZCM0u2eiTrA9tMtX/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Moultonborough
+   - note: Text: "adopt a school administrative unit budget of $904,089"; "This year’s adjusted budget of $890,753"; "All SAU staff would receive a COLA of 3.5%."; "the motion passed unanimously." A board member said the SAU budget "was 4.3%"; the minutes say the draft figures are not necessarily final. Raw: raw/update-2026-12/sau-budget-hearing-minutes-2026-12-08.txt
 
 ## district-tax-and-state-aid: School Taxes and State Aid
 
@@ -355,13 +362,13 @@ Part of the Moultonborough research (town/Moultonborough). Gathered November 22,
 - question_type: governance_money
 - description: A district's tuition contracts and agreements with other districts and schools: terms, cost formulas, caps, length, renewal, transportation and special education
 
-1. Moultonborough's school board approved a one-year extension of its high school tuition agreement with Tamworth on January 13, 2026, with the chair noting that "Tamworth will pay us whatever they're paying Kennett," and received the fully executed agreement on April 14, 2026; at a December 2025 joint meeting the two boards discussed possibly making a 10-year agreement in the 2026-27 budget cycle.
+1. Moultonborough's school board approved a one-year extension of its high school tuition agreement with Tamworth on January 13, 2026, with the chair noting that "Tamworth will pay us whatever they're paying Kennett," and received the fully executed agreement on April 14, 2026; at a December 2025 joint meeting the two boards discussed possibly making a 10-year agreement in the 2026-27 budget cycle; on December 15, 2026 Tamworth's superintendent said a new draft contract was awaiting a vote, and that night Tamworth's board voted to put a contract with Governor Wentworth (Kingswood) on its March 2027 warrant.
    - citation: Moultonborough School Board minutes, December 9, 2025 (non-public summary), January 13, 2026 and April 14, 2026
    - source: https://drive.google.com/file/d/1M821Yt4WbCt8T6AC2kdOE7Xyikxd7BT7/view
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Moultonborough
-   - note: January text: "Tamworth Tuition Agreement: Board members reviewed the updated Draft MOU agreement with Tamworth ... Tamworth will pay us whatever they're paying Kennett. Supt. Andrew said they can vote to continue it year-by-year. Lauren Lavoie Sturgeon moved to approve the updated draft for a 1-year extension ... All voted in favor." December: "Next budget cycle 26-27 possibly make a 10 year agreement. We will honor the same payment they make to Kennett." April: "Board members received a copy of the fully executed Tuition agreement with Tamworth." On October 13, 2026 the next draft was "being reviewed by MSD and Tamworth." The agreement's terms (10 students per grade, a rate capped at Kennett's, renewal notice by December 10, 2026) are in Tamworth money-and-governance.md (district-tuition-contracts 14–17; high-school-tuition-options 1–9). Raw: raw/money/minutes/sb-2026-01-13.txt, sb-2025-12-09.txt, sb-2026-04-14.txt, sb-2026-10-13.txt
+   - note: Tamworth School Board draft minutes, December 15, 2026 (https://drive.google.com/file/d/1vHwjeuSKUoP01zbX1Xf5SWeoDX9UHmVb/view): "Moultonborough is anxious to receive vote on the final contract."; "Motion by Melanie Streeter to move the Kingswood contract to the warrant". Raw: raw/update-2026-12/tamworth-sb-2026-12-15-draft.txt. Earlier: January text: "Tamworth Tuition Agreement: Board members reviewed the updated Draft MOU agreement with Tamworth ... Tamworth will pay us whatever they're paying Kennett. Supt. Andrew said they can vote to continue it year-by-year. Lauren Lavoie Sturgeon moved to approve the updated draft for a 1-year extension ... All voted in favor." December: "Next budget cycle 26-27 possibly make a 10 year agreement. We will honor the same payment they make to Kennett." April: "Board members received a copy of the fully executed Tuition agreement with Tamworth." On October 13, 2026 the next draft was "being reviewed by MSD and Tamworth." The agreement's terms (10 students per grade, a rate capped at Kennett's, renewal notice by December 10, 2026) are in Tamworth money-and-governance.md (district-tuition-contracts 14–17; high-school-tuition-options 1–9). Raw: raw/money/minutes/sb-2026-01-13.txt, sb-2025-12-09.txt, sb-2026-04-14.txt, sb-2026-10-13.txt
 2. Moultonborough's board set its 2026-27 tuition rate on April 14, 2026 at $20,221 a student, matching what Tamworth pays, after the business administrator projected a cost-based rate of $19,081; the board was told it had 8 Tamworth tuition students and 20 children of staff, and "no one is currently paying the full amount."
    - citation: Moultonborough School Board minutes, April 14, 2026, item D (Tuition Rate)
    - source: https://drive.google.com/file/d/1o_8qtzC-8fE7SoNbVhJX9TxBG2msdt1F/view
@@ -502,13 +509,13 @@ Part of the Moultonborough research (town/Moultonborough). Gathered November 22,
    - review_by: 2027-11-22
    - place: district Moultonborough
    - note: Each article: "*Article ... voted in the AFFIRMATIVE by a show of green voter cards." Officers' pay: board chair $1,750, members $1,500, treasurer $1,500, deputy treasurer $250, clerk and moderator $500 each. "*Moultonboro Annual School District Meeting was adjourned at 10:01." Two board seats were filled on the town ballot on March 10, 2026 at the Life Safety Building (2026 election warrant). Raw: raw/money/minutes/annual-mtg-2026-03-14.pdf/.txt; raw/money/msd-annual-report-2026.txt (page 52)
-2. Moultonborough's 2027-28 budget timeline sets a draft budget review at the December 8, 2026 board meeting, ABC recommendations and board finalization on January 12, 2027, the public budget hearing on February 9, 2027 at 7 p.m., and the annual school district meeting on Saturday, March 13, 2027 at 9:00 a.m., with a weather date of March 20; a public hearing on the preliminary SAU budget is also set for December 8, 2026.
-   - citation: Moultonborough School District, 2027-2028 Budget Timeline (updated 9/15/26), October 13, 2026 board packet, p. 39; Notice of Public Hearing, Preliminary SAU Budget
-   - source: https://drive.google.com/file/d/1qnVctSZzPSDT_PmOZbI-LuNvFKrMdrAK/view
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+2. Moultonborough's 2027-28 budget timeline set the SAU budget hearing, held December 8, 2026, and a first draft budget review for the board that evening, and sets ABC recommendations and board finalization on January 12, 2027, the public budget hearing on February 9, 2027 at 7 p.m., and the annual school district meeting on Saturday, March 13, 2027 at 9:00 a.m., with a weather date of March 20.
+   - citation: Moultonborough School District, 2027-2028 Budget Timeline (updated 9/15/26); Public Hearing Preliminary SAU Budget minutes, December 8, 2026
+   - source: https://drive.google.com/file/d/120vPHX2qBUbfnrVOZCM0u2eiTrA9tMtX/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Moultonborough
-   - note: Timeline: "Tuesday, January 12, 2027: 7:00 p.m. - Regular School Board Budget Meeting ABC to make recommendations; Board to finalize Budget ... Tuesday, February 9, 2027: 7:00 pm - Public Budget Hearing ... Saturday, March 13, 2027: 9:00 am - Annual School District Meeting / Saturday, March 20, 2020: Snow/Weather Date" (the "2020" is a typo in the source). SAU notice: "Tuesday, December 8, 2026 at 7:00 p.m. Moultonborough Academy Auditorium ... Preliminary SAU Budget: RSA 194-C:10,I." Raw: raw/money/minutes/sb-packet-2026-10-13-p39-budget-timeline.png, sb-packet-2026-10-13-p39-p55.ocr.txt; raw/money/minutes/sau-budget-hearing-notice-2026-12-08.pdf/.txt
+   - note: Minutes: "The SAU #45 School Board met on Tuesday, December 8". Timeline (https://drive.google.com/file/d/1qnVctSZzPSDT_PmOZbI-LuNvFKrMdrAK/view): "Tuesday, January 12, 2027: 7:00 p.m."; "Tuesday, February 9, 2027: 7:00 pm - Public Budget Hearing"; "Saturday, March 13, 2027: 9:00 am - Annual School District Meeting". Raw: raw/update-2026-12/sau-budget-hearing-minutes-2026-12-08.txt; raw/money/
 3. Moultonborough's SAU 45 Business Office page posts the budget documents residents need before the vote: the proposed budget detail, the warrant articles, the Mandatory Report to Voters on School Expenses, the MS-26 budget form, a disclosure of state funding, both labor contracts, the annual reports and the audit.
    - citation: SAU 45, Business Office page, "2026-2027 Proposed Financial Documents"
    - source: https://sau45.nh.gov/en-US/pages/95ecc2a1-e316-41f8-991c-f11dd5bd6adc

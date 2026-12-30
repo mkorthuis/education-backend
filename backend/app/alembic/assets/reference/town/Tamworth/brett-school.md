@@ -115,13 +115,13 @@ This file covers the Kenneth A. Brett School, the Tamworth School District's onl
    - review_by: 2027-11-13
    - place: district Tamworth
    - note: May 21: "accept with regret the resignations of [staff], music teacher; [staff], paraprofessional; [staff], paraprofessional". July 23 minutes: "The Superintendent's nomination of [staff] as paraprofessional at the KA Brett School". July report: "We have had three interviews so far this summer - one each for the open OT, case manager, and paraprofessional positions. The OT declined the position due to salary that would be paid as per the CBA." Support staff pay is in the money file. Raw copies: raw/school/board/tamworth-sb-min-2026-05-21.txt; raw/school/board/tamworth-sb-min-2026-07-23.txt; raw/school/board/tamworth-sb-pkt-2026-07-23.txt
-9. As of November 13, 2026, SAU 13's job board still listed "Special Education Paraprofessionals" at the Brett School (posted May 29, 2026): 6.5 hours a day for 178 days, $21.84 to $24.19 an hour, NH Paraeducator II certification or eligibility required; the principal's November report hoped a paraprofessional applicant would join in early December.
-   - citation: SAU #13 Frontline/AppliTrack job postings, "Openings as of 11/13/2026," JobID 349; Monthly Principal's Report, November 2026 (November 17, 2026 packet, p. 12)
-   - source: https://www.applitrack.com/sau13/onlineapp/default.aspx?all=1
-   - as_of: 2026-11-13
-   - review_by: 2027-11-13
+9. On December 30, 2026, SAU 13's job openings no longer listed the Brett School's special education paraprofessional positions that had been open on November 13 (6.5 hours a day, $21.84 to $24.19 an hour); the Brett openings shown included a special education teacher case manager and an occupational therapist.
+   - citation: SAU #13 AppliTrack job postings, "Openings as of 12/30/2026"; postings as of November 13, 2026, JobID 349
+   - source: https://www.applitrack.com/sau13/onlineapp/jobpostings/view.asp?embed=1&all=1
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Tamworth
-   - note: Posting text: "The positions are 6.5 hours per day, following the school year calendar and PD days (178 days). Pay range is $21.84 to $24.19 per hour based on prior work experience." November report: "We also have a paraprofessional applicant that we hope to have join the staff at the beginning of December as well." Health and dental terms in the posting are for the money file. Raw copies: raw/school/applitrack-brett.txt; raw/school/board/tamworth-sb-pkt-2026-11-17.txt
+   - note: Page: "Openings as of 12/30/2026"; "Special Education Teacher Case Manager JobID: 352"; "Occupational Therapist JobID: 325"; both at Kenneth A Brett School. No JobID 349 appeared. A posting coming down does not show how it ended. November 13 posting: https://www.applitrack.com/sau13/onlineapp/default.aspx?all=1. Raw: raw/update-2026-12/applitrack-sau13-2026-12-30.txt; raw/school/applitrack-brett.txt
 10. Tamworth's 2027-28 working budget (version 2, printed November 12, 2026) lists 12 paraprofessional salary lines, 2 of them labeled "VACANT"; the Brett staff page and the handbook's staff directory (approved in August 2026) each list 9 paraprofessionals by name.
    - citation: Tamworth School District 2027-2028 Working Budget v2, account 01.1210.110.002 Paraprofessionals (November 17, 2026 packet, p. 57); Brett School Staff page; Student-Family Handbook 2026-2027, Faculty and Staff Directory
    - source: https://drive.google.com/file/d/1LjBjD-dLSbgSPdRK736L2I9dQgBZT9f-/view

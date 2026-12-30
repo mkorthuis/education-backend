@@ -149,13 +149,13 @@ This file adds Rindge's side of Conant Middle High School (CMHS, grades 6–12, 
    - review_by: 2027-11-21
    - place: district Jaffrey-Rindge Cooperative
    - note: Text: "1. Be in school by 8:00 AM and remain in school for the entire school day."; "a. Note: absences for illness, even if excused, will result in the learner not participating in events that school day."; "If a learner has an unexcused absence, tardy past 8:00, or dismissal on a Friday, he/she may not participate in Friday or Saturday events, including practices."; "The school administration may, in extreme circumstances, approve a tardy, dismissal, or absence after the fact and allow for participation on a case-by-base basis." Raw: raw/high/cmhs/cmhs-activities-athletics-handbook-2026-27.txt
-4. Conant's school, athletics and co-curricular budgets for 2027-28 were scheduled for presentation to the Jaffrey-Rindge school board on November 21, 2026, with final review on December 5 and the district vote on March 9, 2027; no cuts to sports or activities for 2027-28 had been voted as of November 21, 2026.
-   - citation: JRCSD 2027-28 Budget Development Calendar; School Board agenda, November 21, 2026, item 3; School Board minutes, November 2, 2026, p. 11
+4. Conant's school, athletics and co-curricular budgets for 2027-28 were scheduled for review by the Jaffrey-Rindge board on November 21 and December 5, 2026; the school district budget was still being finalized on the board's January 4, 2027 agenda, the district vote is March 9, 2027, and no source read shows a voted cut to sports or activities.
+   - citation: JRCSD draft budget calendar; agenda, January 4, 2027
    - source: https://drive.google.com/file/d/1-EAVpLWx1qC47wOGIQ4kpnPQPs59lvrZ/view
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Jaffrey-Rindge Cooperative
-   - note: Agenda (https://drive.google.com/file/d/1E2A9jJGWLciuSXIt2YM17DCE4Lz_jDNo/view): "Saturday, November 21, 2026 ... 3. Budget Presentations: JGS, RMS, CMHS, Student Services, Activities". Calendar: "12/05/2026 ... 2027-28 Budget Finalization ... Conant Middle High School, Athletics & Cocurricular"; "3/09/2027 Tuesday ... 2nd Session – Voting by Ballot". November 2 minutes: the board chair moved the schools and co-curricular budgets to "the November 21 meeting." The presentation slides weren't posted when checked; the November 16 minutes weren't posted either. What 2026-27 already cut is in the Jaffrey file (district-pe-outdoor-and-athletics 5). Raw: raw/high/district/jrcsd-fy28-budget-calendar.pdf (.txt); raw/high/minutes/agenda-2026-11-21.pdf (.txt); raw/high/minutes/minutes-2026-11-02.txt; raw/high/minutes/board-2026-27-page.html
+   - note: "School District Budget Finalization Part 1". Calendar: https://drive.google.com/file/d/1-EAVpLWx1qC47wOGIQ4kpnPQPs59lvrZ/view Raw: raw/update-2026-12/jrcsd-agenda-2027-01-04.txt
 5. The district's February 2026 annual report said Conant's no-cut ("all in it together") policy had increased enrollment in all sports, especially at the middle school, that winter 2025-26 basketball had nine programs, that varsity wrestling had enough athletes to compete as a team, and that field hockey, which played a JV schedule in 2024, played as a varsity team in 2025 and reached the playoffs.
    - citation: JRCSD Annual Report, February 2026, PDF p. 13 ("Athletics & Activities")
    - source: https://drive.google.com/file/d/1bxexi9pgU6VO33-VLqcdLCeR6fzXEiNw/view

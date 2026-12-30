@@ -203,6 +203,13 @@ Part of the Milton research (town/Milton). Gathered November 22, 2026.
    - review_by: 2027-11-22
    - place: district Milton
    - note: Article 3 text: "Fiscal Year 2025 - $482,469 ... Fiscal Year 2026 - $206,358 ... Fiscal Year 2027 - $259,155 ... Fiscal Year 2028 - $206,816". Passage: the October 2026 report lists "Teacher Contractual Salaries (Voter-approved 2024 Warrant Article) $259,155", and the FY2025 approved budget of $12,078,228.76 equals the $11,595,762 operating budget plus $482,469 (within $3, derived). Salary schedules: site data. Raw: raw/money/history/fy25-delib-minutes-2024-02-03.txt; raw/money/minutes/sb-10-28-26.ocr.txt; raw/money/history/fy26-budget-summary.ocr.txt
+22. To save at least $80,000, the Milton School Board voted on December 2, 2026 to close the district and furlough all employees December 21, 22 and 23, so schools were closed from the afternoon of December 18 until January 4, 2027.
+   - citation: Milton School District, post by the school board chair and superintendent, December 3, 2026
+   - source: https://www.sau64.org/live-feed
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Milton
+   - note: "close the district and furlough all employees on the days of December 21st, 22nd, and 23rd"; "These furlough days are a savings of at least $80,000." Raw: raw/update-2026-12/district-live-feed-2026-12.txt
 
 ## district-tax-and-state-aid: Milton's State Aid, Tax Rate and the Tax Cap
 
@@ -441,6 +448,20 @@ Part of the Milton research (town/Milton). Gathered November 22, 2026.
    - review_by: 2027-11-22
    - place: district Milton
    - note: Text: "even if the district decided to send all of the students out of the district, the budget is not adequate to fund sending students out"; "all out of district options are more expensive per the information from the NH DOE". The linked table mislabels some figures (district-budget-and-cost fact 20). No cost study had been published. Raw: raw/money/district-faq-2026-10-23.txt; raw/money/district-faq-cost-comparison-table.txt
+6. On December 16, 2026 the Milton School Board unanimously supported putting an agreement to send Milton's grade 9–12 students to Prospect Mountain High School in Alton on the March 2027 ballot; nothing changes unless voters approve it, and the superintendent said Milton would likely need another bus and driver.
+   - citation: Milton School District, superintendent's post on the district's live feed, December 17, 2026
+   - source: https://www.sau64.org/live-feed
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Milton
+   - note: "the school board unanimously supported placing an agreement to move forward with sending our grades 9-12 students to Prospect Mountain on the ballot in March"; "we will likely need to obtain another bus and a driver". Raw: raw/update-2026-12/district-live-feed-2026-12.txt
+7. On December 2, 2026 the Milton School Board voted to keep Nute High School open for the rest of 2026-27: offers to take the high school students from January to June ranged from $8,750 to over $10,000 a student, and the district figured that moving its 159 students would cost at least $600,000 more than keeping them.
+   - citation: Milton School District, posts by the school board chair and superintendent, December 3 and 4, 2026
+   - source: https://www.sau64.org/live-feed
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Milton
+   - note: "voted (after non-public) to keep Nute High School open for the remainder of the 2026-2027 school year"; "would cost the taxpayers no less than $600,000 more than keeping them at Nute". Raw: raw/update-2026-12/district-live-feed-2026-12.txt
 
 ## district-tuition-contracts: Open Enrollment's Costs and Revenue for Milton
 
@@ -490,6 +511,13 @@ Part of the Milton research (town/Milton). Gathered November 22, 2026.
    - review_by: 2027-11-22
    - place: district Milton
    - note: Text: "How many students are currently enrolled in the district? 520 / How many students are at MES? 241 / How many students are at Middle/High? 129/150 / How many rooms at MES? 12 (with 16-22 pupils per classroom)"; "most of the capacity is at the middle/high." Class sizes by grade: site data. Raw: raw/money/fy27-deliberative-minutes-2026-02-07.txt
+7. Milton received high school offers from four districts for 2027-28: Prospect Mountain at $12,000 a student a year for three years (a 10-year agreement), Somersworth at $12,750 (five years, up to 175 students), Farmington at $17,700 (grades 7–12) and Rochester's Spaulding High at $20,043 (four years), with Milton paying for buses under each.
+   - citation: Milton School District, "District High School Tuition Offers" (December 2026)
+   - source: https://www.sau64.org/live-feed
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Milton
+   - note: Transcribed from image: "Prospect Mountain | Somersworth | Farmington | Rochester"; "2027-2028 | $12,000 | $12,750 (Discounted) | $17,700 | $20,043 (Wakefield Rate)". These are offers, not signed agreements; special education exclusions differ by district. Raw: raw/update-2026-12/tuition-offers-2026-12-17.txt
 
 ## district-classrooms-and-staff: Turnover, Vacancies and Pay in Milton
 

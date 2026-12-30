@@ -206,13 +206,13 @@ One assigned question (P10.2) was answered wholly by earlier files.
 - question_type: local_practice
 - description: PE, recess, outdoor and environmental learning, ski programs, partnerships with outdoor organizations, and school sports teams
 
-1. Franklin High's 2026-27 handbook lists varsity co-ed soccer, cheerleading, football and volleyball in the fall; boys' and girls' basketball, cheerleading, indoor track and wrestling in the winter; and baseball, softball, track and field and unified volleyball in the spring, along with clubs including anime, Dungeons and Dragons, the FHS Players (theater), gaming, Magic: The Gathering, National Honor Society, a FIRST Robotics team, a student-athlete leadership team and student council.
-   - citation: Franklin High School Student/Parent Handbook 2026-2027, "Co-Curricular Activities," pp. 26–27
+1. Franklin High's 2026-27 handbook lists varsity co-ed soccer, cheerleading, football and volleyball in the fall (the superintendent said on December 7, 2026 that high school football had been cancelled for lack of players); boys' and girls' basketball, cheerleading, indoor track and wrestling in the winter; and baseball, softball, track and field and unified volleyball in the spring, along with clubs including anime, Dungeons and Dragons, the FHS Players (theater), gaming, Magic: The Gathering, National Honor Society, a FIRST Robotics team, a student-athlete leadership team and student council.
+   - citation: Franklin High School Student/Parent Handbook 2026-2027, "Co-Curricular Activities," pp. 26-27; Franklin City Council minutes, December 7, 2026 (draft)
    - source: https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1695/Sau_18/f4537bd6-3518-4f33-a291-b48dae05cf71/Final---2026-27-FHS-Student_Parent-Handbook26-27---Google-Docs.pdf
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Franklin
-   - note: Text: "Fall: Co-Ed Soccer, Cheerleading, Football, Volleyball; Winter: Boy's Basketball, Cheerleading, Girl's Basketball, Indoor Track, Wrestling; Spring: Baseball, Softball, Track and Field, Unified Volleyball"; clubs "Anime Club; D & D Club; D & H Club; FHS Players; Gaming Club; Magic the Gathering Club; National Honor Society; NE First Robotics Team; Student-Athlete Leadership Team (S.A.L.T.); Student Council." FHS's 2022-23 profile also listed field hockey. Teams travel to and from games on the team bus unless the athletic director or building administrator approves a parent's written request (p. 28). Raw: raw/high/browser-pass/fhs-handbook-2026-27.txt
+   - note: Handbook: "Fall: Co-Ed Soccer, Cheerleading, Football, Volleyball; Winter: Boy's Basketball, Cheerleading, Girl's Basketball, Indoor Track, Wrestling; Spring: Baseball, Softball, Track and Field, Unified Volleyball". December 7: "high school football was cancelled for lack of players". Raw: raw/update-2026-12/council-minutes-2026-12-07-draft.txt; raw/
 2. Franklin High's 2026-27 handbook bars a student from that day's games, practices or activities if the student is absent, arrives after 8:55 a.m. or is tardy without an excuse, skips any class or Tornado Support, or leaves before the end of the school day without a scheduled end-of-day appointment, and requires athletes to be in school at least half the day even with a doctor's note.
    - citation: Franklin High School Student/Parent Handbook 2026-2027, "Attendance and Participation in Athletics ...," p. 19, and "Co-Curricular Participation," p. 27
    - source: https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1695/Sau_18/f4537bd6-3518-4f33-a291-b48dae05cf71/Final---2026-27-FHS-Student_Parent-Handbook26-27---Google-Docs.pdf

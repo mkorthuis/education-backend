@@ -76,13 +76,13 @@ Part of the Epsom research (town/Epsom). Gathered November 21, 2026.
    - review_by: 2027-11-21
    - place: district Epsom
    - note: Text: "TOTAL APPROPRIATION 16,297,889" ... "ESTIMATED REVENUES 4,202,824" ... "TO BE RAISED BY TAXES 12,095,065" ... "ESTIMATED LOCAL TAX RATE 13.09 0.97" ... "(Assessed Valuation $924,091.586)". The revenue includes the adequacy grant and the statewide education tax (fact 6). The actual tax year 2026 rate had not been set when this was checked (fact 3). Raw: raw/money/sau53-epsom-2026-deliberative-packet.txt
-3. The Epsom School Board's November 10, 2026 budget packet lists Epsom's tax year 2026 rates as "TBD" (not yet set); NH DRA sets rates in the fall, after the budget vote.
-   - citation: Epsom School District Board Meeting Budget Information, November 10, 2026, p. 49 (Surplus History and Tax Rate History)
-   - source: https://drive.google.com/file/d/1ohBvHfOQOnD_26PtvoOcmQ7y8ykAZEqi/view
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+3. Epsom's 2026 tax rate was set on November 24, 2026 at $17.44 per $1,000 of assessed value ($12.66 local school, $1.08 state education, $2.19 town and $1.51 county), down from $17.54 in 2025, while the local school part rose from $12.12.
+   - citation: NH Department of Revenue Administration, 2026 Completed Public Tax Rates (as of December 28, 2026); Epsom School Board draft minutes, December 8, 2026, Superintendent Report
+   - source: https://www.revenue.nh.gov/sites/g/files/ehbemt736/files/documents/2026-municipal-tax-rates.pdf
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Epsom
-   - note: Transcribed from image: "2026 TBD TBD TBD TBD". The November 10 draft minutes say the tax rate chart was "to be updated as the rate is not yet set for Epsom from the state". A web search on November 21, 2026 found no posted 2026 rate. When rates are set: Pembroke money-and-governance.md property-tax-bills-and-escrow fact 1. Raw: raw/money/sb-budget-packet-2026-11-10.pdf; raw/money/transcriptions-from-images.txt; raw/money/minutes-2026-11-10-draft.txt
+   - note: State list row: Epsom, 11/24/26, municipal $2.19, county $1.51, state ed. $1.08, local ed. $12.66, total $17.44; the 2025 rates are the site's. Raw: additional-data/raw/town/dra/2026-municipal-tax-rates-2026-12-29.pdf and 2026-municipal-tax-rates-2026-12-28.csv. Earlier: "The tax rate has been set. We are working on determining what our cap budget will be." Draft minutes. Raw: raw/update-2026-12/board-minutes-2026-12-08-draft.txt
 4. In the site's tax data, Epsom's local school tax levy rose 17.7% for tax year 2025 (from $9,510,967 to $11,197,646) while the local school rate fell from $18.21 to $12.12 per $1,000, because the town's assessed valuation rose from $515,929,371 to $918,239,386 and its equalization ratio from 53.4% to 102.23%, which means 2025 assessments were brought up to about market value (**derived**).
    - citation: Site database, town_property_tax and town_school_tax (NH DRA and NH DOE), Epsom, tax years 2024–2025
    - source: https://nhfacts.com
@@ -139,13 +139,13 @@ Part of the Epsom research (town/Epsom). Gathered November 21, 2026.
    - review_by: 2027-11-21
    - place: district Epsom
    - note: Text: "Tuition 20.05% Transportation 4.23% Special Education (including salaries & Transportation) 25.33% Salaries (excluding Special Education) 20.49% Benefits 18.61% Instructional & Operations 11.29%" under "PERCENTAGE OF MBC PROPOSED FY2627 OPERATING BUDGET". Discretionary list: "Positions o Supplies and equipment o Building services o Transportation for athletics and field trips o Co-curriculars o Tuition (only number of students can be changed the tuition amount cannot)". Non-discretionary examples include special education, utilities, health and dental, bargained costs and the SAU assessment. Raw: raw/money/sau53-epsom-2026-deliberative-packet.txt
-4. Epsom's proposed FY28 (2027-28) budget, presented November 10, 2026, is $16,600,452, up $302,563 (1.86%) from FY27, with most of the growth in student transportation (+$165,324), employee benefits (+$121,739, health insurance estimated up 10% to 13%) and technology costs moved from the SAU line (+$59,634), partly offset by $89,607 less high school tuition for fewer students.
-   - citation: Epsom School District Board Meeting Budget Information, November 10, 2026, pp. 2–7 (Overview)
-   - source: https://drive.google.com/file/d/1ohBvHfOQOnD_26PtvoOcmQ7y8ykAZEqi/view
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+4. On December 8, 2026 the Epsom School Board approved a proposed 2027-28 operating budget of $16,274,473 (without the SAU share, which is a separate warrant article), after lowering expected Pembroke Academy enrollment from 140 to 138 students; the superintendent estimated the tax-cap budget at $16,275,046 and the default at $16,169,326, and reported health insurance increases of about 16.4%; the November 10 draft had been $16,600,452.
+   - citation: Epsom School Board draft minutes, December 8, 2026; Epsom Board Meeting Budget Information, November 10, 2026
+   - source: https://drive.google.com/file/d/11Sd1e_rzaxOMngZBxWzJzAGJcFfU6DmC/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Epsom
-   - note: OCR: "The proposed FY2728 budget is $16,600,452, which is $302,563 (1.86%) more than the FY2627 voted budget of $16,297,889. ... Three functions account for most of the growth: student transportation increases of $165,324, employee benefits increase of $121,739 and the principal's office and technology function increase of $59,634 due to the realignment of technology expenses previously billed to the District Share account line." Health: "based on estimated rate increases of 10% for the Red Plan and 13% for the Yellow Plan". A draft, before health insurance rates and state revenue were known (November 10 draft minutes). The SAU line will be a separate article (district-sau-governance fact 4). Raw: raw/money/sb-budget-packet-2026-11-10-ocr.txt; raw/money/sb-budget-packet-2026-11-10.pdf
+   - note: "adjust expected high school enrollment from 140 students to 138 students at Pembroke Academy, and to approve the proposed budget, after this adjustment, in the amount of $16,274,473." "Our estimated cap budget is $16,275,046" (that figure was compared with the $16,316,792 draft before the board's change). "The proposed default is at $16,169,326." "the increase is 16.4% for the red plan and 16.3% for the yellow plan". The November figure is from https://drive.google.com/file/d/1ohBvHfOQOnD_26PtvoOcmQ7y8ykAZEqi/view. Draft minutes. Raw: raw/update-2026-12/board-minutes-2026-12-08-draft.txt; raw/money/sb-budget-packet-2026-11-10-ocr.txt
 5. In Epsom's FY28 proposal, regular programs (including high school tuition) are 34.1% of the budget, special education 23.3%, employee benefits 18.96%, student transportation 6.8%, school administration and technology 4.2%, food service, grants and transfers 4.1%, building operation and maintenance 3.4%, other support, board and co-curricular 2.8%, and the SAU district share 2.3%; the packet heads this "Instruction and Special Ed at 57% of Proposed Budget."
    - citation: Epsom School District Board Meeting Budget Information, November 10, 2026, p. 3 (Proposed School Budget By Category)
    - source: https://drive.google.com/file/d/1ohBvHfOQOnD_26PtvoOcmQ7y8ykAZEqi/view
@@ -223,13 +223,13 @@ Part of the Epsom research (town/Epsom). Gathered November 21, 2026.
    - review_by: 2027-11-21
    - place: district Epsom
    - note: Folder listings on November 21, 2026 (raw/money/sau53-epsom-drive-folder-listings-2026-11-21.txt): 2026-2027 "Epsom Deliberative Session School District Packet 020326.pdf; Epsom FY2627 Voted Budget.pdf; Epsom MBC School Budget Public Hearing Packet 011526.pdf; Epsom Posting Warrant 2026.pdf; Epsom RSA 189.76 Posting all materials Revised 030226.pdf; Epsom School Board Budget Packet 011326.pdf ..."; 2027-2028 "Epsom School Board Budget Packet 11.10.26.pdf". Packet overview: "The tables and sections below walk through each function." The page also lists audits for 2019–2024 (the 2025 audit's field work was done by May 2026, May 12, 2026 minutes). Mandatory Report rules: library budget-voter-information facts 3–4. Raw: raw/money/sau53-epsom-district-page-2026-11-21.txt; raw/money/sau53-epsom-drive-folder-listings-2026-11-21.txt; raw/money/sb-budget-packet-2026-11-10-ocr.txt
-16. For the FY28 budget, the principal's building budget came to the Epsom School Board in October 2026 and the full budget on November 10, and the Municipal Budget Committee chair's calendar set December 17 for the school budget, January 7, 2027 for all school warrants including any teacher contract, and January 14, 2027 for the committee's public hearing; under official ballot (SB2) rules the deliberative session follows in February and the vote in March.
-   - citation: Epsom School Board minutes, October 13, 2026, items 5 and 10; June 25, 2026 (draft), item J
-   - source: https://drive.google.com/file/d/1g5E232uuMlv40MfNmL-0IuT_ayxOgGCJ/view
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+16. For the 2027-28 budget, the Epsom School Board approved its proposal on December 8, 2026 and set its presentation to the Municipal Budget Committee for December 17 at the Epsom Meeting House; the committee chair's calendar set January 7, 2027 for all school warrants and January 14 for the committee's public hearing, with the deliberative session in February and the vote in March.
+   - citation: Epsom School Board draft minutes, December 8, 2026; minutes, October 13, 2026
+   - source: https://drive.google.com/file/d/11Sd1e_rzaxOMngZBxWzJzAGJcFfU6DmC/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Epsom
-   - note: October 13: "December 10 is the SAU budget, December 17 is the school district budget finalized ... January 7 is the date all school warrants will need to be ready including the proposed teacher contract ... and January 14 is the MBC's public hearing." On November 10 the board chose not to hold the extra December 10 meeting the committee asked for on the SAU budget (draft minutes). June 25: "the SAU budget is out in September/October and the principal's budget follows in October/November." The 2027 deliberative session and vote dates were not posted yet. SB2 steps: library budget-official-ballot-sb2, budget-deliberative-session. Raw: raw/money/minutes-2026-10-13.txt; raw/money/minutes-2026-11-10-draft.txt; raw/money/minutes-2026-06-25-draft.txt
+   - note: "The proposed budget presentation to the MBC is Thursday, December 17, 2026, at the Epsom Meeting House." October 13 minutes (https://drive.google.com/file/d/1g5E232uuMlv40MfNmL-0IuT_ayxOgGCJ/view): "January 7 is the date all school warrants will need to be ready including the proposed teacher contract" and "January 14 is the MBC's public hearing." No minutes of a December 17 committee meeting were read. Raw: raw/update-2026-12/board-minutes-2026-12-08-draft.txt; raw/money/minutes-2026-10-13.txt
 
 ## district-sau-governance: Sharing an SAU: Seats, Votes and Costs
 
@@ -326,13 +326,13 @@ Part of the Epsom research (town/Epsom). Gathered November 21, 2026.
    - review_by: 2027-11-21
    - place: district Epsom
    - note: Warrant (transcribed from image): "permitted to attend Epsom Central School and its AREA High School, Pembroke Academy". Minutes (OCR): "the area agreement that was established in 1969" (a resident) and "how good a school Pembroke Academy was in 1969 when the area agreement was established" (a board member). This settles the library's "may be an AREA agreement; not confirmed" (district-practices.md, Epsom fact 28). The agreement's text is not posted. What an AREA is: library gov-area-agreements facts 1–4. Raw: raw/money/sau53-epsom-2026-deliberative-packet-ocr.txt; raw/money/deliberative-minutes-2026-ocr.txt
-2. Epsom's proposed FY28 high school tuition of $3,169,650.94 assumes 151 students: 140 at Pembroke Academy (34 in grade 9, 37 in grade 10, 43 in grade 11 and 26 in grade 12) at an estimated $21,159.22 each, one Alternative Skills (AREA) student at $21,159, and 11 at Prospect Mountain High School (2 in grade 10, 5 in grade 11, 4 in grade 12) at $16,927.38 each.
-   - citation: Epsom School District Board Meeting Budget Information, November 10, 2026, p. 3 (Regular Programs) and p. 44 (Estimated High School Tuition, Draft 1, November 3, 2026)
+2. Epsom's November 2026 draft for 2027-28 put high school tuition at $3,169,650.94 for 151 students (140 at Pembroke Academy at an estimated $21,159.22 each, one Alternative Skills student at $21,159 and 11 at Prospect Mountain High School at $16,927.38 each); on December 8 the school board lowered the Pembroke Academy count to 138 before approving its proposed budget.
+   - citation: Epsom Board Meeting Budget Information, November 10, 2026, pp. 3 and 44; Epsom School Board draft minutes, December 8, 2026
    - source: https://drive.google.com/file/d/1ohBvHfOQOnD_26PtvoOcmQ7y8ykAZEqi/view
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Epsom
-   - note: OCR: "The projection assumes 151 students: 140 at Pembroke Academy at an estimated $21,159.22 ($2,962,291) and 11 at Prospect Mountain at an estimated $16,927.38 ($186,201), plus Alt Skills (A.R.E.A.) tuition of $21,159." Grade counts from p. 44 (OCR). The Prospect Mountain amount equals 80% of the Academy estimate (**derived**: $21,159.22 × 0.8 = $16,927.38), the open enrollment minimum (library open-enrollment-status fact 4). FY27's budget: Pembroke money-and-governance.md district-tuition-contracts fact 5. Raw: raw/money/sb-budget-packet-2026-11-10-ocr.txt
+   - note: OCR: "The projection assumes 151 students: 140 at Pembroke Academy at an estimated $21,159.22 ($2,962,291) and 11 at Prospect Mountain at an estimated $16,927.38 ($186,201), plus Alt Skills (A.R.E.A.) tuition of $21,159." December 8: "adjust expected high school enrollment from 140 students to 138 students at Pembroke Academy". The minutes give no revised tuition total. Raw: raw/money/sb-budget-packet-2026-11-10-ocr.txt; raw/update-2026-12/board-minutes-2026-12-08-draft.txt
 3. Epsom's FY28 estimate of $21,159.22 per Pembroke Academy student is $2,675.22 (14.5%) above the $18,484 rate in its FY27 budget, and the business administrator told the board on November 10, 2026 that Epsom had budgeted about 172 high school students for 2026-27 and was "already well under" that number (**derived** difference).
    - citation: Epsom Board Meeting Budget Information, November 10, 2026, p. 3; Epsom FY2627 Voted Operating Budget, line 14; Epsom School Board draft minutes, November 10, 2026, item 4D
    - source: https://drive.google.com/file/d/1XCBV1wsiVXoQRn5Xm-jSqClH5EntWiZp/view
@@ -648,13 +648,13 @@ Part of the Epsom research (town/Epsom). Gathered November 21, 2026.
    - review_by: 2027-11-21
    - place: district Epsom
    - note: Text: "she presented a letter regarding payroll issues and communication issues with the central office. She is looking for help from the Board to rectify these issues. ... Mr. Ellis stated he heard there was a grievance filed in July to the SAU and this Board has not seen it. Mrs. Colvin explained that grievance is from Epsom Teachers Association and this letter is from her, Mrs. Currier, and other staff members." The grievance's subject and outcome are not stated. In April 2026 the board also approved an agreement so support staff chaperones get the same overnight stipend as teachers (April 14 minutes). Raw: raw/money/minutes-2026-09-08.txt; raw/money/minutes-2026-04-14.txt
-15. The teachers' master agreement in Epsom runs 2024 to 2027, and SAU 53's business administrator told the board in November 2026 that the next agreement will be a separate warrant article in March 2027, with two board members named in April 2026 to negotiate it.
-   - citation: SAU 53 HR "Master Agreements" folder (Epsom: 2024-2027 Teachers Master Agreement); Epsom School Board draft minutes, November 10, 2026, item 4D; minutes, April 14, 2026, item 4C
-   - source: https://drive.google.com/drive/folders/1DZrROUB7ayKVeP9c0u2tDVRPTK6laHwy
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+15. Epsom's teachers' master agreement runs 2024 to 2027; on December 8, 2026 the school board voted down a proposed new contract with the Epsom Teachers Association, one member in favor and three against, and the superintendent said that any increases in a contract would be a separate warrant article on top of the proposed budget, which could force cuts to stay under the tax cap.
+   - citation: Epsom School Board draft minutes, December 8, 2026, ETA Contract and non-public session
+   - source: https://drive.google.com/file/d/11Sd1e_rzaxOMngZBxWzJzAGJcFfU6DmC/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Epsom
-   - note: Folder listing: "2024-2027 Teachers Master Agreement 2024-2027.pdf; 2025-2028 Epsom Support Staff Master Agreement.pdf". November 10 draft: "co-curricular programs are part of the CBA. The CBA will be a separate warrant article in March and may increase the budget." April 14: "Negotiations Certified Gordon Ellis, Sini Kerman". The teacher salary schedule is in the site's data. Contract approval rules: library budget-teacher-contracts. Raw: raw/money/sau53-epsom-drive-folder-listings-2026-11-21.txt; raw/money/minutes-2026-11-10-draft.txt; raw/money/minutes-2026-04-14.txt
+   - note: "a motion was made by Ms. Kerman, seconded by Mrs. Smith, to approve the proposed contract with the Epsom Teachers Association as presented. Mr. Wiggett: NAY, Dr. Fisher: NAY, Mrs. Smith: NAY, Ms. Kerman: AYE. The motion failed." "any increases in the contract are over and above the proposed budget as the contract is a separate warrant." Draft minutes. The 2024-2027 term is from https://drive.google.com/drive/folders/1DZrROUB7ayKVeP9c0u2tDVRPTK6laHwy. Raw: raw/update-2026-12/board-minutes-2026-12-08-draft.txt; raw/money/sau53-epsom-drive-folder-listings-2026-11-21.txt
 
 ## district-board-and-public-input: School Board Meetings and Public Input
 

@@ -373,6 +373,13 @@ Part of the Alton research (town/Alton). Gathered November 21, 2026.
    - review_by: 2027-11-21
    - place: district Prospect Mountain JMA
    - note: Scanned; OCR. Text: "I recommend that as this system is begun, capital spending be linked to tuition revenue for out-of-district students. For example, for 2023-2024, tuition revenue is anticipated between $130,000 and $150,000 ... at that point a system of dividing revenues between funding the capital plan and returning tax relief to both towns should be considered." No later document found sets such a division. Raw: raw/money/pmhs-funding-capital-improvements-2024.ocr.txt
+9. Two other towns' high school students could come to Prospect Mountain from 2027-28: Milton's school board voted on December 16, 2026 to put an agreement on Milton's March 2027 ballot sending its grades 9–12 there, for which Prospect Mountain had offered $12,000 a student for each of the first three years under a 10-year agreement, and Pittsfield, whose voters ended their high school program on December 17, listed Prospect Mountain among five schools it was considering.
+   - citation: Milton School District (SAU 64), live feed post and "District High School Tuition Offers", December 17, 2026; Concord Monitor, December 18, 2026
+   - source: https://www.sau64.org/live-feed
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Prospect Mountain JMA
+   - note: Milton post: "the school board unanimously supported placing an agreement to move forward with sending our grades 9-12 students to Prospect Mountain on the ballot in March". Offer table (transcribed from image): 2027-2028, 2028-2029 and 2029-2030 at $12,000 each, "10-Year Agreement (2027-2037)". Nothing changes unless Milton voters approve; no Prospect Mountain board vote was read. Pittsfield: see Pittsfield's money file, district-consolidation-history 14 and district-tuition-contracts 4. Raw: raw/update-2026-12/milton-live-feed-2026-12.txt; raw/update-2026-12/milton-tuition-offers-2026-12-17.txt
 
 ## district-sau-governance: Sharing an SAU: Seats, Votes and Costs
 

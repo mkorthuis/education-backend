@@ -140,6 +140,13 @@ Part of the Dublin research (town/Dublin). Gathered December 5, 2026.
    - review_by: 2027-12-05
    - place: district Contoocook Valley
    - note: Sheet (text layer; columns are scrambled in the extraction): "Unreserved Fund Balance to Reduce Taxes 750,000" (2025-26 estimate 4,243,451, change (3,493,451), -82.33%); "Return of Attorney's Fees 666,228"; "Adequacy Grant 7,816,278" (2025-26 estimate 8,084,522, change (268,244), -3.32%); "State Education Tax (SWEPT) 4,289,532" (2025-26 estimate 4,348,888, change (59,356), -1.36%); "DISTRICT ASSESSMENT 46,481,797" (2025-26 estimate 42,612,106, change 3,869,691, 9.08%). The October figures are in Peterborough's district-tax-and-state-aid 9 ("combined districtwide local assessments total $43,506,838, an increase of $894,733, or 2.10%"). **Derived:** 46,481,797 − 43,506,838 = 2,974,959. The two numbers are an estimate and a later calculation; the sources read do not break down the difference (more fund balance returned, final state figures and other changes are possible causes). Raw: raw/money/conval/estimated-revenue-and-district-assessment-2026-27.txt; town/Peterborough/raw/money/budget/q2-report.txt
+11. Dublin's 2026 tax rate is $17.90 per $1,000 of assessed value, up 28 cents from $17.62, with the local school rate at $9.12 (from $9.04) and the state education rate at $1.03 (from $1.11), according to the Monadnock Ledger-Transcript.
+   - citation: Monadnock Ledger-Transcript, December 2026
+   - source: https://ledgertranscript.com/2026/12/08/dublin-property-tax-rate-increase/
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: town Dublin
+   - note: "set at $17.90 per $1,000 of valuation"; "from $9.04 last year to $9.12". News is the only source read. Raw: raw/update-2026-12/lt-dublin-rate.txt
 
 ## property-tax-relief: Property Tax Exemptions, Credits and Relief
 
@@ -189,20 +196,20 @@ Part of the Dublin research (town/Dublin). Gathered December 5, 2026.
    - review_by: 2027-12-05
    - place: town Dublin
    - note: **Derived:** 4,243,451 × 0.0917 = 389,124; 3,743,451 × 0.0917 = 343,274. ConVal subtracts estimated revenues (fund balance among them) from appropriations and splits the remainder by the town shares (Peterborough's district-sau-governance 4), so a town's saving follows its combined share; the exact dollars would differ with rounding and with the state aid credited to each town. Dublin's local school tax fell 6.9% in 2025 (site data: $4,656,592 to $4,336,462). Raw: raw/money/conval/estimated-revenue-and-district-assessment-2026-27.txt; town/Peterborough/raw/money/budget/operational-budget-2026-02.txt
-5. ConVal's proposed 2027-28 operating budget in the December 1, 2026 board sheets is $59,761,670, which is $969,164 (1.60%) below the approved 2026-27 budget of $60,730,833, and $337,205 (0.56%) above it once Francestown Elementary's $1,306,369 is taken out of the 2026-27 base; it includes the SAU budget and does not yet reflect Francestown leaving.
-   - citation: ConVal, 2027-2028 Budget Summary Sheets and Default Budget, December 1, 2026, pages 1-2 and 7-8
-   - source: https://drive.google.com/file/d/1zm71S8ButqOw_T5yoT3yMtgOzYuy4lkt/view
-   - as_of: 2026-12-05
-   - review_by: 2027-12-05
+5. ConVal's proposed 2027-28 operating budget posted for its January 5, 2027 public hearing is $58,546,444 without the SAU budget, $1,183,219 (1.98%) below the $59,729,662 approved for 2026-27, with a default budget of $58,619,945; the separate SAU budget is $1,045,299, so the two together are $1,139,090 (1.88%) below 2026-27's $60,730,833 (derived).
+   - citation: ConVal proposed 2027-28 operating, default and SAU budgets and revenue estimate posted for the January 5, 2027 public hearing
+   - source: https://drive.google.com/file/d/1dxduAXgyUxTyx7CYoDaaXkxNOOt8adch/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Contoocook Valley
-   - note: Transcribed from image: "TOTAL OPERATIONAL BUDGET: 59,761,670 | 60,730,833 | (969,164) | -1.60% | 55,835,995" (the sheet is headed "INCLUDES SAU BUDGET (Francestown in 26-27 Approved Budget)"); with the SAU budget removed "58,716,371 | 59,729,662 | (1,013,292) | -1.70%"; comparison page: "TOTAL OPERATIONAL BUDGET: 59,761,670 | 60,730,833 | 1,306,369 | 59,424,465 | 337,205 | 0.56%" (columns: proposed 2027-28, approved 2026-27, Francestown Elementary's approved 2026-27 budget, approved 2026-27 without Francestown, difference, percent). Gross budget with federal and food service funds: $62,131,670. A proposal, not a vote or a tax rate. Pupil transportation is proposed up 3.98% to $3,781,092 and tuition up 34.26% to $1,691,943. The October 2026 board guidance was "status quo" with a 3.6419% inflation adjustment (Peterborough's district-budget-and-cost 9). Raw: raw/money/conval/fy28-budget-summary-2026-12-01-transcribed.txt; raw/money/conval/fy28-budget-summary-default-2026-12-01.pdf
-6. ConVal's board took up the proposed 2027-28 budget on December 1, 2026 with its vote planned for December 15, a November 24 default-budget calculation of $59,780,168 for the operating budget, and a recommendation from its Budget & Property committee to move three capital projects totaling $908,000 from the operating budget to trust funds.
-   - citation: ConVal School Board minutes, November 17, 2026, item 8a; ConVal School Board agenda, December 1, 2026, item 8a; ConVal, 2027-2028 Default Calculation (dated 11/24/2026)
-   - source: https://drive.google.com/file/d/1wx4zbuPNK-C9k5juXUEhUH-ZXgAUnt0F/view
-   - as_of: 2026-12-05
-   - review_by: 2027-12-05
+   - note: "TOTAL OPERATIONAL BUDGET 58,546,444 59,729,662 (1,183,219) -1.98%"; "TOTAL SAU BUDGET 1,045,299 1,001,171 44,128 4.41%". Derived: 58,546,444 + 1,045,299 = 59,591,743; 60,730,833 − 59,591,743 = 1,139,090. Raw: raw/update-2026-12/conval-proposed-operating-2027-28.txt, raw/update-2026-12/conval-default-2027-28.txt, raw/update-2026-12/conval-revenue-2027-28.txt, raw/update-2026-12/sau1-proposed-2027-28.txt, raw/update-2026-12/conval-calendar-january-2027.txt
+6. ConVal's revenue estimate for 2027-28, dated December 14, 2026, shows total appropriations of $63,783,836 (operating, SAU and warrant articles), 0.46% below 2026-27, and a district assessment to the towns of $42,542,906, down $922,621 (2.12%), after $1,850,000 in Francestown tuition and $6,770,852 in state adequacy aid; how it splits among the eight towns is figured separately.
+   - citation: ConVal proposed 2027-28 operating, default and SAU budgets and revenue estimate posted for the January 5, 2027 public hearing
+   - source: https://drive.google.com/file/d/1PEmj0DAdr4Kfwx2nDa_crM2ly3Hxa_ih/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Contoocook Valley
-   - note: Minutes: "Neal Cass reported that the Budget & Property has recommended moving the three capital projects totaling $908K from the operating budget and paying out of trust funds."; "More discussion on the proposed budget will take place at the December 1st meeting with a vote at the second meeting on the 15th."; "Considerations include potential Francestown tuition revenue, the revenue of the sale of FES and contents that would come in July 2027." Agenda: "8. Old Business a. Proposed FY'28 Budget Discussion b. Single District SAU Budget (Board Vote Required)". Default sheet: "TOTAL OPERATIONAL BUDGET: $60,730,834 | $59,784,650 | $59,780,168 | ($4,482)" (columns: approved 2026-27, proposed, default, difference). The outcome of the December 15 vote was not available on December 5. Raw: raw/money/conval/agenda-2026-12-01.txt; raw/money/conval/board-minutes-2026-11-17.txt; raw/money/conval/fy28-budget-summary-2026-12-01-transcribed.txt
+   - note: "TOTAL APPROPRIATIONS 63,783,836"; "DISTRICT ASSESSMENT 42,542,906"; "Francestown Tuition $ 1,850,000" Raw: raw/update-2026-12/conval-revenue-2027-28.txt
 7. ConVal's 2025-27 teachers' contract has 18 salary steps in seven degree-and-credit lanes, from $52,000 (bachelor's, step 1) to $72,175 (master's plus 45 credits, step 18) in 2026-27, adds $775 for each step, and gives teachers already at the top step a flat $1,800 raise on July 1, 2025 and July 1, 2026 in place of a step.
    - citation: ConVal-CVEA Agreement 2025-2027, Article 5.1 and Appendix A (Teacher Salary Schedules)
    - source: https://drive.google.com/file/d/19PLaJQ2M4mMg457Dwj7UNER6MZ7XF77f/view
@@ -238,20 +245,20 @@ Part of the Dublin research (town/Dublin). Gathered December 5, 2026.
    - review_by: 2027-12-05
    - place: town Dublin
    - note: Transcribed from image. Report: "Dublin is disadvantaged by the financial formula embedded in the Articles of Agreement (AOA) which stipulates that Dublin pays 50% based on equalized property value and 50% based on student attendance, as amended in 1998. From 1968 to 1998 that formula was based on a fairer 25%/75% split"; "Notice that while Dublin pays $37,000, Bennington pays $15,000." Articles, Note 5: "On March 8, 1996 this article was amended as follows: a) Fifty percent (50%) on the average daily membership ... b) Fifty percent (50%) on the equalized evaluation"; "Voted by ballot in each town on March 12, 1996, 3,470 Yes, 1,519 No." (Notes 2-4 record failed attempts in 1987, 1989 and 1995 to give valuation 75% or 100% of the weight.) The committee's figures and the 25/75 history are its own and were not checked against ConVal's earlier articles. The committee was a Select Board advisory group; its exhibits (pages 8-51) were not transcribed. Raw: raw/money/town/deac-report-2024-08-12-pages1-7-transcribed.txt; raw/money/town/deac-report-2024-08-12.pdf; raw/money/conval/articles-of-agreement-article-8-excerpt.txt
-4. SAU 1's 2026-27 central office budget is $3,038,427, about 4.74% of ConVal's total appropriations, below the 6% cap that Question 2 would have set, and since August 18, 2026 each SAU budget goes to voters in every member district as a separate warrant article that cannot be amended, with the districts' votes added together and last year's adjusted budget taking effect if it fails; SAU 1's board is preparing two SAU budget articles for March 2027 and holds an SAU budget hearing on December 17, 2026.
-   - citation: ConVal, "Report on RSA 32:5-i (HB 1300)," October 2026, Section 4; RSA 194-C:9, IV as amended effective August 18, 2026 (library budget-sau-budget-vote 2-3); SAU 1 Board minutes, November 5, 2026, items 5-6
-   - source: https://drive.google.com/file/d/18KSGq-HxNNAm7hsBF1mEDM0QqwHSi8Ia/view
-   - as_of: 2026-12-05
-   - review_by: 2027-08-15
+4. ConVal's 2027-28 SAU budget goes to voters as its own warrant article: after Francestown voted on December 12, 2026 to leave SAU 1, the board finalized a single-district proposal of $1,045,299 (up 4.41% from $1,001,171) at its December public hearing, with an adjusted budget of $1,020,274 that applies if the article fails, and the article cannot be amended at the February deliberative session.
+   - citation: SAU 1 Proposed and Adjusted Budgets 2027-2028; Monadnock Ledger-Transcript, December 24, 2026
+   - source: https://ledgertranscript.com/2026/12/24/conval-sau-budget-approved/
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: sau 1
-   - note: Report: "ConVal's approved FY2026–27 SAU budget is $3,038,427, representing approximately 4.74% of total district appropriations of $64,075,834." Library (additional-data/facts-terms-and-how-schools-work.md, budget-sau-budget-vote): fact 2 "in districts with an annual meeting the SAU budget goes to voters in each member district as a separate warrant article that cannot be amended; the votes of all districts are added together, and if the article fails, last year's budget adjusted for continuing contracts takes effect." Hearing and two articles: Peterborough's district-sau-governance 11 and Francestown's `money-and-fisd-finances.md` district-sau-governance 11; ConVal's December 1, 2026 agenda lists "Single District SAU Budget (Board Vote Required)". Other checks on all spending (the deliberative session, the default budget, the mandatory report to voters) are the library's budget-deliberative-session and budget-default-budget. Raw: town/Peterborough/raw/money/budget/q2-report.txt; raw/money/conval/q2-report-2026-10-excerpts.txt; raw/money/conval/agenda-2026-12-01.txt
-5. Dublin's Select Board minutes of November 23, 2026 record its Selectmen's Advisory Committee report that, with Francestown seeking its own SAU, "The remaining towns in the SAU will see a 4-8% increase in their monthly payments" and that "ConVal's budget is up about 6%", a figure that differs from the 1.60% decrease in ConVal's December 1, 2026 proposed 2027-28 budget.
-   - citation: Town of Dublin Select Board minutes, November 23, 2026, item 9 (Selectmen's Advisory Committee)
+   - note: "finalized a proposed budget of $1, 045, 299 for SAU 1"; "TOTAL SAU BUDGET 1,045,299 1,001,171 1,020,274"; "the SAU budget cannot be amended at the deliberative session" Raw: raw/update-2026-12/lt-sau-budgets.txt, raw/update-2026-12/sau1-proposed-2027-28.txt, raw/update-2026-12/sau1-adjusted-2027-28.txt
+5. Dublin's Select Board minutes of November 23, 2026 record its Selectmen's Advisory Committee report that, with Francestown seeking its own SAU, "The remaining towns in the SAU will see a 4-8% increase in their monthly payments" and that "ConVal's budget is up about 6%", a figure that differs from the proposed 2027-28 budget ConVal later posted for its January 5, 2027 hearing, which is down from 2026-27.
+   - citation: Town of Dublin Select Board minutes, November 23, 2026; ConVal proposed 2027-28 operating budget
    - source: https://www.townofdublin.org/AgendaCenter/ViewFile/Minutes/_11232026-264
-   - as_of: 2026-12-05
-   - review_by: 2027-12-05
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: sau 1
-   - note: Minutes (spelling as printed): "The budget is being worked on, however, they are having to consider different scenarios due to Francistown trying to become an independent SAU. The remaining towns ... in the SAU will see a 4-8% increase in their monthly payments. Francistown has contracted their middle and high school students to schools other than ConVal. ConVal's budget is up about 6% and they are searching for ways to recover lost revenue from Francistown." ConVal's own records say the tuition agreement was still under negotiation on November 17, 2026, and Francestown's SAU vote is set for December 12, 2026 (Peterborough's district-sau-governance 10; Francestown's district-sau-governance 1-3 and 7). FISD's plan itself says the remaining eight towns' cost "would likely increase on a per-town basis". The minutes summarize a committee report and do not say whether 4-8% is the SAU line only. Raw: raw/money/town/dublin-select-board-minutes-2026-11-excerpts.txt
+   - note: "TOTAL OPERATIONAL BUDGET 58,546,444 59,729,662 (1,183,219) -1.98%". The Select Board quotes are from https://www.townofdublin.org/AgendaCenter/ViewFile/Minutes/_11232026-264 Raw: raw/update-2026-12/conval-proposed-operating-2027-28.txt
 
 ## district-board-and-public-input: School Board Meetings and Public Input
 
@@ -273,13 +280,13 @@ Part of the Dublin research (town/Dublin). Gathered December 5, 2026.
    - review_by: 2027-12-05
    - place: town Dublin
    - note: Town warrant: "the polls will be open for voting by ballot on Articles 1 through 4 on Tuesday, March 10, 2026 from 8:00 am until 7:00 pm at the Dublin Town Hall, Top Floor"; Article 1 includes "ConVal School Board Representative 1 position 2 years". ConVal warrant: "Dublin Dublin Town Hall 8 a.m. – 7 p.m." for "the second session of the Meeting". Advocate: "Each year in March, Dublin residents vote to elect fellow residents ... ConVal School District Representative." The 2027 dates were not yet posted; the library's voting-in-local-elections covers who may vote and absentee voting. Raw: raw/money/town/town-report-2025-excerpts.txt (PDF page 73); raw/money/conval/warrant-2026-excerpt.txt; raw/money/town/dublin-advocate-2026-11-12-excerpts.txt
-3. ConVal's budget is debated at a district deliberative session in Peterborough and voted by ballot in each town: the 2027 session is Tuesday, February 2, 2027 at 6 p.m. in the ConVal High School gym (snow date February 3), the board meets every other Tuesday at the SAU 1 office with public comment and a YouTube livestream, and it planned to vote its proposed 2027-28 budget on December 15, 2026 after discussing it on December 1.
-   - citation: ConVal School Board minutes, October 20, 2026, item 9e; ConVal School Board, FAQs; ConVal School Board minutes, November 17, 2026, item 8a; ConVal School Board agenda, December 1, 2026
-   - source: https://schoolboard.conval.edu/en-US/pages/4645e69a-c890-4e08-aba3-031fa21eebc8
-   - as_of: 2026-12-05
-   - review_by: 2027-12-05
+3. ConVal holds its public hearing on the proposed 2027-28 school district budget on Tuesday, January 5, 2027 at 7:00 p.m. at the SAU office (snow date January 6 at 6:00 p.m.), the deliberative session is Tuesday, February 2 at 6 p.m. in the ConVal High School gym (snow date February 3), and each town then votes by ballot in March; the board meets every other Tuesday with public comment and a YouTube livestream.
+   - citation: ConVal January 2027 meeting calendar; ConVal School Board FAQs
+   - source: https://drive.google.com/file/d/1wKlSfJYOJ6T-tc-USf8ywU2Ks9A8APo6/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Contoocook Valley
-   - note: The meeting-time and deliberative-session facts are in Peterborough's district-board-and-public-input 1-4 (October 20 minutes: "Deliberative Session (District Meeting Part I) was scheduled for Tuesday, February 2, 2027 with a snow date of Wednesday, February 3, 2027 beginning at 6:00 p.m. in the ConVal High School Gym."). New here: November 17 minutes: "More discussion on the proposed budget will take place at the December 1st meeting with a vote at the second meeting on the 15th."; December 1 agenda: "Immediately following a Public Hearing that begins at 7:00 p.m. ... 4. Public Comment ... 8. Old Business a. Proposed FY'28 Budget Discussion" (the 7:00 p.m. hearing that night was on spending building reserve funds, district-facilities-and-capital 1). Under state law (library budget-deliberative-session) only registered voters speak and vote at the deliberative session. Raw: raw/money/conval/agenda-2026-12-01.txt; raw/money/conval/board-minutes-2026-11-17.txt; town/Peterborough/raw/money/minutes/sb-2026-10-20.txt
+   - note: "Public Hearing on"; "proposed School"; "District Budget @"; "7:00 p.m. @ SAU"; "ConVal’s deliberative session is scheduled for Feb. 2." The session time, place and snow date are from https://schoolboard.conval.edu/en-US/pages/4645e69a-c890-4e08-aba3-031fa21eebc8 Raw: raw/update-2026-12/conval-calendar-january-2027.txt, raw/update-2026-12/lt-sau-budgets.txt
 4. In October 2026 ConVal's board held public hearings on Question 2 in several member towns, including Dublin on October 21 (minutes posted), and ConVal's report says local budget-cap and tax-cap questions under RSA 32:5-f and RSA 32:5-c include a public hearing in each member town; the warrant, agendas and minutes read show no hearing on ConVal's operating budget held in Dublin itself.
    - citation: ConVal School Board minutes, November 3, 2026, item 5; ConVal, "Report on RSA 32:5-i (HB 1300)," October 2026, Section 2D; The Dublin Advocate, November 2026, page 4
    - source: https://schoolboard.conval.edu/en-US

@@ -319,13 +319,13 @@ Part of the Chatham research (town/Chatham). Gathered November 13, 2026.
    - review_by: 2027-11-13
    - place: maine MSAD 72
    - note: Text: "Debt Service 1,301,081.44 1,280,095.64 -20,986 -1.6% ... Beginning in FY27 ... the Principal and Interest payments for major capital projects are fully paid by the State ... instead of Denmark, Lovell, and Stoneham paying the bulk of the debt service on the bond that is paying for the Molly Ockett addition, the entire $1,280,096 will be paid by the State." Whether any debt service factor is in Chatham's tuition was not found. Q&A: https://drive.google.com/file/d/18Ag-l4frUVOlSvUZGglbb4YVxAwWx27p/view. Raw: raw/money/maine/msad72-fy27-debt.pdf, .txt; msad72-fy27-qa.pdf, .txt
-8. MSAD 72's school board has set up an ad hoc committee on the long-term future of Brownfield-Denmark Elementary School, due to make a "fact-based recommendation by December 2026" on options "from maintaining current operations to significant restructuring or closure"; MSAD 72's April 2025 count showed no Chatham students at that school.
-   - citation: MSAD 72, "Future of BDES" page; MSAD 72 April 1, 2025 enrollment by town (Chatham minutes, June 17, 2025)
-   - source: https://www.msad72.org/information/school-board/future-of-bdes
-   - as_of: 2026-11-13
-   - review_by: 2027-11-13
+8. MSAD 72's committee on the long-term future of Brownfield-Denmark Elementary School, which had been due to recommend by December 2026 on options up to closure, decided by November 18, 2026 to put off its recommendation past December; MSAD 72's April 2025 count showed no Chatham students at that school.
+   - citation: MSAD 72 Board minutes, November 18, 2026; MSAD 72 April 1, 2025 enrollment by town (Chatham minutes, June 17, 2025)
+   - source: https://drive.google.com/file/d/1ua3nyp8jJvTEKrmOS2Ldghpq1R1jUbTc/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: maine MSAD 72
-   - note: Page text: "The school board has established an ad hoc committee to determine the long-term future of Brownfield Denmark Elementary School (BDES). This committee is tasked with providing a fact-based recommendation by December 2026, weighing options that range from maintaining current operations to significant restructuring or closure." The study itself is agent 1's area. Raw: raw/money/maine/msad72-future-of-bdes.html, .txt; raw/money/minutes/csb-2025-06-17.*
+   - note: Minutes: "Decided to postpone making a decision regarding their recommendation beyond December." Committee page: https://www.msad72.org/information/school-board/future-of-bdes. Raw: raw/update-2026-12/msad72-minutes-2026-11-18.txt; raw/money/minutes/csb-2025-06-17.txt
 9. Under Maine's private-school tuition law, the most a Maine school unit must pay Fryeburg Academy for 2025-26 before the "insured value factor" (a capital allowance) is $15,055.22 per student, the state average public secondary rate, the same cap as most Maine academies; MSAD 72 says its own contract with Fryeburg Academy pays more than the state's funding model recognizes.
    - citation: Maine DOE, "FY21-FY26 Secondary Private School Tuition Rates" (October 7, 2026); MSAD 72 FY27 Frequently Asked Budget Questions
    - source: https://www.maine.gov/doe/sites/maine.gov.doe/files/inline-files/School%20Finance%20-%20FY21-FY26%20Secondary%20Private%20School%20Tuition%20Rates%20-%2010.7.2026.pdf
@@ -508,13 +508,13 @@ Part of the Chatham research (town/Chatham). Gathered November 13, 2026.
    - review_by: 2027-11-13
    - place: district Chatham
    - note: July attendance: "Melanie Lebel, Andrew Light, Kristin Stelmok, Sarah Burke, Heather Forbes, Randy Davison, Tom Seidel, Jessica DellaValla, Nicole Auth, Emily Calderwood" plus SAU staff; September attendance is quoted in the Jackson file (district-sau-governance 9 in `Jackson/money-and-governance.md`). The Chatham minutes record no discussion under the item. Only these two SAU meetings were checked. Raw: raw/money/sau9/sau9-2026-07-09.*, sau9-2026-09-10-draft-attach.*; raw/money/agendas/ag-2026-09-08-attach.*
-8. Starting with the March 9, 2027 district meeting, Chatham voters will vote on SAU 9's budget as a separate warrant article under HB 564, with votes pooled across all SAU 9 districts; in October 2026 the Chatham board discussed whether the article's wording can state Chatham's own share of the full SAU budget.
-   - citation: Chatham School Board Minutes (draft), October 13, 2026; library topic budget-sau-budget-vote (facts 1–3)
-   - source: https://drive.google.com/file/d/1L3K4PO3zbSLmrGKbRlXNT45GnSw8ywCi/view
-   - as_of: 2026-11-13
-   - review_by: 2027-11-13
+8. Starting with the March 9, 2027 district meeting, Chatham voters will vote on SAU 9's budget as a separate warrant article under HB 564, with votes pooled across all SAU 9 districts; on December 10, 2026 the SAU 9 board adopted its 2027-28 budget 8-0, up $145,219 (5.26%), which a draft warrant article puts at $2,906,502.
+   - citation: SAU #9 School Board minutes (draft), December 10, 2026; draft Conway School District warrant in the Conway board's December 22, 2026 packet; library topic budget-sau-budget-vote (facts 1–3)
+   - source: https://drive.google.com/file/d/1b-hI5-f8sF_Cy4ngIA_CO3VJP7gPF1hj/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Chatham
-   - note: Text: "Aimee Frechette explained HB 1300 and HB 564. The formula for calculating the tax caps was discussed by the Board. The warrant article for the SAU budget at the annual meeting was discussed. The language of the warrant relative to HB 564 was discussed in terms of whether we can state Chatham's specific apportionment of the full SAU budget." Draft minutes. Raw: raw/money/minutes/csb-2026-10-13-draft.*; raw/money/agendas/ag-2026-10-13.*
+   - note: Draft minutes: "The total proposed increase is $145,219 or 5.26%, mostly related to health insurance"; "adopt the 2027-28 budget as presented. 8-0-0". Draft warrant (https://drive.google.com/file/d/1WdVavjO6IG7Cdh22DXpxLStFPPUNvr9z/view): "adopt a school administrative unit budget of $2,906,502". Chatham's dollar share of it was not found. Raw: raw/update-2026-12/sau9-board-2026-12-10-draft.txt; raw/update-2026-12/conway-warrant-draft-sau-article.txt
 
 ## district-board-and-public-input: Chatham School Board Meetings and How Residents Take Part
 

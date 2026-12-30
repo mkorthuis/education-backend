@@ -73,20 +73,20 @@ This file covers where Francestown's students in grades 5–8 go now and where t
    - review_by: 2027-03-31
    - place: town Francestown
    - note: Plan text: "FISD's instructional program at FES for preschool through grade 5 students would remain intact (with pre-K and grade 5 being added to FES)." Board minutes, August 19: "The Board reaffirmed the pre-K through grade 5 configuration reflected in the withdrawal proposal and prior town survey." ConVal–FISD minutes, August 12, record that FISD would "like to absorb fifth grade. Confirmed." The study committee's 2025 report listed "returning fifth grade to Francestown Elementary School" among the supporters' reasons for withdrawal. FISD's first operating budget for 2027-28 will be voted by Francestown voters in March 2027 (`district-consolidation-history` 2), and FISD said it was still hiring and planning staff in fall 2026, so the plan is a plan, not a vote; no source found shows grade 5's staffing or cost. ConVal's school-by-school count shows FES at 36 students on November 1, 2026 (Peterborough `money-and-governance.md`, table conval_elementary_enrollment_2026_11). Raw: raw/middle/fisd/fisd-sau-withdrawal-plan-2026-10-13-excerpt.txt; raw/middle/fisd/fisd-board-minutes-2026-08-19-draft.txt; raw/middle/fisd/convalfisd-negotiations-minutes-2026-08-12.txt; raw/middle/study/francestown-withdrawal-study-final-report-2025-10-excerpt.txt
-3. FISD's school board approved a tuition agreement with the Amherst School District for Amherst Middle School grades 6–8 and an enrollment agreement with the Souhegan Cooperative School District for grades 9–12 on October 21, 2026, its finance committee reported on October 27 that the Amherst agreement is non-exclusive, and on November 17 and 18 ConVal's board and FISD's board each reported that the tuition agreement between FISD and ConVal was still being negotiated, so no signed agreement yet names Great Brook School or South Meadow School (derived from the minutes).
-   - citation: FISD School Board minutes, October 21, 2026, item 6; FISD Finance and Negotiations Committee draft minutes, October 27, 2026, item 3; ConVal School Board minutes, November 17, 2026, item 7c; FISD School Board minutes, November 18, 2026, items 2 and 9
-   - source: https://drive.google.com/file/d/1FpuFbn4KbCt6P5suPTTHK3cQlUQg48TG/view
-   - as_of: 2026-12-05
-   - review_by: 2027-03-31
+3. FISD has tuition agreements with Amherst Middle School for grades 6 to 8 (approved by its board in October 2026) and Souhegan High School for grades 9 to 12 (signed November 17), both awaiting voters, and a ConVal agreement naming Great Brook School and ConVal High as schools of record for grades 6 to 12 was up for votes by the two boards on December 15 and 19, with no result posted by December 30.
+   - citation: ConVal and FISD tuition agreement text and agendas, December 2026; Souhegan agreement
+   - source: https://drive.google.com/file/d/1kmhz1Q7hmQA9ZSz_oUBA62joZX_GeSp7/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: town Francestown
-   - note: October 21: "The Board has reviewed a tuition agreement with Amherst School District (Amherst Middle School, grades 6–8) and an enrollment agreement with Souhegan Cooperative School District (grades 9–12)." Both were approved by voice vote and the chair was authorized to sign; "the Amherst board meets October 22 and the Souhegan board in November" (Amherst's own vote isn't posted in the sources read). October 27: "One middle school tuition agreement has been reached with Amherst. Agreement is non-exclusive." November 17 (ConVal): "The tuition agreement is still under negotiation." November 18 (FISD): "ConVal tuition agreement negotiations are with the attorneys"; the Souhegan agreement "covers an initial three years and will go to their legislative body in March"; "The Wilton-Lyndeborough superintendent has asked to discuss a possible tuition agreement." The plan names Great Brook School and Amherst Middle School for middle school "subject to negotiation and approval of the applicable tuition agreements." Agreement terms, rates and caps belong to Francestown's high school tuition file (`town/Francestown/high-school-tuition-from-francestown.md`, agent 3). Raw: raw/middle/fisd/fisd-board-minutes-2026-10-21.txt; raw/middle/fisd/fisd-finance-negotiations-committee-2026-10-27-draft-minutes.txt; raw/middle/conval/conval-school-board-minutes-2026-11-17-excerpt.txt; raw/middle/fisd/fisd-board-minutes-2026-11-18-draft.txt
-4. FISD's board said on October 21, 2026 that once signed each tuition agreement becomes public and requires "a posted public hearing and a separate warrant article for the district meeting," and on November 18 that a separate public hearing to present the tuition agreements (three, potentially four) would follow the December 12 special meeting, so families would see the terms and a vote on each agreement would come at a later district meeting (derived).
-   - citation: FISD School Board minutes, October 21, 2026, item 6; FISD School Board minutes, November 18, 2026, item 9 (Communications)
-   - source: https://drive.google.com/file/d/1FpuFbn4KbCt6P5suPTTHK3cQlUQg48TG/view
-   - as_of: 2026-12-05
-   - review_by: 2027-03-31
+   - note: "Great Brook School shall be a designated Middle School of record"; "Middle and High School Tuition Agreement between Francestown Independent"; "period of four (4) years commencing". Amherst approval: FISD October 21 minutes. Raw: raw/update-2026-12/conval-fisd-agreement.txt, raw/update-2026-12/souhegan-agreement.txt, raw/update-2026-12/conval-agenda-2026-12-15.txt, raw/update-2026-12/fisd-agenda-2026-12-19.txt
+4. Families can read the tuition agreement texts FISD has posted, and each agreement still needs a public hearing and its own warrant article at the FISD district meeting on March 16, 2027; on December 2 the board said a hearing might not be ready by December 12, when it had first hoped to hold it.
+   - citation: FISD draft minutes, December 2, 2026
+   - source: https://drive.google.com/file/d/1bMjM_T33dB7fQRHlfKb-oduRFGeVhSYZ/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: town Francestown
-   - note: October 21: "Once signed, each agreement becomes public and requires a posted public hearing and a separate warrant article for the district meeting." November 18: "Following the December 12 special meeting and vote, a separate public hearing will be held to present the tuition agreements (three, potentially four)." The board also planned plain-language guides on the tuition agreements and planning forums at which each partner district presents to families. The date of the March 2027 annual district meeting was still to be set (November 18 action items). The statement that a vote on each agreement would follow comes from the October 21 phrase about a separate warrant article; no such warrant is posted. Raw: raw/middle/fisd/fisd-board-minutes-2026-10-21.txt; raw/middle/fisd/fisd-board-minutes-2026-11-18-draft.txt
+   - note: "if no"; "agreement is ready, the website will state that it is postponed"; "Tuesday, March 16, 2027 at 7:00 PM at Francestown Elementary School". Posted texts are in FISD's public Drive folder: https://drive.google.com/drive/folders/1cDG3wgb0cwPJItSpFsxD-kVqBnZrC0CM Raw: raw/update-2026-12/fisd-minutes-2026-12-02.txt, raw/update-2026-12/souhegan-agreement.txt
 5. On November 18, 2026 FISD's board chair said receiving districts will eventually set dates for enrollment numbers and that the board needs "a process to reach all current Francestown middle and high school students and families and capture their choices," discussing a mailing, an online form or a School Messenger notice, and Souhegan's board chair said an early decision helps students with transportation, summer programs and athletics while SAU 39's superintendent said Souhegan has no firm enrollment deadline and has capacity in grades 10–12.
    - citation: FISD School Board minutes, November 18, 2026, items 2 and 4
    - source: https://drive.google.com/file/d/1kolFGU8HAkyAfAnWlUjZ3YqGtiZ9sNEJ/view
@@ -108,6 +108,13 @@ This file covers where Francestown's students in grades 5–8 go now and where t
    - review_by: 2027-03-31
    - place: town Francestown
    - note: Negotiation minutes: "Dean Eggert said that he hears that FISD may want an element of school choice. Whether or not ConVal is prepared to accommodate needs discussion." Board minutes: "The family survey drew about 52 responses reaching an estimated 150 people"; "a majority would send children back to ConVal but many want choice (ConVal or Souhegan)"; "Members noted the survey reflects parents only and should not be generalized to the town as a whole." Survey question 18 asked families to rank six options from "FISD negotiates agreements with multiple nearby districts so families may choose among several schools" to a single agreement with ConVal, SAU 39, Wilton-Lyndeborough or Goffstown (the ranking results are charts and were not read). Raw: raw/middle/fisd/convalfisd-negotiations-minutes-2026-08-12.txt; raw/middle/fisd/fisd-board-minutes-2026-08-05.txt; raw/middle/fisd/fisd-community-survey-results-2026-07-excerpt.txt
+8. FISD's middle school tuition agreement with Amherst, approved by the FISD board in October 2026 (the posted copy is unsigned), would send grades 6 to 8 to Amherst Middle School for four years from July 1, 2027 if both districts' voters approve it, with FISD paying transportation and tuition based on Amherst Middle School's per-pupil cost of two years before, rising no more than 5% a year.
+   - citation: Tuition Agreement between Francestown Independent and Amherst School District (draft posted by FISD, October 2026)
+   - source: https://drive.google.com/file/d/1LKo1zBCGDseukH79JknKqym2676lhCtL/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: town Francestown
+   - note: "period of four (4) years commencing July 1, 2027"; "the sole financial responsibility of the Francestown Independent School District"; "This tuition payment shall not exceed an increase" Raw: raw/update-2026-12/amherst-agreement.txt
 
 ## district-transportation: Francestown's Buses, Late Buses and FISD's Plan for Transportation
 
@@ -206,13 +213,13 @@ This file covers where Francestown's students in grades 5–8 go now and where t
 - question_type: local_practice
 - description: School hours, before- and after-school care, the school calendar and vacations, and attendance and absence rules
 
-1. FISD's Education Committee said on November 16, 2026 that "As FISD is a standalone district, it can develop a calendar on a new timeline," that it can build one for Francestown Elementary School's needs, and that "it is important to align the major parts of the calendar with the receiving middle and high schools," and its November 30 agenda listed initial thoughts on the 2027-28 calendar, but no draft calendar or November 30 minutes were posted by December 5.
-   - citation: FISD Education Committee draft minutes, November 16, 2026, item 5; Education Committee draft agenda, November 30, 2026, item 4
-   - source: https://drive.google.com/file/d/1_4WzciVGlE5aEGxS1UiOn71zNbsvUajepjbIsVI/view
-   - as_of: 2026-12-05
-   - review_by: 2027-03-31
+1. FISD is writing its own 2027-28 calendar for Francestown Elementary School: on December 2, 2026 its consultant was revising a draft 183-day calendar with six early-release days for staff training, and the Education Committee's December 14 agenda listed a second version that includes the Wednesday before Thanksgiving, with adoption still to come.
+   - citation: FISD draft minutes, December 2, 2026; Education Committee agenda, December 14, 2026
+   - source: https://drive.google.com/file/d/1bMjM_T33dB7fQRHlfKb-oduRFGeVhSYZ/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: town Francestown
-   - note: Minutes: "As FISD is a standalone district, it can develop a calendar on a new timeline. A calendar can be developed to support the unique needs of Francestown Elementary School. While meeting FES's needs, it is important to align the major parts of the calendar with the receiving middle and high schools." Homework: "A draft27 -28 calendar will be presented at the Nov 30 meeting." The November 30 agenda links the NH Department of Education's "Suggested Calendar 2027-2028" (HTTP 403 to automated requests; see Not retrieved). The November 2 minutes list the school day and the school year among the committee's elementary priority areas. FISD's board said on November 18 that the committee's work on hiring and staffing strategy, curriculum and the school calendar "will follow." The board's schedule shows the Education Committee next meeting on December 14. Raw: raw/middle/fisd/fisd-education-committee-2026-11-16-draft-minutes.txt; raw/middle/fisd/fisd-education-committee-2026-11-30-agenda.txt; raw/middle/fisd/fisd-education-committee-2026-11-02-draft-minutes.txt
+   - note: "draft 183-day calendar that includes six early-release days for"; "A second version (including the Wednesday before"; "Approval/adoption timeline" Raw: raw/update-2026-12/fisd-minutes-2026-12-02.txt, raw/update-2026-12/fisd-education-agenda-2026-12-14.txt
 2. Amherst Middle School's 2026-27 school day runs from 8:30 a.m. to 3:24 p.m., which starts 80 minutes later and ends 69 minutes later than Great Brook's 7:10 a.m. to 2:15 p.m. day (derived), and the school's handbook says a two-hour delayed opening means school starts two hours after the regular starting time and that early release days end at 12:50 p.m.
    - citation: Amherst Middle School Student Handbook 2026-2027, "Arrival" and "Delayed Opening, Early Release, & No School Procedures"; Amherst School District 2026-2027 School Calendar; Great Brook School Student Handbook 2026-2027, "Daily Bell Schedule"
    - source: https://docs.google.com/document/d/17xFWVCZZvl-35_gMBqz_noTJLafa9Ddif9KHDgZBkLc
@@ -290,20 +297,20 @@ This file covers where Francestown's students in grades 5–8 go now and where t
 - question_type: governance_money
 - description: Studies, votes and discussions about cooperative districts, consolidation or sharing schools
 
-1. The warrant for FISD's December 12, 2026 special meeting, approved by the school board on November 18, has one article, "Withdrawal from SAU 1 and Organization of New Single District SAU," which asks whether the district accepts the provisions of RSA 194-C for a school administrative unit "in accordance with the provisions of the proposed plan," and it does not name grade 5, a middle school or a tuition agreement.
-   - citation: Francestown Independent School District Special School District Meeting Warrant, December 12, 2026, Article 1; FISD website, SAU Withdrawal page
-   - source: https://drive.google.com/file/d/1bzJw4PNU44z25vZTfF_lBuElgAnPCxPy/view
-   - as_of: 2026-12-05
-   - review_by: 2027-03-31
+1. FISD's December 12, 2026 special meeting passed its one article, on leaving SAU 1 and organizing a single-district SAU, 112 to 3; the article did not name grade 5, a middle school or a tuition agreement.
+   - citation: FISD draft special meeting minutes, December 12, 2026; Monadnock Ledger-Transcript, December 16, 2026
+   - source: https://drive.google.com/file/d/1nMoj0uaLvjrHEDP_b2l80Fcdmq3173J5/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: town Francestown
-   - note: Warrant: "Article 1: Withdrawal from SAU 1 and Organization of New Single District SAU" and "Shall the school district accept the provisions of RSA 194-C providing for the organization of a school administrative unit involving school districts of Francestown Independent School DIstrict, in accordance with the provisions of the proposed plan?" It reads "Majority vote required." It is dated "Saturday, December 12, 2026, at 10:00 a.m." at Francestown Elementary School; the board vote recommending it was 3 yes, 0 no. The meeting hadn't happened on December 5, so no result is posted; the main session should re-check FISD's news page. The plan itself describes receiving-school arrangements (`district-attendance-zones-and-transfers` 6), but the article asks about the SAU "in accordance with the provisions of the proposed plan." The vote, costs and plan are written in full in `town/Francestown/money-and-fisd-finances.md` (agent 4). Raw: raw/middle/fisd/fisd-special-meeting-warrant-2026-12-12.txt; raw/middle/fisd/fisd-site-sau-withdrawal-page-2026-12-05.txt
-2. FISD's November 2026 progress update says the district's first operating budget for 2027-28 "will be voted on only by Francestown citizens in March 2027," FISD's board plans a separate public hearing on the tuition agreements after December 12, and the State Board of Education's November 17, 2026 final order says only that the SAU withdrawal and reorganization plan is "sufficient for submission to the voters," so the plan's grade 5 and the middle school choices are still ahead of Francestown voters (derived).
-   - citation: FISD "Progress Update," November 2026; State Board of Education Final Order, November 17, 2026; FISD School Board minutes, November 18, 2026, item 9
-   - source: https://drive.google.com/file/d/177L0aSuZoB5aXs9rTv1h1myviPV9PMkj/view
-   - as_of: 2026-12-05
-   - review_by: 2027-03-31
+   - note: "115 votes were cast, 112 votes were Yes, 3 votes were no, the article passed." (draft minutes) Raw: raw/update-2026-12/fisd-special-meeting-2026-12-12.txt, raw/update-2026-12/lt-francestown-sau-vote.txt
+2. After the December 12, 2026 SAU vote, FISD's plan for grade 5 to move to Francestown Elementary and its choice of middle schools still depend on tuition agreements and a first 2027-28 budget that only Francestown voters will decide, at the March 16, 2027 district meeting.
+   - citation: FISD draft minutes, December 2 and December 12, 2026; FISD plan and November 2026 update
+   - source: https://drive.google.com/file/d/1bMjM_T33dB7fQRHlfKb-oduRFGeVhSYZ/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: town Francestown
-   - note: Update: "the 2027-2028 school year -- which will be voted on only by Francestown citizens in March 2027" and "Proposals for enrolling Francestown middle and high school students at ConVal continue to be exchanged. At the same time, discussions are underway with neighboring school districts to establish enrollment agreements for Francestown students, as well." Order: the plan "is therefore sufficient for submission to the voters for their consideration." The update's own vote date for the SAU question ("tentatively for December 19") was replaced by December 12 (FISD's November 18 minutes). The "still ahead" conclusion is derived from the update, the board's hearing plan and the warrant's wording (fact 1). Raw: raw/middle/fisd/fisd-progress-update-2026-11.txt; raw/middle/fisd/state-board-final-order-2026-11-17.txt; raw/middle/fisd/fisd-board-minutes-2026-11-18-draft.txt
+   - note: "Tuesday, March 16, 2027 at 7:00 PM at Francestown Elementary School"; "the article passed". The November update (https://drive.google.com/file/d/177L0aSuZoB5aXs9rTv1h1myviPV9PMkj/view) says the first budget "will be voted on only by Francestown citizens in March 2027". Raw: raw/update-2026-12/fisd-minutes-2026-12-02.txt, raw/update-2026-12/fisd-special-meeting-2026-12-12.txt, raw/middle/fisd/fisd-progress-update-2026-11.txt
 
 ## francestown_bus_ride_minutes_2026_27: Scheduled Ride Lengths on Francestown's Two Buses, 2026-27 (minutes, derived)
 

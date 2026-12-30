@@ -125,6 +125,13 @@ Part of the Seabrook research (town/Seabrook). Gathered November 21, 2026.
    - review_by: 2027-11-21
    - place: district Seabrook
    - note: Minutes: "the district is expecting to be over budget due to special education costs. They froze discretionary spending and will likely make a withdrawal from this trust at the end of the fiscal year"; on Article 2: "The grant is now earmarked for other positions, so they will not have available funding should the article fail. They would need to reassign staff members to meet the state and federal law requirement of providing the services." Results: "#2 – Special Ed Teacher 560/571 F ... #7 – Expendable Trust – Special Education 491/602 F". What districts can do when costs run over: library school-budget-overruns-and-reserves. Raw: raw/money/sea-2026-deliberative-minutes.txt; raw/money/sea-2026-budget-presentation.txt; raw/money/sau21-2026-election-results.txt
+10. Seabrook's proposed FY2028 operating budget, posted by SAU 21 in December 2026, is $18,618,339, $422,420 (2.22%) below FY2027's and $147,395 above the default of $18,470,944; it cuts a curriculum coordinator, 0.625 of an administrative assistant and one daily bus route (made in FY27), and with the separate SAU ($692,210) and teacher contract ($321,104) articles the total is $19,631,653, 3.10% more.
+   - citation: Seabrook School District FY28 proposed budget presentation, SAU 21
+   - source: https://www.sau21.nh.gov/departments/business/files/documents/Budgets/2027-28/Seabrook/SEA%20FY28%20Budget%20Presentation.pdf
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Seabrook
+   - note: Slides: "FY28 proposed operating budget Below FY27 operating budget". "Reduction of 1.0 FTE curriculum coordinator administrator position". Other warrant articles: $90,000 boiler replacement, $193,600 HVAC and a $32,022 citizens' petition for services for Seabrook students at Sacred Heart School. Raw: raw/update-2026-12/sea-fy28-budget-presentation.txt
 
 ## district-tax-and-state-aid: Seabrook's School Taxes, the Nuclear Plant, Winnacunnet's Formula and Exemptions
 
@@ -314,13 +321,13 @@ Part of the Seabrook research (town/Seabrook). Gathered November 21, 2026.
    - review_by: 2027-11-21
    - place: district Seabrook
    - note: 2026: "Moderator Rio Tilton opened the meeting at 7:03 PM to an audience of approximately 15 legal voters"; 2025: "to an audience of approximately 45 legal voters". **Derived:** 507 + 614 = 1,121. What a deliberative session can do: library budget-deliberative-session; the 2026 dates and places are in the library (district-practices `budget-form-and-vote-dates`). Raw: raw/money/sea-2026-deliberative-minutes.txt; raw/money/sea-2024-25-annual-report.txt (line 761)
-3. The Seabrook School Board has five members elected to three-year terms; on November 12, 2026 it announced an interim vacancy and invited letters of interest from Seabrook registered voters by December 3, 2026, with the person appointed serving until the March 2027 election and the process possibly including public interviews.
-   - citation: SAU 21, "Seabrook School Board Vacancy" (November 12, 2026); Seabrook School Board page
-   - source: https://www.sau21.nh.gov/files/alerts/2026-11-SSB-Notice%20of%20Vacancy.pdf
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+3. The Seabrook School Board has five members elected to three-year terms; after announcing an interim vacancy on November 12, 2026, with letters of interest due December 3 and the appointee serving until the March 2027 election, SAU 21's board page listed five members on December 30, 2026, including Steve Burdeau.
+   - citation: SAU 21 notice of vacancy, November 2026; SAU 21 Seabrook School Board page
+   - source: https://www.sau21.nh.gov/school-boards/seabrook/index
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Seabrook
-   - note: Notice: "The Seabrook School Board is accepting letters of interest from Seabrook residents to fill an interim vacancy on the Board. Interested individuals must be registered voters in the Town of Seabrook. The appointed individual will serve until the March 2027 election ... The closing date is December 3, 2026. The process to fill the vacancy may include public interviews." Letters go to the Seabrook School Board, c/o the Superintendent, SAU 21, 2 Alumni Drive, Hampton. The board page lists four members and "Vacant". Raw: raw/money/sea-2026-11-board-vacancy-notice.txt; raw/money/sau21-seabrook-board.txt
+   - note: Board page: "Steve Burdeau". The same page showed one seat as vacant when read in November 2026; no announcement of the appointment or its date was found. Raw: raw/update-2026-12/seabrook-board-page-2026-12-30.txt Earlier note: Notice: "The Seabrook School Board is accepting letters of interest from Seabrook residents to fill an interim vacancy on the Board. Interested individuals must be registered voters in the Town of Seabrook. The appointed individual will serve until the March 2027 election ... The closing date is December 3, 2026. The process to fill the vacancy may include public interviews." Letters go to the Seabrook School Board, c/o the Superintendent, SAU 21, 2 Alumni Drive, Hampton. The board page lists four members and "Vacant". Raw: raw/money/sea-2026-11-board-vacancy-notice.txt; raw/money/sau21-seabrook-board.txt
 4. In the March 10, 2026 Winnacunnet vote, Seabrook voters cast 1,084 of the 5,023 votes on the operating budget (21.6%), while Seabrook had 30.1% of Winnacunnet's students (292 of 970) and was to raise 31.8% of its local taxes; Seabrook majorities voted no on all six Winnacunnet articles, and five passed on the four-town total (**derived**).
    - citation: SAU 21, Unofficial Results of Balloting, March 10, 2026; SAU 21 School Memberships, October 1, 2025; Winnacunnet cost distribution 2026-27
    - source: https://campussuite-storage.s3.amazonaws.com/prod/1558718/e7fa12dc-6862-11e9-88e9-0a2901a6873e/3078567/d2d7d51c-1d53-11f1-b67d-0affde87d7a9/file/2026%20Election%20Results.pdf

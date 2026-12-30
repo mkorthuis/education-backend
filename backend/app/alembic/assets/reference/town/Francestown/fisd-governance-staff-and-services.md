@@ -126,13 +126,13 @@ This file covers how the Francestown Independent School District (FISD) is organ
    - review_by: 2027-12-05
    - place: town Francestown
    - note: Text: "Shared services. Pat Troy asked whether ConVal would be interested in providing SAU services or staff to FISD. Dr. Forrest's initial view is that ConVal likely lacks capacity, but she will keep the option open." These minutes are marked "subject to Board approval". Raw: raw/fisd/board/sb-2026-11-18-minutes.txt
-11. The State Board of Education found on November 12, 2026 and ordered on November 17 that FISD's plan addresses the requirements of RSA 194-C:2, IV(a)(1)-(5), RSA 194-C:4 and RSA 194-C:2, IV(b) and "is therefore sufficient for submission to the voters," so the question of leaving SAU 1 goes to FISD voters at a December 12, 2026 special meeting.
-   - citation: NH State Board of Education, Final Order on the FISD SAU Withdrawal and Reorganization Plan, November 17, 2026
-   - source: https://drive.google.com/file/d/1aNpn2Boem-iDeu6wsNI2C864nPsBzJgI/view
-   - as_of: 2026-12-05
-   - review_by: 2027-12-05
+11. The State Board of Education ordered on November 17, 2026 that FISD's SAU plan was sufficient to go to the voters, and on December 12 FISD voters approved leaving SAU 1 for a district-run SAU, 112 to 3.
+   - citation: State Board of Education final order, November 17, 2026; FISD draft special meeting minutes, December 12, 2026
+   - source: https://drive.google.com/file/d/1nMoj0uaLvjrHEDP_b2l80Fcdmq3173J5/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: town Francestown
-   - note: Order: "The Board finds that the Plan addresses the requirements of RSA 194-C:2, IV(a)(1)-(5), RSA 194-C:4, and RSA 194-C:2, IV(b), and is therefore sufficient for submission to the voters for their consideration." The result of the December 12 vote was not yet posted on December 5, 2026; the main session should re-check francestownisd.org after it. Raw: raw/fisd/board/state-board-final-order.txt (and .pdf)
+   - note: "115 votes were cast, 112 votes were Yes, 3 votes were no, the article passed." (draft minutes) The order: https://drive.google.com/file/d/1aNpn2Boem-iDeu6wsNI2C864nPsBzJgI/view Raw: raw/update-2026-12/fisd-special-meeting-2026-12-12.txt, raw/update-2026-12/lt-francestown-sau-vote.txt
 12. FISD's three board members all serve as its representatives on the SAU 1 board, where a vote can be weighted by resident pupils: the SAU 1 superintendent's July 1, 2026 report gave ConVal 114 votes (1,831.97 resident pupils) and Francestown 10 (154.07), and said a quorum of the SAU 1 board is 5 members present in total, not 5 from each district.
    - citation: FISD School Board minutes, July 14, 2026, item III; FISD School Board, Superintendent Report, July 1, 2026, "The SAU Board"
    - source: https://drive.google.com/file/d/12DTkcalasgKNHoRgof6C0ATR4ySoEBNZ/view
@@ -189,13 +189,13 @@ This file covers how the Francestown Independent School District (FISD) is organ
    - review_by: 2027-12-05
    - place: town Francestown
    - note: Update: "Committee members include Pat Troy (FISD Board liaison) and Lauren Mann (FES Principal), and several local citizen volunteers with experience in public education." Hearing: "There is a lot of interest in Francestown from retired educators." October 21: "The advisory committee will meet every two weeks on Mondays, 5:00-7:00 PM"; "Its initial term runs through June, when it will be evaluated." November 2: "As this committee is school board approved, 91-A requirements were reviewed"; members "understand that this committee is a recommending committee to the Francestown School Board." That no seats are reserved for parents is read from these documents (**derived**); the board needed ConVal's direction on the principal's role as a ConVal employee. Raw: raw/fisd/board/fisd-nov-update.txt; raw/fisd/plan/fisd-sau-plan-2026-10-13.txt; raw/fisd/board/sb-2026-10-21-minutes.txt; raw/fisd/committees/edcom-2026-11-02-agenda-minutes.txt
-7. The Education Committee decided on November 16, 2026 to collect public input on its draft belief statements through a regular school board meeting's posting and public comment, and the board said on November 18 that a separate public hearing on the tuition agreements will follow the December 12 vote, with planning forums at which each partner district presents to families.
-   - citation: FISD Education Committee minutes, November 16, 2026, item 4; FISD School Board minutes, November 18, 2026, item 9
-   - source: https://drive.google.com/file/d/1_4WzciVGlE5U-yonoTAbYXXDFnTdAM1m/view
-   - as_of: 2026-12-05
-   - review_by: 2027-12-05
+7. FISD's Education Committee decided in November 2026 to collect public input on its draft belief statements at a school board meeting, and on December 2 the board said forums introducing the superintendents and board chairs of the tuition districts are planned for late January or early February 2027.
+   - citation: FISD draft board minutes, December 2, 2026
+   - source: https://drive.google.com/file/d/1bMjM_T33dB7fQRHlfKb-oduRFGeVhSYZ/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: town Francestown
-   - note: Committee: "The committee was comfortable using a regularly scheduled board meeting's posting and public comment process to receive input on the belief statements." Board: "Following the December 12 special meeting and vote, a separate public hearing will be held to present the tuition agreements (three, potentially four)." and "planning forums at which each partner district presents to families". Both documents are not yet approved. Raw: raw/fisd/committees/edcom-2026-11-16-minutes.txt; raw/fisd/board/sb-2026-11-18-minutes.txt
+   - note: "Forums introducing the superintendents and board chairs of tuition-agreement"; "districts are planned for late January or early February." Belief statements: https://drive.google.com/file/d/1_4WzciVGlE5U-yonoTAbYXXDFnTdAM1m/view Raw: raw/update-2026-12/fisd-minutes-2026-12-02.txt
 8. The board sorted its policies into required, recommended and optional using New Hampshire School Boards Association guidance, to be adopted by July 1, 2027, started with those on the critical path (such as a bid policy needed for transportation), and expects the Education Committee to help with education policies.
    - citation: FISD School Board minutes, October 21, 2026, item 7
    - source: https://drive.google.com/file/d/1FpuFbn4KbCt6P5suPTTHK3cQlUQg48TG/view
@@ -266,13 +266,13 @@ This file covers how the Francestown Independent School District (FISD) is organ
    - review_by: 2027-12-05
    - place: town Francestown
    - note: Plan text: "The FISDPC identified no anticipated reduction in educational programs or services attributable to SAU withdrawal."; "Special Education obligations remain with FISD." Budget lines (transcribed from image): All FES Positions and Benefits $1,473,836, with the note "SAU and District Staff and Benefits Included - Potential Savings with Shared Town Services (est $50k)"; SPED Costs - General (Transportation and Out-of-District) $300,000, with the note "General Estimate: Primarily for Transportation and out of District Placements. $100k for Elementary School, $100k for Middle School, and $100k for High School Students."; SPED Trust Fund (annual) $200,000, noted as a contingency planning tool. The same figures appear in the plan's FY 2027 Comparative Budgets table. The plan's budget is an estimate; FISD's own 2027-28 budget is voted at the March 2027 annual meeting. Raw: raw/fisd/plan/fisd-sau-plan-2026-10-13.txt; raw/fisd/plan/fisd-plan-image-pages-transcribed.txt
-8. As of the FISD board's November 18, 2026 minutes and December 2 agenda, no document says who will provide speech, occupational or physical therapy or paraprofessional help at FES in 2027-28: the finance committee was still estimating costs ("tuition, about half the budget, remains the major unknown") and the Education Committee had not yet reached "hiring and staffing strategy."
-   - citation: FISD School Board minutes, November 18, 2026, item 9; FISD School Board agenda, December 2, 2026
-   - source: https://drive.google.com/file/d/1kolFGU8HAkyAfAnWlUjZ3YqGtiZ9sNEJ/view
-   - as_of: 2026-12-05
-   - review_by: 2027-12-05
+8. FISD's approved 2027-28 SAU budget plans a part-time director of student services, which includes special education, at an estimated 17 hours a week ($68,000, depending on what the building's teacher and principal are certified to do); no document read says who will provide speech, occupational or physical therapy or paraprofessional help at Francestown Elementary in 2027-28.
+   - citation: FISD Proposed 2027-2028 SAU Budget; Monadnock Ledger-Transcript, December 24, 2026
+   - source: https://drive.google.com/file/d/1s0FqI27Jye98ab2NUR6nkBcW5Imsy-hQ/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: town Francestown
-   - note: Minutes: "ConVal tuition agreement negotiations are with the attorneys. The committee will finalize its budget deliverable on November 24 and send it to Dr. Forrest and Neal Cass, then to Steve Chamberlain; tuition, about half the budget, remains the major unknown."; "Hiring and staffing strategy, curriculum, and the school calendar will follow." This is a statement about what the documents read do not say; it is not a statement that no plan exists. The December 2 and later minutes were not posted on December 5. Raw: raw/fisd/board/sb-2026-11-18-minutes.txt; raw/fisd/board/sb-2026-12-02-agenda.txt
+   - note: "17 hrs x 50 ="; "$68,000 Use this figure if necessary to contract these services." Raw: raw/update-2026-12/fisd-sau-budget.txt, raw/update-2026-12/lt-sau-budgets.txt
 
 ## district-classrooms-and-staff: FES Staffing Now, Hiring for 2027-28 and Whether Staff Move to FISD
 

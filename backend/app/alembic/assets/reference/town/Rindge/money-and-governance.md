@@ -80,13 +80,13 @@ Part of the Rindge research (town/Rindge). Gathered November 21, 2026.
    - review_by: 2027-11-21
    - place: town Rindge
    - note: Town text: "Avitar's revised numbers now have the average increase of residential values set at 89.7%, which is lower than their preliminary percent increase of about 97%. This figure represents a decreased valuation of more than $70 million from the preliminary assessment." The post isn't dated; it refers to meetings on "Tuesday, October 28th" and hoping for a tax rate "by the end of the day on Thursday, November 13th, 2025." Tax rate history (image raw/money/images/tax_rate_history-p1.png): "Rindge ... Net Assessed Valuation 688,860,863 699,913,031 723,805,850 743,203,511 766,781,321 1,466,136,314 91.207%". The site shows Rindge's local school tax at $12,034,792 (2024) and $12,253,268 (2025). Avitar's revaluation report is linked from the town's 2025 Reassessment page through an Adobe viewer and wasn't downloaded (raw/money/town/departments_assessing_2025_reassessment.txt). Raw: raw/money/town/news_final_valuations.html, .txt; raw/money/budget/tax_rate_history.pdf
-3. On November 21, 2026 the Town of Rindge's tax collector page said second-half 2026 property tax bills were delayed because the town had not yet received its 2026 tax rate; first-half 2026 bills were mailed May 26, 2026 and due July 1, and Rindge's bills normally fall due about July 1 and December 1.
-   - citation: Town of Rindge, Tax Collector page; "All About Taxes"
+3. Rindge's 2026 tax rate is $14.85 per $1,000 of assessed value, up $1.06 from $13.79, made up of $9.11 local education, $2.71 municipal, $2.05 county and $0.98 state education.
+   - citation: Town of Rindge, Tax Collector page
    - source: https://rindgenh.gov/departments/tax_collector/index.php
-   - as_of: 2026-11-21
-   - review_by: 2027-01-31
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: town Rindge
-   - note: Text: "TAX BILLS DELAYED: The Town of Rindge has not yet received a tax rate and cannot produce tax bills until we do. Once the tax rate has been received, we will determine the due date and mail out the tax bills." "The 1st half of the 2026 tax bills were mailed on Tuesday, May 26th, 2026. The due date for the bills is Wednesday, July 1st, 2026." "The tax rate for 2025 is $13.79. The tax rate for 2024 was $25.31." All About Taxes: "The first bill is typically due on July 1st, and the second bill is typically due on December 1st." Time-sensitive, so reviewed early. Raw: raw/money/town/tax_collector.html, .txt; raw/money/town/departments_tax_collector_all_about_taxes.html, .txt
+   - note: "The tax rate for 2026 is $14.85. The tax rate for 2025 was $13.79." Raw: raw/update-2026-12/rindge-tax-collector.txt
 4. The district's January 2026 estimate for the spending voters ended up approving ($32,602,725: the default budget plus warrant articles) put Rindge's 2026-27 local school tax at $13,433,509, up $1,180,241 (9.6%, derived) from $12,253,268, and its local school rate at about $9.16 per $1,000, up $0.80, as the amount to be raised rose $1.8 million, Rindge's cost share rose from 52.56% to 53.00% and both towns' adequacy grants were expected to fall (Rindge's from $1,119,332 to $1,016,495).
    - citation: JRCSD 2026-27 Estimated Revenues and Assessments, Default (presented February 4, 2026; printed January 28, 2026)
    - source: https://drive.google.com/file/d/1oR_Oh8RgDWmqbvtayHCl71YAZb8WG7Qv/view

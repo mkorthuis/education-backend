@@ -376,13 +376,13 @@ None of the 16 questions is answered wholly by earlier files; P4.2 comes closest
 - question_type: local_practice
 - description: Devices students use, screen time, technology rules, and phone and personal device policies
 
-1. East Kingston Elementary's 2026-27 handbook, using the SAU 16 AI guidelines, doesn't allow kindergarten to grade 2 students to use AI tools and lets grades 3 to 5 use them only with specific teacher permission and "heavy monitoring"; the board's own policy on generative AI (EHAG) was still on hold in October and November 2026.
-   - citation: East Kingston Elementary 2026-2027 Family Handbook, "Elementary Student Handbook: Using AI Tools Responsibly"; East Kingston School Board minutes, October 14 and November 9, 2026
-   - source: https://drive.google.com/file/d/1lCXdYMLCbH9fflvLI1fb9_Xt1r2Hnzhk/view?usp=drive_link
-   - as_of: 2026-11-29
-   - review_by: 2027-11-29
+1. East Kingston Elementary's 2026-27 handbook, using the SAU 16 AI guidelines, doesn't allow kindergarten to grade 2 students to use AI tools and lets grades 3 to 5 use them only with specific teacher permission and "heavy monitoring"; the school board's own policy on generative AI (EHAG) was still under discussion on December 14, 2026.
+   - citation: East Kingston Elementary 2026-27 handbook; East Kingston School Board draft minutes, December 14, 2026
+   - source: https://drive.google.com/file/d/101Dkk3LDONALtqf3U6yhWZBgCctDv_xP/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district East Kingston
-   - note: Handbook: "Grades K-2: Students in these grades are not permitted to use AI tools." "Grades 3-5: Students may only use AI with specific teacher permission and under heavy monitoring." The guide names SchoolAI as an example tool and says it was "developed with assistance from Gemini" and reviewed "by the SAU 16 AI Committee". Minutes: "EHAG Use of Generative Artificial Intelligence-On Hold" (October 14) and "EHAG Use of Generative Artificial Intelligence-Continue to hold" (November 9). Raw: raw/elementary/eks-family-handbook-2026-27.txt; raw/elementary/board/ek-school-board-minutes-2026-10-14.txt; raw/elementary/board/ek-school-board-minutes-2026-11-09-draft.txt
+   - note: Draft minutes: "EHAG Use of Generative Artificial Intelligence-continues to be discussed." Raw: raw/update-2026-12/ek-board-2026-12-14.txt Earlier note: Handbook: "Grades K-2: Students in these grades are not permitted to use AI tools." "Grades 3-5: Students may only use AI with specific teacher permission and under heavy monitoring." The guide names SchoolAI as an example tool and says it was "developed with assistance from Gemini" and reviewed "by the SAU 16 AI Committee". Minutes: "EHAG Use of Generative Artificial Intelligence-On Hold" (October 14) and "EHAG Use of Generative Artificial Intelligence-Continue to hold" (November 9). Raw: raw/elementary/eks-family-handbook-2026-27.txt; raw/elementary/board/ek-school-board-minutes-2026-10-14.txt; raw/elementary/board/ek-school-board-minutes-2026-11-09-draft.txt
 2. No source gives how much time kindergarten to grade 2 children spend on iPads or Chromebooks at East Kingston Elementary: the handbook, the school's curriculum page, its board policies and SAU 16's technology page set no daily limit, and the school asks families to sign a computer, network and internet use form.
    - citation: East Kingston Elementary 2026-2027 Family Handbook; school Curriculum and Forms and Documents pages; SAU 16 Technology page
    - source: https://eks.sau16.org/en-US/pages/ee5fe4eb-d088-40ac-8dbf-579419d422c0

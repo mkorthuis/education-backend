@@ -162,6 +162,13 @@ Part of the Antrim research (town/Antrim). Gathered November 22, 2026.
    - review_by: 2027-11-22
    - place: town Antrim
    - note: 2025 results transcribed from image; Antrim row of the "Budget Cap (3/5's Vote Required)" column: 172 yes, 283 no, 38%; district 1,565 to 2,822, 36%. The site's Question 2 data for Antrim: 757 yes, 515 no, 59.50%, not official. ConVal's post: "The measure did not pass in the ConVal School District. Across our member towns, 52.90% of voters voted yes, which fell short of the required 60% threshold to pass." Peterborough's district-tax-and-state-aid fact 16 gives the district-wide results; the rule is in the library (budget-hb-1300-school-tax-cap 4 and 11). See table antrim_conval_ballot_votes_2024_2026. Raw: raw/money/img/francestown-report-p65-vote-results-2025.png; raw/money/withdrawal/francestown-withdrawal-study-final-report-2025-10.pdf; raw/money/board/schoolboard-home-2026-11-22.txt; raw/money/data/antrim-question-two-2026.tsv
+14. Antrim's 2026 tax rate is $26.02 per $1,000 of assessed value, up $2.91 (12.6%) from $23.11, mostly because the ConVal school rate rose from $12.89 to $14.80, according to the Monadnock Ledger-Transcript.
+   - citation: Monadnock Ledger-Transcript, December 2026
+   - source: https://ledgertranscript.com/2026/12/06/antrim-residents-face-12-6-property-tax-rate-hike-this-year/
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: town Antrim
+   - note: "to $26.02 per $1,000 of assessed property value"; "which rose from $12.89 per $1,000 of property value in 2025 to $14.80 in 2026". News is the only source read. Raw: raw/update-2026-12/lt-antrim-rate.txt
 
 ## district-budget-and-cost: ConVal's Costs, Administration and Teacher Pay
 
@@ -351,13 +358,13 @@ Part of the Antrim research (town/Antrim). Gathered November 22, 2026.
    - review_by: 2027-11-22
    - place: town Antrim
    - note: Hearing text: "Elementary Schools shall be maintained in Antrim, Greenfield, Hancock, and Peterborough. As school populations change, students from the Middle Schools may be reassigned to Elementary School locations." 2024 results (transcribed from image), Article 10 "Amend the Articles of Agreement": Antrim 212 yes, 219 no, 49%; district 2,145 to 2,572, 45%. Peterborough's district-consolidation-history facts 2-6 cover the Prismatic study, the board's 11-to-2 vote and the failed article; the state's closure-vote law from October 8, 2026 (library gov-school-closure-votes 1-4) covers elementary and high schools, and whether it reaches a middle school was not determined. Antrim Elementary had 136 pupils on November 1, 2026, the second largest of the eight elementary schools (Peterborough's table conval_elementary_enrollment_2026_11). Raw: raw/money/minutes/hearing-2024-01-09-excerpt.txt; raw/money/img/francestown-report-p65-vote-results-2024.png
-5. In its 2026 review of ConVal's two middle schools, Great Brook in Antrim and South Meadow in Peterborough, the Facilities Committee was told by ConVal's facilities director that both buildings "have long gone past their useful life expectancy," the options with cost estimates are keeping them "safe, warm and dry," renovating both or building one new consolidated school, other options such as K-8 or 7-12 are "on the table," and a survey was still being drafted on November 12, 2026, with no decision made.
-   - citation: ConVal Facilities Committee minutes, March 12, October 27, November 3 and November 12, 2026; joint Facilities and Communication Committees minutes, May 14, 2026
-   - source: https://schoolboard.conval.edu/en-US/minutes-agendas-56ef752d/2025-2026-fe685539
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+5. On December 15, 2026 the ConVal board approved an article and a community survey on the future of Great Brook School in Antrim and South Meadow School in Peterborough, saying the capital plan shows about $16.5 million in repairs and maintenance at the two over ten years, naming options that include keeping both, one combined middle school, K-8 or middle and high school combined, and stating that no decision or timeline has been set.
+   - citation: ConVal Invites Community Discussion on the Future of Middle School Education and Facilities (article and survey approved December 15, 2026)
+   - source: https://drive.google.com/file/d/1ygYidDJj0G9GfzXnj4mY01Rgk_A30-Ds/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Contoocook Valley
-   - note: March 12: "we have two buildings that have long gone past their useful life expectancy. Combining facilities and building a new facility that embraces the way that education is delivered today is a consideration"; a member said "According to the State, both middle schools perform academically similar. We can't guarantee that if they combined that the results would change." October 27: "We have cost information for maintaining safe, warm, and dry; renovating the middle schools; and building a brand new school ... The main focus is that we have two buildings that need significant renovations"; asked about K-8, the superintendent said "anything is on the table." November 3: the cost figures "do not completely represent the true cost" and may overstate the new-school option's net cost. May 14: "a 2028 timeline is ambitious." The cost estimates, the unfinished survey and the architect's reports are in the board's shared drive and were not retrieved. Peterborough's district-consolidation-history fact 19 covers the same review from Peterborough's side. Raw: raw/money/minutes/fac-2026-03-12.txt; raw/money/minutes/fac-2026-10-27.txt; raw/money/minutes/fac-2026-11-03.txt; raw/money/minutes/fac-2026-11-12.txt; raw/money/minutes/joint-fac-comm-2026-05-14.txt
+   - note: "approved by the School Board at their meeting on"; "approximately $16.5 million in anticipated repairs and"; "nor has any decision been made to" Raw: raw/update-2026-12/conval-middle-school-article.txt
 6. ConVal's board chair told the Facilities Committee in March 2026 that "the families of Antrim and Peterborough do not want to lose their school" and said in May that at a meeting in Antrim it was mentioned all through the evening how much more South Meadow School had than Great Brook School, adding "The budget for the two schools is the same but the feelings are not"; the superintendent said the two schools differ in specials such as art, P.E. and wellness because of their buildings' resources and that the same curriculum is provided in both.
    - citation: ConVal Facilities Committee minutes, March 12, 2026; joint Facilities and Communication Committees minutes, May 14, 2026
    - source: https://schoolboard.conval.edu/en-US/minutes-agendas-56ef752d/2025-2026-fe685539

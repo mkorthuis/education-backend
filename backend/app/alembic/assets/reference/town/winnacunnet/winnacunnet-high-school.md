@@ -236,13 +236,13 @@ This file covers Winnacunnet High School (WHS, grades 9–12, in Hampton): AP, h
    - review_by: 2027-11-16
    - place: district Winnacunnet Cooperative
    - note: Page text: "To Enroll: Incoming 9th graders can be placed based on 8th grade teacher recommendation and math placement. ... Note: Students selecting Honors Biology will be enrolled in Chemistry Honors in the sophomore year. It is therefore important that mathematics is considered when making this decision." Physics Honors: "Successful completion in both Biology Honors and Chemistry Honors at the proficient level in all competencies. It is recommended to have completed Algebra 2." Physical Science Honors: "It is recommended to have concurrent enrollment in Algebra 1 Acc or higher." Raw copy: raw/high/gdoc-program-of-studies-2026-27.txt
-5. Winnacunnet's computing and engineering electives include AP Computer Science (Java), AP Computer Science Principles, Design Code Build (programmable calculators and robots), Robotics I, Design, Create & Innovate, Architectural Design, Introduction to Flight (building and flying a drone) and Game Development & 3D Modeling, alongside SST's Pre-Engineering, Computer Science and Biomedical Science programs.
-   - citation: Winnacunnet High School Program of Studies 2026-2027, Mathematics and Technology & Engineering Strand; ICT requirement list
+5. Winnacunnet's computing and engineering electives include AP Computer Science (Java), AP Computer Science Principles, Design Code Build (programmable calculators and robots), Robotics I, Design, Create & Innovate, Architectural Design, Introduction to Flight (building and flying a drone) and Game Development & 3D Modeling, alongside SST's Pre-Engineering, Computer Science and Biomedical Science programs. The Exeter Region Cooperative board voted on November 17, 2026 to end SST's Computer Science program.
+   - citation: Winnacunnet High School Program of Studies 2026-2027, Mathematics and Technology & Engineering Strand; ICT requirement list; Exeter Region Cooperative School Board minutes, November 17, 2026
    - source: https://docs.google.com/document/d/1Y4hQwBY00CuU4brMPFIoMq-BckR-lOBHbPhOw093chY/edit?usp=sharing
-   - as_of: 2026-11-16
-   - review_by: 2027-11-16
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Winnacunnet Cooperative
-   - note: AP Computer Science: "The course emphasizes object-oriented programming and design using the Java programming language." Design Code Build: "Students will use the TI-84 Plus CE Python or TI-Nspire graphing calculator, the TI-Innovator Hub, TI-Rover". Intro to Flight: "While learning to program, code, fly, and build a drone aircraft". The ICT requirement list includes Robotics and Game Development & 3D Modeling. In the 2023-24 federal data, WHS reported 1 computer science class with 12 students (the CRDC's own count, which can differ from the catalog) and 11 AP computer science students (table winnacunnet_crdc_ap_dual_enrollment_2023_24). Raw copy: raw/high/gdoc-program-of-studies-2026-27.txt
+   - note: Exeter Region Cooperative minutes, November 17, 2026: "motion to end the Computer Science Program at SST"; they don't say when it ends. Raw: raw/update-2026-12/coop-computer-science-2026-11.txt Earlier note: AP Computer Science: "The course emphasizes object-oriented programming and design using the Java programming language." Design Code Build: "Students will use the TI-84 Plus CE Python or TI-Nspire graphing calculator, the TI-Innovator Hub, TI-Rover". Intro to Flight: "While learning to program, code, fly, and build a drone aircraft". The ICT requirement list includes Robotics and Game Development & 3D Modeling. In the 2023-24 federal data, WHS reported 1 computer science class with 12 students (the CRDC's own count, which can differ from the catalog) and 11 AP computer science students (table winnacunnet_crdc_ap_dual_enrollment_2023_24). Raw copy: raw/high/gdoc-program-of-studies-2026-27.txt
 6. Winnacunnet's 2026-27 budget adds a new robotics program, which it gives as the main reason the Student Activities budget rises $53,294 (5.32%) to $1,054,246, for supplies, registration and competition entry fees.
    - citation: Winnacunnet Cooperative School District, Proposed FY27 Operating Budget presentation, pp. 9 and 12
    - source: https://www.sau21.nh.gov/departments/business/files/documents/2026-27%20Voting%20Info/Winnacunnet/WHS%20FY27%20Budget%20Presentation%20(2).pdf
@@ -313,27 +313,27 @@ This file covers Winnacunnet High School (WHS, grades 9–12, in Hampton): AP, h
    - review_by: 2027-11-16
    - place: district Winnacunnet Cooperative
    - note: Page text: "Students are transported to and from their high school for 90-minute classes each day ... Most students begin SST programs in their junior year and complete them as seniors. However, rising sophomores are welcome to apply for any of the 12 programs on a space-available basis. Rising freshmen may apply to Engineering only." "Applications for the 2027-28 School Year open on Nov. 1 2026. Priority deadline is Feb. 12, 2027. Applications submitted after Feb. 12, 2027 will be considered if seats are avail[able]". WHS's guide says "Open for sophomores through seniors" and does not mention the Engineering option for ninth graders. Who runs the bus and when it leaves WHS were not found. Raw copy: raw/high/sst-home.txt
-3. Winnacunnet's 2026-27 guide lists these SST first-year programs: Animal & Plant Science, Automotive Technologies, Biomedical Science & Technology, Building Construction Technologies, Careers in Education, Computer Science, Culinary Arts, Electrical Technologies, Digital Media Arts, Health Science Technologies, Business, Finance & Marketing Academy, Pre-Engineering and Welding Technologies, noting that Electrical Technologies depended on the Exeter Region Cooperative's budget passing in March 2026.
-   - citation: Winnacunnet High School Program of Studies 2026-2027, SST First Year Programs
-   - source: https://docs.google.com/document/d/1Y4hQwBY00CuU4brMPFIoMq-BckR-lOBHbPhOw093chY/edit?usp=sharing
-   - as_of: 2026-11-16
-   - review_by: 2027-11-16
+3. Winnacunnet's 2026-27 guide lists these SST first-year programs: Animal & Plant Science, Automotive Technologies, Biomedical Science & Technology, Building Construction Technologies, Careers in Education, Computer Science, Culinary Arts, Electrical Technologies, Digital Media Arts, Health Science Technologies, Business, Finance & Marketing Academy, Pre-Engineering and Welding Technologies; on November 17, 2026 the Exeter Region Cooperative board, which runs SST, voted to end the Computer Science program.
+   - citation: Winnacunnet High School 2026-27 Program of Studies; Exeter Region Cooperative School Board minutes, November 17, 2026
+   - source: https://drive.google.com/file/d/1GlMmapYqiJmUsCX609uoUwufz2hOBD-9/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Winnacunnet Cooperative
-   - note: Electrical Technologies: "Important Note: Sending schools, parents, and prospective students should know that the availability of this course is contingent on the Exeter Region Cooperative School District budget passing with voters in March of 2026." Business, Finance & Marketing Academy II: "Recent areas of specialization include AI, Business Studies, Entrepreneurship, Fashion, Finance, Global Business, Hospitality, Influencer Marketing, Real Estate and Sports & Entertainment." Culinary Arts II: "perform all duties of a live, licensed restaurant including menu preparation, cost analysis, food service, ServSafe procedures". Welding II: "you will have earned your OSHA safety training certificate and have enough skills and experience to take your certification tests in GMAW (MIG), SMAW (Stick) and GTAW (TIG) welding." Whether Electrical Technologies runs is for the Exeter research. Raw copy: raw/high/gdoc-program-of-studies-2026-27.txt
-4. Some SST programs count toward Winnacunnet's diploma requirements: Animal & Plant Science I and Health Science Technologies I meet the third-year science requirement, Biomedical Science I the biology requirement, Automotive I, Computer Science I and Digital Media Arts I the computer (ICT) requirement, and the second year of Automotive, Building Construction, Computer Science and Welding the fourth-year math exposure requirement.
-   - citation: Winnacunnet High School Program of Studies 2026-2027, SST First and Second Year Programs
+   - note: Approved minutes: "motion to end the Computer Science Program at SST". Raw: raw/update-2026-12/coop-computer-science-2026-11.txt Earlier note: Electrical Technologies: "Important Note: Sending schools, parents, and prospective students should know that the availability of this course is contingent on the Exeter Region Cooperative School District budget passing with voters in March of 2026." Business, Finance & Marketing Academy II: "Recent areas of specialization include AI, Business Studies, Entrepreneurship, Fashion, Finance, Global Business, Hospitality, Influencer Marketing, Real Estate and Sports & Entertainment." Culinary Arts II: "perform all duties of a live, licensed restaurant including menu preparation, cost analysis, food service, ServSafe procedures". Welding II: "you will have earned your OSHA safety training certificate and have enough skills and experience to take your certification tests in GMAW (MIG), SMAW (Stick) and GTAW (TIG) welding." Whether Electrical Technologies runs is for the Exeter research. Raw copy: raw/high/gdoc-program-of-studies-2026-27.txt
+4. Some SST programs count toward Winnacunnet's diploma requirements: Animal & Plant Science I and Health Science Technologies I meet the third-year science requirement, Biomedical Science I the biology requirement, Automotive I, Computer Science I and Digital Media Arts I the computer (ICT) requirement, and the second year of Automotive, Building Construction, Computer Science and Welding the fourth-year math exposure requirement. SST's board, the Exeter Region Cooperative's, voted on November 17, 2026 to end the Computer Science program.
+   - citation: Winnacunnet High School Program of Studies 2026-2027, SST First and Second Year Programs; Exeter Region Cooperative School Board minutes, November 17, 2026
    - source: https://docs.google.com/document/d/1Y4hQwBY00CuU4brMPFIoMq-BckR-lOBHbPhOw093chY/edit?usp=sharing
-   - as_of: 2026-11-16
-   - review_by: 2027-11-16
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Winnacunnet Cooperative
-   - note: Page text: Animal & Plant Science I "This program meets the 3rd year science diploma requirement at WHS."; Biomedical I "This program meets the Biology requirement at WHS."; Health Science I "This program meets the 3rd year science requirement at WHS."; Automotive I "meets the Advanced Computer Technology (ICT) requirement at WHS"; Computer Science I "meets the Advanced Computer Science requirements at WHS"; Digital Media Arts I "meets the Advanced Computer Science (ICT) requirement at WHS"; Automotive II, Building Construction II, Computer Science II and Welding II "This program meets the 4th year math exposure requirement at WHS." Raw copy: raw/high/gdoc-program-of-studies-2026-27.txt
-5. Winnacunnet's guide marks dual enrollment (college credit) as available in 10 of SST's 12 second-year programs: Automotive, Biomedical Science, Careers in Education, Computer Science, Culinary Arts, Digital Media Arts, Health Science, Business, Finance & Marketing, Pre-Engineering and Welding (the count is **derived**).
-   - citation: Winnacunnet High School Program of Studies 2026-2027, SST Second Year Programs
+   - note: Exeter Region Cooperative minutes, November 17, 2026: "motion to end the Computer Science Program at SST"; they don't say when it ends. Raw: raw/update-2026-12/coop-computer-science-2026-11.txt Earlier note: Page text: Animal & Plant Science I "This program meets the 3rd year science diploma requirement at WHS."; Biomedical I "This program meets the Biology requirement at WHS."; Health Science I "This program meets the 3rd year science requirement at WHS."; Automotive I "meets the Advanced Computer Technology (ICT) requirement at WHS"; Computer Science I "meets the Advanced Computer Science requirements at WHS"; Digital Media Arts I "meets the Advanced Computer Science (ICT) requirement at WHS"; Automotive II, Building Construction II, Computer Science II and Welding II "This program meets the 4th year math exposure requirement at WHS." Raw copy: raw/high/gdoc-program-of-studies-2026-27.txt
+5. Winnacunnet's guide marks dual enrollment (college credit) as available in 10 of SST's 12 second-year programs: Automotive, Biomedical Science, Careers in Education, Computer Science, Culinary Arts, Digital Media Arts, Health Science, Business, Finance & Marketing, Pre-Engineering and Welding (the count is **derived**). The Computer Science program was voted to be ended on November 17, 2026.
+   - citation: Winnacunnet High School Program of Studies 2026-2027, SST Second Year Programs; Exeter Region Cooperative School Board minutes, November 17, 2026
    - source: https://docs.google.com/document/d/1Y4hQwBY00CuU4brMPFIoMq-BckR-lOBHbPhOw093chY/edit?usp=sharing
-   - as_of: 2026-11-16
-   - review_by: 2027-11-16
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Winnacunnet Cooperative
-   - note: "Note: Dual Enrollment available." appears under those 10 second-year programs and not under Animal & Plant Science II or Building Construction Technologies II (counted from the guide). The guide doesn't name the colleges or say what the credits cost; that is for the Exeter research. Raw copy: raw/high/gdoc-program-of-studies-2026-27.txt
+   - note: Exeter Region Cooperative minutes, November 17, 2026: "motion to end the Computer Science Program at SST"; they don't say when it ends. Raw: raw/update-2026-12/coop-computer-science-2026-11.txt Earlier note: "Note: Dual Enrollment available." appears under those 10 second-year programs and not under Animal & Plant Science II or Building Construction Technologies II (counted from the guide). The guide doesn't name the colleges or say what the credits cost; that is for the Exeter research. Raw copy: raw/high/gdoc-program-of-studies-2026-27.txt
 6. SAU 21's counseling plan has Winnacunnet counselors take sophomores on a field trip to SST and help students apply to SST in the second trimester, and review SST placements in the third trimester.
    - citation: SAU 21 K-12 School Counseling Program and Implementation Plan (approved January 28, 2026), p. 19
    - source: https://www.sau21.nh.gov/departments/student-services/files/documents/1-28-2026%20APPROVED%20SCHOOL%20COUNS%20PLAN.pdf
@@ -782,6 +782,20 @@ This file covers Winnacunnet High School (WHS, grades 9–12, in Hampton): AP, h
    - place: district Winnacunnet Cooperative
    - note: Handbook table: "1 7:45 AM 8:40 AM 2 8:44 AM 9:39 AM Break 9:39 AM 9:47 AM 3 9:47 AM 10:42 AM 4 10:46 AM 11:41 AM 5A 11:44 AM 12:12 PM 5B 12:12 PM 12:40 PM 5C 12:40 PM 1:07 PM Warrior Block 1:11 PM 1:31 PM 6 1:35 PM 2:30 PM". Early release: "5C 11:34 AM 11:56 AM". Raw copy: raw/high/gdoc-parent-student-handbook.txt; raw/high/gdoc-bell-schedules.txt
 
+## district-budget-and-cost: School Budget, Costs and Pay
+
+- kind: local
+- question_type: governance_money
+- description: A district's budget and its trend, what drives increases, what its cost per pupil covers, salary schedules and contracts, and where to find budget documents
+
+1. Winnacunnet's proposed FY2028 operating budget, posted by SAU 21 in December 2026, is $32,287,961, $515,112 (1.57%) less than FY2027's and $305,509 above the default of $31,982,452; with the separate SAU ($1,152,171) and teacher contract ($436,016) articles it is $33,876,148, 3.27% more, and it projects 954 students, 14 fewer, with special education up $490,120 and two retiring teachers and a vacant half-time language position not replaced.
+   - citation: Winnacunnet Cooperative School District FY28 proposed budget presentation, SAU 21
+   - source: https://www.sau21.nh.gov/departments/business/files/documents/Budgets/2027-28/Winnacunnet/WHS%20FY28%20Budget%20Presentation_Final.pdf
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Winnacunnet Cooperative
+   - note: Slides: "FY28 enrollment is projected at 954 students, a decrease of 14 students from FY27." "The proposal is $305,509 (0.96%) above default." A proposal; the board and budget committee may change it. Raw: raw/update-2026-12/whs-fy28-budget-presentation.txt
+
 ## district-facilities-and-capital: School Buildings, Repairs and Capital Funds
 
 - kind: local
@@ -816,13 +830,13 @@ This file covers Winnacunnet High School (WHS, grades 9–12, in Hampton): AP, h
    - review_by: 2027-11-16
    - place: district Winnacunnet Cooperative
    - note: Page text: "RESULTS OF WINNACUNNET VOTING IS BASED ON A CUMULATIVE TOTAL OF ALL 4 TOWNS ... #2 – Library Furniture & Redesign 2,528/2,500 P"; Hampton "1,476/1,339 P"; Hampton Falls "275/210 P"; North Hampton "399/237 P"; Seabrook "378/714 F". Linked as "Election Results" from https://www.sau21.nh.gov/departments/business/voting-information. 2,528 − 2,500 = 28 (**derived**). Raw copy: raw/high/sau21-2026-election-results.txt
-5. No report on the library redesign's progress or plan after the March 2026 vote was found in the sources reached; the November 18, 2026 board agenda lists a facilities report and the FY2028 budget and warrant articles without details.
-   - citation: Winnacunnet School Board Regular Meeting agenda, November 18, 2026
-   - source: https://drive.google.com/open?id=13ge9u--awCaZVJXzs1KLNuHm4wBG9fGV
-   - as_of: 2026-11-16
-   - review_by: 2027-11-16
+5. No report on the Winnacunnet library redesign's progress after the March 2026 vote was found; the district's proposed FY2028 budget presentation, posted in December 2026, lists warrant articles for HVAC upgrades ($326,023), boiler and hot water replacements ($235,020) and paving ($193,000), and no library item.
+   - citation: Winnacunnet FY28 proposed budget presentation, SAU 21
+   - source: https://www.sau21.nh.gov/departments/business/files/documents/Budgets/2027-28/Winnacunnet/WHS%20FY28%20Budget%20Presentation_Final.pdf
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Winnacunnet Cooperative
-   - note: Agenda text: "F. Administrative Reports ... 3. Facilities Report 4. Finance Report ... H. New Business ... 8. FY2028 Budget & Warrant Articles". Board minutes are in Simbli, which showed a bot check; the WHS library page returned HTTP 403. Linked from the SAU 21 home page events list. Raw copy: raw/high/whs-board-agenda-2026-11-18.txt
+   - note: Slides: "HVAC article $326,023 Rooftop unit and automation controls". "Paving article $193,000". Raw: raw/update-2026-12/whs-fy28-budget-presentation.txt Earlier note: Agenda text: "F. Administrative Reports ... 3. Facilities Report 4. Finance Report ... H. New Business ... 8. FY2028 Budget & Warrant Articles". Board minutes are in Simbli, which showed a bot check; the WHS library page returned HTTP 403. Linked from the SAU 21 home page events list. Raw copy: raw/high/whs-board-agenda-2026-11-18.txt
 
 ## high-school-outcomes: High School Outcomes: Graduation, College and Careers
 

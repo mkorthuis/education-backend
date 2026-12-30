@@ -132,6 +132,13 @@ Part of the Plymouth research (town/Plymouth). Gathered November 21, 2026.
    - review_by: 2027-11-21
    - place: district Pemi-Baker Regional
    - note: Transcribed from image. Labels: "Local Other Than Taxes 3% Food Service 2% State Sources 14% Federal Sources 2% Local Taxes 79%". Raw: raw/money/pemibaker-annual-report-2025.pdf (PDF page 33)
+11. Plymouth's 2026 tax rate is $25.68 per $1,000 of assessed value, up $1.91 from $23.77 in 2025: town $10.94, local schools $12.43 (2025: $11.55), state education $1.16 and county $1.15.
+   - citation: Town of Plymouth, Office of the Select Board, "2026 Tax Rate" notice, December 7, 2026
+   - source: https://www.plymouthnh.gov/news_detail_T5_R726.php
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: town Plymouth
+   - note: Text: "The total tax rate (including the school, county and state rates) is $25.68, which is $1.91 more than in Tax Year 2025"; table columns "Town School Local School State County Total" with 2026 "$10.94 $12.43 $1.16 $1.15 $25.68". The local school figure covers both the Plymouth and Pemi-Baker districts. Raw: raw/update-2026-12/plymouth-2026-tax-rate.txt
 
 ## district-tuition-contracts: Tuition Contracts With Other Districts and Schools
 
@@ -244,13 +251,13 @@ Part of the Plymouth research (town/Plymouth). Gathered November 21, 2026.
    - review_by: 2027-11-21
    - place: district Pemi-Baker Regional
    - note: Scanned; transcribed from image. Text: "2027-2028 Matrix Increase 7% Off Step 2.5%"; row "1 49,052 50,804 52,556 53,724 54,892"; row "15 80,352 83,272 86,075 87,944 90,046 91,915". The posted scan cuts off the 2026-27 schedule's heading and first two steps (step 3, bachelor's, is $49,227). Signed March 20, 2026. "No teacher will be hired and placed on the salary schedule at a step higher than another teacher with the same number of years of experience." **Derived:** the site's 2025-26 Pemi-Baker schedule starts at $42,844, so the 2027-28 start is 14.5% higher. Raw: raw/money/prhs-teachers-cba-2026-2029.pdf (pages 27–29), .txt
-12. On November 17, 2026 the superintendent gave the Pemi-Baker board the first version of the 2027-28 budget: appropriations up 1.06% not counting $691,184 of SAU services, which will be a separate warrant article under the new SAU budget law, with more than $700,000 of revenue offsets to be explained at the next meeting.
-   - citation: Pemi-Baker Regional School Board minutes, November 17, 2026 (Budget Review)
-   - source: https://drive.google.com/file/d/18K9koCeJ0qB72Wn-Y0dznvNSDMndOZa6/view
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+12. On December 1, 2026 the Pemi-Baker board voted unanimously to send the second draft of its 2027-28 budget to a budget hearing on January 5, 2027 (deliberative session February 2); the draft's grand total is $19,665,885, up $206,948 (1.06%) from 2026-27, with the SAU budget moved to a separate warrant article, and the estimated district assessment to the towns is $15,263,855 against $15,086,456.
+   - citation: Pemi-Baker Regional School Board minutes, December 1, 2026 (unofficial); 2027-2028 budget draft printed November 30, 2026
+   - source: https://drive.google.com/file/d/1wo8BhJfvfM3fTnmVRuD3mMCwCyX67U32/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Pemi-Baker Regional
-   - note: Text: "The increase on ... #1 for appropriations is 1.06% without the SAU Services of $691,184 which relates to HB 164 and will be listed in a separate warrant article, and offset by $700,000+ in revenues that Mr. Rossner will explain at the next Board meeting." The minutes are marked "UNOFFICIAL". This is the first version of the 2027-28 budget and will change. SAU budget vote rule: library budget-sau-budget-vote. Raw: raw/money/minutes/prhs-min-2026-11-17.txt
+   - note: Minutes (https://drive.google.com/file/d/1J6eWZRK0mmh2DabEiTOjV2B9F1f-xufx/view): "to move Draft #2 of the Budget on to the Budget Hearing on January 5, 2027; the vote was unanimous." Budget (transcribed from image): "Grand Total | 18,323,213 | 19,041,410 | 17,566,224 | 19,458,937 | 19,665,885 | 206,948 | 1.06%"; "District Assessment 15,086,456 15,263,855". The 2026-27 total includes $691,184 of SAU services that the 2027-28 total leaves out. Raw: raw/update-2026-12/pemibaker-budget-2027-28-draft.txt; raw/update-2026-12/pemibaker-board-minutes-2026-12-01-unofficial.txt
 13. Pemi-Baker's required special education report shows net special education spending (spending less revenue) of $2,496,172, up $163,183 (6.99%) from $2,332,989 the year before.
    - citation: Pemi-Baker Regional School District, 2025 Annual School District Report, p. 29 (Special Education Report)
    - source: https://drive.google.com/file/d/19XJjNBGLoWBbmWwRYVEWXl7pI7KUWdpc/view
@@ -272,6 +279,13 @@ Part of the Plymouth research (town/Plymouth). Gathered November 21, 2026.
    - review_by: 2027-11-21
    - place: district Pemi-Baker Regional
    - note: PRHS page text: "2025 -Pemi-Baker Annual Report PRHS Adopted Budget 2026-2027 2026-2027 Warrant Articles 2025-2026 Capital Improvement Plan Proposed Budget Pie Chart Enrollment History 20 Year History of Medical Rates Retirement Rates History Summary of SAU 48 Services". PES page (https://pes.pemibaker.org/school-board/budget-information): "Plymouth 2026-2027 Adopted Budget Plymouth Warrant Articles". Town report contents: "Plymouth School District Annual Report ... Plymouth School District 2025 Warrant". The library's November 2026 copies: additional-data/raw/districts/batch-6/prhs-budget.txt and pes-budget.txt. Raw: raw/money/plymouth-town-report-2025.txt (contents, lines 112–126)
+16. The Plymouth School District's 2027-28 budget draft, printed December 8, 2026, has a grand total of $12,133,482, up $183,770 (1.5%) from $11,949,711, and estimates the district assessment at $8,611,482, up $507,429 (6.26%), or $0.62 per $1,000 of assessed value.
+   - citation: Plymouth School District, 2027-2028 Budget and Revenue
+   - source: https://drive.google.com/file/d/1WbX5aMqyLQSdA_OqtdIeyZN2Iii4MbHr/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Plymouth
+   - note: Transcribed from image: "Grand Total | 11,368,440 | 11,750,948 | 11,189,817 | 11,949,711 | 12,133,482 | 183,770 | 1.5%"; "Change in District Assessment (Dollar Amount) 507,429"; "Change in District Assessment (Percentage) 6.26%"; "Dollar Change in Net Assessed Valuation Per $1000 $0.62". A draft, with the hearing and vote still ahead. Raw: raw/update-2026-12/plymouth-sd-budget-2027-28.txt
 
 ## district-sau-governance: Sharing an SAU: Seats, Votes and Costs
 

@@ -101,20 +101,20 @@ Covers Strafford School (preschool to grade 8, 22 Roller Coaster Road) from a yo
    - review_by: 2027-11-22
    - place: district Strafford
    - note: Text: "Morning routes were noted to have some scheduling flexibility, while afternoon routes are tight since the same buses and drivers cover both the CBNA and Strafford runs." "two buses would require consolidating stops into more centralized locations, given the district's spread-out geography and the fixed schedules of Coe-Brown Northwood Academy (CBNA) and Strafford School." "The Committee acknowledged that consolidating stops would likely create hardships for some families, but may ultimately be necessary." That meeting was about high school buses (three to two, not before 2027-28). Raw: raw/elementary/transportation-committee-minutes-2024-2026.txt
-7. On September 23, 2026 Strafford School Board members asked the superintendent to review the elementary bus routes, noting that enrollment had declined while the number of routes stayed the same, and the October 28, 2026 budget discussion listed "an elementary bus reduction proposal pending financial information."
-   - citation: Strafford School Board minutes, September 23, 2026 (High School Transportation Options) and October 28, 2026 (Budget Highlights, in the November 18, 2026 packet, p. 24)
-   - source: https://docs.google.com/document/d/11hhQKALqkt1BnjJnvUHINI_2N6vZ4fpCDtITM_vWbYs
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+7. Strafford School Board members asked on September 23, 2026 for a review of elementary bus routes, and the administration's December 2026 plan to meet the tax cap has six elementary buses rather than seven; the board had not voted on it.
+   - citation: Strafford School District, School Board Budget Binder FY28, printed December 4, 2026
+   - source: https://drive.google.com/file/d/1MC9aL_dtT7WSRX6DwvNQ66Zzx1OFSvGz/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Strafford
-   - note: September 23: "Board members expressed interest in having the superintendent review elementary bus routes to determine if adjustments could be made there as well. They noted that enrollment has declined but route numbers have remained constant." October 28 (unapproved): "Additional budget items discussed included ... an elementary bus reduction proposal pending financial information". Also October 28: the Transportation Committee would "develop a summary of the proposals and bring it back to the full board for review and approval before anything is shared publicly." Raw: raw/elementary/board-minutes-2026-09-23.txt; raw/elementary/board-packet-2026-11-18-excerpt.txt
-8. The Strafford School District's first-draft list for closing a gap of about $1.25 million under the tax cap Strafford adopted on November 3, 2026 includes "Eliminating one school bus route," and the November 10 board minutes list "a full school bus - both elementary and high school"; the district says the board had not reviewed or approved any of it, and no route plan or ride times for fewer buses had been posted as of November 22, 2026.
-   - citation: Strafford School District, "Special Budget Hearing" flyer for December 2, 2026; Strafford School Board minutes, November 10, 2026 (unapproved, in the November 18, 2026 packet, p. 33)
-   - source: https://drive.google.com/file/d/1YfnrX8-oqPDsjGuXcEXcbK8sYte7pNmH/view
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+   - note: "Elementary will have 6 buses rather than 7" (raw/update-2026-12/fy28-binder-lines-2026-12-04.txt). The September 23 request is from the board minutes: https://docs.google.com/document/d/11hhQKALqkt1BnjJnvUHINI_2N6vZ4fpCDtITM_vWbYs
+8. To meet the tax cap, the plan Strafford's administration presented on December 2, 2026 would drop one of the district's seven school buses and all high school busing; no new route plan or ride times had been posted as of December 30, 2026, and the superintendent said the bus company would prepare one once the board gives direction.
+   - citation: Strafford School Board, draft minutes of the December 2, 2026 budget hearing
+   - source: https://drive.google.com/file/d/1215BwygsnQzIkdafEBc-QY664wDOU1g4/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Strafford
-   - note: Flyer: "FIRST DRAFT ONLY, NOTHING DECIDED ... Eliminating one school bus route"; "This is one early scenario built to show what closing the gap could look like. The School Board has not reviewed or approved any of it." Minutes: "Under the current $1.2 million cut scenario ... we will reduce or remove: ... a full school bus - both elementary and high school". The hearing is Wednesday, December 2, 2026, 6:00 p.m., in the school cafeteria. Checked the Arrival & Dismissal page, the School Board page, the Transportation Committee folder and the December 2 packet folder (empty): no new route plan. Raw: raw/elementary/special-budget-hearing-flyer-2026-12-02.txt; raw/elementary/board-packet-2026-11-18-excerpt.txt; raw/elementary/sau105-school-board.txt
+   - note: "eliminating one of the district's seven buses and all high school bus transportation" (December 2 draft minutes, raw/update-2026-12/sb-minutes-2026-12-02-excerpt.txt); the same minutes say the bus company "will prepare a tighter plan once the Board gives direction on the number of buses".
 9. A July 2026 Strafford administration memo to the Transportation Committee suggested asking the bus company, for each route, for its start and arrival times, mileage, stops and riders, and studying a map of fewer routes with each route's average student travel time, staggered routes, and earlier high school runs that could add 10 to 15 minutes to the elementary and middle school day.
    - citation: Strafford School District Administration, memorandum "High School Busing Efficiency and Elementary/Middle School Schedule Considerations" (Transportation Committee, July 9, 2026 materials)
    - source: https://drive.google.com/file/d/1LDKjqcWCaFSCHxfXze0nk6eCPaOrD9Ua/view
@@ -318,13 +318,13 @@ Covers Strafford School (preschool to grade 8, 22 Roller Coaster Road) from a yo
    - review_by: 2027-11-22
    - place: district Strafford
    - note: **Derived** by comparing the two reports. June 2025: grade 4 13, 17, 17; grade 5 15, 13, 13; grade 7 15, 14, 13. October 2026: grade 4 16, 16; grade 5 19, 19; grade 7 21, 20. The October 28, 2026 minutes say "staffing reductions and retirements had contributed to savings during the previous budget cycle" (packet p. 25). The reports don't say why homerooms changed. Raw: raw/elementary/enrollment-report-june-2025.txt; raw/elementary/board-packet-2026-11-18-excerpt.txt
-3. The Strafford School District's November 10, 2026 draft scenario for meeting the tax cap would remove "a teacher in 2nd and 3rd grade" and a middle school paraprofessional among other cuts; with October 2026 counts, two homerooms instead of three would average about 19.5 students in grade 2 and 18.5 in grade 3 (derived), and no 4th or 7th grade position is named.
-   - citation: Strafford School Board minutes, November 10, 2026 (unapproved, in the November 18, 2026 packet, p. 33); Enrollment Summary Report, October 2026
-   - source: https://drive.google.com/file/d/1QBCdLqe_2FGPVemad-OzmlFCN6K7KCzK/view
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+3. The Strafford administration's December 2026 plan to meet the tax cap would cut one grade 2 and one grade 3 teaching position, along with two middle school positions; with October 2026 counts, two homerooms instead of three would average about 19.5 students in grade 2 and 18.5 in grade 3 (derived), and the board had not voted on the plan.
+   - citation: Strafford School Board, draft minutes of the December 2, 2026 budget hearing
+   - source: https://drive.google.com/file/d/1215BwygsnQzIkdafEBc-QY664wDOU1g4/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Strafford
-   - note: Minutes: "Under the current $1.2 million cut scenario (we refer to as "what-ifs"), we will reduce or remove: a teacher in 2nd and 3rd grade; a MS paraprofessional; ..." **Derived:** 39 ÷ 2 = 19.5; 37 ÷ 2 = 18.5. The scenario is for the 2027-28 budget, when today's students will be a grade higher; the actual size depends on next year's enrollment and the final budget. The flyer says up to 6 teaching positions and several paraprofessionals across regular education, special education and counseling are being looked at (positions are agent 4's topic). State rules cap K–2 classes at 25 per educator (library kindergarten-rules 4). Raw: raw/elementary/board-packet-2026-11-18-excerpt.txt; raw/elementary/special-budget-hearing-flyer-2026-12-02.txt
+   - note: "eliminating four regular education teaching positions (one second grade, one third grade, and two middle school)" (raw/update-2026-12/sb-minutes-2026-12-02-excerpt.txt). The averages are derived from 39 grade 2 and 37 grade 3 students in the October 2026 enrollment report.
 4. On October 28, 2026 Strafford School Board members said class sizes, staffing levels and possible attrition needed further discussion while looking for reductions that would least affect students, and the principal raised concerns that further staff reductions could hurt students and classrooms.
    - citation: Strafford School Board minutes, October 28, 2026 (unapproved, in the November 18, 2026 packet, p. 25)
    - source: https://drive.google.com/file/d/1QBCdLqe_2FGPVemad-OzmlFCN6K7KCzK/view
@@ -476,13 +476,13 @@ Covers Strafford School (preschool to grade 8, 22 Roller Coaster Road) from a yo
    - review_by: 2027-11-22
    - place: district Strafford
    - note: Budget: "Salaries - Tutor - Reg Ed $32,160 $10,800 -$21,360 Student Tutor($40/Hr x 30 Hrs) x 3 sessions x 3 people = $10,800." Minutes: "regular ed summer school; all tutoring". The budget lines don't say which grades or whether the sessions are after school. The flyer calls the list one early scenario not yet reviewed by the board. Free statewide online tutoring through Tutor.com covers grades 4–12 (Hampstead statewide-online-tutoring 1). Raw: raw/elementary/fy28-budget-planning-snapshot-2026-11-18.txt; raw/elementary/board-packet-2026-11-18-excerpt.txt
-6. In October 2026 the Strafford administration proposed spending $24,000 on a new kindergarten-to-grade-2 English language arts curriculum to meet state evidence-based curriculum requirements by July 1, 2027, and the November 10 draft cut scenario lists "a mandatory curriculum update for K-2 reading (new state regulation)."
-   - citation: Strafford School Board minutes, October 28, 2026 and November 10, 2026 (unapproved, in the November 18, 2026 packet, pp. 24 and 33)
-   - source: https://drive.google.com/file/d/1QBCdLqe_2FGPVemad-OzmlFCN6K7KCzK/view
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+6. In October 2026 the Strafford administration proposed spending $24,000 on a new kindergarten-to-grade-2 English language arts curriculum that state law requires by July 1, 2027; its December 2026 plan to meet the tax cap cuts part of that spending, and the curriculum was put at about $25,000 with no state funding.
+   - citation: Strafford School Board, draft minutes of the December 2, 2026 budget hearing; Budget Binder of December 4, 2026
+   - source: https://drive.google.com/file/d/1215BwygsnQzIkdafEBc-QY664wDOU1g4/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Strafford
-   - note: October 28: "The board also received an update on the proposed $24,000 investment in a new K–2 English Language Arts curriculum to meet state evidence-based curriculum requirements by July 1, 2027. The curriculum review process is underway". November 10: "a mandatory curriculum update for K-2 reading (new state regulation)". Raw: raw/elementary/board-packet-2026-11-18-excerpt.txt
+   - note: "the new K-2 curriculum requirement, which will cost approximately $25,000 with no state funding" (December 2 draft minutes); "Cut some of the K-2 ELA which is required by law" (raw/update-2026-12/fy28-binder-lines-2026-12-04.txt). The $24,000 October proposal: https://drive.google.com/file/d/1QBCdLqe_2FGPVemad-OzmlFCN6K7KCzK/view
 
 ## district-family-communication: Alma, ClassDojo, PickUp Patrol and Conferences at Strafford School
 

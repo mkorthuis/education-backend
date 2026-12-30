@@ -177,20 +177,20 @@ Part of the Loudon research (town/Loudon). Gathered November 21, 2026.
    - review_by: 2027-11-21
    - place: district Merrimack Valley
    - note: Sheet: "Adequate Ed. Grant ($ 12,328,468.00) ($ 11,610,417.40) ($ (718,050.60)"; "Special Education Aid ($ 924,907.00) ($ 400,000.00) ($ (524,907.00)". Minutes: "The District received updated state adequacy figures showing $12.5 million ($292,000 above State estimate, $903,000 total above 95% budget baseline)." The February 4 hearing notes "the State's recommendations for budgeting (95% of your adequacy)." The state's own adequacy figures are in the site's data. Raw: raw/money/mvsd-revenues-2026-27.txt; raw/money/mvsd-minutes-2026-09-14.txt
-9. In March 2026 Merrimack Valley estimated tax year 2026 school tax rates (local plus state education) of $16.55 per $1,000 for Loudon (up $0.93 from $15.62 in 2025), $20.37 for Penacook, $14.50 for Boscawen, $11.77 for Salisbury and $10.29 for Webster, before the teachers' contract and the two trust articles were added.
-   - citation: Merrimack Valley School District 2026 Annual Report, "MVSD - Projected / Estimated School Tax Rates"
-   - source: https://drive.google.com/file/d/1P82wi-vCYJExipzNQDwTwCyBLqYbK7T9/view
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+9. Loudon's 2026 property tax rate is $16.00 per $1,000 of assessed value ($9.03 local education, $1.13 state education, $4.19 municipal and $1.65 county), after a townwide revaluation; in March 2026, before that revaluation, Merrimack Valley had estimated Loudon's school rate (local plus state) at $16.55.
+   - citation: Town of Loudon, "2026 Tax Rate", posted December 4, 2026; Merrimack Valley School District 2026 Annual Report
+   - source: https://www.loudonnh.org/CivicAlerts.aspx?AID=83
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Merrimack Valley
-   - note: Text: "Loudon $12.46 $12.28 $12.71 $14.38 $15.62 $16.55 $0.93"; caveats: "This scenario includes conservative estimates when it comes to revenues > Local property valuations impact the tax rate > This estimate does not include the $766,305 for the MVEA CBA, the $500k to the Special Ed Expendable Trust, and the $200K to the Maintenance Expendable Trust." ($766,305 is the capital outlay figure; the contract article was $765,708.) Loudon's 2026 revaluation (fact 10) will change rates per $1,000. See table mvsd_estimated_school_tax_rate_2026. Raw: raw/money/mvsd-2026-annual-report.txt (page 13)
-10. The Town of Loudon is revaluing all property for 2026, five years after its last revaluation in 2021; its assessor wrote on October 29, 2026 that the new tax rate, set by the NH Department of Revenue Administration from voter-approved budgets and the new total taxable value, is usually sent to the town in early November, and the town's tax rate page still showed 2025 rates on November 21, 2026.
-   - citation: Town of Loudon, Revaluation page and "Revaluation FAQ's" (News Flash, October 29, 2026); Tax Rate & Equalization page
-   - source: https://www.loudonnh.org/CivicAlerts.aspx?AID=72
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+   - note: "2026 Tax Rate Municipal: $4.19 County: $1.65 Local Education: $9.03 State Education: $1.13 TOTAL: $16.00 per thousand". The estimate and the other towns' March estimates ($20.37 Penacook, $14.50 Boscawen, $11.77 Salisbury, $10.29 Webster, $15.62 Loudon in 2025) are at https://drive.google.com/file/d/1P82wi-vCYJExipzNQDwTwCyBLqYbK7T9/view; see table mvsd_estimated_school_tax_rate_2026. Raw: raw/update-2026-12/town-tax-notices-2026-12.txt; raw/money/mvsd-2026-annual-report.txt
+10. The Town of Loudon revalued all property for 2026, five years after its last revaluation in 2021, and posted its 2026 tax rate of $16.00 per $1,000 on December 4, 2026, when bills became viewable online with paper bills to follow the next week.
+   - citation: Town of Loudon, "2026 Tax Rate" and "TAX BILLS", December 4, 2026; Revaluation page
+   - source: https://www.loudonnh.org/CivicAlerts.aspx?AID=82
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: town Loudon
-   - note: Text: "The last revaluation was in 2021"; "The next revaluation is scheduled for 2026"; "Although the value of your property affects your share of taxes, the actual amount you pay is determined by the budget needs of the schools, municipality, county"; "The new tax rate is typically sent to the Town in early November." The tax rate page lists 2019–2025 rates and "Equalization Rate / Ratio ... 58.70" for 2024 and "TBD" for 2025. Raw: raw/money/loudon-revaluation-faq.txt; raw/money/loudon-revaluation-page.txt; raw/money/loudon-tax-rate-1237.txt
+   - note: "Property tax bills are now available to view and pay online through our tax kiosk. Physical paper bills will be mailed out next week." "TOTAL: $16.00 per thousand". "The next revaluation is scheduled for 2026" (town revaluation page, read November 21). Raw: raw/update-2026-12/town-tax-notices-2026-12.txt; raw/money/loudon-revaluation-page.txt
 11. Merrimack Valley's budget FAQ says the state sets the final tax rate in November or December, the district sets an estimate after the March meeting, and each town's local school rate is its net town assessment divided by its valuation with utilities, times 1,000 (the state education rate uses valuation without utilities).
    - citation: Merrimack Valley School District, Budget & Financial Frequently Asked Questions ("Who sets the tax rate?")
    - source: https://www.mvsdpride.org/school-board/2026-27-budget-information/faqs

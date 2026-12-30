@@ -140,6 +140,13 @@ Questions answered wholly by earlier files: none (P4.3 is answered mostly by the
    - review_by: 2027-11-21
    - place: district Barrington
    - note: Minutes (transcribed from image): "Estimated Increase ... $106,416 2026/2027 $ 90,068 2027/2028 $ 90,351 2028/2029"; "we were able to reach an agreement where we have hourly rates that make us highly competitive with surrounding area." That it passed is derived from the 2026-27 budget including the "para warrant article" (fact 2). Raw: raw/money/board-packet-2026-03-09-deliberative-minutes-pp10-29.txt; raw/money/sau74-contracts-folder.txt
+14. Barrington's proposed 2027-28 operating budget, to be heard January 6, 2027, is $35,259,229, which is $67,855 above the default budget of $35,191,374 that applies if voters reject it; the separate SAU (central office) budget of $1,449,769 passed the School Board 5-0 on December 16, 2026 and is voted on as its own article.
+   - citation: Barrington School District budget hearing presentation for January 6, 2027
+   - source: https://drive.google.com/file/d/143NvwWG5eIkGZozqTbEXut9A9YBILghz/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Barrington
+   - note: "Proposed operating budget, 2027-2028 Default budget, 2027-2028 $35,259,229 $35,191,374"; "The SAU budget of $1,449,769 is voted on separately, as Warrant 2."; "The Board voted 5-0 in favor." (OCR, raw/update-2026-12/budget-hearing-packet-2027-01-06.txt)
 
 ## district-tuition-contracts: Barrington's High School Contracts With Dover, Oyster River and Coe-Brown
 
@@ -259,6 +266,13 @@ Questions answered wholly by earlier files: none (P4.3 is answered mostly by the
    - review_by: 2027-11-21
    - place: district Barrington
    - note: Text: "On May 9, 2024, the Barrington School District hosted a high school community forum where Coe Brown Northwood Academy, Dover High School and Oyster River High School representatives presented information on their respective high schools. Following these presentations a survey was conducted ... the response was overwhelmingly in favor of continuing with the high school choice model in Barrington." Survey counts weren't published in this document. No recent study of building a Barrington high school was found (district-facilities-and-capital 9 has the land history). Raw: raw/money/voter-guide-2025.txt
+17. For 2027-28, Barrington's budget hearing presentation gives Coe-Brown's tuition as $22,351 and Oyster River High's as $23,282; Dover High's rate comes out in fall 2027, so the district budgeted it at the Oyster River rate, and it projects high school enrollment holding at 429 students.
+   - citation: Barrington School District budget hearing presentation for January 6, 2027
+   - source: https://drive.google.com/file/d/143NvwWG5eIkGZozqTbEXut9A9YBILghz/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Barrington
+   - note: "2027-2028 tuition rates"; "$22,351"; "$23,282"; "For budgeting purposes, the Oyster River rate was used for Dover."; "High school enrollment is projected to hold at 429" (OCR, raw/update-2026-12/budget-hearing-packet-2027-01-06.txt)
 
 ## district-tax-and-state-aid: Barrington's School Taxes and State Aid, and How They Compare With Durham and Lee
 
@@ -441,13 +455,13 @@ Questions answered wholly by earlier files: none (P4.3 is answered mostly by the
    - review_by: 2027-11-21
    - place: district Barrington
    - note: Notice (transcribed from image): "The Barrington School Board is actively searching for community members who would be willing to work with the School Board and School District in the development of the proposed school budget for the 2027-2028 school year. In addition to the budget review, the advisory committee will review and vote on all proposed warrant articles. The estimated commitment is 10 meetings between October and February. Interested Barrington residents are asked to email a letter of interest to" the SAU office (phone 603-664-2715). Voter guide: "We are also joined by our School Board Advisory Budget Committee from this initial meeting throughout the budget development process." The committee's votes appear on the ballot beside the board's (e.g., "(3 - 0)"). Raw: raw/money/sbabc-recruitment-2027-28.pdf and .txt; raw/money/voter-guide-2025.txt
-2. Barrington's 2027-28 budget timeline (revised October 21, 2026) holds board budget meetings at 6 pm in the SAU 74 board room at 572 Calef Highway, a session for advisory committee questions on December 2, 2026, the final proposed budget on December 16, 2026, the budget hearing January 6, 2027, the deliberative session February 6, 2027 and voting March 9, 2027.
-   - citation: Barrington School District, Budget Development Timeline, Proposed Budget for Fiscal Year 2027-2028 (October 21, 2026 proposed revision; posted November 12, 2026)
-   - source: https://drive.google.com/file/d/1Co2zS4ngfj5mB7JG2rPaw-8xwpXrDO9m/view
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+2. Barrington's 2027-28 budget goes next to a public hearing at 6 pm on January 6, 2027 at Barrington Middle School, where the board is also to vote on the proposed operating budget and warrant articles; the deliberative session is February 6, 2027 and voting is March 9, 2027.
+   - citation: Barrington School Board budget hearing packet for January 6, 2027; 2027-28 budget timeline (revised October 21, 2026)
+   - source: https://drive.google.com/file/d/143NvwWG5eIkGZozqTbEXut9A9YBILghz/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Barrington
-   - note: Transcribed from image: "Please note: All school Board Meetings are held at 6 PM in the SAU 74 Board Room, 572 Calef Highway, unless otherwise noted"; "December 2, 2026 | Regular School Board Meeting | SBABC on the Agenda for question"; "December 16, 2026 | Regular School Board Meeting | Finalize Proposed Budget"; "January 6, 2027 Budget Hearing Wednesday, 6:00 pm"; "February 6, 2027 Deliberative Session Saturday, 9:00 am"; "March 9, 2027 Voting Tuesday, Polls open 8:00". Same hearing, session and vote dates as the library (district-practices.md, budget-form fact 8, Barrington). How deliberative sessions work: library budget-deliberative-session 1–4. Raw: raw/money/budget-timeline-2027-28.pdf and .txt
+   - note: Agenda: "School Board Vote on Proposed Operating Budget and Warrant Articles"; "February 6, 2027 - School Deliberative Session, 9:00 AM" (OCR, raw/update-2026-12/budget-hearing-packet-2027-01-06.txt). March 9 is from https://drive.google.com/file/d/1Co2zS4ngfj5mB7JG2rPaw-8xwpXrDO9m/view
 3. SAU 74 posts its school budget documents on sau74.org under Budget: a "2027-2028 Documents" folder (timeline, budget considerations, enrollment study, line-item drafts and the SAU budget draft) and a "Budget History" folder with past budget packets, deliberative presentations, the default budget and the Mandatory Report to Voters on School Expenses; board meeting packets and video links are under School Board.
    - citation: SAU 74 website, Budget pages and embedded Google Drive folders
    - source: https://www.sau74.org/budget/2027-2028_documents
@@ -483,6 +497,13 @@ Questions answered wholly by earlier files: none (P4.3 is answered mostly by the
    - review_by: 2027-11-21
    - place: district Barrington
    - note: Article (transcribed from image): "to allow students who reside outside of the Barrington School District to attend kindergarten and first grade only and to limit the percentage of additional kindergarten students to 5% (not to exceed 5 students) and ... first grade students to 12% (not to exceed 10 students) and to limit Barrington School District students who may attend open enrollment schools outside of the Barrington School District to .36% (not to exceed 5 students)." Reference materials: "Last year's approved Warrant permits up to 5 incoming kindergarten students, up to 10 incoming 1st grade students and up to 5 outgoing students in grades K-8 ... We did not have any students enter this year. This is a result of surrounding districts setting their outgoing numbers to 0." State law: library open-enrollment-status 1–5. Raw: raw/money/deliberative-2026-presentation-pp4-15.txt; raw/money/budget-reference-materials-2026-11-18-pp2-4.txt
+8. Two warrant articles Barrington's School Board plans for March 2027 would change open enrollment: one would let students from outside the district attend only kindergarten and first grade, with no additional seats (0%), and the other would allow no Barrington students to attend open enrollment schools outside the district.
+   - citation: Barrington School District budget hearing presentation for January 6, 2027, warrant articles 4 and 5
+   - source: https://drive.google.com/file/d/143NvwWG5eIkGZozqTbEXut9A9YBILghz/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Barrington
+   - note: "Shall the Barrington School District vote to modify its open"; "students from outside the"; "Barrington students"; the article recommendations were not yet filled in. OCR: raw/update-2026-12/budget-hearing-packet-2027-01-06.txt
 
 ## district-attendance-zones-and-transfers: Proof of Residency in Barrington
 

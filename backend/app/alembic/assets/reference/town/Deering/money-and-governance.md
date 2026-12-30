@@ -227,6 +227,13 @@ Part of the Deering research (town/Deering). Gathered November 29, 2026.
    - review_by: 2027-11-29
    - place: district Hillsboro-Deering Cooperative
    - note: **Derived:** 969 / 1,040 - 1 = -6.8%; 185 / 193 - 1 = -4.1%. The district's 969 includes 68 students tuitioned in from other towns (Hillsborough's district-budget-and-cost 3). Deering's resident counts by year (all grades): 2014 199; 2019 193; 2020 192; 2021 198; 2022 185; 2023 174; 2024 193; 2025 182; 2026 185. Washington's and Windsor's counts (also in SAU 34) weren't retrieved; the site has them. Raw: raw/money/data/site-query-deering-resident-students-2014-2026.csv
+5. Before any cuts, the proposed 2027-28 Hillsboro-Deering budget would raise Deering's local school tax from $3,482,763 in 2026 to an estimated $4,338,876.70 (up about 24.6%, derived), far above the new tax cap; on December 21, 2026 the superintendent listed about $2.8 million in possible cuts to sports, activities, teachers and other staff to meet the cap, with the public hearing on January 12, 2027.
+   - citation: Adjustments to Proposed FY28 Hillsboro-Deering Cooperative School District Budget, presented to the board December 21, 2026
+   - source: https://drive.google.com/file/d/1Sk9PwfbUa_K4ebkPoSc8-0s43dEHnTZD/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Hillsboro-Deering Cooperative
+   - note: "Town of Deering: $3,482,763.00"; "Town of Deering: $4,338,876.70"; "Total Proposed Cuts $2,801,913.02". **Derived:** 4,338,876.70 / 3,482,763 = +24.6%. The town figures are estimates made before final revenue and property values; the cap applies to the two towns together. Hillsborough district-budget-and-cost lists the cuts. Raw: raw/update-2026-12/hd-fy28-adjustments-2026-12-21.txt (OCR of a scanned PDF)
 
 ## district-sau-governance: Sharing an SAU: Seats, Votes and Costs
 
@@ -255,13 +262,13 @@ Part of the Deering research (town/Deering). Gathered November 29, 2026.
    - review_by: 2027-11-29
    - place: sau 34
    - note: Minutes (transcribed from image): "Attorney stated SAU budget cannot be amended at this time"; "Attorney clarified the earlier motion regarding amending the SAU budget. Per RSA 194 C9C - Acritical 5 cannot be amended" at the deliberative session and "Amendments to this article could have had to been made at an earlier time." The motion was withdrawn. The SAU board adopts its budget after a public hearing before January 1 (library budget-sau-budget-vote 1-2), so that hearing (fact 4) is where the amount can change. Raw: raw/money/hd/hd-deliberative-session-minutes-2026-02-04-ocr-redacted.txt
-4. SAU 34's proposed 2027-28 budget is $1,327,244.58, up 2.81% (an adjusted fallback budget of $1,330,900.67, up 3.10%), with benefits rising 12.2% from $382,513 to $429,114 and salaries falling from $793,686 to $784,944 (derived), and the public hearing is December 17, 2026 at 6:00 p.m. in Hillsboro-Deering Elementary Room 202 (enter through Door 7), snow date December 22.
-   - citation: SAU #34 Public Notice, Public Budget Hearing on the Proposed Budget for Fiscal Year 2027-2028 (posted December 4-17, 2026, in the 26-27 Public Notices folder)
-   - source: https://drive.google.com/file/d/15MbAPpqpWrC5Fmp0r1Xv41wnQseQsawF/view
-   - as_of: 2026-11-29
-   - review_by: 2027-11-29
+4. After its December 17, 2026 public hearing, SAU 34's board approved 7-0 cuts that lower its proposed 2027-28 budget from $1,327,244.58 to $1,212,717.18 (an adjusted fallback budget of $1,225,177.40) but did not vote on the budget, setting another meeting for December 30, 2026 at 5:00 p.m., with a snow date of December 31.
+   - citation: Draft SAU #34 Board minutes, December 17, 2026; Proposed Adjustments to SAU #34 Budget, December 17, 2026
+   - source: https://drive.google.com/file/d/1m66x9Cpb84SXt6YsNUoqOx1F3f93zYTX/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: sau 34
-   - note: Notice: "Salaries $793,686.00 $784,944.00 $793,686.00"; "Benefits 382,513.44 429,114.44 422,687.74"; "Total $1,290,926.37 $1,327,244.58$1,330,900.67"; "Total Percent Increase 2.81% 3.10%"; "December 17, 2026, 6:00 p.m. (Snow Date: December 22, 2026)"; "The SAU #34 Board meeting will commence immediately following the hearing". **Derived:** 429,114.44 / 382,513.44 = +12.2%. The notice is the file "SAU Budget FY28 posting.pdf" dated November 23, 2026. Hillsborough's district-sau-governance 3 has the budget's reasons and Hillsboro-Deering's share ($1,092,929 proposed). Raw: raw/money/sau34/sau34-fy28-budget-hearing-posting.txt (and .pdf)
+   - note: "set up an additional SAU Board Meeting for December 30th @5:00pm with a snow date of December 31st @12:00pm"; "12-17-2026 Updated Proposal $1,212,717.18 $1,225,177.40". Hillsborough district-sau-governance 3 has Hillsboro-Deering's share. Raw: raw/update-2026-12/sau34-draft-minutes-2026-12-17-excerpt.txt; raw/update-2026-12/sau34-adjusted-fy28-budget-2026-12-17.txt
 5. The sources read don't say how the cooperative divides SAU 34's $990,015 assessment (4.0% of its $24,782,688 budget with the SAU share) between Hillsborough and Deering; if it were divided like the rest of the local appropriation (24.2% for Deering), Deering's part would be about $240,000 for 2026-27 (derived estimate under that assumption).
    - citation: FY27 HD Deliberative Session Presentation, February 4, 2026, slides 17-18 and 24; Hillsboro-Deering Budget vs Revenue Report, data as of 10/14/2026, p. 5
    - source: https://drive.google.com/file/d/1OnzxD-Ldbi-8xoTjCo8vNUc1pI6eDl5k/view
@@ -283,13 +290,13 @@ Part of the Deering research (town/Deering). Gathered November 29, 2026.
    - review_by: 2027-11-29
    - place: district Hillsboro-Deering Cooperative
    - note: Bylaws: "(b) One (1) Deering representative elected by the voters of Deering". Results: "16- Election of Hillsboro-Deering 646 267 913 155 89 244 Pass" (Board Seats) (yes: Hillsboro, Deering, total; no: Hillsboro, Deering, total). Timeline: "Chris Bober (Secretary) 2028 Deering"; under "Officers to be elected" it lists the moderator (1 year) and 2 at-large seats (3 years). Before the change both towns voted on every seat: in March 2025 Hillsborough voters cast 456 and Deering voters 271 votes for Chris Bober's Deering seat (results excerpt). The brochure's own text still says "one from Deering, two from Hillsboro and two at large", which differs from the bylaws (Hillsborough's district-board-and-public-input 1). The bylaws don't state when each seat switches to its own town's voters. Raw: raw/money/hd/hd-board-packet-2026-11-30-excerpt-ocr.txt (page 9); raw/money/hd/hd-election-results-2026-03-10.txt; raw/money/hd/hd-election-results-2025-03-11-excerpt.txt; raw/money/hd/hd-fy28-budget-brochure-2026-11-24.txt; raw/money/hd/hd-budget-timeline-fy28.txt
-2. The district's 2027-28 budget schedule has a School Board meeting with a budget workshop on Monday, November 30, 2026 at 6:00 p.m. in Hillsboro-Deering Elementary Room 202, the public budget hearing on Tuesday, January 12, 2027, the deliberative session on Monday, February 1 and ballot voting on Tuesday, March 9, when Deering voters vote at Deering Town Hall from 8:00 a.m. to 7:00 p.m.
-   - citation: HDSD FY28 Budget Brochure, "Key Dates for 2027-28 Budget" (posted November 24, 2026); H-D Budget Timeline FY28; School Board Meeting agenda, November 30, 2026
-   - source: https://drive.google.com/file/d/17tiEnOgwYTjyN36n0rJ1jqH59nDEOd7E/view
-   - as_of: 2026-11-29
-   - review_by: 2027-11-29
+2. Hillsboro-Deering's public hearing on the 2027-28 budget is Tuesday, January 12, 2027 at 6:00 p.m. in the Middle School Cafetorium (snow date January 13), petitioned warrant articles are due by 4:00 p.m. that day, the deliberative session is Monday, February 1 and ballot voting is Tuesday, March 9, when Deering voters vote at Deering Town Hall from 8:00 a.m. to 7:00 p.m.
+   - citation: Hillsboro-Deering School District Public Notice, FY 2027-2028 budget
+   - source: https://drive.google.com/file/d/1Hc_aKm20rsMnU1UZAXlC_xDeRVX3tcYi/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Hillsboro-Deering Cooperative
-   - note: Other dates: the workshop's snow date is December 7; a draft and default budget meeting is December 21 (Room 202) and a final review January 4, 2027; the hearing is at 6:00 p.m. in the Middle School Cafetorium (snow date January 13); the deliberative session is at 6:00 p.m. in the same room (snow date February 2). Brochure (file "HDSD FY28 Budget Brochure 11-24-26.pdf" in the FY2028 budget folder, https://drive.google.com/drive/folders/1mw6Vx14EEAYjkyapiJIbelZxHfNjJDVI): "MONDAY, 11/30/26, 6:00PM (Snow Date 12/7/26) Regular School Board meeting with budget workshop session"; "TUESDAY, 1/12/2027, 6:00PM, HDMS Cafetorium Public Budget Hearing"; "MONDAY, 2/1/2027, 6:00PM HDMS Cafetorium Deliberative Session"; "Deering voters - Deering Town Hall 8:00am-7:00pm". The November 30 agenda (packet) gives the place: "H-D Elementary School Room 202 Use Building Entrance #7"; December 21 is also in Room 202. January 12 is also the last day for petitioned warrant articles. The brochure is newer than Hillsborough's district-budget-and-cost 9 and district-board-and-public-input 4 (it adds the March 2 annual report date and the room for the deliberative session). Public comment at board meetings: Hillsborough's district-board-and-public-input 2 (five minutes, at the start and end, no on-the-spot answers). Raw: raw/money/hd/hd-fy28-budget-brochure-2026-11-24.txt (and .pdf); raw/money/hd/hd-budget-timeline-fy28.txt (and .pdf); raw/money/hd/hd-board-packet-2026-11-30-excerpt-ocr.txt (pages 1-2)
+   - note: "The Hillsboro-Deering School Board will hold a Public Budget Hearing on January 12, 2027."; "no later than January 12, 2027 at 4:00 PM"; "For Deering Voters: Deering Town Hall – 8:00 AM to 7:00 PM". Raw: raw/update-2026-12/hd-fy28-public-notice.txt
 3. At the deliberative session the moderator's rules limit an opening presentation on an article to ten minutes and each speaker in debate to three minutes, allow each person to speak once until everyone has spoken, require amendments in writing, take no negative motions, and let any five voters require a secret ballot on any article.
    - citation: FY27 HD Deliberative Session Presentation, February 4, 2026, slides 3-8 ("Moderator's Rules")
    - source: https://drive.google.com/file/d/1OnzxD-Ldbi-8xoTjCo8vNUc1pI6eDl5k/view

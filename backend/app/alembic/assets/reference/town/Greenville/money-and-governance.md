@@ -310,6 +310,13 @@ Questions answered wholly by earlier files or the site's data: none (P4.2 and P1
    - review_by: 2027-11-29
    - place: town Greenville
    - note: Annual report table (transcribed from the page image): Greenville kindergarten 16.56 and grades 1-4 86.70 (**derived** sum 103.26). **Derived** from the site's database (town_enrollment, town id 219, kindergarten through grade 4): 2025-26 21 + 18 + 23 + 23 + 20 = 105; 2024-25 17 + 21 + 22 + 19 + 21 = 100; 2014-15 18 + 21 + 22 + 18 + 24 = 103. These are Greenville's resident students in those grades, wherever they attend. Highbridge Hill had 363 students (preschool to grade 4) in October 2024 (annual report) and projects 329 for FY28 (FY28 Draft 1 summary). The enrollment study's findings are in the New Ipswich file: enrollment will stabilize and slowly increase over the next ten years, and the architect's opinion that consolidating buildings is not really possible because each building's use is above 50% of its capacity. State rules for closing or moving a school are in the library (gov-school-closure-votes 1–4); what the cooperative's articles of agreement say about adding a school was not found. Raw: raw/money/mrsd-annual-report-2024-25-excerpt.txt, raw/money/site/site-data-queries-2026-11-29.txt
+4. In December 2026 Mascenic's superintendent said she no longer recommends a building consolidation study on the March 2027 warrant, because enrollment has not fallen to the level where closing a school is usually considered; the outside consultant advised looking at closures only if a building drops below 50% of capacity.
+   - citation: Monadnock Ledger-Transcript, December 23, 2026
+   - source: https://ledgertranscript.com/2026/12/23/mascenic-sau-budget-approved/
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Mascenic Regional
+   - note: "she is no longer recommending a building consolidation study for this year’s warrant"; "only if a building drops below 50% capacity" Raw: raw/update-2026-12/lt-mascenic-sau.txt
 
 ## district-facility-use: Community Use of School Buildings and Fields
 
@@ -353,13 +360,13 @@ Questions answered wholly by earlier files or the site's data: none (P4.2 and P1
    - review_by: 2027-11-29
    - place: district Mascenic Regional
    - note: FAQ: "Budget development is a collaborative process that involves a variety of stakeholders. The board provides the SAU guidance on the direction of the budget, and then the work begins in individual departments. Staff submit requests to principals/directors. Principals/directors evaluate requests ... Then, principals and directors present their budget to a school board member, an advisory budget committee member, and SAU staff." Slide: "Staff, building administrators, budget directors, SAU staff, the School Board, and members of the Advisory Budget Committee play an active and important role in budget development." The absence of an employer step is read from these documents and the FY28 timeline; it does not rule out informal contact. Business input for career programs is documented elsewhere (see the persona table, P10.3). Raw: raw/money/mrsd-fy27-budget-faq.pdf/.txt, raw/money/mrsd-hearing-slides-fy27.pdf/.txt
-2. Mascenic's FY28 budget timeline sets the steps residents can follow or join: interest in the Advisory Budget Committee is sought in June to August, its orientation was August 26, 2026, joint board and committee meetings were November 2 and 16, Draft 2 comes December 7, the board's vote on the final proposal and each article's recommendation is due December 21, the public hearing is Tuesday, January 11, 2027 at 6 p.m. in the high school auditorium, petitioned articles are due January 12, the warrant must be posted by January 25, the deliberative session is Wednesday, February 3, and voting is Tuesday, March 9, 2027.
-   - citation: Mascenic Regional School District, FY28 Budget Timeline
-   - source: https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/2060/Mrsd/b32c6dc3-d822-485e-9f13-19b90a2ba4a0/FY28-BudgetTimeline.docx.pdf?disposition=inline
-   - as_of: 2026-11-29
-   - review_by: 2027-11-29
+2. Mascenic's board forwarded its SAU budget to the warrant and reviewed the final draft of the operating budget at its December 2026 meeting; the dates ahead are the public budget hearing on Monday, January 11, 2027 at 6 p.m. in the high school auditorium, petitioned articles by January 12, the warrant posted by January 25, the deliberative session on Wednesday, February 3 and voting on Tuesday, March 9, 2027.
+   - citation: Mascenic FY28 Budget Timeline; Monadnock Ledger-Transcript, December 23, 2026
+   - source: https://ledgertranscript.com/2026/12/23/mascenic-sau-budget-approved/
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Mascenic Regional
-   - note: Text: "Solicit interest for Advisory Budget Committee (ABC)"; "Tuesday January 11, 2027-6:00pm Public Hearing at MRHS Auditorium"; "Tuesday January 12, 2027-Last day for Petitioned Warrant Articles and negotiated cost items to be finalized"; "Wednesday February 3, 2027-6:00pm Deliberative Session at MRHS Auditorium (snow date Thursday February 4, 2027)"; "Tuesday March 9, 2027-Voting Day as required by law". Department "Budget Buddy" meetings were the week of October 12. The same dates are in the New Ipswich file (district-budget-and-cost 20; district-board-and-public-input 9). Raw: raw/money/mrsd-fy28-timeline.pdf/.txt
+   - note: "approved forwarding a separate $1.29 million School Administrative Unit central office budget to voters"; "final draft of the remaining district operating budget". The dates are from the district timeline: https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/2060/Mrsd/b32c6dc3-d822-485e-9f13-19b90a2ba4a0/FY28-BudgetTimeline.docx.pdf?disposition=inline Raw: raw/update-2026-12/lt-mascenic-sau.txt
 3. Mascenic's public hearing notice for the 2026 vote said petitioned warrant articles needed the signatures of at least 25 registered voters and were due January 9 (bond issues) or January 13 (any other matter), and that candidates for school district office filed with the superintendent between January 21 and 30 with a $1.00 filing fee or a petition with five signatures.
    - citation: Mascenic Regional School District, Public Notice of the January 6, 2026 public hearing
    - source: https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/2060/Mrsd/a5fab0d6-de38-4b83-86b1-123467e80485/Public-Hearing-Notice--FY27.pdf?disposition=inline
@@ -431,13 +438,13 @@ Questions answered wholly by earlier files or the site's data: none (P4.2 and P1
    - review_by: 2027-11-29
    - place: district Mascenic Regional
    - note: Text: "Certification/License: - NH State Certification or eligible as a Special Education Teacher or ability to receive certification (Statement of Eligibility)"; Title I: "QUALIFICATIONS: Bachelor's Degree, New Hampshire Teacher Certification, Teaching experience preferred." The Statement of Eligibility route lets a district employ someone who has not finished the usual preparation (Madison's and Nashua's educator-licensing-pathways facts). Raw: raw/money/site/applitrack-mascenic-openings-2026-11-29.txt
-5. Mascenic's FY28 Draft 1 budget would add a Boynton classroom teacher and, at Highbridge Hill, a special education teacher and a paraprofessional for a new "subset classroom," which are proposals subject to the board's final vote in December and the district vote on March 9, 2027, so whether the district will hire for them next year is not yet decided.
-   - citation: Mascenic Regional School District, FY28 Proposed Draft 1 Budget Summary, "Budget Highlights"; FY28 Budget Timeline
-   - source: https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/2060/Mrsd/fff0ec90-ea9c-4d5e-adbf-5e16aa3e0128/FY28-DRAFT-1-BUDGET-SUMMARY.pdf?disposition=inline
-   - as_of: 2026-11-29
-   - review_by: 2027-11-29
+5. Mascenic's 2027-28 budget proposal as of December 2026 includes a Boynton classroom teacher and, at Highbridge Hill, a special education teacher and a paraprofessional with a new "subset classroom"; the hires depend on the district vote on March 9, 2027.
+   - citation: Monadnock Ledger-Transcript, December 9, 2026
+   - source: https://ledgertranscript.com/2026/12/09/mascenic-school-budget-proposal/
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Mascenic Regional
-   - note: Highlights: "BMS: Addition of 1 classroom teacher (wages, benefits, etc) $128,177.00"; "SPECIAL EDUCATION: Addition of 1 teacher at HHES (subset classroom)-wages & benefits $128,177.00"; "SPECIAL EDUCATION: Addition of 1 paraprofessional at HHES (subset classroom)-wages & benefits $50,371.41". The draft's line notes say "added 1 teacher due to large incoming 5th gr" and "1.0 FTE for subset classroom at HHES". If voters adopt the default budget again, the district would limit itself to prior-year spending plus obligations (New Ipswich file, district-budget-and-cost 3–6). Raw: raw/money/mrsd-fy28-draft1-summary.transcribed.txt, raw/money/mrsd-fy28-timeline.pdf/.txt
+   - note: "$178,548 for an additional teacher and paraprofessional at Highbridge Hill Elementary School"; "an additional teaching position salary and benefits at Boynton Middle School for $128,177" Raw: raw/update-2026-12/lt-mascenic-budget.txt
 6. Mascenic's assistant superintendent reported in September 2026 that 15 teachers were on site-based licensing plans that "have been critical in finding teachers to fill open positions across the district," which pairs with the teachers' agreement letting the superintendent give a critical shortage hire up to three extra salary steps or a signing bonus.
    - citation: Mascenic Regional School Board minutes, September 9, 2026 (alternative license update); Agreement 2025-2028, Article 14.1.1
    - source: https://drive.google.com/file/d/1zQNCZlfODbjHFs36eHlKVnZbmiYW8VD8/view

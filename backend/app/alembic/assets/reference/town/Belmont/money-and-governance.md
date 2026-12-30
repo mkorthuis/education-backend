@@ -126,13 +126,13 @@ Part of the Belmont research (town/Belmont). Gathered November 21, 2026.
    - review_by: 2027-11-21
    - place: district Shaker Regional
    - note: Text: "Increase of 7.05% for the proposed Operating Budget ● Increase of 5.53% for the Total Budget proposed of $32,583,840 which includes the SAU budget ... ● Default Budget of $30,245,466 ● Increase of an estimated 20% for Health Insurance for $1,099,523"; "Increase of $139,980 CTE tuition costs due to increased enrollment and tuition that is not reimbursed by the State of NH"; "Superintendent Tursi stated the COLA (cost of living adjustment) is estimated at 3.6%"; "information from other health insurance companies has been received as part of the current negotiations with the SREA". On October 27 the proposal stood at a 6.05% increase after retirements and other changes. Raw: raw/money/sb-minutes-2026-10-13.pdf/.txt; raw/money/sb-minutes-2026-10-27.pdf/.txt
-10. At its November 10, 2026 meeting, Shaker Regional's business administrator estimated that, with Question 2's tax cap now in effect, the district would need to cut $1,144,613 from its proposed 2027-28 budget, or $728,812 from the default budget, and said no students were expected to qualify for state special education aid next year; the superintendent called this the administration's best estimate at that time.
-   - citation: Shaker Regional School Board, Public Meeting Minutes, November 10, 2026 (draft), Budget Development
-   - source: https://www.sau80.org/common/pages/GetFile.ashx?key=MUZTAp27
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+10. At its November 10, 2026 meeting, Shaker Regional's business administrator estimated that with Question 2's tax cap the district would need to cut $1,144,613 from its proposed 2027-28 budget, or $728,812 from the default budget; by November 17 the revised proposed budget was up 2.45%, against 1.11% for the default budget and 0.89% for the tax-cap budget.
+   - citation: Shaker Regional School Board minutes, November 10, 2026 (draft) and November 17, 2026 (final)
+   - source: https://www.sau80.org/common/pages/GetFile.ashx?key=TolTAuJ0
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Shaker Regional
-   - note: Draft minutes: "Superintendent Tursi opened the Budget Development discussion with the results of the recent vote on Article 2 restricting property tax levy growth which passed by 63% for the school district. The threshold for passing was 60%."; "Debbie stated no students will qualify for Special Education Aid next year ... it would equate to a potential required cut of $1,144,613 from the Proposed Budget, and a cut of $728,812 from the Default Budget." The minutes also record: "Superintendent Tursi stated if the CBA (Collective Bargaining Agreement) article passes next March, that will override the tax cap." HB 1300's text (library raw, budget-hb-1300-school-tax-cap) names no exception for bargaining agreements, so this was not confirmed. Site data: Question 2 63.1% in the district (Belmont 69.4%, Canterbury 49.5%), unofficial. Raw: raw/money/sb-minutes-2026-11-10-draft.pdf/.txt
+   - note: November 10 (https://www.sau80.org/common/pages/GetFile.ashx?key=MUZTAp27): "it would equate to a potential required cut of $1,144,613 from the Proposed Budget, and a cut of $728,812 from the Default Budget." November 17: "the revised Proposed Budget presented tonight now reflects an increase of 2.45%. The Default Budget was at an increase of 1.11%; and the Tax Levy Cap Budget was at an increase of 0.89%." The same day the superintendent reported health premiums rising 7.80% rather than the 20% first estimated. Raw: raw/update-2026-12/shaker-board-minutes-2026-11-17.txt
 11. On November 3, 2026, at the board's request, Shaker Regional's superintendent gave the board a list of potential cuts totaling $3.1 million and said he did not favor them; items discussed included one teacher each in math, social studies, English and science at Belmont High, the Canterbury Elementary grade 5 teacher, middle school math and ELA lab positions, the enrichment teacher, classroom assistants, behavior support positions, the substance abuse prevention counselor, the school resource officer, the school-to-career coordinator, building projects, athletics and one-to-one Chromebooks for younger grades.
    - citation: Shaker Regional School Board, Public Meeting Minutes, November 3, 2026 (final), Budget Work Session
    - source: https://www.sau80.org/common/pages/GetFile.ashx?key=LUZTAoG7
@@ -168,13 +168,13 @@ Part of the Belmont research (town/Belmont). Gathered November 21, 2026.
    - review_by: 2027-11-21
    - place: district Shaker Regional
    - note: Text: "The proposed budget is prepared as a line-item budget ... Voting at the Second Session is by ballot and is done as a bottom-line budget amount. The School Board retains the authority under NH State Statutes to transfer funds from one account to another"; "the Board does not have to add those funds to the account specified by the voter since the budget is a bottom-line budget." Example: "1100 - Regular Education – Increase of $588,157 ... 100 Salaries 6,300,785 6,159,714.52 6,582,005 6,698,256 116,251". Raw: raw/money/deliberative-session-book-2627.txt
-16. Shaker Regional's 2027-28 budget calendar sets the superintendent's (SAU) budget hearing for December 15, 2026 at Canterbury Elementary, the budget public hearing for January 14, 2027 at 6:00 PM at Belmont Middle School (snow date January 16), January 25 as the last day to post the warrant and default budget, the deliberative session for Thursday, February 4, 2027 at 6:00 PM at Belmont High School (snow date Saturday, February 6 at 10:00 AM), and ballot voting all day March 9, 2027.
-   - citation: Shaker Regional School District, 2027-2028 Budget Development Calendar (dated September 2, 2026)
+16. Shaker Regional's 2027-28 budget calendar, dated September 2, 2026, listed the SAU budget hearing for December 15, 2026 (the board's December 1 minutes give December 8), and sets the budget public hearing for January 14, 2027 at 6:00 PM at Belmont Middle School (snow date January 16), January 25 as the last day to post the warrant and default budget, the deliberative session for Thursday, February 4, 2027 at 6:00 PM at Belmont High School (snow date Saturday, February 6 at 10:00 AM), and ballot voting all day March 9, 2027.
+   - citation: Shaker Regional School District, 2027-2028 Budget Development Calendar (dated September 2, 2026); School Board minutes, December 1, 2026
    - source: https://www.sau80.org/common/pages/GetFile.ashx?key=U6NSAv5e
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Shaker Regional
-   - note: Text: "12/15/2026 6:00 PM CES Public Hearing on Superintendent Budget & Work Session ... 1/14/2027 6:00 PM BMS Public Hearing 1/16/2027 PH Snow Day ... 1/25/2027 Last Day to Post Warrant & Default Budget ... 2/4/2027 6:00 PM BHS Deliberative Session 2/6/2027 10:00 AM BHS Last Day to hold Deliberative Session (DS Snow Date) ... 3/9/2027 All Day BHS Second Session Voting by Ballot". Extends the library's district-practices.md budget-form-and-vote-dates fact 124 (which has the February 4 and March 9 dates). Calendars are plans. Raw: raw/money/calendar-2728.pdf/.txt
+   - note: Calendar: "12/15/2026 6:00 PM CES Public Hearing on Superintendent Budget & Work Session ... 1/14/2027 6:00 PM BMS Public Hearing 1/16/2027 PH Snow Day ... 1/25/2027 Last Day to Post Warrant & Default Budget ... 2/4/2027 6:00 PM BHS Deliberative Session 2/6/2027 10:00 AM BHS Last Day to hold Deliberative Session (DS Snow Date) ... 3/9/2027 All Day BHS Second Session Voting by Ballot". December 1 minutes: "Public Hearing scheduled for December 8, 2026". No minutes of December 8 or 15 were posted on December 30. Raw: raw/update-2026-12/shaker-board-minutes-2026-12-01.txt
 17. Shaker Regional's Advisory Budget Committee, set up by the school board in 2016, has three Belmont and three Canterbury registered voters chosen by the board; it studies the budget and advises the board but has no vote. Shaker has no elected municipal budget committee: a 2025 petitioned article to create one failed, 390 to 849.
    - citation: Shaker Regional School District, Advisory Budget Committee Composition and Charge (board approval August 23, 2016); School Meeting Results, March 11, 2025 (2025-2026 Annual Report, p. 80)
    - source: https://www.sau80.org/common/pages/GetFile.ashx?key=6xRSAkbp
@@ -182,6 +182,13 @@ Part of the Belmont research (town/Belmont). Gathered November 21, 2026.
    - review_by: 2027-11-21
    - place: district Shaker Regional
    - note: Charge: "3 members from Belmont and 3 members from Canterbury"; "The Committee's purpose is to advise the School Board. The Committee does not have a vote pertaining to School Board action"; "All meetings are open to the public". 2025 ballot: "ARTICLE 08: BY PETITION: ADOPTION OF OFFICIAL BUDGET COMMITTEE ... Yes 390 No 849". The board appointed six members for 2027-28 on September 22, 2026 (two Belmont, four Canterbury residents, per the minutes). Without a budget committee, the board sets the default budget (library budget-default-budget fact 6). Annual report: https://www.sau80.org/common/pages/GetFile.ashx?key=p0ZMAhS7. Raw: raw/money/advisory-budget-committee-2026.pdf/.txt; raw/money/annual-report-2025-26-full.txt (page 83); raw/money/sb-minutes-2026-09-22.txt
+18. In 2027-28 budget work on November 17 and December 1, 2026, the Shaker Regional School Board voted to drop the enrichment teacher shared by Belmont Elementary, Canterbury Elementary and Belmont Middle, a Belmont High math teacher, one Belmont Elementary teacher (two were cut, then one restored), two of Belmont Middle's math and ELA lab positions, the athletic trainer, one First Student bus and proposed building improvements, and to leave the vacant Belmont Middle media specialist post unfilled; the public hearing is set for January 14, 2027 and the vote for March 9.
+   - citation: Shaker Regional School Board minutes, November 17 and December 1, 2026 (final)
+   - source: https://www.sau80.org/common/pages/GetFile.ashx?key=UIlTAvx0
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Shaker Regional
+   - note: November 17: "to eliminate the BES/CES/BMS Enrichment Teacher position"; "to eliminate a Math Teacher at Belmont High School"; "to eliminate two Belmont Elementary School teacher positions"; "to eliminate the proposed Buildings and Grounds Improvements". December 1: "to not fill the vacant Media Specialist position at Belmont Middle School"; "eliminate the Athletic Trainer position"; "to eliminate one First Student bus"; "eliminate two of the ELA and Math Lab positions at BMS"; "to reinstate one of the BES Teacher positions eliminated at a previous meeting". Further changes are possible before the March ballot; minutes of December 8 and 15 were not posted on December 30. Raw: raw/update-2026-12/shaker-board-minutes-2026-11-17.txt; raw/update-2026-12/shaker-board-minutes-2026-12-01.txt
 
 ## district-tax-and-state-aid: School Taxes and State Aid
 
@@ -315,20 +322,20 @@ Part of the Belmont research (town/Belmont). Gathered November 21, 2026.
    - review_by: 2027-11-21
    - place: district Shaker Regional
    - note: The budget book carries "2321 – Office of the Superintendent" and "2510 – Fiscal Services" as district functions. Withdrawal report: "Services that are considered District-Wide (Superintendent, Director of Curriculum, Special Education, Business Office) were apportioned based on the 23.8% figure" (Canterbury's five-year average share then). Majority report: https://www.sau80.org/common/pages/GetFile.ashx?key=uKQ6An1Z. Raw: raw/money/deliberative-session-book-2627.txt; raw/money/withdrawal-majority-report-2023-pages-1-12.pdf; raw/money/withdrawal-majority-report-2023-full.txt
-3. Starting with the March 2027 vote, Shaker Regional is separating its SAU budget (two budget functions) from the operating budget so voters decide it as its own warrant article, as recent state law requires, and it has added a public hearing on the superintendent's budget on December 15, 2026.
-   - citation: Shaker Regional School Board, Public Meeting Minutes, October 13, October 27 and September 22, 2026 (final); 2027-2028 Budget Development Calendar
-   - source: https://www.sau80.org/common/pages/GetFile.ashx?key=YENTAsy%2b
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+3. Starting with the March 2027 vote, Shaker Regional is separating its SAU budget from the operating budget so voters decide it as its own warrant article, as recent state law requires; on December 1, 2026 the School Board voted unanimously to take a proposed 2027-28 SAU budget of $832,666, covering 5.5 employees, to a public hearing it set for December 8, 2026.
+   - citation: Shaker Regional School Board minutes, December 1, 2026 (final), 2027-2028 Proposed SAU Budget
+   - source: https://www.sau80.org/common/pages/GetFile.ashx?key=UIlTAvx0
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Shaker Regional
-   - note: October 27: "Mr. Tursi distributed new budget sheets to separate out the SAU proposed budget (two functions) which will be voted on separately as a warrant article. The board must prioritize the SAU proposed budget due to the addition of a required public hearing to be held in December." October 13: "This portion of the budget will be pulled out due to recent legislation (State of NH HB1300) and voted on separately next March." Calendar: "12/15/2026 6:00 PM CES Public Hearing on Superintendent Budget". The library's budget-sau-budget-vote fact 2 (RSA 194-C:9, IV, as amended effective August 18, 2026) describes the separate, unamendable article. Raw: raw/money/sb-minutes-2026-10-27.txt; raw/money/sb-minutes-2026-10-13.txt; raw/money/calendar-2728.txt
-4. In Shaker Regional's 2026-27 budget, the Office of the Superintendent ($351,836) and Fiscal Services ($436,350) together come to $788,186, about 2.6% of the $30,431,829 proposed budget (**derived**), well under the 6% SAU spending cap in Question 2; the SAU budget the district is preparing for 2027-28 had not been posted, and HB 1300's definition of central office costs can include other lines, such as district-level technology administration and some curriculum directors.
-   - citation: Shaker Regional School District, 2026-2027 Deliberative Session Book, functions 2321 and 2510, pp. 21–22
-   - source: https://www.sau80.org/common/pages/GetFile.ashx?key=7N5LAlgj
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+   - note: Text: "the number of positions under the proposed SAU Budget was 5.5 employees. The total Proposed SAU Budget is $832,666.00"; "to present the Proposed SAU Budget ($832,666.00) at the Public Hearing scheduled for December 8, 2026. The motion passed by unanimous vote." The hearing's outcome was not posted on December 30. Raw: raw/update-2026-12/shaker-board-minutes-2026-12-01.txt
+4. Shaker Regional's proposed 2027-28 SAU budget, $832,666 as sent to public hearing on December 1, 2026, will be voted on as its own warrant article; in the 2026-27 budget the Office of the Superintendent ($351,836) and Fiscal Services ($436,350) together came to $788,186, about 2.6% of the $30,431,829 proposed budget (**derived**), under the 6% SAU spending cap in Question 2.
+   - citation: Shaker Regional School Board minutes, December 1, 2026; 2026-2027 Deliberative Session Book, functions 2321 and 2510, pp. 21–22
+   - source: https://www.sau80.org/common/pages/GetFile.ashx?key=UIlTAvx0
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Shaker Regional
-   - note: Text: "TOTAL 2321 FUNCTION 322,814 325,389 331,196 351,836 20,640"; "TOTAL 2510 FUNCTION 456,909 433,814.37 451,697 436,350 (15,347)". **Derived**: (351,836 + 436,350) ÷ 30,431,829 = 2.59%. That these are the "two functions" the district is separating (fact 3) is an inference. The cap's definition: library budget-hb-1300-school-tax-cap fact 7. SAU 80's Question 2 total is in the site's data (63.1% yes, unofficial). Raw: raw/money/deliberative-session-book-2627.txt (pages 23–24 of the PDF)
+   - note: December 1: "The total Proposed SAU Budget is $832,666.00". 2026-27 book (https://www.sau80.org/common/pages/GetFile.ashx?key=7N5LAlgj): "TOTAL 2321 FUNCTION 322,814 325,389 331,196 351,836 20,640"; "TOTAL 2510 FUNCTION 456,909 433,814.37 451,697 436,350 (15,347)". **Derived**: (351,836 + 436,350) ÷ 30,431,829 = 2.59%. The two totals may not be counted the same way. Raw: raw/update-2026-12/shaker-board-minutes-2026-12-01.txt; raw/money/deliberative-session-book-2627.txt
 
 ## district-board-and-public-input: School Board Meetings and Public Input
 
@@ -602,13 +609,13 @@ Part of the Belmont research (town/Belmont). Gathered November 21, 2026.
    - review_by: 2027-11-21
    - place: district Shaker Regional
    - note: Audit text: "The District's long-term liabilities, consisting of leases, compensated absences, severance obligations, other postemployment benefit obligations, and net pension liability"; "Leases 1,394,383 1,274,116"; "the District was below its legal general obligation debt limit of approximately $149,327,388." **Derived** from the site's DOE-25 data: principal of $500,000 a year and interest appear for FY2010–FY2013 only, though DOE-25 filings exist for every year through FY2025. The FY2023 audit is the latest posted on the Audit Reports page. No bond article was on the 2025 or 2026 warrant, and none was mentioned in fall 2026 minutes. Bond voting rules: library budget-school-bonds; building aid: money-school-building-aid-2026-27. Raw: raw/money/audit-2023.pdf/.txt
-10. As of November 2026, Shaker Regional's 2027-28 budget discussions included $104,800 for building and grounds improvements on the list of possible cuts; the superintendent suggested that if it were cut, end-of-year fund balance could cover the improvements, and the board was also weighing whether to move staff and classrooms out of the SAU office building, where Belmont Middle School music classes are held.
-   - citation: Shaker Regional School Board, Public Meeting Minutes, November 10, 2026 (draft)
-   - source: https://www.sau80.org/common/pages/GetFile.ashx?key=MUZTAp27
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+10. On November 17, 2026 the Shaker Regional School Board voted unanimously to drop the proposed building and grounds improvements from the 2027-28 budget, with a board member saying they could be paid for from unspent fund balance.
+   - citation: Shaker Regional School Board minutes, November 17, 2026 (final)
+   - source: https://www.sau80.org/common/pages/GetFile.ashx?key=TolTAuJ0
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Shaker Regional
-   - note: Draft text: "Superintendent Tursi suggested if the $104,800 is cut from the proposed budget for Buildings and Grounds improvements, the Board could use end of year fund balance to cover the improvements"; "Ben Hill, BES Principal, stated there are no empty classrooms at BES. BMS Music classes are held on the top floor at the SAU"; "Discussion ensued on the pros and cons of moving all staff and classrooms out of the SAU building." Draft minutes may change when approved. Raw: raw/money/sb-minutes-2026-11-10-draft.txt
+   - note: Text: "to eliminate the proposed Buildings and Grounds Improvements for the 2027-28 school year. Jeff Roberts explained these improvements could be funded out of Unexpended Fund Balance. The motion passed by unanimous vote." The November 10 draft minutes put the item at $104,800 (https://www.sau80.org/common/pages/GetFile.ashx?key=MUZTAp27). Raw: raw/update-2026-12/shaker-board-minutes-2026-11-17.txt
 
 ## shaker_apportionment_2026_27: How Shaker Regional Splits Its 2026-27 Costs Between Belmont and Canterbury
 

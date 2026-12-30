@@ -672,7 +672,7 @@ This file covers the middle-school years and the choices around them for Salem f
     - review_by: 2027-11-15
     - place: town Salem
     - note: Text: "Applications for the Class of 2031 Priority Date Monday, December 7, 2026"; "English Teacher (8th Grade Teacher) Recommendation; Math Teacher (8th Grade Teacher) Recommendation; School Official Recommendation; and Catholic High School Entrance Exam(HSPT) and/or SSAT score"; "Admissions decisions are released in January." Tuition: "The 2026-2027 academic tuition has been set at $18,785." Raw: raw/woodbury/centralcatholic-admissions-process.txt; raw/woodbury/centralcatholic-tuition-2026-27.txt
-18. Central Catholic gives the Catholic High School Placement Test (HSPT) on its campus on Saturdays, November 7 and December 5, 2026, for a $40 nonrefundable fee (registration for December 5 closes December 2); a student may take it only once in the admissions process, SSAT scores are accepted in addition or instead, and its fall prep class was full.
+18. Central Catholic scheduled the Catholic High School Placement Test (HSPT) on its campus on Saturdays, November 7 and December 5, 2026, for a $40 nonrefundable fee (registration for December 5 closes December 2); a student may take it only once in the admissions process, SSAT scores are accepted in addition or instead, and its fall prep class was full when checked.
     - citation: Central Catholic High School - Entrance Exam
     - source: https://www.centralcatholic.net/admissions/entrance-exam
     - as_of: 2026-11-15

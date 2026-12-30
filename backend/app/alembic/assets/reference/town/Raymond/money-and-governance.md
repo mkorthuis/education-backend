@@ -169,13 +169,27 @@ Part of the Raymond research (town/Raymond). Gathered November 21, 2026.
    - review_by: 2027-11-21
    - place: district Raymond
    - note: Minutes: "Mr. Harmon asked why three classes are being planned for American Literature with only 20 students and why not two classes ... Algebra II has three sections for only 40 students ... Ms. Lemieux stated she's concerned about reducing the quality of the classes if we increased the class sizes ... Mr. Harmon stated he's not proposing to reduce at the expense of allowing those students to take those classes - if it's an SST scheduling issue, then by all means hold those classes ... Ms. Lemieux and Mr. Scarfo stated that they do not." Draft minutes, set for approval November 18, 2026. Raw: raw/money/district/10.28.26_school_board_meeting_minutes_draft.txt
-18. Raymond School District's budget calendar for 2027-28 included department budget presentations to the School Board on October 27 and 28, 2026, School Board action on the 2027-28 budget and the capital improvement plan on November 18, 2026, and a proposed public hearing on the SAU budget at the December 16, 2026 board meeting, because amended RSA 194-C now requires a hearing before the SAU budget is finalized by December 31, 2026.
-   - citation: Raymond School Board working agendas, October 28 and November 18, 2026
-   - source: https://www.sau33.com/sites/g/files/vyhlif5441/f/agendas/november_18_2026_school_board_meeting_working_agenda_1.pdf
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+18. For 2027-28, the Raymond School Board set its operating budget on December 2, 2026 and scheduled a public hearing on the proposed $1,673,118 SAU (central office) budget for December 16, ahead of the December 31 deadline in RSA 194-C; the deliberative session is January 30, 2027.
+   - citation: Raymond School Board draft minutes, December 2, 2026; SAU 33 public hearing notice and agenda, December 16, 2026
+   - source: https://files.smartsites.parentsquare.com/13245/december_16_2026_school_board_meeting_working_agenda.pdf
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Raymond
-   - note: November 18 agenda: "As per amendments to RSA 194-C, we are required to hold a public hearing before finalizing the SAU budget. The SAU budget must be finalized by December 31, 2026. ... I recommend holding the public hearing at the December 16, 2026 School Board meeting." October 28 agenda: "2027-28 Budget Work Session: Department Presentations". Raymond is a one-district SAU. State rule: library budget-sau-budget-vote. Raw: raw/money/district/november_18_2026_school_board_working_agenda.txt; raw/money/district/october_28_2026_school_board_working_agenda.txt
+   - note: Agenda: "The proposed SAU budget is $1,673,118 which includes the salaries and benefits for administrators as well as operating expenses for the SAU office." Minutes of December 16 were not posted on December 30, so the vote on the SAU budget was not confirmed. The January 30 date is on the district's home page ("The Raymond School District Deliberative Session will be held on Saturday, January 30, 2027"). Earlier calendar: raw/money/district/october_28_2026_school_board_working_agenda.txt. Raw: raw/update-2026-12/school-board-agenda-2026-12-16.txt; raw/update-2026-12/school-board-minutes-2026-12-02-draft.txt; raw/update-2026-12/home-page-notice.txt
+19. On December 2, 2026 the Raymond School Board voted 3–2 to cut a first grade teacher, a fourth grade teacher, a unified arts teacher and a secretary, add a 2% wage pool and trim $50,000 from salaries and benefits, setting the 2027-28 operating budget at $33,624,387, which the district calls a 3.62% increase that fits the new tax cap.
+   - citation: Raymond School Board draft minutes, December 2, 2026; 2027-28 School Board Budget Summary slides and superintendent's letter (December 2026)
+   - source: https://files.smartsites.parentsquare.com/13245/12226_school_board_meeting_minutes_draft.pdf
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Raymond
+   - note: Minutes: "Motion passed with Tony Clements, John Harmon, and Joseph Saulner voting in the affirmative and Kristianne Lemieux and Stephen Scarfo voting in opposition." "the operating budget bottom line is now $33,624,387." Slides: "$33,624,387 (3.62% Increase)" and "Reduction of 3 teachers (1 ES, 1 MS, and 1 UA)", measured against a 2026-27 operating budget of "$32,451,189". Letter: "complied with the tax cap". The state had not yet given the new-construction figure, and voters can still change the budget. Raw: raw/update-2026-12/school-board-minutes-2026-12-02-draft.txt; raw/update-2026-12/fy28-board-budget-slides-2026-12-15.txt; raw/update-2026-12/fy28-superintendent-letter.txt
+20. Ending high school busing, discussed in November 2026 as a way to meet the tax cap, was not among the reductions listed in the Raymond board's December budget, and on December 2 the board awarded the bus contract to Student Transportation of America, $660,672 in the first year.
+   - citation: Raymond School Board draft minutes, December 2, 2026; 2027-28 School Board Budget Summary slides
+   - source: https://files.smartsites.parentsquare.com/13245/12226_school_board_meeting_minutes_draft.pdf
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Raymond
+   - note: "to award the bus transportation to Student Transportation of America, first year amount in the amount of $660,672" ... "Voted unanimously in the affirmative." The listed reductions on the slides are teachers, a secretary, special education transportation and salaries and benefits. That high school busing stays is read from those lists, not from a separate vote. Raw: raw/update-2026-12/school-board-minutes-2026-12-02-draft.txt; raw/update-2026-12/fy28-board-budget-slides-2026-12-15.txt
 
 ## district-tax-and-state-aid: School Taxes and State Aid
 
@@ -232,13 +246,13 @@ Part of the Raymond research (town/Raymond). Gathered November 21, 2026.
    - review_by: 2027-11-21
    - place: district Raymond
    - note: Page text: "Adequate Education Grant 4,644,359 4,270,641 State Education Tax 2,100,198 2,158,557 ... Total Estimated Revenues 8,835,347 8,494,988". The sheet's tax impact cells read "#DIV/0!" and "TBD" because the 2026 assessed valuation was not yet known. The last clause is how the levy is built (expenses less revenues), as the sheet shows. The site has NH DOE's FY2027 adequacy figures. Raw: raw/money/district/revenues.txt
-8. As of the Raymond School District's financial update for October 2026 (presented November 18, 2026), the 2026 tax rate had not yet been set, and the Town of Raymond's assessing page still showed the 2025 rate: $4.60 municipal, $0.85 county, $15.92 local school and $1.59 state school, $22.96 in all, with "Ratio: 66.9% (2026)".
-   - citation: Raymond School District, Monthly Financial Update, months ending October 31, 2026, p. 1; Town of Raymond, Assessing page
-   - source: https://www.raymondnh.gov/town_departments/assessing/index.php
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+8. Raymond's 2026 tax rate, set on November 30, 2026, is $15.06 per $1,000 of assessed value ($10.52 local school, $0.98 state education, $2.95 town and $0.61 county), down from $22.96 in 2025 ($15.92 of it local school) as the town's assessed value rose from $1,376 million to $2,185 million, so a lower rate does not by itself mean a lower bill.
+   - citation: NH Department of Revenue Administration, 2026 Completed Public Tax Rates (as of December 28, 2026); Town of Raymond, Assessing page; Raymond School District, Monthly Financial Update, October 31, 2026
+   - source: https://www.revenue.nh.gov/sites/g/files/ehbemt736/files/documents/2026-municipal-tax-rates.pdf
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: town Raymond
-   - note: Financial update: "* We are waiting for the tax rate setting process which will help determine our revenues. This has not been completed yet since all of the state reports were due on September 1." Town page: "2025 Tax Rate | Municipal | $ 4.60 | County | $ 0.85 | Local School | $ 15.92 | State School | $ 1.59 | Total Rate | $ 22.96 Ratio: 66.9% (2026)". The site's DRA data list Raymond's 2025 equalization ratio as 61.72%; the town's 66.9% figure is not explained on the page. Raw: raw/money/town/assessing.txt; raw/money/district/financial_update_11.18.26.txt
+   - note: State list row: Raymond, 11/30/26, municipal $2.95, county $0.61, state ed. $0.98, local ed. $10.52, total $15.06; the 2025 rates are the site's. Assessed value with utilities: 2025 $1,376,019,113 (site data), 2026 $2,184,624,686 (state list). Raw: additional-data/raw/town/dra/2026-municipal-tax-rates-2026-12-29.pdf and 2026-municipal-tax-rates-2026-12-28.csv. Earlier: Town page: "2025 Tax Rate". Financial update: "* We are waiting for the tax rate setting process which will help determine our revenues. This has not been completed yet since all of the state reports were due on September 1." The site's DRA data list Raymond's 2025 equalization ratio as 61.72%; the town's 66.9% figure is not explained on the page. Raw: raw/update-2026-12/assessing-page-rechecked.txt; raw/money/district/financial_update_11.18.26.txt
 9. The Town of Raymond bills property taxes twice for the April 1 to March 31 tax year: the first bill, an estimate at the previous year's rate, is mailed by June 1 and due July 1, and the second, using the new rate the NH Department of Revenue Administration sets in the fall, is due 30 days after mailing; unpaid balances after the due date carry 8% interest a year.
    - citation: Town of Raymond, Tax Collector page
    - source: https://www.raymondnh.gov/town_departments/tax_collector.php

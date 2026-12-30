@@ -215,6 +215,13 @@ Part of the Greenland research (town/Greenland). Gathered November 21, 2026.
    - review_by: 2027-11-21
    - place: district Greenland
    - note: Transcribed from image: "It was noted that Merrowvista is currently funded by parents but there is scholarship support"; "It was noted that the cost for Merrowvista is $375.00 per student"; "Funding for Merrowvista and Adventurebound are being removed, and parents will continue to pay. Ms. Murphy indicated there are very generous families so there is a scholarship fund for those that need it. It was decided to remove $25,000.00 and leave $2,000.00 for emergencies." The draft had raised field trips by $40,288.76. Raw: raw/money/board/gsb-minutes-2026-10-27.txt
+14. On December 14, 2026 the Greenland School Board discussed three March 2027 warrant articles to be funded from year-end surplus, to be voted on in January: up to $50,000 for a new transportation capital reserve fund, up to $75,000 for the building maintenance reserve and up to $25,000 for the technology trust fund.
+   - citation: Greenland School Board, draft minutes, December 14, 2026 (New Business)
+   - source: https://drive.google.com/file/d/1vQkO_PPjc3bOsDnV06uLRPLzoDFSGBA-/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Greenland
+   - note: Read by text recognition: "Establish and add up to $50,000 for a Transportation Capital Reserve Fund." "Add up to $75,000 to the building maintenance capital reserve fund" "Add up to 25K the technology trust fund to replace what was taken this year." "These warrant articles will be prepared for the January meeting for vote." Raw: raw/update-2026-12/gsb-minutes-2026-12-14-draft-ocr.txt
 
 ## district-tuition-contracts: Tuition Contracts With Other Districts and Schools
 
@@ -222,13 +229,13 @@ Part of the Greenland research (town/Greenland). Gathered November 21, 2026.
 - question_type: governance_money
 - description: A district's tuition contracts and agreements with other districts and schools: terms, cost formulas, caps, length, renewal, transportation and special education
 
-1. Greenland budgets Portsmouth High School tuition as a per-student rate times the expected number of Greenland students: its October 2026 draft for 2027-28 used $26,355 a student for 164.5 students (34 in grade 9, 47 in grade 10, 47 in grade 11 and 36.5 in grade 12), or $4,335,397.50.
-   - citation: Greenland School District 2027-2028 Proposed Operating Budget, Section 4, "FY28 Tuition Projection," p. 106
-   - source: https://drive.google.com/file/d/1sr9ID1ATeD6_xogyUXVrSZCS-dxbJdBm/view
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+1. Greenland budgets Portsmouth High School tuition as a per-student rate times the expected number of Greenland students: its October 2026 draft for 2027-28 used $26,355 a student for 164.5 students, or $4,335,397.50, and SAU 50 reported in December that the certified 2027-28 rate is higher, $26,933 a student.
+   - citation: Greenland School District 2027-2028 Proposed Operating Budget, p. 106; SAU 50 Superintendent, December 2026 Board Meeting Report
+   - source: https://drive.google.com/file/d/1PMzvdwGSYHVdpL4aCB8N9OTWa56E9rmW/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Greenland
-   - note: Table (read from the rendered page): "Tuition per Reg Ed student* $26,355.00 Adjustment $0.00 Total Tuition per student (Reg Ed) $4,335,397.50 ... Grade 9 34.00 Grade 10 47.00 Grade 11 47.00 Grade 12 36.50 Adjust for move in - move out 0.00 Adjust per SB 0 Total Enrollment 164.50". Half students (.5) appear in the counts. Portsmouth's formula: Portsmouth money-buildings-and-governance.md district-tuition-contracts fact 2. Raw: raw/money/board/gsb-fy28-proposed-budget-book-2026-10.pdf (page 106)
+   - note: Draft table (read from the rendered page): "Tuition per Reg Ed student* $26,355.00" and "Total Enrollment 164.50". Report (text recognition): "FY28 Certified AREA Rate:$26,933 per pupil" and "up from the preliminary $26,355 estimate". The approved budget also cut $214,648.50 of Portsmouth High tuition (fact 6 of district-budget-and-cost); whether it used the certified rate was not found. Raw: raw/update-2026-12/sau50-superintendent-report-2026-12-ocr.txt; raw/money/board/gsb-fy28-proposed-budget-book-2026-10.pdf (page 106)
 2. Because Portsmouth had not set its 2026-27 rate in October 2026, Greenland's business administrator estimated the 2027-28 rate by adding 5% to the 2025-26 rate twice, noting the rate had risen an average of 4.97% a year in recent years; Portsmouth then set its 2026-27 AREA high school rate at $25,529, up 6.8% from $23,903 (derived).
    - citation: Greenland School Board, minutes of special session, October 27, 2026, p. 7; Portsmouth School Department tuition rate memo, October 30, 2026 (via town/Portsmouth/money-buildings-and-governance.md)
    - source: https://drive.google.com/file/d/1fT26c6hdaH6nCtCdsjJ4YLVWzq94DhDn/view
@@ -439,13 +446,13 @@ Part of the Greenland research (town/Greenland). Gathered November 21, 2026.
 - question_type: governance_money
 - description: School board elections and meetings, how residents and tuition towns can give input, and remote or recorded meetings
 
-1. The Greenland School Board has five members and holds its regular meetings at 6:00 p.m. at Greenland Central School, usually on a Monday in the third week; its scheduled dates through June 2027 are December 14, 2026 and January 11, February 15, March 15, April 19, May 17 and June 14, 2027.
-   - citation: Greenland School Board, draft minutes, November 16, 2026 (Future Planning Dates); FY27 Public Agendas folder
-   - source: https://drive.google.com/file/d/12lBUfyrCFQod5q8hyZqN5KA0DDcCemFG/view
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+1. The Greenland School Board has five members and holds its regular meetings at 6:00 p.m. at Greenland Central School; after meeting December 14, 2026 it listed January 11 and 12, February 15, March 15, April 19, May 17 and June 14, 2027, plus joint SAU 50 board meetings on March 24 (Greenland Central) and May 26 (New Castle).
+   - citation: Greenland School Board, draft minutes, December 14, 2026 (Future Planning Dates)
+   - source: https://drive.google.com/file/d/1vQkO_PPjc3bOsDnV06uLRPLzoDFSGBA-/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Greenland
-   - note: "Monday, December 14, 2026, at 6:00 pm, at Greenland Central School (second week) Monday, January 11, 2027, at 6:00 pm, at Greenland Central School (second week) Monday, February 15, 2027 ... Monday, March 15, 2027 ... Monday, April 19, 2027 ... Monday, May 17, 2027 ... Monday, June 14, 2027, at 6:00 pm, at Greenland Central School (second week)". 2026-27 meetings so far: August 10, September 21, October 19, November 16, with special meetings October 27 and November 12. Members (November 2026): Patrick Walsh (chair), John Balboni, Scot Hopps, Steve Krzyzanowski, Kathleen Reardon. Raw: raw/money/board/gsb-minutes-2026-11-16-draft.txt
+   - note: Read by text recognition from the scanned draft: "Monday, January 11, 2027 6:00 PM at Greenland Central School (The second week)" "Tuesday, January 12, 2027 6:00 PM at Greenland Central School" "Wednesday, March 24, 2027 6:00 PM at Greenland Central School (SAU 50 Jt. Board)" "Wednesday, May 26, 2027 6:00 PM at Maude H. Trefethen (SAU 50 Jt. Board)". Members (November 2026): Patrick Walsh (chair), John Balboni, Scot Hopps, Steve Krzyzanowski, Kathleen Reardon (raw/money/board/gsb-minutes-2026-11-16-draft.txt). The minutes also say two officer positions will be open. Raw: raw/update-2026-12/gsb-minutes-2026-12-14-draft-ocr.txt
 2. At Greenland School Board and SAU 50 Joint Board meetings, public comment is open to district residents (others only with the chair's permission), each speaker gets three minutes, and the board sets aside at least 30 minutes, generally in the first half of the meeting, under SAU 50 policy BEDH as printed on each agenda; special meetings in 2026-27 have listed a Google Meet link.
    - citation: Greenland School Board, draft minutes of special meeting, November 12, 2026, p. 3 ("SAU 50 Visitor Participation at Meetings")
    - source: https://drive.google.com/file/d/1jWFPTLzMu27oA_uV1ozxnQ89PbHCHh6t/view

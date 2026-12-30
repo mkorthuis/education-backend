@@ -186,6 +186,13 @@ Part of the Rumney research (town/Rumney). Gathered December 5, 2026.
    - review_by: 2027-12-05
    - place: district Rumney
    - note: Budget page text: "Rumney 2026-2027 Adopted Budget Rumney Warrant Articles Rumney School District Annual Report". Activities page text: "Administration of Federal Grant Funds Rangers 21st CCLC Information Rumney Rangers Program Family Handbook Operations Manual". The Grants page (https://res.pemibaker.org/for-families/grants) lists the Title I plans and ESSER documents, not the 21st CCLC grant. Raw: raw/money/res-activities-page.txt; raw/money/res-budget-information-page.txt
+18. Rumney's first 2027-28 school budget draft estimates a district appropriation of $3,721,736 against $3,651,329 for 2026-27, but a district assessment of $3,021,200, up $438,231 (16.97%), or $1.16 per $1,000 of assessed value, as fund balance falls from $316,610 to zero and adequacy aid from $398,240 to $323,176.
+   - citation: Rumney School District, 2027-2028 Budget Draft #1, revenue data
+   - source: https://drive.google.com/file/d/101yCGchzat_xL2iUYExi3eAhjpr-AduN/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Rumney
+   - note: Transcribed from image: "District Appropriation 3,651,329 3,721,736"; "District Assessment 2,582,969 3,021,200"; "Change in District Assessment (Percentage) 16.97%"; "Undesignated Fund Balance 316,610 0"; "Adequate Education Grant 398,240 323,176". A first draft that will change before the January 6, 2027 hearing. Raw: raw/update-2026-12/rumney-budget-2027-28-draft-1.txt
 
 ## district-tax-and-state-aid: School Taxes and State Aid
 

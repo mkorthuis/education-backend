@@ -340,13 +340,13 @@ Questions answered wholly by earlier files: 0 of 11. Earlier files supply the st
    - review_by: 2027-11-22
    - place: district Newfound Area
    - note: **Derived**: eligible ÷ enrollment from the site's tables. See table newfound_elementary_free_reduced_meal_share_2025_26. Jennie D. Blake School is in the Hill district and Bridgewater-Hebron Village School in the Pasquaney district, both near Newfound but not part of it. Raw copy: raw/elementary/derived/site-database-queries-2026-11-22.txt
-3. On the spring 2025 state tests, the Bristol school's grade 3–5 students scored 42% proficient or above in math and 43% in reading, while the New Hampton school's scored 44% in math and 69% in reading; the site's data has no 2026 test rows for either school, and the other nearby elementary schools' latest results are in the table.
+3. On the spring 2025 state tests, the Bristol school's grade 3–5 students scored 42% proficient or above in math and 43% in reading, while the New Hampton school's scored 44% in math and 69% in reading; the site's data has no 2026 test rows for either school, and on December 14, 2026 the board heard that spring 2026 results showed significant growth, with no school figures in the minutes.
    - citation: **Derived** from the site's database (assessment_school, all students, year 2025; 90–95 tested students at Bristol, 55–60 at New Hampton)
    - source: https://www.education.nh.gov/
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Newfound Area
-   - note: **Derived**: the site's "above proficient" figure for all tested grades combined. Small groups (the site suppresses counts under 10), different tested grades (Bridgewater-Hebron and Jennie D. Blake test grades 3–6; Danbury, Bristol and New Hampton grades 3–5) and a single year make the comparison rough (the library's comparing-small-schools explains this). See table newfound_elementary_state_test_proficiency. The district's Curriculum Administrator plans to present the spring 2026 state results to the Board on December 14, 2026. Raw copy: raw/elementary/derived/site-database-queries-2026-11-22.txt; raw/elementary/packets/school-board-packet-2026-11-09-reports-excerpt.txt
+   - note: **Derived**: the site's "above proficient" figure for all tested grades combined (table newfound_elementary_state_test_proficiency). The December 14 minutes (https://drive.google.com/file/d/1j4WRTIYF0KmihG3s_y2yMC_wzwMMQ79r/view) say "there has been significant growth in the assessments made by each school". Raw: raw/elementary/derived/site-database-queries-2026-11-22.txt; raw/update-2026-12/newfound-minutes-2026-12-14-excerpt.txt
 4. The district's Curriculum Administrator reported in September 2026 that U.S. News and World Report's 2026-2027 rankings put "Both Bristol and New Hampton ... in the top 18% of all NH elementary schools."
    - citation: Curriculum Administrator's report, September 2026 School Board packet ("Celebrating our Schools")
    - source: https://drive.google.com/file/d/1q7V52nGmxhoLE7wnyo4jrVv8p6e1Dr60/view

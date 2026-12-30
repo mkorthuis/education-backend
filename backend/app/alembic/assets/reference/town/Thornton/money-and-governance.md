@@ -150,6 +150,13 @@ Part of the Thornton research (town/Thornton). Gathered November 22, 2026.
    - review_by: 2027-11-22
    - place: district Thornton
    - note: Minutes text: "The Board viewed an NHSBA video regarding HB 1300 ... Dan Rossner used last year's tax calculation and budget to demonstrate the potential impact of a tax cap. Based on those figures, approximately $175,958 would have needed to be cut from the budget to meet the cap." The October 26, 2026 minutes record a further briefing on "the ramifications of HB1300 if accepted in March." The rule that a cap binds a district only if 60% of the voters in all the towns it serves approve is in library budget-hb-1300-school-tax-cap fact 4 (state-issues.md); the 60% test applied to these unofficial results is **derived**. Results are unofficial in the site's data. Raw: raw/money/minutes/tsd-board-min-2026-09-28.txt; raw/money/minutes/tsd-board-min-2026-10-26.txt; raw/money/site-data-thornton-2026-11-22.txt (query 8)
+13. Thornton's 2026 tax rate is $12.11 per $1,000 of assessed value: town $2.60, local schools $7.40, state education $0.97 and county $1.14, with an added $6.74 for properties in the Waterville Estates district; December bills were due December 18, 2026.
+   - citation: Town of Thornton, "2026 Property Tax Rate" sheet
+   - source: https://www.thorntonnh.gov/DocumentCenter/View/2199
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: town Thornton
+   - note: Text: "Local School = $7.40"; "TOTAL TAX RATE = $12.11"; "Waterville Estates District Tax Rate = $6.74"; "Due Date = December 18, 2026". Raw: raw/update-2026-12/thornton-2026-tax-rate.txt
 
 ## property-tax-bills-and-escrow: Property Tax Bills, Rate Setting and Mortgage Escrow
 
@@ -234,6 +241,13 @@ Part of the Thornton research (town/Thornton). Gathered November 22, 2026.
    - review_by: 2027-11-22
    - place: district Thornton
    - note: Page headings include "TSD Budgets", "Fiscal Year Ending 6/30 (Annual Financial Reports)", "TSD Capital Improvement Plan", "Budget Hearing Handouts (2026-2027)", "Energy Performance Plan" and "Building Committee". Some links did not work: the 2025-2026 budget file and the May 2025 SAU 48 business meeting would not download, and the "Enrollment History" handout and the November 17, 2025 agenda link back to the home page. Raw: raw/money/tcs-school-board-page.txt
+10. Thornton's second 2027-28 school budget draft (December 21, 2026) totals $6,801,463, down $15,693 (0.2%), but leaves out the SAU share (budgeted at $252,587 in 2026-27) and the newly agreed teachers' contract; its estimated district assessment is $6,163,269, up $212,273 (3.57%), or $0.21 per $1,000, and transportation rises from $374,601 to $477,380.
+   - citation: Thornton School District, 2027-2028 Budget Draft #2; School Board minutes, December 21, 2026
+   - source: https://drive.google.com/file/d/11Iup5hPCGye72ZCUXun_IlZFchpSD5pv/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Thornton
+   - note: Transcribed from image: "Grand Total | $6,520,126 | $6,448,860 | $6,239,270 | $6,817,156 | $6,801,463"; "2320 SAU Services 252,587"; "2700 Transportation 374,601 477,380"; "District Assessment $5,950,996 $6,163,269"; "Change in District Assessment (Percentage) 3.57%". Minutes (https://docs.google.com/document/d/1Ixzq7zkm-fcanc6v4LFJ2iYMUsKTmQ8k4ic0S8PFGfM/edit): "the draft does not include the SAU portion or the recently negotiated TEA Collective Bargaining Agreement". The hearing is February 9, 2027. Raw: raw/update-2026-12/thornton-budget-2027-28-draft-2.txt; raw/update-2026-12/thornton-board-minutes-2026-12-21.txt
 
 ## district-sau-governance: Sharing an SAU: Seats, Votes and Costs
 

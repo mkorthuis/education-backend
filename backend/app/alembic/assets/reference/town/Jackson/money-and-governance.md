@@ -203,20 +203,20 @@ Part of the Jackson research (town/Jackson). Gathered November 13, 2026.
    - review_by: 2027-11-13
    - place: district Jackson
    - note: Text: "It shows a reduction of $249,000 in special education tuition. It also includes reductions that Erin Messer proposed, which includes the PE position, the reduction of the reading specialist position to a stipend, and a reduction to the substitute line. These reductions total $39,949." These minutes are a draft whose approval was tabled (May 19 and June 30, 2026 minutes). The adopted budget shows "SALARIES, PHYS ED" going from $13,554 to $0. Raw: raw/money/finance-committee/fc-2026-01-13-draft.*
-22. For the 2027-28 budget, the Finance Committee's October 29, 2026 draft had an increase of about $93,000 before tuition and the SAU share were added; James Glazer suggested an increase of 3% or less would be "favorably received by the community."
-   - citation: Jackson Finance Committee Minutes (draft), October 29, 2026
-   - source: https://drive.google.com/file/d/1j2Q4GBFOX-PiBgXTL2LhM8gNQPyz2Z7M/view
-   - as_of: 2026-11-13
-   - review_by: 2027-11-13
+22. Jackson's second draft budget for 2027-28, reviewed by the school board on December 21, 2026, totals $3,856,677 in appropriations, $303,133 (7.29%) below 2026-27's $4,159,810, with an operating budget of $3,561,030 (down $315,120) and a SAU 9 share of $199,647; the draft is not adopted, and the district's budget hearing is set for February 4, 2027.
+   - citation: Jackson School Board minutes (draft), December 21, 2026, item 5.c and attached appropriation table
+   - source: https://drive.google.com/file/d/1JLVr5DNGzd2DD-SlwTXmtWNHAdwGTcci/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Jackson
-   - note: Text: "There is an increase of $93,000 without tuition and SAU ... James Glazer suggested that a budget with an increase of 3% or less would be favorably received by the community." Draft minutes. Raw: raw/money/finance-committee/fc-2026-10-29-draft.*
-23. Jackson's tuition trust fund held about $115,000 in October 2026; the business administrator recommended keeping about $100,000 and neither adding to nor spending from it for now, and the committee agreed to hold the balance "in light of the new contract situation."
-   - citation: Jackson Finance Committee Minutes (draft), October 29, 2026
-   - source: https://drive.google.com/file/d/1j2Q4GBFOX-PiBgXTL2LhM8gNQPyz2Z7M/view
-   - as_of: 2026-11-13
-   - review_by: 2027-11-13
+   - note: Draft minutes: "Tuition will be a large change this year. Conway's process is changing. The middle school tuition budget is reduced." Table: "Total Appropriation 4,073,978 $ 4,159,810 $ 3,856,677 $ (303,133) $ -7.29%"; "Budget Hearing - Thursday, February 4, 2027 at 6 p.m." The October 29 first draft was up about $93,000 before tuition and the SAU share: https://drive.google.com/file/d/1j2Q4GBFOX-PiBgXTL2LhM8gNQPyz2Z7M/view. Raw: raw/update-2026-12/sb-2026-12-21-draft.txt
+23. Jackson's tuition trust fund held about $115,000 in 2026; on December 9, 2026 the Finance Committee agreed not to add to or use it this year, and on December 21 the business administrator said it is available if the number of students rises.
+   - citation: Jackson Finance Committee minutes (draft), December 9, 2026; School Board minutes (draft), December 21, 2026
+   - source: https://drive.google.com/file/d/15hDqDdwMbKSDFpKe0lHNkGPKphTZ1lg-/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Jackson
-   - note: Text: "Mike Wade said there is approximately $115,000 in this fund. He recommended not putting money into the fund and not expending from it ... Melinda Foley-Marsello said in light of the new contract situation, they should hold the balance for now." Raw: raw/money/finance-committee/fc-2026-10-29-draft.*
+   - note: Finance Committee draft minutes: "They agreed not to add or use funds from the tuition trust fund this year." Board draft minutes, December 21 (https://drive.google.com/file/d/1JLVr5DNGzd2DD-SlwTXmtWNHAdwGTcci/view): "The Tuition Trust Fund ($115,000) is available if there is an increase in student population." Raw: raw/update-2026-12/finance-2026-12-09-draft.txt; raw/update-2026-12/sb-2026-12-21-draft.txt
 24. In June 2026 the Finance Committee recommended that Jackson keep its tuition for non-resident students at JGS at $10,000 a year, with special services billed separately, under an admission policy that considers capacity and the school community; the committee said extra students "benefit the school more than they cost the community."
    - citation: Jackson Finance Committee Minutes, June 30, 2026
    - source: https://drive.google.com/file/d/16JL7pw0R9GW6uFTggLMNx3DFwz3kRZn6/view
@@ -861,13 +861,13 @@ Part of the Jackson research (town/Jackson). Gathered November 13, 2026.
    - review_by: 2027-11-13
    - place: sau 9
    - note: 2021 text: "Total SAU9 Budget for District Apportionment $1,443,466 $1,521,649 $1,713,516 $1,709,804 $123,435" (actual 2018-19, actual 2019-20, adopted 2020-21, adopted 2021-22, Jackson's 7.22%); 2025 row "Jackson 809,929,414 37.62 11.75% 2.20% 6.98% $160,567 ... Total ... $2,301,622". Pages viewed. Raw: raw/money/annual-reports/ar-2021.* (p. 42), ar-2024.* (p. 36), ar-2025.* (p. 33), ar-2026.* (p. 35)
-4. In the October 2026 Finance Committee meeting, the SAU business administrator said the draft 2027-28 Jackson budget did not yet include the SAU apportionment because "HB 564 requires the SAU budget be voted on in each district as a separate warrant article," and that technology had been moved into the SAU budget.
-   - citation: Jackson Finance Committee Minutes (draft), October 29, 2026
-   - source: https://drive.google.com/file/d/1j2Q4GBFOX-PiBgXTL2LhM8gNQPyz2Z7M/view
-   - as_of: 2026-11-13
-   - review_by: 2027-11-13
+4. Because a 2026 law (HB 564) sends the SAU budget to voters as a separate warrant article, Jackson's 2027-28 draft budget keeps the SAU 9 share apart from the operating budget; the December 21, 2026 table shows that share at $199,647, up $8,987 (4.71%) from $190,660 in 2026-27.
+   - citation: Jackson School Board minutes (draft), December 21, 2026, attached appropriation table; Finance Committee minutes (draft), December 9, 2026
+   - source: https://drive.google.com/file/d/1JLVr5DNGzd2DD-SlwTXmtWNHAdwGTcci/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Jackson
-   - note: Text: "The draft also does not include the SAU apportionment, as HB 564 requires the SAU budget be voted on in each district as a separate warrant article ... Mike Wade said technology was moved to the SAU budget." The statewide change (RSA 194-C:9, IV as amended effective August 18, 2026; votes added across all districts) is library topic budget-sau-budget-vote. Raw: raw/money/finance-committee/fc-2026-10-29-draft.*
+   - note: Table: "SAU 9 167,543$ 190,660$ 199,647$ 8,987 $ 4.71%". Board draft minutes: "The warrant will look different this year because the SAU budget will be pulled out." Raw: raw/update-2026-12/sb-2026-12-21-draft.txt
 5. SAU 9's 2025-26 budget status report, attached to the September 10, 2026 SAU board minutes, shows a general fund adopted budget of $2,401,622, with $2,272,479.31 spent and $129,142.69 (5.37%) remaining at June 30, 2026.
    - citation: SAU 9 School Board Minutes (draft), September 10, 2026, attached "SAU Budget" report (Report # 17485)
    - source: https://drive.google.com/file/d/1fWEamAunCfXPawPZOjtKwQnRIraFeO2-/view

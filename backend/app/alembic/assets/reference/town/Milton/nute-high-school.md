@@ -324,6 +324,13 @@ Part of the Milton research (town/Milton). Gathered November 22, 2026.
    - review_by: 2027-11-22
    - place: district Milton
    - note: Text: "IMPACCT Academy is a program offered through Granite State Independent Living (GSIL) that can help students with IEPs, 504 plans, or documented disabilities graduate from high school. The program runs in the Fall and the Spring for 14-weeks and takes place during the school day. Throughout the program, students have the chance to learn about careers and post-secondary education options, develop employment skills, work in the community, and practice self-advocacy skills. In addition, students also have the opportunity to earn up to 5 high school credits"; "IMPACCT Academy also has a 4-week summer program that offers up to 2 high school credits ... Students must be at least 16 years old". Raw: raw/high/docs/nute-program-of-studies-2025-26.txt
+22. Nute's high school grades may move out of town after 2026-27: the Milton School Board voted to keep Nute High open through June 2027 and, on December 16, 2026, supported asking voters in March 2027 to send grades 9–12 to Prospect Mountain High School.
+   - citation: Milton School District posts on its live feed, December 3 and 17, 2026
+   - source: https://www.sau64.org/live-feed
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Milton
+   - note: "to keep Nute High School open for the remainder of the 2026-2027 school year"; "sending our grades 9-12 students to Prospect Mountain on the ballot in March". Raw: raw/update-2026-12/district-live-feed-2026-12.txt
 
 ## nute_honors_options_2025_26: Courses With an Honors Level in Nute's 2025-26 Program of Studies (derived)
 

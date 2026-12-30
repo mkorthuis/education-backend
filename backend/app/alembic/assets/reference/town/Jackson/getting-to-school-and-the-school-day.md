@@ -361,13 +361,13 @@ This file covers how Jackson students get to and from Jackson Grammar School (JG
    - review_by: 2027-11-13
    - place: district Jackson
    - note: Page text: "The Academy shall not be responsible for the daily transportation of Jackson students to and from the High School. Jackson shall be solely responsible for determining whether or not it wishes to provide transportation for students to and from Jackson and the Academy. However, if needed and agreed upon by both parties, the Academy shall work with the District to create a busing plan that complies with applicable safety regulations, and coordinates with the District's morning and afternoon Kennett High School buses to shuttle students from the Conway area to and from Fryeburg Academy. Should such a shuttle service be required, the cost shall not exceed $25,000 per annum for 14 students or fewer." Also: "Jackson students shall be afforded the same access to field trips and extracurricular transportation as is provided to all Academy day students." Transcribed from page 12 image (raw/school-day/sau9-contract-9-12-jackson-fryeburg-2027-p12.png); OCR raw/school-day/sau9-contract-9-12-jackson-fryeburg-2027.ocr.txt. For another file (P18.3).
-46. As of fall 2026, transportation for Jackson students going to Fryeburg Academy in 2027-28 had not been settled. In September 2026 the superintendent reported transportation was "still being worked on", and the finance committee had floated the idea of a smaller van.
-   - citation: Jackson School Board minutes, September 21, 2026
-   - source: https://drive.google.com/file/d/11JvT6m-M4OlGL4SP6Owh2wiC_51nb-u_/view
-   - as_of: 2026-11-13
-   - review_by: 2027-11-13
+46. As of December 21, 2026, transportation for Jackson students going to Fryeburg Academy in 2027-28 had not been settled; the superintendent said the district was still working on its logistics, and in September 2026 the finance committee had floated the idea of a smaller van.
+   - citation: Jackson School Board minutes (draft), December 21, 2026, item 6.g; minutes, September 21, 2026
+   - source: https://drive.google.com/file/d/1JLVr5DNGzd2DD-SlwTXmtWNHAdwGTcci/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Jackson
-   - note: Page text: "An idea about a smaller van for transport has been tossed around. Also do a poll of who is planning to go where in the fall." and "Transportation is still being worked on." In July 2026 the board said its transportation committee would "look at Conway students and their transportation to Fryeburg, and the possibility of us providing transportation for them at a cost, to defray our expenses" (raw/school-day/jackson-board-minutes-2026-07-20.txt). Raw copy: raw/school-day/jackson-board-minutes-2026-09-21.txt
+   - note: December 21 draft minutes: "They are working on logistics of transportation, special education." September 21 minutes (https://drive.google.com/file/d/11JvT6m-M4OlGL4SP6Owh2wiC_51nb-u_/view): "An idea about a smaller van for transport has been tossed around." Raw: raw/update-2026-12/sb-2026-12-21-draft.txt; raw/school-day/jackson-board-minutes-2026-09-21.txt
 47. In October 2026 the Jackson School Board's finance committee recommended gathering a year of information and experience before deciding on transportation for non-resident Fryeburg Academy students. A board member called it premature to decide on transporting Jackson 8th graders who might attend Fryeburg Academy, since Jackson has no 8th-grade contract with the academy.
    - citation: Jackson School Board draft minutes, October 19, 2026
    - source: https://drive.google.com/file/d/1B9DSqRrrnOyvR3lbMnycQaxBs8GBMxoH/view

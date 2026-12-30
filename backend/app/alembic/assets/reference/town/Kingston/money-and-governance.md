@@ -102,20 +102,20 @@ Part of the Kingston research (town/Kingston). Agent 4. Gathered 2026-11-21.
    - review_by: 2027-11-21
    - place: district Sanborn Regional
    - note: Transcribed from image. The posted file is the sample ballot with counts written in by hand; Newton's beside each oval and Kingston's in a right-margin column headed "KING". **Derived:** 675 + 654 = 1,329 yes; 488 + 708 = 1,196 no. Official district-wide totals were not found (Kingston's site refused automated requests). Raw: raw/money/srsd-2026-school-results-newton.txt; raw/money/images/srsd-2026-results-newton-p2.png
-5. Under a 2026 state law (HB 564), Sanborn, as a single-district SAU, will put its SAU central-office costs to voters as a separate warrant article starting with the 2027-28 budget, instead of inside one district budget; the November 2026 proposal shows $2,224,781 for the SAU and $39,746,518 for school programs and district operations.
-   - citation: Sanborn Regional School District, FY28 Budget Proposal and Review (November 4, 2026), slides 3 and 33
-   - source: https://drive.google.com/file/d/1ShwVBekP9xcZpDTZ6AA6rogxSU654W1g/view
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+5. Under a 2026 state law (HB 564), Sanborn, as a single-district SAU, will put its SAU central-office costs to voters as a separate warrant article starting with the 2027-28 budget, instead of inside one district budget; the board approved $2,066,121.27 for the SAU and $38,647,048.45 for the operating budget on December 16, 2026.
+   - citation: Sanborn joint School Board minutes, December 16, 2026; Budget Committee minutes, December 3, 2026
+   - source: https://drive.google.com/file/d/16pyxKn4h5I20FfEWK2hHsq0cDr-udzHc/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Sanborn Regional
-   - note: Slide 33: "HB 564 requires single-district SAUs, including Sanborn, to present a separate SAU budget for voter approval. FY28 Proposed Operating $39,746,518 School Programs and District Operations FY28 Proposed SAU $2,224,781 SAU Administration and Office Costs". Link from the November 4, 2026 Budget Committee minutes ("https://bit.ly/4z6GB3Z"). Statewide rule: library budget-sau-budget-vote 1–3. Raw: raw/money/srsd-fy28-budget-presentation-2026-11-04.txt (pages 3, 33)
-6. Sanborn's proposed 2027-28 SAU budget of $2,224,781 is 5.3% of the combined $41,971,299 proposal (derived); the district notes that this HB 564 SAU budget and the narrower central-office spending counted under the 6% SAU cap of RSA 32:5-i are not necessarily the same amount.
-   - citation: Sanborn Regional School District, FY28 Budget Proposal and Review (November 4, 2026), slides 31–33; HB 1300 Community Briefing (October 21, 2026), slides 8 and 13
-   - source: https://docs.google.com/presentation/d/e/2PACX-1vTbjC31G2l37K13UYo9TDuxfbtdiPkjODqH-uirHAIhhOcve4prmjqqGrG8iY-KzA/pub
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+   - note: Budget Committee minutes, December 3: "Proposed Operating Budget appropriation at $38,647,048.45"; the default it set was $38,896,770.53 and the SAU budget $2,066,121.27, each 6-0. December 16 minutes: "approximately $364,000 below the current adopted". Raw: raw/update-2026-12/sanborn-joint-2026-12-16.txt; raw/update-2026-12/sanborn-budget-committee-2026-12-03.txt Earlier note: Slide 33: "HB 564 requires single-district SAUs, including Sanborn, to present a separate SAU budget for voter approval. FY28 Proposed Operating $39,746,518 School Programs and District Operations FY28 Proposed SAU $2,224,781 SAU Administration and Office Costs". Link from the November 4, 2026 Budget Committee minutes ("https://bit.ly/4z6GB3Z"). Statewide rule: library budget-sau-budget-vote 1–3. Raw: raw/money/srsd-fy28-budget-presentation-2026-11-04.txt (pages 3, 33)
+6. Sanborn's 2027-28 SAU budget of $2,066,121.27 is about 5.1% of the combined $40,713,169.72 proposal (derived) and about 2.6% above 2026-27's $2,014,326.61; the district notes that this HB 564 SAU budget and the narrower central-office spending counted under the 6% SAU cap of RSA 32:5-i are not necessarily the same amount.
+   - citation: Sanborn joint School Board minutes, December 16, 2026; FY28 budget presentation, November 2026
+   - source: https://drive.google.com/file/d/16pyxKn4h5I20FfEWK2hHsq0cDr-udzHc/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Sanborn Regional
-   - note: **Derived:** 2,224,781 ÷ 41,971,299 = 5.30%. Briefing slide 8: "HB 564 governs adoption of the full SAU budget. HB 1300 limits the narrower category of costs defined as SAU central-office administration. The two figures are not necessarily the same". No district calculation of the 6% test was found. Raw: raw/money/srsd-fy28-budget-presentation-2026-11-04.txt; raw/money/srsd-hb1300-briefing-2026-10-21.txt (text from the slides' accessibility labels)
+   - note: Budget Committee minutes, December 3: "Proposed Operating Budget appropriation at $38,647,048.45"; the default it set was $38,896,770.53 and the SAU budget $2,066,121.27, each 6-0. December 16 minutes: "approximately $364,000 below the current adopted". December 16: "and the FY27 budget was $2,014, 326.61". Raw: raw/update-2026-12/sanborn-joint-2026-12-16.txt; raw/update-2026-12/sanborn-budget-committee-2026-12-03.txt Earlier note: **Derived:** 2,224,781 ÷ 41,971,299 = 5.30%. Briefing slide 8: "HB 564 governs adoption of the full SAU budget. HB 1300 limits the narrower category of costs defined as SAU central-office administration. The two figures are not necessarily the same". No district calculation of the 6% test was found. Raw: raw/money/srsd-fy28-budget-presentation-2026-11-04.txt; raw/money/srsd-hb1300-briefing-2026-10-21.txt (text from the slides' accessibility labels)
 7. Sanborn's SAU office at 51 Church Street, Kingston, is leased for $97,000 a year, including heat, electricity, water and snow removal, with 14 full-time staff; the lease ends in June 2027, and moving the office into a school building was estimated to need $250,000 of renovation, an idea under consideration but not for 2026-27.
    - citation: Sanborn Regional School District Budget Committee, Public Hearing for 2026-2027 Proposed Budget, minutes of January 15, 2026
    - source: https://docs.google.com/document/d/1s8Z6DoX4CccdJJ61JK7acO6elntXD_Mn/export?format=pdf
@@ -165,13 +165,13 @@ Part of the Kingston research (town/Kingston). Agent 4. Gathered 2026-11-21.
    - review_by: 2027-11-21
    - place: district Sanborn Regional
    - note: Text: "MOTION to Approve adjustments recommended to date by B.A. Mundy to the Payroll portion of the Default Budget ... Vote: ALL IN FAVOR."; "Discussion ensued on health insurance costs which are TBD. "1-time expenditures" questions will be explored with dept. heads on Nov. 12." Chair's notes: "FY 26-27 operating budget authorized = $41,028,910." Since August 12, 2026, a budget committee sets the default in SB2 places (library budget-default-budget 6). Raw: raw/money/minutes/bc-minutes-2026-10-15.txt
-5. Sanborn's preliminary 2027-28 budget, presented November 4, 2026, is a "continuing-service" proposal of $41,971,299 ($39,746,518 operating plus $2,224,781 SAU), $894,379 (2.18%) above the 2026-27 adopted $41,076,920; the calculated default is $41,994,754, $23,456 above the proposal, before any teachers' contract or building bond.
-   - citation: Sanborn Regional School District, FY28 Budget Proposal and Review (November 4, 2026), slides 30–32 and 41
-   - source: https://drive.google.com/file/d/1ShwVBekP9xcZpDTZ6AA6rogxSU654W1g/view
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+5. On December 16, 2026 the Sanborn Regional School Board approved its FY2028 proposed, SAU and default budgets: a $38,647,048.45 operating budget and $2,066,121.27 for the SAU (together $40,713,169.72, derived), about $364,000 below 2026-27's, with a default operating budget of $38,896,770.53; the November 4 preliminary proposal had been $41,971,299.
+   - citation: Sanborn Budget Committee minutes, December 3, 2026; joint School Board minutes, December 16, 2026
+   - source: https://drive.google.com/file/d/16pyxKn4h5I20FfEWK2hHsq0cDr-udzHc/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Sanborn Regional
-   - note: Slide 31: "FY28 Proposed is $894,379 above the FY27 Adopted Budget (2.18%)"; slide 30: default operating $39,769,404 and SAU $2,225,351, combined $41,994,754, "$917,834 above the FY27 Adopted Budget (2.23%)"; slide 32: "FY28 Proposed is $23,456 below the Default Budget." (subtraction gives $23,455). Slide 41: a teachers' contract and a building bond are separate, amounts "to be determined". Preliminary; the Budget Committee votes its budget and default by December 10, 2026 (budget calendar). Raw: raw/money/srsd-fy28-budget-presentation-2026-11-04.txt (pages 30–32, 41)
+   - note: Budget Committee minutes, December 3: "Proposed Operating Budget appropriation at $38,647,048.45"; the default it set was $38,896,770.53 and the SAU budget $2,066,121.27, each 6-0. December 16 minutes: "approximately $364,000 below the current adopted". Raw: raw/update-2026-12/sanborn-joint-2026-12-16.txt; raw/update-2026-12/sanborn-budget-committee-2026-12-03.txt; raw/update-2026-12/sanborn-board-2026-12-02.txt Earlier note: Slide 31: "FY28 Proposed is $894,379 above the FY27 Adopted Budget (2.18%)"; slide 30: default operating $39,769,404 and SAU $2,225,351, combined $41,994,754, "$917,834 above the FY27 Adopted Budget (2.23%)"; slide 32: "FY28 Proposed is $23,456 below the Default Budget." (subtraction gives $23,455). Slide 41: a teachers' contract and a building bond are separate, amounts "to be determined". Preliminary; the Budget Committee votes its budget and default by December 10, 2026 (budget calendar). Raw: raw/money/srsd-fy28-budget-presentation-2026-11-04.txt (pages 30–32, 41)
 6. In Sanborn's proposed 2027-28 budget, personnel salaries and benefits are $29,886,298 (71.2%), special education $5,089,713 (12.1%), SAU and district-wide costs $3,078,355 (7.3%), facilities $1,529,329 (3.6%), athletics, curriculum and technology $1,457,720 (3.5%) and school allocations $929,883 (2.2%).
    - citation: Sanborn Regional School District, FY28 Budget Proposal and Review (November 4, 2026), slide 34 ("Where the proposed spending goes")
    - source: https://drive.google.com/file/d/1ShwVBekP9xcZpDTZ6AA6rogxSU654W1g/view
@@ -179,13 +179,13 @@ Part of the Kingston research (town/Kingston). Agent 4. Gathered 2026-11-21.
    - review_by: 2027-11-21
    - place: district Sanborn Regional
    - note: Text: "Personnel – Salary and Benefits $29,886,298 (71.2%) Special Education $5,089,713 (12.1%) SAU / District-Wide $3,078,355 (7.3%) Facilities $1,529,329 (3.6%) School Allocations $929,883 (2.2%) Athletics / Curriculum / Technology $1,457,720 (3.5%)"; "Personnel is shown separately from school and department allocations." The categories sum to the $41,971,299 proposal. Classroom versus administrative spending by DOE-25 function is in the site's data (library measure-doe-25). Raw: raw/money/srsd-fy28-budget-presentation-2026-11-04.txt (page 34)
-7. Health insurance is the largest new pressure in Sanborn's 2027-28 budget: the proposal assumes a 19% SchoolCare increase, about $1.3 million, and the district put its health insurance out to bid (responses due November 5, 2026) without assuming savings.
-   - citation: Sanborn Regional School District, FY28 Budget Proposal and Review (November 4, 2026), slide 37
-   - source: https://drive.google.com/file/d/1ShwVBekP9xcZpDTZ6AA6rogxSU654W1g/view
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+7. Health insurance is the largest new pressure in Sanborn's 2027-28 budget: the November 2026 preliminary proposal assumed a 19% SchoolCare increase, about $1.3 million, and in December 2026 the business administrator gave the increase received from SchoolCare as 15.4%.
+   - citation: Sanborn FY28 budget presentation, November 2026; joint School Board minutes, December 16, 2026
+   - source: https://drive.google.com/file/d/16pyxKn4h5I20FfEWK2hHsq0cDr-udzHc/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Sanborn Regional
-   - note: Text: "19% Projected SchoolCare Increase in the Proposed Budget About $1.3 million Equals approximately in budgeted health/dental premiums The RFP closes November 5. We will review responses before determining next steps. Savings are not assumed." Raw: raw/money/srsd-fy28-budget-presentation-2026-11-04.txt (page 37)
+   - note: December 16 minutes: "was the 15.4% health insurance increase that we had received this year". Raw: raw/update-2026-12/sanborn-joint-2026-12-16.txt Earlier note: Text: "19% Projected SchoolCare Increase in the Proposed Budget About $1.3 million Equals approximately in budgeted health/dental premiums The RFP closes November 5. We will review responses before determining next steps. Savings are not assumed." Raw: raw/money/srsd-fy28-budget-presentation-2026-11-04.txt (page 37)
 8. Sanborn's cost per pupil rose 25.6% from 2021-22 to 2024-25, against 17.0% for the state average, and in 2024-25 was $27,192, $4,492 (19.8%) above the state's $22,700; the district gives $28,874 for 2025-26 from its own DOE-25 report.
    - citation: Sanborn Regional School District, FY28 Budget Proposal and Review (November 4, 2026), slides 12–13
    - source: https://drive.google.com/file/d/1ShwVBekP9xcZpDTZ6AA6rogxSU654W1g/view
@@ -221,6 +221,13 @@ Part of the Kingston research (town/Kingston). Agent 4. Gathered 2026-11-21.
    - review_by: 2027-11-21
    - place: district Sanborn Regional
    - note: September 10, 2026 (Chair's comment): "the SRSD 2025-26 unassigned ending balance (budget surplus) was $3,416,382, an 8.5% cushion for the $40.3 million budget that year. $742K of it was expended by School Board on needed facilities projects; the rest returned to taxpayers." December 4, 2025: "Ms. Mundy said $2.18 million was returned to taxpayers last year"; the interim superintendent said the large balance followed a budget "freeze" over possible legal costs. Statewide rules on keeping fund balance: library school-budget-overruns-and-reserves. Raw: raw/money/minutes/bc-minutes-2026-09-10.txt; raw/money/minutes/bc-minutes-2025-12-04.txt
+13. On December 16, 2026 the Sanborn Regional School Board ratified a three-year contract with the Sanborn Regional Education Association, the teachers' union, for July 1, 2027 to June 30, 2030, which still needs voters to approve its cost items.
+   - citation: Sanborn joint School Board minutes, December 16, 2026
+   - source: https://drive.google.com/file/d/16pyxKn4h5I20FfEWK2hHsq0cDr-udzHc/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Sanborn Regional
+   - note: Minutes: "the tentative three-year Collective Bargaining Agreement between the Sanborn" and "subject to voter approval". Raw: raw/update-2026-12/sanborn-joint-2026-12-16.txt
 
 ## district-tax-and-state-aid: Kingston's Share of Sanborn's Costs and Why School Taxes Rose
 
@@ -263,13 +270,13 @@ Part of the Kingston research (town/Kingston). Agent 4. Gathered 2026-11-21.
    - review_by: 2027-11-21
    - place: district Sanborn Regional
    - note: Text: "Mundy: We pay $30 million in local taxes and $2.5 million in SWEPT and get 2.6 million in adequacy, so if you take 2.5 from 32.6, that would be our property tax burden." Rounded figures in a spoken answer; exact adequacy and statewide tax amounts by town are in the site's data. Raw: raw/money/srsd-budcom-hearing-2026-01-15.txt
-6. Kingston and Newton voters adopted the RSA 32:5-i school tax cap together on November 3, 2026, so it first applies to Sanborn's 2027-28 budget, voted March 9, 2027; in November 2026 the district said the cap's effect on that budget could not yet be stated because state guidance and final revenues, including year-end fund balance and adequacy aid, would not be known until July or August 2027.
-   - citation: Sanborn Regional School District, FY28 Budget Proposal and Review (November 4, 2026), slide 36; Budget Committee minutes, November 4, 2026
-   - source: https://drive.google.com/file/d/1ShwVBekP9xcZpDTZ6AA6rogxSU654W1g/view
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+6. Kingston and Newton voters adopted the RSA 32:5-i school tax cap together on November 3, 2026, so it first applies to Sanborn's 2027-28 budget, voted March 9, 2027; on December 2, 2026 the business administrator said the revised draft was within about $158,000 of the projected cap, and the superintendent said a budget over the cap that did not get 60% of the vote would have to be cut back to it.
+   - citation: Sanborn School Board minutes, December 2, 2026
+   - source: https://drive.google.com/file/d/16OdnfKz3P24vydt7ikKpAgvtetSV7qEd/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Sanborn Regional
-   - note: Slide 36: "Voters approved the cap November 3. Its FY28 impact is not yet determined. Implementation guidance Awaiting direction from the Department of Education and Department of Revenue Administration Local levy calculation Depends on final revenues, including year-end fund balance and FY28 Adequacy Funding Final revenue timing July or potentially August 2027 ... A reliable FY28 cap impact cannot yet be stated." Minutes: "Measure 2 ... was successfully passed by Newton and Kingston voters by a combined vote total exceeding the minimum 60% needed." Vote counts are in the site's Question 2 data; statewide rule in library budget-hb-1300-school-tax-cap. Raw: raw/money/srsd-fy28-budget-presentation-2026-11-04.txt (page 36); raw/money/minutes/bc-minutes-2026-11-04.txt
+   - note: December 2 minutes: "were able to get" "within $158K of the cap and I am comfortable with that." "if we were to move ahead with a budget that" "was over the tax cap, not get 60%, we must cut that out of the budget." Raw: raw/update-2026-12/sanborn-board-2026-12-02.txt Earlier note: Slide 36: "Voters approved the cap November 3. Its FY28 impact is not yet determined. Implementation guidance Awaiting direction from the Department of Education and Department of Revenue Administration Local levy calculation Depends on final revenues, including year-end fund balance and FY28 Adequacy Funding Final revenue timing July or potentially August 2027 ... A reliable FY28 cap impact cannot yet be stated." Minutes: "Measure 2 ... was successfully passed by Newton and Kingston voters by a combined vote total exceeding the minimum 60% needed." Vote counts are in the site's Question 2 data; statewide rule in library budget-hb-1300-school-tax-cap. Raw: raw/money/srsd-fy28-budget-presentation-2026-11-04.txt (page 36); raw/money/minutes/bc-minutes-2026-11-04.txt
 7. Sanborn's own HB 1300 briefing explains that the cap limits growth in the district-wide property tax levy, not the total budget, the tax rate or any one bill; if the proposed budget needs more than the allowed levy plus other revenue, the district must raise other revenue, use available balances, change spending, possibly including school-based services, or ask voters to approve the excess by a 60% vote.
    - citation: Sanborn Regional School District, HB 1300 Community Briefing Presentation (October 21, 2026), slides 6, 10 and 11
    - source: https://docs.google.com/presentation/d/e/2PACX-1vTbjC31G2l37K13UYo9TDuxfbtdiPkjODqH-uirHAIhhOcve4prmjqqGrG8iY-KzA/pub
@@ -445,13 +452,13 @@ Part of the Kingston research (town/Kingston). Agent 4. Gathered 2026-11-21.
    - review_by: 2027-11-21
    - place: district Sanborn Regional
    - note: Calendar text: "Dec 2, 16Board Meetings ... Jan 6, 20Board Meetings ... Feb 3 Board Meeting & ... Feb 17 Board Meeting ... Mar 3, 17Board Meetings". Board page (November 8 copy): "Public comments will be limited to 3 minutes per speaker and a total of 20 minutes"; written comments to the superintendent "by the Wednesday prior to the Board meeting"; agendas "posted at the town libraries, town halls and Post Offices located in Kingston and Newton". The page's older line "first Wednesday of every month" is out of date. Minutes headers give www.youtube.com/c/srsdmeetingvideos. Raw: raw/money/minutes/sb-calendar-2026-27.txt; raw/money/sau17-school-board-2026-11-08.txt
-2. Sanborn's Budget Committee meets at 7:00 p.m. in the high school library; its next meetings were set for December 3, 2026 (budget and default budget), a possible joint meeting with the School Board on December 10, and January 7, 2027, and residents may speak for 3 minutes during public comment.
-   - citation: Sanborn Regional School District, Budget Calendar FY 2027-2028; School Board Calendar 2026-2027; Budget Committee Procedural Guidelines (amended September 4, 2025)
-   - source: https://drive.google.com/file/d/157xyrPIoF_IuIDkRYUo_SEjzFbHVgO9k/view
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+2. Sanborn's Budget Committee meets at 7:00 p.m. in the high school library; after its December 3 meeting and a joint meeting with the School Board on December 16, its next meeting was set for January 7, 2027, a bond hearing and the committee's budget public hearing for January 14 (6:00 and 7:00 p.m.), and residents may speak for 3 minutes during public comment.
+   - citation: Sanborn joint School Board and Budget Committee minutes, December 16, 2026
+   - source: https://drive.google.com/file/d/16pyxKn4h5I20FfEWK2hHsq0cDr-udzHc/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Sanborn Regional
-   - note: Transcribed from image: "December 3, 2026 Budget Committee meeting budget preparation for approval of budget and default budget. December 10, 2026 Tentative -- Joint meeting School Board and Budget Committee ... if needed."; "January 7, 2027 Budget Committee meeting – planning for public hearing." School Board calendar: "Dec 3 Budget Committee Mtg ... Jan 7 Budget Committee Mtg." The district's November 8 events list gave the December 3 meeting at 7:00 PM in the library. Guidelines: "Comments from the public should be directed to the committee and shall have a time limit of three (3) minutes" (https://docs.google.com/document/d/1vJxDM3gZKcA6VyW_1EpKpy-heKfXWquLFc_g-FfBGlg/export?format=txt; not saved). Raw: raw/money/budget-calendar-fy2028.txt; raw/money/images/budget-calendar-fy2028-p02.png; raw/money/minutes/sb-calendar-2026-27.txt
+   - note: December 16 minutes: "the date agreed on was Thursday, January 14th at 6:00 PM". Raw: raw/update-2026-12/sanborn-joint-2026-12-16.txt Earlier note: Transcribed from image: "December 3, 2026 Budget Committee meeting budget preparation for approval of budget and default budget. December 10, 2026 Tentative -- Joint meeting School Board and Budget Committee ... if needed."; "January 7, 2027 Budget Committee meeting – planning for public hearing." School Board calendar: "Dec 3 Budget Committee Mtg ... Jan 7 Budget Committee Mtg." The district's November 8 events list gave the December 3 meeting at 7:00 PM in the library. Guidelines: "Comments from the public should be directed to the committee and shall have a time limit of three (3) minutes" (https://docs.google.com/document/d/1vJxDM3gZKcA6VyW_1EpKpy-heKfXWquLFc_g-FfBGlg/export?format=txt; not saved). Raw: raw/money/budget-calendar-fy2028.txt; raw/money/images/budget-calendar-fy2028-p02.png; raw/money/minutes/sb-calendar-2026-27.txt
 3. For the 2027-28 budget, Sanborn's Budget Committee holds its public hearing on January 14, 2027 at 7:00 p.m. at the high school (snow date January 19), the deliberative session is February 3, 2027 at 7:00 p.m. in the high school auditorium, and ballot voting is March 9, 2027, 8:00 a.m. to 8:00 p.m., at Swasey Gymnasium in Kingston and the Newton Safety Complex.
    - citation: Sanborn Regional School District, Budget Calendar FY 2027-2028 (approved by the School Board)
    - source: https://drive.google.com/file/d/157xyrPIoF_IuIDkRYUo_SEjzFbHVgO9k/view

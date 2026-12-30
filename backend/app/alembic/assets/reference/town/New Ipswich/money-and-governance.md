@@ -343,13 +343,13 @@ Questions answered wholly by earlier files or the site's data: none (P10.3 is mo
    - review_by: 2027-11-22
    - place: district Mascenic Regional
    - note: Text: "Historically, we have been above market value in what the district contributes as a draw because our salaries have been below market. As we inch closer to market value, we also inch closer to market contributions for insurance." The teachers' contract sets the district's share of the Yellow with Choice plan at 88% from July 1, 2025, 87% from July 1, 2026 and 86% from July 1, 2027 (raw/money/mrsd-mea-2025-2028.txt, p. 15, transcribed from image). Raw: raw/money/mrsd-fy27-budget-faq.*
-20. The March 2027 ballot will again show a proposed and a default budget: under Mascenic's FY28 timeline the board finalizes its proposal by December 21, 2026, the budget, warrant and default budget must be posted by January 25, 2027, and voting is March 9, 2027.
-   - citation: Mascenic Regional School District, FY28 Budget Timeline
-   - source: https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/2060/Mrsd/b32c6dc3-d822-485e-9f13-19b90a2ba4a0/FY28-BudgetTimeline.docx.pdf?disposition=inline
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+20. The March 2027 ballot will again show a proposed and a default budget: Mascenic's board reviewed its final draft in December 2026, the budget, warrant and default budget must be posted by January 25, 2027, and voting is March 9, 2027.
+   - citation: Monadnock Ledger-Transcript, December 23, 2026; Mascenic FY28 Budget Timeline
+   - source: https://ledgertranscript.com/2026/12/23/mascenic-sau-budget-approved/
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Mascenic Regional
-   - note: Text: "Monday December 21, 2026-6:00pm: Draft 3/Final. Deadline for Board to vote/finalize FY28 proposed budget"; "Monday January 25, 2027-Last day to post warrant, budget and default budget as required by law (on or before last Monday in January)"; "Tuesday March 9, 2027-Voting Day". Library district-practices fact 82 (Mascenic) has the hearing, deliberative session and vote dates; this adds the other steps. Raw: raw/money/mrsd-fy28-timeline.*
+   - note: "If the proposed budgets failed, the adjusted and default budget would result in"; the dates are from the district timeline: https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/2060/Mrsd/b32c6dc3-d822-485e-9f13-19b90a2ba4a0/FY28-BudgetTimeline.docx.pdf?disposition=inline Raw: raw/update-2026-12/lt-mascenic-sau.txt
 21. Mascenic's own comparison divides each nearby district's 2025-26 approved operating budget by its October 1, 2025 enrollment: about $25,026 per student at Mascenic, $26,322 at Milford, $30,761 at Wilton-Lyndeborough, $31,049 at Jaffrey-Rindge and $33,428 at ConVal; the district notes this is "not from a DOE report."
    - citation: Mascenic FY27 Deliberative Session Presentation, slide 33; FY27 Proposed Budget FAQ, question 9
    - source: https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/2060/Mrsd/83668bdb-732b-4d25-ac88-755fdc399532/FY-27-Deliberative-Session-Presentation---Public.pdf?disposition=inline
@@ -364,6 +364,13 @@ Questions answered wholly by earlier files or the site's data: none (P10.3 is mo
    - review_by: 2027-11-22
    - place: district Mascenic Regional
    - note: Text: "MRSD ranks 45th out of 56 districts that provide all grade levels (K-12) for the Cost Per Pupil (CPP)"; "Comparing ourselves to districts that have similar enrollments, other districts spend on average $4,787 or 24% more per pupil than we do ○ Epping, $23,812 (871), Hopkinton $24,040 (936), Hillsborough Deering $26,314 (981)"; "Our CPP increased by $243 since last year whereas other districts saw increases ranging from $400 and as large as $3,000." The ranks are the district's own and were not checked; Epping and Hopkinton are not in Hillsborough County. Cost per pupil by district is in the site's data (FY2025: Mascenic $19,935, state $22,699). Raw: raw/money/mrsd-fy27-deliberative-presentation.*
+23. Mascenic's final draft 2027-28 operating budget, reviewed by the board in December 2026, is about $23.6 million, roughly level with the year before, plus a separate $1.29 million SAU budget; with much less state aid expected, the district estimated school taxes on a $350,000 home would rise about $715 a year in New Ipswich and $865 in Greenville if both pass, or $580 and $715 under the default and adjusted budgets.
+   - citation: Monadnock Ledger-Transcript, December 23, 2026
+   - source: https://ledgertranscript.com/2026/12/23/mascenic-sau-budget-approved/
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Mascenic Regional
+   - note: "which totals $23.6 million"; "by roughly $865 for Greenville residents and $715 for New Ipswich residents"; "$715 per year increase in Greenville and $580 in New Ipswich". News is the only source read. Raw: raw/update-2026-12/lt-mascenic-sau.txt
 
 ## district-classrooms-and-staff: Classrooms, Grade Groupings and Staff
 
@@ -567,13 +574,13 @@ Questions answered wholly by earlier files or the site's data: none (P10.3 is mo
    - review_by: 2027-11-22
    - place: district Mascenic Regional
    - note: FAQ: "[$12,582,479.00- $1,514,752.0] X (1.036 + ? [assume 0*])= $11,466,165"; "Our most recent estimate is that we would need to cut roughly 3 million dollars"; "scenarios include exploring the feasibility of tuitioning some students to other districts, closing school buildings, reducing staffing by more than 25 positions, eliminating extracurricular activities, and reducing the academic programming". October 19 minutes (https://drive.google.com/file/d/14oCx_59Z3R2rpl9itNVVkSXdkv_9Hqey/view): "the estimated budget reduction to meet the tax cap ($3,084,027)". The FAQ says 60% was needed "in each town"; the library (budget-hb-1300-school-tax-cap fact 4) says three-fifths of voters across all towns. Either way it fell short: site data shows New Ipswich 1,340–1,167 (53.5%), Greenville 348–348 (50.0%), district 52.7% (unofficial). The question returns in November 2028 (library fact 2). Raw: raw/money/mrsd-hb1300-faq.*, raw/money/minutes/mrsd-2026-10-19-minutes.*
-9. Mascenic's FY28 timeline sets a December 21, 2026 deadline for the board to finalize the 2027-28 proposed budget and vote its recommendations on each warrant article, preceded that day by a 5 p.m. public hearing on the SAU budget, and requires petitioned articles and negotiated contract costs to be final by January 12, 2027.
-   - citation: Mascenic FY28 Budget Timeline; ABC Orientation (September 2026), slide 15
-   - source: https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/2060/Mrsd/b32c6dc3-d822-485e-9f13-19b90a2ba4a0/FY28-BudgetTimeline.docx.pdf?disposition=inline
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+9. Mascenic held a public hearing on its SAU budget in December 2026 and sent that budget to the warrant unchanged; petitioned articles and negotiated contract costs must be final by January 12, 2027, and the hearing on the whole budget is January 11.
+   - citation: Monadnock Ledger-Transcript, December 23, 2026; Mascenic FY28 Budget Timeline
+   - source: https://ledgertranscript.com/2026/12/23/mascenic-sau-budget-approved/
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Mascenic Regional
-   - note: Timeline: "Monday December 21, 2026-6:00pm: Draft 3/Final. Deadline for Board to vote/finalize FY28 proposed budget. Board votes on each warrant article as their recommendation must be on the posted warrant per state law."; "Tuesday January 12, 2027-Last day for Petitioned Warrant Articles and negotiated cost items to be finalized". ABC orientation: "December 21st,5:00- Public Hearing on SAU Budget ● December 21st- 6:00- Board Approves final budget". Raw: raw/money/mrsd-fy28-timeline.*, raw/money/mrsd-abc-orientation.*
+   - note: "Following a brief public hearing with no public comment"; "The board forwarded the SAU budget to the warrant unchanged." Dates: https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/2060/Mrsd/b32c6dc3-d822-485e-9f13-19b90a2ba4a0/FY28-BudgetTimeline.docx.pdf?disposition=inline Raw: raw/update-2026-12/lt-mascenic-sau.txt
 10. Mascenic's 2026 ballot guide explained each article with what a yes and a no vote would mean; for example, a no on the operating budget meant "a default budget that is $23,431,429, with cuts needing to be made from the current programming."
    - citation: Mascenic, An Explanation of the Mascenic Regional School District Ballot (2026 Voting Mailer)
    - source: https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/2060/Mrsd/7ec619e5-2ba9-4ba9-b486-30fc12e1a4dd/2026-Voting-Mailer.pdf?disposition=inline

@@ -182,13 +182,13 @@ Part of the Bow research (town/Bow). Gathered November 21, 2026.
    - review_by: 2027-11-21
    - place: town Bow
    - note: Site values: 2023 local 16.60, ratio 62.50, local school tax effort 21,752,114; 2024 local 11.98, ratio 97.90, effort 23,508,575; 2025 local 12.58, ratio 84.16, effort 25,082,264. **Derived** reading: a ratio near 100% means assessments match sales prices, the usual result of a town-wide revaluation; Bow's own revaluation notice was not retrieved (town site errors). The library explains equalization (money-equalized-valuation). A rate change after a revaluation doesn't by itself mean a bill changed. Values read from the site's database, which was loaded from DRA's tax rate files (additional-data/raw/town/, see additional-data/town-figures.md); DRA's page itself blocks scripts.
-6. The tax year 2026 rate for Bow had not been set as of November 5, 2026: the Business Administrator reported in October that all school documents for rate setting were with the NH Department of Revenue Administration, and in November that the school documents "are in and awaiting final approval."
-   - citation: SAU 67 Business Administrator's reports to the Bow School Board, October 8 and November 5, 2026
-   - source: https://drive.google.com/file/d/1OdyE4k2bx8-JqWS-gVIOXiazBAc2TwPg/view
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+6. Bow's 2026 property tax rate is $21.43 per $1,000 of assessed value (the whole bill: town, schools, state and county); the tax collector said on December 10, 2026 that bills would be mailed December 16 and are due January 20, 2027.
+   - citation: Town of Bow, "Property Tax Update", posted December 10, 2026
+   - source: https://www.bownh.gov/CivicAlerts.aspx?AID=1120
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Bow
-   - note: November: "The tax rate in Bow, as of this writing, has not been set yet. The school district documents are in and awaiting final approval." October: "All the Bow School District documents required for tax rate setting purposes have been sent into the New Hampshire Department of Revenue Administration through their online portal ... Once the school and town forms are approved then a tax rate can be established for the Town of Bow." DRA's rate page blocks scripts and the Town of Bow site returned server errors, so a later setting date wasn't checked. Raw: raw/money/sb-packet-2026-11-p14-15-supt-ba-reports.txt; raw/money/sb-packet-2026-10-p10-ba-report-p24-25-athletics.txt
+   - note: "Tax bills are being mailed out on Wednesday December 16,2026. They are due on Wednesday January 20, 2027. The tax rate is $21.43 per $1,000 of the property assessed value." The notice does not split out the school portion. Raw: raw/update-2026-12/town-property-tax-update-2026-12-10.txt
 7. Bow's equalized property valuation, as used for SAU 67's cost split, rose 18% in a year, from $2,117,663,889 to $2,507,300,674, while Dunbarton's share of the two towns' combined valuation fell from 26.42% to 23.89%.
    - citation: SAU 67 FY2027-28 Proposed Budget narrative and Assessment page (SAU 67 Board packet, November 9, 2026)
    - source: https://drive.google.com/file/d/1fARZAvNFG0BwSscYAIZVHVabApxJGv96/view

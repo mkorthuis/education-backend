@@ -140,13 +140,13 @@ Part of the Lebanon research (town/Lebanon). Gathered November 21, 2026.
    - review_by: 2027-11-21
    - place: district Lebanon
    - note: Text: "For more than a decade, the Lebanon School District has provided supplemental tuition support to the charter school. Our current budget includes $100,000 for this purpose. For next year's budget, we are proposing a $30,000 reduction to this line. ... The state provides approximately $9,000 per student ($4,100 in adequacy aid plus an additional $4,900 charter school grant)." Whether the final budget kept the cut is not stated. Raw: raw/money/lsd-fy27-reduction-scenarios.txt
-12. SchoolCare, the health insurer for most Lebanon School District employees, raised rates between 0% and 11.5% a year from 2015-16 to 2025-26, then by an average of 19.6% for 2026-27; the district's health care spending rose from $4,845,559 in 2016 to $9,088,383 in 2025, and it budgeted a 20% increase for 2027-28.
-   - citation: Lebanon School District, 2027-28 Budget Process, Chapter 2: Review of CBAs, Knowns/Unknowns, Capital Improvement Plan (slide 6)
-   - source: https://docs.google.com/presentation/d/e/2PACX-1vTOlxvp3zZ5xBrFFr9WGuNSx8TVzamQ-CTqXFmkXqZAMtvez4WYERrft2G0CgUO2Q/pub
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+12. SchoolCare, the health insurer for most Lebanon School District employees, raised rates by an average of 19.6% for 2026-27, the district budgeted a 20% increase for 2027-28, and in November 2026 the district sued SchoolCare over a $1.03 million assessment it paid in 2025.
+   - citation: Lebanon School District budget presentation; Valley News, "Lebanon School District sues health benefits provider SchoolCare," November 23, 2026
+   - source: https://vnews.com/2026/11/23/lebanon-school-district-sues-schoolcare/
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Lebanon
-   - note: Slide text: "2015-2016: 1.7% ... 2019-2020: 0% 2020-2021: 0% ... 2024-2025: 8% 2025-2026: 8.9% 2026-2027: Average 19.6% increase Total Health Care Expenditure increase, FY16-FY26: $4,242,824 2016: $4,845,559 2025: $9,088,383 budgeted increase, 2027-2028: 20%". The October 15, 2026 letter says SchoolCare's 10-year average was 5.6%. Embedded on https://www.sau88.net/budget-documents. Raw: raw/money/budget-2027-28-chapter2-slides.html, .txt
+   - note: Valley News: "The Lebanon School District has filed a lawsuit against SchoolCare"; "SchoolCare asked Lebanon to pay a $1.03 million assessment in 2025". The rate history (0% to 11.5% a year from 2015-16 to 2025-26, health spending from $4,845,559 in 2016 to $9,088,383 in 2025, 19.6% for 2026-27) is from the district presentation (https://docs.google.com/presentation/d/e/2PACX-1vTOlxvp3zZ5xBrFFr9WGuNSx8TVzamQ-CTqXFmkXqZAMtvez4WYERrft2G0CgUO2Q/pub). Raw: raw/update-2026-12/vnews-2026-11-23-schoolcare-lawsuit.txt
 13. The Lebanon Education Association contract (teachers, counselors, librarians, nurses and other licensed staff) raises the salary schedule 3% in 2026-27 ($891,066) and 3% in 2027-28 ($885,208), not counting step increases; the support staff contract raises it 6.5% in 2026-27 and 3% in 2027-28; the administrators' and administrative assistants' contracts were in negotiation in fall 2026.
    - citation: Lebanon School District, 2027-28 Budget Process, Chapter 2 (slides 2–5)
    - source: https://docs.google.com/presentation/d/e/2PACX-1vTOlxvp3zZ5xBrFFr9WGuNSx8TVzamQ-CTqXFmkXqZAMtvez4WYERrft2G0CgUO2Q/pub
@@ -364,20 +364,20 @@ Part of the Lebanon research (town/Lebanon). Gathered November 21, 2026.
    - review_by: 2027-11-21
    - place: town Lebanon
    - note: News is the only source read; the council's agenda packet is on a meeting portal that did not load without a browser. Proposed formula quoted: "This year's base = (Last year's base) x (1 + CPI-avg) x (This year's population or attendance / Last year's population or attendance)." Hearing was set for Wednesday, November 18, 2026. Raw: raw/money/vnews-2026-11-16-tax-cap-amendment-hearing.html, .txt
-8. Lebanon's proposed 2027 city budget has a $47.25 million general fund (up 1.98%) and $91.88 million across all funds (up 5.95%), with an estimated municipal tax rate of $8.42 per $1,000, which the city calls a 3.3% increase from its estimated 2026 rate.
-   - citation: City of Lebanon, "Clarifying Key Facts About the Proposed 2027 City Budget," October 30, 2026
-   - source: https://lebanonnh.gov/CivicAlerts.aspx?AID=6576
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+8. The Lebanon City Council passed the 2027 city budget on December 16, 2026, with a $47,247,400 general fund (up 1.98%), more than $91 million across all funds (up 5.95%) and a municipal tax rate expected to be $8.42 per $1,000, up $0.27 (3.3%), or about $108 more on a $400,000 home.
+   - citation: Valley News, "Lebanon passes $91 million budget," December 17, 2026
+   - source: https://vnews.com/2026/12/17/lebanon-council-approves-2027-budget/
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: town Lebanon
-   - note: Text: "The proposed General Fund budget is $47.25 million, a 1.98% increase over the 2026 operating budget. Across all funds, the proposed budget totals $91.88 million ... The proposed municipal tax rate is estimated at $8.42 per $1,000". The 2026 municipal rate DRA set is $8.15 (district-tax-and-state-aid fact 1). Raw: raw/money/city-2027-budget-key-facts.txt
-9. Residents can comment on Lebanon's city budget at the City Council's November work sessions, at the council meeting on December 2, 2026, and at the public hearing on December 16, 2026 at the Lebanon Opera House, 51 N. Park Street; work sessions can also be joined remotely through LebanonNH.gov/LIVE.
-   - citation: City of Lebanon, "Review of Proposed 2027 City Budget," October 29, 2026
-   - source: https://lebanonnh.gov/CivicAlerts.aspx?AID=6569
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+   - note: News is the only source read for the vote. "The city council passed the 2027 municipal budget at its Wednesday meeting"; "The budget allocates $47,247,400 for the general fund and $44,633,690 to assigned funds"; "the municipal tax rate is expected to be $8.42 per $1,000 of assessed real estate value, an increase of $0.27, or 3.3%, from 2026." This is the city budget, not the school district budget. Raw: raw/update-2026-12/vnews-2026-12-17-lebanon-budget.txt
+9. Lebanon's City Council passed the 2027 city budget on December 16, 2026 after public comment, cutting $21,000 for fireworks, $40,000 from the Lebanon Outing Club allocation and half of a proposed assessing position, and adding $109,465 for paving.
+   - citation: Valley News, "Lebanon passes $91 million budget," December 17, 2026
+   - source: https://vnews.com/2026/12/17/lebanon-council-approves-2027-budget/
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: town Lebanon
-   - note: Text: "Public comment on the overall budget will be heard at the City Council meeting on December 2, 2026 in Council Chambers at City Hall, and the public hearing on the budget will be held on Wednesday, December 16, 2026, in the Lebanon Opera House". This is the city budget, not the school budget (see district-board-and-public-input). Raw: raw/money/city-2027-budget-review-schedule.html, .txt
+   - note: "the council cut $21,000 from the recreation department for fireworks and $40,000 from the proposed allocation for the Lebanon Outing Club"; "cut a proposed assessing specialist position from about $96,000 for full-time employment to about $48,000 for half-time employment"; "voted to increase the general fund by $109,465 for pavement improvements." Before the vote, residents could comment at the November work sessions and the December 2 and 16 meetings (https://lebanonnh.gov/CivicAlerts.aspx?AID=6569). Raw: raw/update-2026-12/vnews-2026-12-17-lebanon-budget.txt
 10. Lebanon votes on its city and school district elections by ward on the second Tuesday in March: Ward 1 at the SAU 88 building gym, 20 Seminary Hill, West Lebanon; Ward 2 at the United Methodist Church, 18 School Street; Ward 3 at City Hall council chambers, 51 North Park Street.
    - citation: Lebanon School District 2026 Warrant; School Board Candidate FAQ
    - source: https://drive.google.com/file/d/1JbzHANpPfr54emFod8RTTQPtc0Z9Q6X1/view
@@ -693,7 +693,7 @@ Part of the Lebanon research (town/Lebanon). Gathered November 21, 2026.
    - review_by: 2027-11-21
    - place: district Lebanon
    - note: October 14 draft: "3. Public Comment – None" and "10. Public Comment per Policy BEDH - None". Policy BEDH's text is on the Diligent portal, which did not render without a browser, so its rules (time limits, sign-in) were not read. Raw: raw/money/lsb-minutes-2026-10-14-draft.docx, .txt; raw/money/lsb-minutes-2026-09-23-final.txt
-5. For the 2027-28 Lebanon School District budget, residents can take part at the School Board budget workshop on Saturday, November 21, 2026 at 8 a.m. at Lebanon Middle School, regular board meetings, a public hearing on the SAU budget on December 16, 2026, and a public hearing on the full budget on January 13, 2027, before the deliberative session and the March 9, 2027 vote.
+5. For the 2027-28 Lebanon School District budget, after the November 21, 2026 board workshop and a public hearing on the SAU budget set for December 16, residents can take part at regular board meetings and a public hearing on the full budget on January 13, 2027, before the deliberative session and the March 9, 2027 vote.
    - citation: Lebanon School District, Budget Documents: 2027-28 (Budget Development Timeline and November 4, 2026 post)
    - source: https://www.sau88.net/budget-documents
    - as_of: 2026-11-21

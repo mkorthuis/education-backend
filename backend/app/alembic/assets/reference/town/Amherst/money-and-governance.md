@@ -103,13 +103,13 @@ Proposed new shared topic: `electioneering-by-public-employees` (kind rule, ques
    - review_by: 2027-11-21
    - place: district Amherst
    - note: Tuition lines FY24 actual $207,491.78 (middle) + $195,336.69 (elementary); FY25 actual $136,119.60 + $303,880.00. Transportation lines "SP. ED. TRANSPORTATION-MIDDLE" $120,000 → $230,000 and "SP. ED. TRANS - ELEM" $300,000 → $180,000. Sums are **derived**. Raw: raw/money/asd/fy27-asd-budget-sheet/18-Student_Services.txt; raw/money/asd/fy27-asd-budget-sheet/20-Transportation.txt
-7. The Amherst School District's second FY28 draft (November 19, 2026) proposes an operating budget of $34,697,327, 1.0% ($357,278) above FY27's $34,340,049, a figure that now leaves out the SAU 39 share and special articles; student services rise $112,874, 0.5 Clark-Wilkins and 3 middle school paraprofessional positions are cut, 2 Clark-Wilkins and 1 middle school teaching positions are left unfilled after retirements, and 2 custodians are added at Wilkins.
-   - citation: Amherst School District FY28 Budget Draft 2 Presentation (November 19, 2026), slides 3–5; FY28 Budget Draft 1 Presentation (October 22, 2026), slides 12–13 and 18
-   - source: https://drive.google.com/file/d/1mC_Q6Je1_WuN7IxKuMxEZJ4Zxn0gysK_/view
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+7. The Amherst School District's third FY28 draft (December 2026) proposes an operating budget of $34,439,620, 0.3% ($99,571) above FY27's $34,340,049 (both without the SAU 39 share and special articles), against a default budget of $34,182,352; it lowers the second draft's $34,697,327 by $257,707, mainly by cutting 2 more Clark and 1 more middle school paraprofessional, a middle school library assistant and a special education position, while adding back half a family and consumer science teacher.
+   - citation: Amherst School District FY28 Budget Draft 3 Presentation, slides 2, 3, 11 and 20; Draft 2 Presentation (November 19, 2026)
+   - source: https://drive.google.com/file/d/135S5YyhK93BsjEeFFgJAA3gOlg_kKjYU/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Amherst
-   - note: Draft 2: "FY28 Operating Budget $34,697,327 $ Change $357,278 % Change 1.0% *Excludes FY27 Special Warrant Articles"; "Increased 2 Custodians at Wilkins ◆ Decrease .5 CW and 3 AMS Paraprofessional positions ◆ CW 2 Classroom Teachers and AMS Classroom Teacher are not being filled due to retirements." Draft 1 default slide: "FY27 Voted Budget $38,315,994 Remove SAU Allocation ($2,085,360) Remove Special Warrant Articles ($1,890,585) $34,340,049". Draft 1 link: https://drive.google.com/file/d/13SMytnuHd2FNyQuIH-KtS7ikXPMqIsop/view. Next steps: public hearing January 11, 2027; deliberative session February 1, 2027; vote March 9, 2027. Raw: raw/money/asd/fy28-asd-draft2-presentation.txt; raw/money/asd/fy28-asd-draft1-presentation.txt
+   - note: "FY27 Operating Budget* $34,340,049 FY28 Operating Budget $34,439,620 $ Change $99,571 % Change 0.3%"; "Reduce 2 Clark and 1 AMS Para/Reduce AMS Library Assistant/Reduce Special Education position ($377,506)"; "Add back .50 FACS Teacher & increase I/D position .10 $69,522"; "TOTAL ($257,707)"; default $34,182,352 (slides 11 and 20). A draft: bond and budget hearing January 11, 2027, deliberative session February 1, vote March 9. Raw: raw/update-2026-12/asd-fy28-draft3-presentation.txt; raw/money/asd/fy28-asd-draft2-presentation.txt
 8. If the Amherst School District's FY27 budget had failed, the district listed $649,111 of "proposed items at risk" not covered by the default budget: non-contractual wages and benefits ($375,448), transportation ($162,056), facilities ($31,823), capital and miscellaneous ($26,030), administration ($24,052), curriculum ($15,355) and technology ($14,347); for FY25 it had said that if the budget failed it would have to fund some items, "such as bussing", by "reducing further in other areas".
    - citation: Amherst School District FY27 Public Hearing, January 13, 2026, slides 17–18; Amherst School District Voter Guide 2024 (FY25), Article 13
    - source: https://drive.google.com/file/d/1pymV3hXrMvVcM1p0AiN0OXMWyZxsKjW6/view
@@ -173,6 +173,13 @@ Proposed new shared topic: `electioneering-by-public-employees` (kind rule, ques
    - review_by: 2027-11-21
    - place: district Souhegan Cooperative
    - note: Voter guide: "Purchased Services $1,424,119 $1,861,195 ... Net Cost of Special Education $4,417,495 $4,620,067". The guide does not split purchased services; "which include outside placements and contracted services" describes the category in general. Draft 2: "Science Teacher retirement not filling position ◆ Reduced 1 Para position ... ◆ Spec Ed has an additional out of district placement"; "FY27 Operating Budget->FY28 Proposed Budget ($84,122) ... (0.4%)" (FY27 figure without the SAU apportionment). Draft 2 link: https://drive.google.com/file/d/1F61pUj_9jORMgXRtN2b5vND89Ud9nb4-/view. Raw: raw/money/scsd/fy27-scsd-voter-guide.txt; raw/money/scsd/fy28-scsd-draft2-presentation.txt
+17. The Souhegan Cooperative School District's third FY28 draft (December 2026) proposes an operating budget of $21,407,418, 0.4% ($79,640) below FY27's $21,487,058, against a default budget of $21,197,210, which would leave $210,208 of proposed spending at risk if voters rejected the proposal.
+   - citation: Souhegan Cooperative School District FY28 Budget Draft 3 Presentation, slides 4, 7, 9 and 12
+   - source: https://drive.google.com/file/d/159BuUjxrn3oY2KVfOcP4XxLHf7swvcWQ/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Souhegan Cooperative
+   - note: "Total $21,487,058 $21,407,418 Does not include Warrant Articles", "($79,640) % Change", "FY28 Default Calculation $21,197,210", "Total $210,208 1.0%". A draft: public hearing January 12, 2027 (snow date January 19), deliberative session February 3, vote March 9. Raw: raw/update-2026-12/scsd-fy28-draft3-presentation.txt
 
 ## district-tax-and-state-aid: School Taxes and State Aid
 
@@ -285,6 +292,13 @@ Proposed new shared topic: `electioneering-by-public-employees` (kind rule, ques
    - review_by: 2027-11-21
    - place: district Amherst
    - note: "What would be the revenue impact if this tuition formula was currently in place? About $158,700 less."; "One or two sections of 7th and 8th grade and one or two sections of unified arts would be eliminated. The budget reductions would not offset the total in lost revenue."; "Amherst could lose approximately $1.4-$1.5 million in revenue"; "the Mont Vernon community's efforts to explore keeping 7th- and 8th-grade students at the Village School". Mont Vernon students may join all middle school activities. Raw: raw/money/asd/fy27-asd-voter-guide.txt
+3. Amherst's and Souhegan's FY28 draft warrants each carry an article to approve a tuition agreement with the new Francestown Independent School District, so that Francestown students in grades 6–8 may attend Amherst Middle School and grades 9–12 Souhegan High from 2027-28, for July 1, 2027 to June 30, 2031, extendable to 2034; each depends on Francestown voters and any State Board of Education approval.
+   - citation: Amherst FY28 Budget Draft 3 Presentation, slide 30 (Article 21); Souhegan FY28 Budget Draft 3 Presentation, slide 21 (Article 9)
+   - source: https://drive.google.com/file/d/135S5YyhK93BsjEeFFgJAA3gOlg_kKjYU/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Amherst
+   - note: "Francestown students in grades 6–8 may attend Amherst Middle School beginning in the 2027–2028 school year", "Francestown students in grades 9–12 may attend Souhegan", "initial term beginning on July 1, 2027 and ending on June 30, 2031", "contingent on approval by Francestown Independent School District voters". Drafts; the agreement dates are still blank. Raw: raw/update-2026-12/asd-fy28-draft3-presentation.txt; raw/update-2026-12/scsd-fy28-draft3-presentation.txt
 
 ## district-facilities-and-capital: School Buildings, Repairs and Capital Funds
 
@@ -376,6 +390,13 @@ Proposed new shared topic: `electioneering-by-public-employees` (kind rule, ques
    - review_by: 2027-11-21
    - place: district Amherst
    - note: Row: "39 | 17 | Amherst | Renovation | Mont Vernon Village, Amherst Middle, Clark-Wilkins | 5678000 | 0.3 | 1703399.99 | 337162.8 | 83915.7 | 83915.7 | 83915.7". This is an older project begun before FY2013. For projects approved after July 1, 2013 the rate is 30% to 60% by a wealth-based factor (facts-terms-and-how-schools-work.md, money-school-building-aid fact 2); state funds are limited and Amherst is not on the FY2026 ranked list (state-issues.md, money-school-building-aid-2026-27 facts 1 and 5). Amherst's current rate sheet (building-aid-rates-and-factors-fy26.pdf) returned HTTP 403. Copied from the library's download (additional-data/raw/state-issues/money-school-building-aid-2026-27/). Raw: raw/money/state/building-aid-all-payments-7-1-25.txt
+13. Amherst's FY28 draft warrant lists a bond article for the Wilkins Elementary renovation and addition, shown in the December 2026 draft as $32,990,000, which needs a 3/5 ballot vote; the draft schedule sets the bond public hearing for January 11, 2027, the deliberative session for February 1 and district voting for March 9, 2027.
+   - citation: Amherst School District FY28 Budget Draft 3 Presentation, slides 18, 32 and 33
+   - source: https://drive.google.com/file/d/135S5YyhK93BsjEeFFgJAA3gOlg_kKjYU/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Amherst
+   - note: "Article 12-Bond Warrant Article" (amounts still blank in the article text), "3/5 ballot vote required"; summary table: "$32,990,000"; "1/11/27: Bond Public Hearing (6pm) and Budget and Warrant Articles Public Hearing (7pm)", "2/1/27: Deliberative Session", "3/9/27: District Voting". Raw: raw/update-2026-12/asd-fy28-draft3-presentation.txt
 
 ## town-community-profile: Population, Income and School-Age Children
 
@@ -432,13 +453,13 @@ Proposed new shared topic: `electioneering-by-public-employees` (kind rule, ques
    - review_by: 2027-11-21
    - place: sau 39
    - note: Folder list (2026-11-21): "AEA (Amherst School District) / ASSA (Amherst School District) / MVEA (Mont Vernon School District) / PPC (Souhegan Cooperative School District)". Ballot: "Collective Bargaining Agreement reached between the Amherst School Board and the Amherst Education Association". State rules: facts-terms-and-how-schools-work.md, budget-teacher-contracts facts 1–8; the SAU board sets SAU staff pay (gov-sau fact 4). Raw: raw/money/sau39/departments_human-resources.txt; raw/money/asd/fy27-asd-voter-guide.txt
-3. SAU 39's proposed FY28 central office budget is $3,691,137, 1.6% ($58,675) above FY27, and its cost would be split 57.97% to Amherst ($2,129,881), 10.38% to Mont Vernon ($381,385) and 31.66% to Souhegan ($1,163,141), using average daily membership and equalized property value; the SAU board holds its public hearing and vote on November 23, 2026.
-   - citation: SAU 39 FY28 Draft 2 Budget Presentation (October 29, 2026), slides 6 and 11; SAU 39 Legal Notice of Public Hearing, FY2028 Budget
-   - source: https://drive.google.com/file/d/1eh2wrkrxGFopS_cRCxHJRt8_I53KdeOu/view
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+3. SAU 39's FY28 central office budget of $3,691,137, 1.6% ($58,675) above FY27, would be split 57.97% to Amherst ($2,129,881), 10.38% to Mont Vernon ($381,385) and 31.66% to Souhegan ($1,163,141); the SAU board set its public hearing and vote for November 23, 2026, and the December draft warrants carry that figure as a separate article, with an adjusted budget of $3,604,552 if voters reject it.
+   - citation: SAU 39 Legal Notice of Public Hearing, FY2028 Budget; Amherst FY28 Budget Draft 3 Presentation, slide 19; SAU 39 FY28 Draft 2 Budget Presentation, slides 6 and 11
+   - source: https://drive.google.com/file/d/135S5YyhK93BsjEeFFgJAA3gOlg_kKjYU/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: sau 39
-   - note: Slide 11: "SAU Budget to be Apportioned $3,674,407 ... % 57.97% 10.38% 31.66% ... $2,129,881 $381,385 $1,163,141". Notice: "MONDAY, NOVEMBER 23, 2026, 6:00 PM SOUHEGAN HIGH SCHOOL ... for the purpose of voting final approval of the FY28 SAU #39 Budget as required by RSA 194-C:10"; FY27 voted shares: "Amherst* $2,085,360 ... Mont Vernon* $367,166 ... Souhegan Cooperative* $1,112,192". Draft 1's apportionment slide: "Based on ADM-A and Equalized Valuation". The shares are pending October membership data. Notice link: https://drive.google.com/file/d/1LenejdmmWHmZDv_S1cxYujoCM18lgjL8/view. Raw: raw/money/sau/fy28-sau-draft2-presentation-2026-10-29.txt; raw/money/sau/fy28-sau-budget-hearing-notice.txt
+   - note: Notice: "MONDAY, NOVEMBER 23, 2026, 6:00 PM SOUHEGAN HIGH SCHOOL". Draft 3 warrant: "adopt a school administrative unit budget of $3,691,137 for the forthcoming fiscal year in which $2,129,881 is assigned", "adjusted budget of $3,604,552". The shares are split by average daily membership and equalized property value (Draft 2 slides). Minutes of the November 23 vote were not read. Raw: raw/update-2026-12/asd-fy28-draft3-presentation.txt; raw/money/sau/fy28-sau-budget-hearing-notice.txt; raw/money/sau/fy28-sau-draft2-presentation-2026-10-29.txt
 4. SAU 39's FY28 draft budget sets out an "adjusted budget" of $3,604,552, the FY27 budget without raises, new positions or new services, as the fallback, and puts its central office spending at 4.3% of the three districts' combined proposed FY28 budgets ($66,828,138), under the 6% limit that would have applied had the SAU spending cap been adopted.
    - citation: SAU 39 FY28 Draft 2 Budget Presentation, slides 7–8; FY28 Draft 1, slide 16
    - source: https://drive.google.com/file/d/1eh2wrkrxGFopS_cRCxHJRt8_I53KdeOu/view
@@ -549,13 +570,13 @@ Proposed new shared topic: `electioneering-by-public-employees` (kind rule, ques
    - review_by: 2027-11-21
    - place: district Amherst
    - note: **Derived.** BLS figures are not re-gathered here; they are in the Manchester file (fact 37: "$16.99 for retail salespersons ... $23.78 for school bus drivers ... teaching assistants' median was $37,220 a year") and Nashua's district-budget-and-cost fact 20. Amherst is in Hillsborough County, inside that metro area. BLS reports occupations, not employers, so it can't show what any one employer pays. Whether wages keep people is not shown by these figures; the district and Ways & Means said in 2026 that the ASSA raises were needed for "attracting and retaining employees". Raw: raw/money/contracts/assa-cba-2026-2030.txt
-5. The Amherst School District cut 8 paraprofessional positions in its FY26 budget and 9 in FY27, and proposes 3.5 fewer for FY28, each time saying the cuts were based on student need, so the openings posted are not a full measure of staffing levels.
-   - citation: Amherst School District FY26 Deliberative Session minutes (February 3, 2025), p. 27; FY27 Public Hearing, slide 13; FY28 Budget Draft 2, slide 4
-   - source: https://drive.google.com/file/d/1pymV3hXrMvVcM1p0AiN0OXMWyZxsKjW6/view
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+5. The Amherst School District cut 8 paraprofessional positions in its FY26 budget and 9 in FY27, saying the cuts were based on student need, and its third FY28 draft (December 2026) would cut 6.5 more (derived), so the openings posted are not a full measure of staffing levels.
+   - citation: Amherst School District FY26 Deliberative Session minutes (February 3, 2025), p. 27; FY27 Public Hearing, slide 13; FY28 Budget Draft 2, slide 4; FY28 Budget Draft 3, slide 2
+   - source: https://drive.google.com/file/d/135S5YyhK93BsjEeFFgJAA3gOlg_kKjYU/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Amherst
-   - note: FY27: "Decrease 5 CW Paraprofessionals (based on student need) Decrease 4 AMS Paraprofessionals (based on student need)". FY28: "Decrease .5 CW and 3 AMS Paraprofessional positions". FY26 minutes: "special services, with 4 paraprofessionals being removed at CW and 4 more at AMS. This is based on a review of IEP's". Raw: raw/money/asd/fy27-asd-budget-hearing-2026-01-13.txt; raw/money/asd/fy28-asd-draft2-presentation.txt; raw/money/asd/fy26-asd-deliberative-minutes-2025-02-03.txt
+   - note: FY27: "Decrease 5 CW Paraprofessionals (based on student need) Decrease 4 AMS Paraprofessionals (based on student need)". FY28 Draft 2: "Decrease .5 CW and 3 AMS Paraprofessional positions". Draft 3, changes from Draft 2: "Reduce 2 Clark and 1 AMS Para". 6.5 is derived: 0.5 + 3 + 2 + 1. Raw: raw/money/asd/fy27-asd-budget-hearing-2026-01-13.txt; raw/money/asd/fy28-asd-draft2-presentation.txt; raw/update-2026-12/asd-fy28-draft3-presentation.txt
 
 ## district-meals: School Meals, Prices and Applications
 

@@ -210,6 +210,20 @@ Part of the Milford research (town/Milford). Gathered November 16, 2026.
     - review_by: 2027-11-16
     - place: district Milford
     - note: Page lists "Budget Documents and Reports for the 2026-2027 School Year: Manditory Report to Voters on School Expenses; FY27 Warrant Articles MS 26 & Default January 23, 2026; NESDEC 25 26 Enrollment Projections; FY27 Proposed Budget Book Revised 12 15 25" and sections back to "Budget Documents and Reports for the 2013-2014 School Year". Raw: raw/money/district-budget-documents-page.txt
+21. Milford's superintendent recommends an FY2028 budget of $53,006,141 in all, $171,757 (0.33%) more than FY27: $50,846,980 for the school district (default $51,443,258) and, as a separate article, $2,159,161 for the SAU (adjusted $2,085,497); new union contract costs, the Kenmore Stamp property, a career center equipment project and reserve deposits are not in it.
+   - citation: Milford School District, FY28 Proposed Budget Book (December 8, 2026), superintendent's letter
+   - source: https://4.files.edl.io/0ace/12/08/26/165054-12556520-6621-47af-b20a-5fe997faf679.pdf
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Milford
+   - note: "recommended overall budget of $53,006,141 for fiscal year 2028. This represents a 0.33% increase ($171,757)", "$50,846,980 with a default budget of $51,443,258", "SAU budget for fiscal year 2028 is $2,159,161 with an adjusted budget of $2,085,497". The book's list of what is left out names the MESSA agreement being negotiated, the Kenmore Stamp purchase, the CTE Upfitting Project and reserve fund contributions. A recommendation, not adopted. Raw: raw/update-2026-12/fy28-proposed-budget-book-excerpts.txt
+22. Milford's FY2028 proposed budget carries a 5.1% health insurance premium increase, after 35% in FY27, and proposes adding a high school electrical career teacher, a middle school physical education teacher and 0.4 of a speech pathologist, while reducing 0.67 of the video production teacher, 0.67 of the Latin teacher and one middle school grade-level teacher.
+   - citation: Milford School District, FY28 Proposed Budget Book (December 8, 2026), superintendent's letter and Table 3
+   - source: https://4.files.edl.io/0ace/12/08/26/165054-12556520-6621-47af-b20a-5fe997faf679.pdf
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Milford
+   - note: "experienced a 35% increase in health insurance premiums, we are encouraged by a significantly more manageable increase of 5.1%" (another page says 5.2%); Table 3: "MHS - CTE Electrical Teacher 1.0 Speech Pathologist .60 to 1.0 .40 MMS Physical Education 1.0", reductions "MHS - CTE Video Production Teacher .67 MHS Latin Teacher .67 MMS Grade Level Teacher 1.0". Proposed, not adopted. Raw: raw/update-2026-12/fy28-proposed-budget-book-excerpts.txt
 
 ## district-classrooms-and-staff: Classrooms, Grade Groupings and Staff
 
@@ -329,6 +343,13 @@ Part of the Milford research (town/Milford). Gathered November 16, 2026.
    - review_by: 2027-11-16
    - place: district Milford
    - note: Slide 19: "Adequacy revenue from the state to Milford have been declining in actual dollars." Slide 20: "Examples of where reductions could come from: Transportation for High School Students and Athletic programs; Full day to half-day Kindergarten; Class size increases - decrease in teaching and support staff positions; Extra-curricular programs including Athletics, Band, and Music; Maintenance and Facilities repair". These are the district's statements about a cap that was not adopted (fact 7). The site's adequacy aid data show Milford's total state aid by year. Linked from the district's TAX CAP HB 1300 page (raw/money/tax-cap-page.txt). Raw: raw/money/hb1300-presentation-2026-10.pdf/.txt; raw/money/sb-minutes-2026-10-19.txt The October 19, 2026 minutes are posted as a draft (on the November 16, 2026 agenda for approval).
+9. Milford's 2026 property tax rate is $18.95 per $1,000 of assessed value, of which the local school rate is $12.04 and the state education rate $1.03; bills were to be mailed November 30, 2026 and due December 30, and the district's draft estimate for FY2028 puts the local school rate at $12.57.
+   - citation: Town of Milford website, news notice; Milford School District, FY28 Proposed Budget Book (December 8, 2026), Table 11
+   - source: https://www.milford.nh.gov/
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: town Milford
+   - note: Town notice: "Milford's Tax Rate is $18.95. The Bills will be mailed out on November 30th with a Due Date of December 30th." Table 11 (draft): "Tax Rate (2026) $18.95 $12.04 $1.03" and "Local Tax Rate Estimate $ 12.04" for FY27, $12.57 estimated for FY28. Raw: raw/update-2026-12/town-tax-rate-2026.txt; raw/update-2026-12/fy28-proposed-budget-book-excerpts.txt
 
 ## district-sau-governance: Sharing an SAU: Seats, Votes and Costs
 
@@ -469,6 +490,13 @@ Part of the Milford research (town/Milford). Gathered November 16, 2026.
     - review_by: 2027-11-16
     - place: district Milford
     - note: Text: "a new heat exchanger would cost $12,500 and a new boiler would cost $16,500 ... the old one was over 10 years old ... a 180-gallon tank ... leaking. He said he decided to replace them both at the same time with a total cost of $30,000." "Ductwork cleaning at Heron Pond Elementary School: $24,000.00; Ductwork cleaning at Jacques Memorial Elementary School: $15,000.00; Paving at the Milford High School front parking area & sidewalks: $73,480.00"; "transfer $73,480 from the Homeless Transportation line to the Repair and Maintenance line." Raw: raw/money/sb-minutes-2026-03-16.txt
+16. For March 2027, Milford is considering separate articles to buy the former Kenmore Stamp property at 119 West Street for Project DRIVE and student support services, with a view to selling the Bales building, and a $2 million career and technical center upfitting project adding PowerSports and Electrical programs, with about $1.5 million expected from the state and about $500,000 local.
+   - citation: Milford School District, FY28 Proposed Budget Book (December 8, 2026), "Maintaining Our Facilities and Planning for the Future"
+   - source: https://4.files.edl.io/0ace/12/08/26/165054-12556520-6621-47af-b20a-5fe997faf679.pdf
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Milford
+   - note: "two significant facilities initiatives are under consideration for separate warrant articles in March 2027", "proposed $2 million CTE Upfitting Project", "anticipated $1.5 million contribution from the State of New Hampshire ... local share of approximately $500,000", "PowerSports and Electrical programs". Raw: raw/update-2026-12/fy28-proposed-budget-book-excerpts.txt
 
 ## district-board-and-public-input: School Board Meetings and Public Input
 

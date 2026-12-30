@@ -342,13 +342,13 @@ Part of the Winchester research (town/Winchester). Gathered November 22, 2026; u
    - review_by: 2027-11-22
    - place: district Winchester
    - note: **Derived** from DOE-25 revenue lines (all funds, transfers left out): local "Current Appropriation 4935028.00" plus $45,995 of other local revenue; state "Adequacy Aid Grant 4370028.12," "Statewide Enhanced Education Tax 504159.00," "Special Education Aid 105075.85," "Other State Aid 20562.85," "Child Nutrition 3440.83"; federal Title I $319,270, other ESEA $74,002, child nutrition $219,523, disabilities $210,601, Medicaid $463, "Emergency Relief (ESSER) Grant 736615.44." Total $11,544,765. The audit's general fund budget showed $5,030,140 of state revenue budgeted and $4,999,826 received. Adequacy aid by component and year is in the site's data. Raw: raw/money/site-data/winchester-doe25-revenue-fy2025.csv; raw/money/district/fy2025-audited-financial-statements.txt (Exhibit 7)
-5. Winchester voters approved Question 2, the school tax cap and SAU spending cap, 839 to 547 (60.5%, **derived**) on November 3, 2026, above the three-fifths needed; in September 2026 the superintendent told the selectboard the cap "would put a restraint on the school," and the school board held a livestreamed public forum on it on October 24, 2026.
-   - citation: Official Tally Report, General Election, November 3, 2026, Winchester; Selectmen meeting minutes, September 16 and October 28, 2026; Winchester School Board minutes, October 7, 2026
+5. Winchester voters approved Question 2, the school tax cap and SAU spending cap, 839 to 547 (60.5%, **derived**) on November 3, 2026, above the three-fifths needed, and a recount announced on November 18 did not change the result.
+   - citation: Official Tally Report, General Election, November 3, 2026, Winchester; Selectmen meeting minutes, November 18, 2026
    - source: https://winchester-nh.gov/DocumentCenter/View/3782/Nov-3-2026-Election-Results
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Winchester
-   - note: Tally (transcribed from image; the report heads it "Constitutional Amendment Question 2"; the ballot's Question 2 text is the tax cap, "Adoption requires a three-fifths (3/5) majority vote"): "Yes 839 ... No 547." **Derived:** 839 ÷ 1,386 = 60.5%, matching the site's unofficial figure. September 16: "HB1300 (tax cap) would put a restraint on the school ... There are ways to override the tax cap, but it would have to have 60% voter approval." October 7 board minutes: the chair said the cap "limits the revenue received from the Town to fund the budget." October 28: a resident said the forum "can be found on Town Hall Streams since it was livestreamed." How the cap works: library `budget-hb-1300-school-tax-cap` 4–10. Raw: raw/money/elections/winchester-2026-11-03-results-transcribed.txt (.pdf); raw/money/elections/winchester-2026-11-03-ballot.txt; raw/money/selectboard/bos-minutes-2026-09-16-redacted.txt; raw/money/selectboard/bos-minutes-2026-10-28.txt; raw/money/district/wsb-2026-10-07-minutes.txt
+   - note: Tally (transcribed from image): "Yes 839 ... No 547." November 18 minutes (scanned, read by OCR): "had been recounted with no" change "in the results. It had still passed." **Derived:** 839 ÷ 1,386 = 60.5%. Raw: raw/money/elections/winchester-2026-11-03-results-transcribed.txt; raw/update-2026-12/selectmen-minutes-2026-11-18-excerpt.txt
 6. On October 7, 2026 Winchester's business administrator told the school board that "the biggest issue now is adequacy aid," and the superintendent's report projected tuition costs rising 9.5% "due to the loss of adequacy funding across the state."
    - citation: Winchester School Board minutes, October 7, 2026 (Board Chair Comment and Superintendent's Report)
    - source: https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/163/District/54bd9c9a-b554-47ba-8c0a-170503bee0ae/WSD-10-7-2026.docx.pdf
@@ -363,13 +363,13 @@ Part of the Winchester research (town/Winchester). Gathered November 22, 2026; u
    - review_by: 2027-11-22
    - place: town Winchester
    - note: Ballot: "New Hampshire thrives when state funding fairly supports local communities. Therefore, the residents of Winchester NH, are asked: Do we call on the New Hampshire Legislature to protect local taxpayers by ensuring adequate state revenues for essential services, and by avoiding policies that shift costs onto local property taxpayers? Be it further resolved that the Winchester Select Board shall send the results of this vote to the Governor and all members of the General Court ... Inserted by Petition ... No Recommendation by the Board of Selectmen." Tally (transcribed from image): "Yes 441 ... No 191" (69.8%, **derived**). January 14: the town administrator said that "per legal" the result would be sent "in a letter to the Governor"; a speaker said the wording was written with residents of "68 towns." The state funding debate: library `money-rand-case`, `money-hb-1815-adequacy-definition`, `money-school-revenue-by-source-trend`. Raw: raw/money/elections/winchester-2026-03-10-town-ballot.txt (.pdf); raw/money/elections/winchester-2026-03-10-results-transcribed.txt; raw/money/budget-committee/bc-bos-minutes-2026-01-14.txt
-8. Winchester's tax rate for 2026 had not been set when NH DRA listed its completed 2026 rates as of October 30, 2026; Winchester's selectboard approved the auditors' MS-535 report for DRA on November 4, 2026, a document the minutes say is "for setting the tax rate," and the town says second-issue bills are mailed in November and due in December.
-   - citation: NH DRA, "Completed Public Tax Rates (As of October 30, 2026)"; Winchester Selectmen meeting minutes, November 4, 2026; Town of Winchester, Important Dates for Taxpayers
-   - source: https://www.revenue.nh.gov/sites/g/files/ehbemt736/files/documents/2026-municipal-tax-rates.pdf
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+8. Winchester's Selectboard voted 5-0 on November 24, 2026 to approve a 2026 property tax rate of $17.59 per $1,000 of assessed value, $2.08 less than 2025's $19.67.
+   - citation: Winchester Selectmen meeting minutes, November 24, 2026
+   - source: https://winchester-nh.gov/AgendaCenter/ViewFile/Minutes/_11242026-397
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: town Winchester
-   - note: The DRA list (library copy additional-data/raw/town/dra/2026-municipal-tax-rates.pdf) has no Winchester row. Minutes: "Selectman Croteau made a motion to approve MS535 from the auditors for the DRA ... This document is for setting the tax rate." Town page: "November Second Issue tax bills are mailed out. Current year tax rate is set by the NH Department of Revenue. December Second Issue tax bills are due." In November 2025 the business administrator said the town had asked the school to wait for its November and December payments until January. Winchester's 2025 rate was set December 2, 2025 (site data). How rates are set: library `property-tax-bills-and-escrow`. Raw: raw/money/site-data/dra-2026-completed-tax-rates-as-of-2026-10-30.txt; raw/money/selectboard/bos-minutes-2026-11-04.txt (.pdf); raw/money/town/important-dates-for-taxpayers.txt (.html); raw/money/district/wsb-2025-11-13-minutes.txt
+   - note: Scanned minutes, read by OCR: "rate is $19.67 and $17.59 is recommended which is $2.08 less than last year." and "Selectman Marsh made a motion to approve the tax rate of $17.59." Raw: raw/update-2026-12/selectmen-minutes-2026-11-24.txt
 
 ## district-facilities-and-capital: Winchester School's Gym, Roofs, Building Reserve and Bonds
 
@@ -475,13 +475,13 @@ Part of the Winchester research (town/Winchester). Gathered November 22, 2026; u
    - review_by: 2027-11-22
    - place: district Winchester
    - note: October 7: "11/4 – Board/Budget 11/12 – Budget Review 11/19 – Budget Review 12/2 – Board/Budget. The Board will provide the completed budget to the Budget Committee on 12/3 or 12/4. The Board will meet with the Budget Committee on 12/8 and 12/15." Notice: "the Winchester School Board will hold a Public Hearing on December 2, 2026, at 5:30 PM located in the Winchester School Library to review the 2027-2028 School Administrative Unit (SAU) preliminary budget ... For more information, please contact the School District Office at 603-239-8061 ext 7." Budget committee agendas: "Tuesday, December 8, 2026 6pm @ Winchester School ... New Business – School Budget" (raw/money/budget-committee/bc-agenda-2026-12-08.txt, -12-15.txt). In 2026 the school deliberative session was January 31 at 1 p.m. and the vote March 10, both at the Town Hall (deliberative minutes). Raw: raw/money/district/wsb-2026-10-07-minutes.txt; raw/money/district/sau94-fy2028-budget-hearing-notice.txt (.pdf)
-6. Because Winchester votes by official ballot (SB2), its 2027 school deliberative session must fall between Saturday, January 30 and Saturday, February 6, 2027, the ballot vote is Tuesday, March 9, 2027, and the budget hearing must be held by January 19, 2027 (**derived**); the district had not posted these dates in documents reached by November 22, 2026.
-   - citation: Library `budget-official-ballot-sb2` 2–3 (RSA 40:13 and RSA 197)
-   - source: https://gc.nh.gov/rsa/html/III/40/40-13.htm
-   - as_of: 2026-11-22
+6. Winchester's 2027 school deliberative session must fall between January 30 and February 6, 2027, the ballot vote is March 9 and the budget hearing must be held by January 19 (**derived**); the town's own reminders to its Budget Committee list a public hearing on warrant articles on January 14, January 12 as the last day for petitioned articles and a deliberative session on January 30 (snow date February 6), without saying whether that session covers the school district.
+   - citation: Library `budget-official-ballot-sb2` 2–3 (RSA 40:13); Winchester Budget Committee minutes, November 21, 2026
+   - source: https://winchester-nh.gov/AgendaCenter/ViewFile/Minutes/_11212026-378
+   - as_of: 2026-12-30
    - review_by: 2027-08-15
    - place: district Winchester
-   - note: **Derived:** the last Monday in January 2027 is January 25, so the first and second Saturdays after it are January 30 and February 6; the second Tuesday in March is March 9; the third Tuesday in January is January 19. Monadnock Regional's dates were figured the same way (Swanzey `district-board-and-public-input` 7, town/Swanzey/money-and-governance.md). Under the tax cap the budget must also fit the cap (district-tax-and-state-aid 5).
+   - note: Scanned minutes, read by OCR: "is the last day for petition warrant articles to be submitted", "Public Hearing for Warrant Articles" and "Deliberative Session (2/6/27 Snow Date)". The minutes misprint the year of the January 12 and 14 dates in places. **Derived** window: the first and second Saturdays after the last Monday in January 2027 are January 30 and February 6 (https://gc.nh.gov/rsa/html/III/40/40-13.htm). Raw: raw/update-2026-12/budget-committee-minutes-2026-11-21-excerpt.txt
 7. The Town of Winchester livestreams and posts town meetings on Town Hall Streams, including the budget committee's school sessions, the 2026 town deliberative session and school forums such as the April 2025 hearing and deliberative session on the Hinsdale agreement and the October 24, 2026 HB 1300 information session.
    - citation: Town Hall Streams, Winchester, NH (event list, April 2024 to November 2026)
    - source: https://www.townhallstreams.com/towns/winchester_nh

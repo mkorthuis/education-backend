@@ -177,20 +177,20 @@ Part of the Lee research (town/Lee). Gathered November 21, 2026.
    - review_by: 2027-11-21
    - place: district Oyster River Coop
    - note: Slide 19: "Health Insurance $ 210,000 IT Upgrades $ 172,210 Curriculum $ 201,200 Transportation $ 139,340 Special Education Related Services $ 430,000 Capital Account Increase Novo Architect Recommendation for Facilities $ 417,000 Separate Warrant Articles Guild Agreement (Year 1of 3) $1,141,204 Mast Way/Moharimet Facilities Expansion $ 530,922". Slide 25: "If the proposed FY26 Budget Fails ~ The Default Budget will be $523,096 less". Trifold: "Total 51,316,490 54,555,198 56,002,463 1,447,265 2.65%". All passed in March 2025 (2026 annual report p. 23). Raw: raw/money/orcsd-fy26-public-budget-hearing-2025-01-15.txt; raw/money/orcsd-budget-trifold-2025.txt
-9. On November 12, 2026, Oyster River's finance committee discussed an initial target increase of 4.5% to 5% for the FY28 (2027-28) budget, against a first draft about 8.6% over FY27; the interim superintendent was to lead talks with administrators on meeting the target, with updates at the November 23 budget workshop, and the committee discussed a 5-year bond for the high school field.
-   - citation: ORCSD School Board Finance Committee, Meeting Minutes, November 12, 2026 (preliminary)
-   - source: https://www.orcsd.org/school-board/files/documents/2026-2027%20SB%20Meetings/2026-2027%20Finance%20Committee/11%2012%2026%20Finance%20Committee/11%2012%2026%20Finance%20Mtg.%20Minutes.pdf
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+9. Before Oyster River's board approved its FY28 budget on December 16, 2026, its finance committee estimated that under the proposed budget local school tax assessments would rise 14.2% in Lee and 6.4% in Madbury and fall 0.85% in Durham, mainly from changes in apportionment (each town's share) and state adequacy grants, with Lee's adequacy aid expected to fall about $370,000 (12%); the figures could differ slightly from the approved ones and leave out unsettled contracts.
+   - citation: ORCSD School Board, Regular Meeting Minutes, December 16, 2026 (draft) (Finance Committee Report)
+   - source: https://www.orcsd.org/school-board/files/documents/2026-2027%20SB%20Meetings/12%2016%2026%20Regular%20Meeting/12%2016%2026%20Regular%20Meeting%20Minutes.pdf
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Oyster River Coop
-   - note: Text: "Target Increase & Procedure o Discussed a target percentage of 4.5-5% initially. o Suzanne will lead discussions with the administrative team on meeting that target. o Updates from the administrative team will be reviewed at the next budget workshop. • Facilities & Capital o Bonding for field ... The committee discussed a 5-year bond for the field." The minutes also mention reviewing substitute costs and where building-level lines belong. The 8.6% draft and the board's November 4 benchmarks (4.2% to 8.6%) are in Durham money-and-governance.md district-budget-and-cost 10 and 15. The board sets its budget December 2, 2026 (Durham money-and-governance.md district-board-and-public-input 9). The minutes are marked "Preliminary". Raw: raw/money/orcsd-finance-committee-minutes-2026-11-12.pdf, .txt
-10. In Oyster River's first FY28 draft (October 28, 2026), the default budget of $62,194,472 is $1,253,980 above the FY27 adopted general fund of $60,940,492, and the full draft of $66,201,619 is $5,261,127 above it; if voters reject the March 2027 operating budget article, the default budget takes effect.
-    - citation: ORCSD, FY2028 Proposed Budget – October 28, 2026 Workshop Materials (general fund summary)
-    - source: https://www.orcsd.org/departments/business-office/files/documents/FY28%20Proposed%20Budget/FY2028%20Proposed%20Budget%20-10.28.2026%20Workshop%20Materials.pdf
-    - as_of: 2026-11-21
-    - review_by: 2027-11-21
+   - note: "Based on the proposed budget, estimated local tax assessment changes are a decrease of 0.85% for Durham, an increase of 14.2% for Lee, and an increase of 6.4% for Madbury." "State adequacy funding is expected to increase approximately $270,000 (16%) for Durham, decrease approximately $370,000 (12%) for Lee, and decrease approximately $4,500 (0.4%) for Madbury." "could differ slightly from the updated numbers presented later in the budget discussion." Raw: raw/update-2026-12/orcsd-minutes-2026-12-16.txt
+10. Oyster River's draft 2027 warrant asks voters for a $63,636,361 operating budget, with a default budget of $62,422,222 that takes effect if the article fails; the finance committee estimated on December 16, 2026 that cutting the proposal to the default level would take about $1,243,287 in reductions, and the board approved the proposed budget 6–0.
+    - citation: ORCSD, draft 2027 School Warrant, in the School Board packet for January 6, 2027; ORCSD School Board, Regular Meeting Minutes, December 16, 2026 (draft)
+    - source: https://www.orcsd.org/school-board/files/documents/2026-2027%20SB%20Meetings/01%2006%2027%20Regular%20Meeting/01%2006%2027%20Agenda%20%26%20Back%20up.pdf
+    - as_of: 2026-12-30
+    - review_by: 2027-12-30
     - place: district Oyster River Coop
-    - note: Text (as quoted in Durham money-and-governance.md district-budget-and-cost 10): "TOTAL GENERAL FUND ... $60,940,492.00 $62,194,472.37 $1,253,980.37 $66,201,619.31 $5,261,127.31". The draft is preliminary and the default budget may change before the hearing. Default budget rule: library budget-default-budget 4. Raw: town/Durham/raw/money/orcsd-fy28-proposed-budget-workshop-2026-10-28-fulltext.txt
+    - note: Warrant: "totaling $63,636,361? Should this article be defeated, the default budget shall be $62,422,222". The warrant note says the total includes the food service, federal/state and pass-through funds and leaves out the SAU budget, so it is not comparable with general fund figures; it is a draft awaiting state review. Minutes: "they identified approximately $1,243,287 in needed reductions". Raw: raw/update-2026-12/orcsd-2027-draft-warrant-calendar.txt; raw/update-2026-12/orcsd-minutes-2026-12-16.txt
 
 ## district-facilities-and-capital: Mast Way's Building and Repair Plan, and the High School Gym and Fields
 
@@ -268,13 +268,13 @@ Part of the Lee research (town/Lee). Gathered November 21, 2026.
    - review_by: 2027-11-21
    - place: district Oyster River Coop
    - note: Text: "Grounds Turf field is nearing end of useful life at 8 years. Replace turf field. 1 EOL S ... $2,000,000"; "Grounds Track is nearing end of useful life. Resurface track 1 EOL S ... $350,000"; "Temporary netting at fields frequently blows down. Provide permanent safety netting at ends of field ... $61,200"; "Mechanical Lack of AC in Gym is an issue - space is nearly unusable in spring & summer Provide AC to the Gym (13,500 SF area, including weight room) N/A N/A L ... $1,155,000"; also "Gym: large floor threshold not properly fastened - tripping hazard ... $2,550". The 2026 estimate for turf and track was about $1.7 million (Durham middle-and-high-school.md district-facilities-and-capital 2). The FY27 requests included "Gym Floor/hall repairs" (fact 6 of district-budget-and-cost). No condition report for the middle school's gym or fields was found. Raw: town/Durham/raw/money/orcsd-facilities-assessment-2024-12-fulltext.txt (PDF pages 108, 109 and 111)
-11. If Oyster River bonds its turf and track project for 5 years, with a second-year payment of about $385,000, and Lee pays its FY27 estimated 33.0% share, Lee's part would be about $127,000 a year, or about $0.17 per $1,000 of Lee's assessed value; a 10-year bond (about $220,000 a year) would mean about $0.10, and paying the $1,745,000 in one year's budget about $0.78 (derived; the district had not published per-town estimates).
-   - citation: Derived from ORCSD Finance Committee Minutes, October 6, 2026 (bond payment estimates); Deliberative Session presentation, February 3, 2026, slide 31 (Lee 33.0%); 2026 Annual Report, p. 21 (Lee net assessed value $740,818,237); FY2028 Proposed Budget Workshop Materials (turf line)
-   - source: https://www.orcsd.org/school-board/files/documents/2026-2027%20SB%20Meetings/2026-2027%20Finance%20Committee/10%2006%2026%20Finance%20Committee/10%2006%2026%20Finance%20Committee%20Mtg.%20Minutes.pdf
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+11. Oyster River's draft 2027 warrant puts the turf and track project on a 5-year bond; at a second-year payment of about $385,000 and Lee's FY27 estimated 33.0% share, Lee's part would be about $127,000 a year, or about $0.17 per $1,000 of Lee's assessed value, against about $0.78 if the $1,745,000 were paid in one year's budget (derived; per-town estimates for FY28 may differ).
+   - citation: Derived from ORCSD Finance Committee Minutes, October 6, 2026; Deliberative Session presentation, February 3, 2026 (Lee 33.0%); 2026 Annual Report (Lee net assessed value $740,818,237); draft 2027 warrant
+   - source: https://www.orcsd.org/school-board/files/documents/2026-2027%20SB%20Meetings/01%2006%2027%20Regular%20Meeting/01%2006%2027%20Agenda%20%26%20Back%20up.pdf
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: town Lee
-   - note: **Derived:** 385,000 × 0.330 = 127,050; 127,050 ÷ 740,818,237 × 1,000 = $0.17. 220,000 × 0.330 = 72,600 → $0.10. 1,745,000 × 0.330 = 575,850 → $0.78. Minutes (as quoted in Durham middle-and-high-school.md district-facilities-and-capital 3): "the 2nd year payment being approximately $385,000 for the 5-year bond and approximately $220,000 for the 10-year", first year interest only "approximately $42,000". Assumptions: Lee's share stays near 33.0% and the assessed value near the FY27 figure; actual shares change yearly with the apportionment. As a check, the district's own year-2 estimates for the elementary bond put Lee at about 33.5% of the total (Durham money-and-governance.md district-facilities-and-capital 2). A bond needs a 3/5 vote (library budget-school-bonds 1). Raw: town/Durham/raw/high/minutes/10_06_26_Finance_Committee_Mtg._Minutes.txt; town/Durham/raw/money/orcsd-deliberative-session-slides-2026-02-03.txt; town/Durham/raw/money/orcsd-2026-annual-report.txt
+   - note: **Derived:** 385,000 × 0.330 = 127,050; 127,050 ÷ 740,818,237 × 1,000 = $0.17; 1,745,000 × 0.330 = 575,850 → $0.78. Draft warrant: "$43,625 for the initial debt service payment due during the fiscal year". The December 16 minutes say Lee's apportionment share is expected to rise, so its part may be larger. Raw: raw/update-2026-12/orcsd-2027-draft-warrant-calendar.txt; town/Durham/raw/high/minutes/10_06_26_Finance_Committee_Mtg._Minutes.txt; town/Durham/raw/money/orcsd-2026-annual-report.txt
 
 ## district-sau-governance: The 2026 Superintendent Search: What the Board Asked For
 
@@ -296,13 +296,13 @@ Part of the Lee research (town/Lee). Gathered November 21, 2026.
    - review_by: 2027-11-21
    - place: district Oyster River Coop
    - note: Text: "The ideal candidate will have a demonstrated history of instructional leadership, a strong commitment to student success, and the ability to build trusting relationships across the school community. This individual will bring experience in fiscal management, educator development, collective bargaining, special education, and community engagement ... • Fosters a positive, collaborative, and inclusive district culture • Prioritizes the academic, social, emotional, and individual success of every student • Provides vision-driven instructional leadership • Develops educators, principals, and district leaders • Demonstrates effective management and fiscal responsibility • Directs budget development, financial planning, and strategic resource allocation • Supports special education and student services • Serves as a spokesperson and advocates for students and public education • Provides responsive organizational leadership". Raw: raw/money/orcsd-superintendent-internal-posting-2026-10-23.txt
-3. As of November 21, 2026, Oyster River's Superintendent Search page (updated November 19) said the board had concluded interviews with its one internal candidate, Interim Superintendent Suzanne Filippone, and "will now deliberate," and the district's November 18 newsletter announced no decision; if the internal search is not successful, an external search begins in December 2026.
-   - citation: ORCSD, Superintendent Search page (updated November 19, 2026); "The Oyster River Connection," November 19, 2026
-   - source: https://www.orcsd.org/school-board/superintendent-search
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+3. Oyster River's school board selected Suzanne Filippone, the interim superintendent, as superintendent on December 16, 2026; the board's announcement says she grew up in Lee, led Oyster River High School as principal from 2016 to 2021 and was assistant superintendent from 2021 to 2026.
+   - citation: ORCSD, "Suzanne Filippone Selected as Superintendent of ORCSD," December 17, 2026
+   - source: https://www.orcsd.org/news/1834733/suzanne-filippone-selected-as-superintendent-of-orcsd
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Oyster River Coop
-   - note: Page text: "Updated: 11/19/2026 An update was shared during the November 18 School Board meeting. The ORCSD School Board has concluded the interview process and will now deliberate." and "If the internal search is not successful, an external search will be initiated in December 2026." The process, the interview panel and the earlier leadership changes are in Durham money-and-governance.md district-sau-governance 1–6. Re-check this page before answering; a decision may follow. Raw: town/Durham/raw/money/orcsd-superintendent-search-page.txt (same page, same update date)
+   - note: "Ms. Suzanne Filippone has been selected to be the new Superintendent of the ORCSD." "She served as Oyster River High School Principal from 2016-2021" and "she grew up in Lee and raised her family in Durham." The vote and contract are in Durham money-and-governance.md district-sau-governance 4. Raw: raw/update-2026-12/orcsd-superintendent-selected.txt
 
 ## district-board-and-public-input: Lee's Seat on the School Board, and Explanations of the School Ballot
 
@@ -338,13 +338,13 @@ Part of the Lee research (town/Lee). Gathered November 21, 2026.
    - review_by: 2027-11-21
    - place: district Oyster River Coop
    - note: Trifold text: "FY2026 Proposed Budget Profile ... FY 2026 BUDGET FOR GENERAL FUND Major Drivers ... IMPORTANT DATES FOR BUDGET January 6th Town of Durham Budget Meeting ... January 15th Public Budget Hearing, ORMS ... January 21st Town of Lee Budget Meeting 6:00 PM - Lee Public Safety Complex January 22nd through 5:00 PM on January 31st file for School District Openings ... February 4th Session I—Deliberative ... March 11th Session II - Election Day ... ORCSD FY26 GENERAL FUND OPERATING BUDGET BY PROGRAM". The FY26 hearing slide gives the Lee meeting as January 20, 2025, so the two documents differ on the date. No FY27 trifold was listed on the Budget Documents page. The FY28 Lee town budget forum is January 19, 2027, 6:30 p.m., Lee Safety Complex (Durham money-and-governance.md district-board-and-public-input 9). Raw: raw/money/orcsd-budget-trifold-2025.txt; raw/money/orcsd-fy26-public-budget-hearing-2025-01-15.txt (slide 32)
-5. In November 2026 Oyster River's finance committee was still writing a one-page document describing the tax rate, apportionment and state adequacy aid, and planned another introducing SAU staff and their jobs before the December 16, 2026 public hearing on the SAU budget.
-   - citation: ORCSD School Board Finance Committee, Meeting Minutes, November 12, 2026 (preliminary)
-   - source: https://www.orcsd.org/school-board/files/documents/2026-2027%20SB%20Meetings/2026-2027%20Finance%20Committee/11%2012%2026%20Finance%20Committee/11%2012%2026%20Finance%20Mtg.%20Minutes.pdf
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+5. Oyster River held its first separate public hearing on the SAU (central office) budget on December 16, 2026, and its finance committee said then that it was still developing one- to two-page explainers on state adequacy aid and on how costs are apportioned among Durham, Lee and Madbury, and asked residents to email questions.
+   - citation: ORCSD School Board, Regular Meeting Minutes, December 16, 2026 (draft)
+   - source: https://www.orcsd.org/school-board/files/documents/2026-2027%20SB%20Meetings/12%2016%2026%20Regular%20Meeting/12%2016%2026%20Regular%20Meeting%20Minutes.pdf
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Oyster River Coop
-   - note: Text: "The committee discussed its ongoing work on communications. The committee is still working on a one-page document describing tax rate, apportionment, and adequacy. The committee discussed an additional one-page document to introduce SAU staff and their job functions to the public ahead of the December 16 public hearing on the SAU budget." Its November 19 agenda listed "FY27 Apportionment Review"; those minutes were not yet posted. Since November 2026 the committee's documents are on a Finance Committee page (https://www.orcsd.org/school-board/finance-committee). Raw: raw/money/orcsd-finance-committee-minutes-2026-11-12.txt
+   - note: "This is the first year the district will present the budget in this format" and "Finance is developing a one to two-page informational explainers on state adequacy funding and district apportionment." "Community members were encouraged to email questions". Raw: raw/update-2026-12/orcsd-minutes-2026-12-16.txt
 
 ## town-government-and-civic-spaces: Lee's Town Ballot, Voter Guide and Town Budget
 

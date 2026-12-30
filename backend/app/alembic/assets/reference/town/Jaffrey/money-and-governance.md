@@ -80,13 +80,13 @@ Part of the Jaffrey research (town/Jaffrey). Gathered November 21, 2026.
    - review_by: 2027-11-21
    - place: town Jaffrey
    - note: Text: "A decrease of $13.85 from 2024. Why? Town wide revaluation The Town's valuation increased from $536,594,723 to $982,007,982, an increase of 83%. An 'apples-to-apples' comparison ... School $16.22 $9.35 $17.11 + $.89 ... TOTAL TAX RATE $32.80 $18.95 $33.76 + $.96". The district's tax-rate history shows Rindge's valuation also rose 91.2% in 2025 (raw/money/budget-fy27/tax_rate_history.pdf, image raw/money/images/tax_rate_history-p1.png). Raw: raw/money/town/taxdist2025.pdf, .txt
-3. As of November 21, 2026, the Town of Jaffrey had mailed second-installment property tax bills (by November 10, due December 11), but its Tax Rate Distribution archive still ended with 2025, so the 2026 rate was not posted on the town site.
-   - citation: Town of Jaffrey, Tax Collector page and Tax Rate Distribution archive
-   - source: https://www.townofjaffrey.com/431/Tax-Collector
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+3. Jaffrey's 2026 tax rate is $20.54 per $1,000 of assessed value, $1.59 more than 2025, with the local school rate up about $1.52 to $10.87, the town $6.43, the county $2.15 and the state education tax $1.09, according to the Monadnock Ledger-Transcript.
+   - citation: Monadnock Ledger-Transcript, December 9, 2026
+   - source: https://ledgertranscript.com/2026/12/09/jaffrey-tax-rate-increases/
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: town Jaffrey
-   - note: Text: "The second Installment Property Tax Bills will be mailed out by November 10th and are Due by December 11th". Archive (https://www.townofjaffrey.com/Archive.aspx?AMID=42) lists "2025 Tax Rate Distribution (PDF)" first. Raw: raw/money/town/431_Tax-Collector.txt; raw/money/town/archive42.txt
+   - note: "set at $20.54 per $1,000 of valuation, a $1.59 increase"; "to $10.87 per $1,000 of property value". News is the only source read. Raw: raw/update-2026-12/lt-jaffrey-rate.txt
 4. The Jaffrey-Rindge Cooperative School District estimated that passing its proposed 2026-27 operating budget ($33,500,000) would raise the local school tax rate $1.95 per $1,000 in Jaffrey and $1.14 in Rindge, and that the default budget would raise it $1.22 in Jaffrey and $0.59 in Rindge; the default took effect after the budget failed on March 10, 2026.
    - citation: JRCSD 2026-27 Warrant, Article II (Annual Report, February 2026, pp. 2–3)
    - source: https://drive.google.com/file/d/1bxexi9pgU6VO33-VLqcdLCeR6fzXEiNw/view
@@ -213,6 +213,13 @@ Part of the Jaffrey research (town/Jaffrey). Gathered November 21, 2026.
    - review_by: 2027-11-21
    - place: district Jaffrey-Rindge Cooperative
    - note: Table columns "SAU Itinerant/Districtwide JGS RMS CMS CHS Total"; "Total Employees 13.50 12.50 54.14 73.08 43.30 51.30 247.82". SAU admin: superintendent 1.00, business office 2.00, human resources manager 1.00, student services director 1.00, business analyst 1.00, student services program coordinators 2.00; SAU support 5.50 (superintendent's office 1.50, business office 2.50, human resources 0.50, student services 1.00); "Facilities Director 0.00". Derived: 13.50 ÷ 247.82 = 5.4%. Transcribed from image. Raw: raw/money/budget-fy27/staff_position_analysis.pdf; raw/money/images/staff_position_analysis-p1.png; raw/money/budget-fy27/scanned_transcriptions.txt
+10. On December 21, 2026 the Jaffrey-Rindge board voted unanimously to put its proposed 2027-28 SAU budget, about $1.54 million, on the March warrant as its own article; it reduces the chief financial officer to half time, and the adjusted budget that applies if it fails is about $3,500 more.
+   - citation: Monadnock Ledger-Transcript, December 23, 2026
+   - source: https://ledgertranscript.com/2026/12/23/jaffrey-rindge-sau-budget/
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Jaffrey-Rindge Cooperative
+   - note: "the board voted unanimously to post the proposed SAU budget to the warrant unchanged"; "The total proposed budget for this year is $1.54 million."; "about $3,500 less than the adjusted budget". News is the only source read. Raw: raw/update-2026-12/lt-jr-sau.txt
 
 ## district-budget-and-cost: School Budget, Costs and Pay
 
@@ -444,6 +451,13 @@ Part of the Jaffrey research (town/Jaffrey). Gathered November 21, 2026.
    - review_by: 2027-11-21
    - place: district Jaffrey-Rindge Cooperative
    - note: Minutes: "Information Session: Potential State & Federal Impacts to JRCSD Funding Duncan gave a presentation on how HB1300 will impact the District. Wiley gave a presentation on adequacy aid and Education Freedom Accounts (EFA's)." The recording is on YouTube (https://youtu.be/3yQ3mT6XbL8, not reviewed). Trust table: "SPECIAL EDUCATION RESERVE 463,393.91 50,000.00 ... 527,527.34 50,000.00 ... 577,527.34" (06/30/25 balance; 10/31/25 estimate). Minutes transcribed from image. Raw: raw/money/minutes/min_2026-10-05.pdf; raw/money/minutes/minutes_transcribed.txt; raw/money/budget-fy27/annual_report.txt
+33. Under the school tax cap Jaffrey-Rindge voters adopted (60.27% after a recount), the district's 2027-28 appropriations may be at most about $33.36 million; in December 2026 administrators listed likely cuts if it holds, including full-day preschool, two teachers, two paraprofessionals, an elementary assistant principal and, at Conant Middle High, a counselor, an assistant principal, French and some classes, and the board had not voted on the operating budget.
+   - citation: Monadnock Ledger-Transcript, December 1 and 10, 2026
+   - source: https://ledgertranscript.com/2026/12/10/school-board-approves-sau-budget/
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Jaffrey-Rindge Cooperative
+   - note: "maximum appropriations for the coming year, including the SAU and school operating budget and warrant articles, is $33,359,256"; "cutting full-day preschool and eliminating two teachers, two paraprofessionals"; "Board members didn’t vote on it this week". News is the only source read; the recount figure is in raw/update-2026-12/lt-jr-recount.txt. Raw: raw/update-2026-12/lt-jr-cap.txt
 
 ## district-board-and-public-input: School Board Meetings and Public Input
 
@@ -479,13 +493,13 @@ Part of the Jaffrey research (town/Jaffrey). Gathered November 21, 2026.
    - review_by: 2027-11-21
    - place: district Jaffrey-Rindge Cooperative
    - note: Results (transcribed from image): "#5 711 807 705 361 1416 1168 54.80% Yes ... #8 534 931 538 480 1072 1411 43.17% No". The voter's guide prints the cap at "$100,000 per pupil cost"; the board's deliberative slide 31 showed "$24,944", and the annual report's amended warrant shows "$24,000 $100,000", so the per-pupil figure changed at the deliberative session. The separate statewide Question 2 tax cap (November 2026) is in the site's data and library budget-hb-1300-school-tax-cap. Raw: raw/money/votes/results_2026.pdf; raw/money/budget-fy27/voters_guide.txt; raw/money/budget-fy27/annual_report.txt
-5. Jaffrey-Rindge's draft calendar for the 2027-28 budget sets an SAU budget hearing for December 21, 2026, the budget hearing for January 14, 2027 at 6:00 p.m. (Rindge Memorial School cafeteria and Zoom), the deliberative session for Wednesday, February 3, 2027 at 6:00 p.m. in the Conant Middle High School Pratt Auditorium, and the ballot vote for Tuesday, March 9, 2027.
-   - citation: JRCSD 2027-28 Budget Development Calendar (draft, "Board Approved xx/xx/2026")
+5. Jaffrey-Rindge held its SAU budget hearing on December 21, 2026 and was still finishing the school district budget on its January 4, 2027 agenda; the draft calendar puts the budget hearing on January 14, 2027 at 6:00 p.m. (Rindge Memorial School cafeteria and Zoom), the deliberative session on Wednesday, February 3 at 6:00 p.m. in the Conant Middle High School Pratt Auditorium and the ballot vote on Tuesday, March 9, 2027.
+   - citation: JRCSD agendas, December 21, 2026 and January 4, 2027; JRCSD 2027-28 draft budget calendar
    - source: https://drive.google.com/file/d/1-EAVpLWx1qC47wOGIQ4kpnPQPs59lvrZ/view
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Jaffrey-Rindge Cooperative
-   - note: Text: "SAU Budget Hearing ... 12/21/2026*"; "Budget & Bond Hearings ... Thursday ... Zoom / RMS Cafeteria ... 1/14/2027** ... 6:00pm"; "1st Session (Deliberative) 6:00 pm ... 2/03/2027*** Wednesday CMHS Pratt Auditorium"; "3/09/2027 Tuesday ... 2nd Session – Voting by Ballot". Weather dates: 12/22/2026, 1/19/2027, 2/4/2027. Linked from https://www.sau47.org/school_board/calendars/budget_development_calendar ("FY28 Budget Development Calendar"). The calendar is marked as a draft. SB2 rules: library budget-official-ballot-sb2. Raw: raw/money/reports/fy28_calendar.pdf, .txt
+   - note: "School District Budget Finalization Part 1"; "Public Hearing: SAU/Central Office Budget". Calendar: https://drive.google.com/file/d/1-EAVpLWx1qC47wOGIQ4kpnPQPs59lvrZ/view Raw: raw/update-2026-12/jrcsd-agenda-2027-01-04.txt, raw/update-2026-12/jrcsd-agenda-2026-12-21.txt, raw/update-2026-12/lt-jr-sau.txt
 6. Jaffrey-Rindge school board meetings can be joined on Zoom and are recorded and posted on YouTube, with agendas, minutes and presentation recordings on the district's Agendas, Minutes, and Videos page; the board's norms ask that residents' questions about budget line items be submitted in writing to the board chair.
    - citation: SAU 47, Agendas, Minutes, and Videos 2026-27; School Board agenda, November 21, 2026
    - source: https://www.sau47.org/school_board/agendas_minutes_and_videos/2026-27

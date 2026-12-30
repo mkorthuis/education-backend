@@ -454,13 +454,13 @@ Answered wholly by earlier files or the site's data: 0 (P14.1 and P6.1 lean most
    - as_of: 2026-11-22
    - review_by: 2027-08-15
    - note: From the library (read 2026-11-08): the commission was charged with "reviewing enrollment shifts, identifying the number of SAUs and each SAU's cost per pupil and how SAUs can adjust resources to help reduce property taxes ... and examining obstacles to consolidation and possible school closures." Whether the commission's report was filed was not found. Raw: none (library facts, additional-data/state-issues.md)
-5. SAU 85's next public budget hearing is Wednesday, December 9, 2026 from 5:30 to 6:30 pm, and the school board's calendar also lists meetings on December 2, January 6 and February 3.
-   - citation: Sunapee School District website, Upcoming Events (checked November 22, 2026)
+5. SAU 85's website, after an SAU budget hearing listed for December 9, 2026, lists a Sunapee public budget hearing on Wednesday, January 6, 2027 at 5:30 p.m., before the school board meeting at 6 p.m., and the school district deliberative session on Monday, February 1, 2027 at 6 p.m.
+   - citation: Sunapee School District website, Upcoming Events (checked December 30, 2026)
    - source: https://www.sau85.org/
-   - as_of: 2026-11-22
-   - review_by: 2027-01-31
+   - as_of: 2026-12-30
+   - review_by: 2027-02-28
    - place: sau 85
-   - note: Page text: "Dec 02 School Board Meeting 6:00PM - 7:00PM; Dec 09 Sunapee SAU Budget Hearing SB Meeting 5:30PM - 6:30PM; Jan 06 School Board Meeting 6:00PM - 7:00PM; Feb 03 School Board Meeting 6:00PM - 7:00PM". State law has the SAU board adopt its budget before January 1 after a public hearing (library budget-sau-budget-vote 1). The year isn't printed on the list; the entries follow November 2026. Raw: raw/money/district/sau85-home-page-2026-11-22.txt
+   - note: Page events: "Sunapee Public Hearing Budget" (January 6, 2027, 5:30 to 6:30 p.m.), "School Board Meeting" (January 6, 6 p.m.), "Sunapee School District Deliberative Session" (February 1, 6 to 7 p.m.). The December 9 listing was read on November 22 (raw/money/district/sau85-home-page-2026-11-22.txt); no result of that hearing was checked. Raw: raw/update-2026-12/sau85-home-upcoming-events-2026-12-30.txt
 
 ## district-consolidation-history: Consolidation and Cooperative District Studies
 

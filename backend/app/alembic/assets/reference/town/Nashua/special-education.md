@@ -97,13 +97,13 @@ This file covers the Nashua residents' special education questions: how speech s
    - review_by: 2027-11-15
    - place: district Nashua
    - note: Policy text: "There are free and low-cost services available to help you understand and access their rights under special education". It spells the center "Disabilities Right Center" and gives the Department's address as 101 Pleasant Street; the library's nhdoe-special-education-help fact 2 gives 25 Hall Street for complaints. The Policy Committee updated ACE's legal references on October 20, 2026, and it was on the November 16, 2026 Board agenda for second reading. Raw: raw/sped/nashua-policy-ace.txt; raw/sped/nashua-boe-policy-2026-10-20-minutes.txt
-7. At its October 28, 2026 meeting, the Nashua Board of Education announced three special education advisory meetings for December 2026: December 2 at Ledge Street Elementary, December 9 at Dr. Crisp Elementary and December 16 at Fairgrounds Middle School.
-   - citation: Nashua Board of Education minutes, October 28, 2026, New Business
-   - source: https://drive.google.com/file/d/1crcXWguVcWudRdsD8MsLAfMHeauH2X1g/view
-   - as_of: 2026-11-15
-   - review_by: 2027-11-15
+7. Nashua planned parent advisory councils, one for special education and one for English learners, with information sessions on December 2 (Ledge Street Elementary), December 9 (Dr. Crisp) and December 16, 2026 (Fairgrounds Middle), organizing meetings from January 2027 and monthly community meetings from February 2027.
+   - citation: Nashua Ink Link, "Nashua schools plan parent advisory councils for special education, English learners" (December 3, 2026); Nashua Board of Education minutes, October 28, 2026
+   - source: https://nashua.inklink.news/nashua-schools-plan-parent-advisory-councils-for-special-education-english-learners/
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Nashua
-   - note: Minutes text: "Three special education advisory meetings were announced for December (12/2/26 at Ledge Street Elementary, 12/9/26 at Dr. Crisp Elementary, and 12/16/26 at Fairgrounds Middle School)." Times are not given. The September 14, 2026 minutes say "special education and English-language-learning listening sessions were announced." Raw: raw/sped/nashua-boe-2026-10-28-minutes.txt; raw/sped/nashua-boe-2026-09-14-minutes.txt
+   - note: News report: "the district is planning to start, each for parents special education and ELL students", "The first of three information sessions was held Wednesday night at Ledge Street Elementary School", "In January, the district will begin putting together the first organizational meetings", "In February the first official monthly community meetings will begin." October 28 minutes: "Three special education advisory meetings were announced for December (12/2/26 at Ledge Street Elementary, 12/9/26 at Dr. Crisp Elementary, and 12/16/26 at Fairgrounds Middle School)." Raw: raw/update-2026-12/inklink-2026-12-03-parent-councils.txt; raw/sped/nashua-boe-2026-10-28-minutes.txt
 8. Nashua's special education FAQ says the IEP team places a child in the least restrictive environment, "typically in the general education classroom with appropriate supports and services as determined by the IEP," and that more services and smaller settings are considered if a child needs them to progress in the general curriculum.
    - citation: Nashua School District, Special Education FAQs, "If my child is found eligible for special education, how is educational programming/placement determined?"
    - source: https://www.nashua.edu/departments/special-education/faqs

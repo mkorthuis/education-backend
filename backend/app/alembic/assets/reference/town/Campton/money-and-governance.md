@@ -129,13 +129,13 @@ Part of the Campton research (town/Campton). Gathered November 22, 2026.
    - review_by: 2027-11-22
    - place: town Campton
    - note: Text (Dec 1): "Selectman Donahue made a motion to approve the tax rate of $17.46 for 2025." (June 15): "DRA released their formula late last year causing the tax rate to be set later in the year. The town had to obtain a tax anticipation note (TAN). To avoid having to issue a TAN again CNP recommended hiring a utility appraiser consultant." The site's data show the 2025 rate set on December 2, 2025. Excerpts (names of the public left out): raw/money/minutes/bos-min-2025-12-01-excerpt.txt, raw/money/minutes/bos-min-2026-06-15-excerpt.txt
-10. As of November 9, 2026 Campton's 2026 tax rate was not yet set (the select board voted to "accept what the DRA sets ... to avoid holding a Special Meeting"), but the 2026 town valuation is $944,756,088, up $46,750,700 from $898,005,381 (5.2%, derived) with a big jump in utility value (the Eversource transmission line from $33 million to $65 million), and Campton's share of the Grafton County tax rose 18.17% to $1,099,804.
-   - citation: Town of Campton Board of Selectmen, minutes of October 5, 2026 (Department Reports) and November 9, 2026 (Board Topics)
-   - source: https://www.camptonnh.gov/Documents/Government/Agendas%20And%20Minutes/2026/Board%20of%20Selectmen/BOS%20Minutes/10.05.26%20BOS%20Minutes.pdf
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+10. Campton's 2026 tax rate is $18.11 per $1,000 of assessed value for the regular part of town, $18.33 in the Campton Village Precinct and $25.12 in the Waterville Estates Village District; the 2026 town valuation was $944,756,088, up $46,750,700 (5.2%, derived) from $898,005,381, much of it from the Eversource transmission line.
+   - citation: Town of Campton, Property Taxes page ("2026 Tax Rate Information"); Board of Selectmen minutes, October 5, 2026
+   - source: https://www.camptonnh.gov/services/town_clerk_tax_collector/property_taxes.php
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: town Campton
-   - note: Text (Oct 5): "Based on the 2026 MS-1 Reports, the Town's net valuation increased $46,750,700 from prior years' valuation of $898,005,381. New valuation being $944,756,088."; "the transmission line for PSNH/Eversource increased $33M to $65M"; "The 2026 town apportionment of the County Budget increased $169,101 or 18.17% from the prior year amount $930,703." (Nov 9): "To accept what the DRA sets for the tax rate to avoid holding a Special Meeting." **Derived:** 46,750,700 ÷ 898,005,381 = 5.2%. Raw: raw/money/minutes/bos-min-2026-10-05-excerpt.txt, raw/money/minutes/bos-min-2026-11-09-excerpt.txt
+   - note: Page: "Regular Part of Town: $18.11"; "Properties Located in Campton Village Precinct: $18.33"; "Properties Located in Waterville Estates Village District: $25.12". Minutes (https://www.camptonnh.gov/Documents/Government/Agendas%20And%20Minutes/2026/Board%20of%20Selectmen/BOS%20Minutes/10.05.26%20BOS%20Minutes.pdf): "net valuation increased $46,750,700 from prior years' valuation of $898,005,381"; "the transmission line for PSNH/Eversource increased $33M to $65M". The 2025 rate was $17.46. Raw: raw/update-2026-12/campton-property-taxes.txt; raw/money/
 11. Campton's 2025 tax rate per $1,000 was $17.46 for the regular part of town, $17.69 for properties in the Campton Village Precinct and $23.13 for properties in the Waterville Estates Village District, so Waterville Estates properties paid $5.67 more per $1,000 (derived) than the rest of town; the rate is the same for every taxable property in each area, whoever owns it or how it is used.
    - citation: Town of Campton, Property Taxes page, "2025 Tax Rate Information"
    - source: https://www.camptonnh.gov/services/town_clerk_tax_collector/property_taxes.php

@@ -101,13 +101,13 @@ Part of the Epping research (town/Epping). Gathered November 21, 2026.
    - review_by: 2027-11-21
    - place: district Epping
    - note: The flyer's table labels the rows "Fiscal Year" 2021–2026, its chart labels $13,571,957 as FY2022, and the district's slides call them "Tax year." The site's DRA data confirm these are tax years: the local school tax effort is $13,571,957 for tax year 2021 and $17,812,794 for tax year 2025 (flyer: $17,812,799). Derived: 19,464,453 / 13,571,957 − 1 = 43.4%. See table epping_tax_levy_vs_hb1300_cap. Raw: raw/money/sau14-tax-levy-cap-flyer.txt; raw/money/sau14-tax-cap-slides.txt (page 10)
-7. In Epping, Question 2 (the HB 1300 school tax cap) drew 2,280 "yes" and 1,511 "no" votes on November 3, 2026, or 60.14% yes; of 3,791 votes, 2,275 "yes" votes were needed for the three-fifths majority, so it passed by about 5 votes (derived). Because the Epping School District is a single town and SAU 14 serves only Epping, this one vote adopts both the school tax cap and the SAU cap, beginning with the FY2028 budget (derived).
-   - citation: Town of Epping, General Election Return, November 3, 2026 ("For Constitutional Amendment Question 2"); RSA 32:5-i, VI and XII (library state-issues.md, budget-hb-1300-school-tax-cap facts 4 and 11)
-   - source: https://www.eppingnh.gov/DocumentCenter/View/1150/General-Election-Results-2026
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+7. In Epping, Question 2 (the HB 1300 school tax cap) passed narrowly: the November 3, 2026 return showed 2,280 yes and 1,511 no votes, or 60.14% yes against the 60% needed, a recount left the result unchanged, and on November 19 the school board chair said it came down to just three ballots; it caps both school tax and SAU spending from the FY2028 budget.
+   - citation: Town of Epping, General Election Return, November 3, 2026; Epping School Board, Approved Meeting Minutes, November 19, 2026
+   - source: https://www.sau14.org/school-board/files/26-27%20MINUTES/APPROVED%20PUBLIC%20MEETING%20MINUTES%2011-19-26.pdf
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Epping
-   - note: OCR of the scanned return: "Question 2 ... Yes | 2280 ... No ... 1511". The site's table district_question_two shows the same unofficial count (60.10%, not official). Derived: 2,280 / 3,791 = 60.14%; 0.6 × 3,791 = 2,274.6. The School Board's November 5, 2026 minutes record "discussion about recounts"; no recount result was found. Raw: raw/money/town-general-election-results-2026-11.pdf/.txt
+   - note: "Superintendent Furbush thanked the Board for their efforts with the recount. He noted that the results of the vote are still the same." "their vote matters as this came down to just three ballots". The vote counts are from the election night return (60.14% derived, 2,280 / 3,791), https://www.eppingnh.gov/DocumentCenter/View/1150/General-Election-Results-2026; recounted totals were not found. Raw: raw/update-2026-12/school-board-minutes-2026-11-19.txt; raw/money/town-general-election-results-2026-11.txt
 8. At the Epping School Board's November 5, 2026 meeting, the superintendent described an "anticipated shortfall of almost $888,000" under the new tax cap formula and said the safest course would be to reduce the FY2028 budget by that amount ahead of time, tell the public what would be cut, and put an additional warrant article on the ballot to approve the full budget with the cut items included.
    - citation: Epping School Board, Approved Meeting Minutes, November 5, 2026, Superintendent Report
    - source: https://www.sau14.org/school-board/files/26-27%20MINUTES/APPROVED%20PUBLIC%20MINUTES%2011-5-26.pdf
@@ -115,13 +115,13 @@ Part of the Epping research (town/Epping). Gathered November 21, 2026.
    - review_by: 2027-11-21
    - place: district Epping
    - note: Text: "He expressed concerns with the timing of things which causes a 'best-guess' scenario for budgeting purposes. He broke down the numbers and spoke about the anticipated shortfall of almost $888,000. He noted that the safest course of action would be to proactively reduce the budget by that amount in order to lessen the impact to the District. By proactively reducing the budget they could inform the public about what would be cut. They could then put an additional warrant article on the ballot to approve the full budget with the cut items included. There was discussion about recounts and how the process will move forward." An override takes a three-fifths vote (library budget-hb-1300-school-tax-cap fact 9). Raw: raw/money/sau14-minutes-2026-11-05.txt
-9. Asked at the November 5, 2026 meeting how cuts would be chosen, the Epping School Board chair said the board would first look at line items that had increased and whether they could be reduced to last year's actual spending, then at transportation and other items that do not affect positions, with the goal of closing as much of the gap as possible before looking at positions.
-   - citation: Epping School Board, Approved Meeting Minutes, November 5, 2026, Public Comments
-   - source: https://www.sau14.org/school-board/files/26-27%20MINUTES/APPROVED%20PUBLIC%20MINUTES%2011-5-26.pdf
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+9. At the November 19, 2026 meeting the Epping School Board discussed possible savings to meet the tax cap, including pay-to-play fees for athletics (with a possible hardship exclusion), transportation, field trips, technology and device programs, capital purchases, stipends and staffing structures; no cuts had been decided in the minutes.
+   - citation: Epping School Board, Approved Meeting Minutes, November 19, 2026
+   - source: https://www.sau14.org/school-board/files/26-27%20MINUTES/APPROVED%20PUBLIC%20MEETING%20MINUTES%2011-19-26.pdf
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Epping
-   - note: Text: "Ben said that they would first look at line items that have increased and determine if they could be reduced to last year's actual spending. Next, they would look to make changes around transportation and other aspects that do not impact positions. He noted that the goal would be to make up as much of the difference as possible with these items before looking at positions. It was clarified that the budget discussed tonight will still be trimmed further and the timeline will still follow the normal budget timeline." The district's slides say personnel costs are "a substantial portion of school spending" and significant reductions "could therefore affect positions, staffing levels, or services." Raw: raw/money/sau14-minutes-2026-11-05.txt; raw/money/sau14-tax-cap-slides.txt (page 11)
+   - note: "There was discussion about possible cost-saving measures including pay-to-play fees for athletics, transportation costs, field trips, technology/device programs, capital purchases, stipends, and staffing structures." The same minutes mention a possible hardship exclusion for the athletics fee. The chair had said on November 5 that items not affecting positions would be looked at first (raw/money/sau14-minutes-2026-11-05.txt). Raw: raw/update-2026-12/school-board-minutes-2026-11-19.txt
 10. Using the district's own rule that $1,745,000 equals $1.00 on Epping's tax rate, the almost $888,000 the superintendent described equals about $0.51 per $1,000, or about $51 a year for each $100,000 of assessed value (derived); it is an early estimate that depends on the final budget, state aid and other revenue, inflation and the new-construction growth the state certifies, and a three-fifths override vote could restore the amount.
    - citation: Epping School Board minutes, November 5, 2026; Epping School District Tax Impacts spreadsheet (FY2027), "Key Notes"
    - source: https://www.sau14.org/school-board/files/26-27%20MINUTES/APPROVED%20PUBLIC%20MINUTES%2011-5-26.pdf
@@ -262,13 +262,13 @@ Part of the Epping research (town/Epping). Gathered November 21, 2026.
    - review_by: 2027-11-21
    - place: district Epping
    - note: Text: "Christine also outlined the pay increases. In year one they agreed to a 3.5% increase, year two they agreed to a 4.5% increase, and in year three they agreed to a 4% increase ... VOTE: 5-0." Cost items of a new contract go to voters (library budget-teacher-contracts); no warrant article for March 2027 has been posted yet. Raw: raw/money/sau14-minutes-2026-11-05.txt
-12. Epping's first draft FY2028 (2027-28) school budget, reviewed by the School Board on October 1, 2026, was a 5.35% increase; on November 5, 2026 the business administrator reported that actual health and dental insurance rates brought it down to 4.75%, and the board discussed bringing line items closer to recent actual spending.
-   - citation: Epping School Board, Approved Meeting Minutes, October 1, 2026 and November 5, 2026
-   - source: https://www.sau14.org/school-board/files/26-27%20MINUTES/APPROVED%20PUBLIC%20MEETING%20MINUTES%2010-1-2026.pdf
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+12. Epping's first draft FY2028 (2027-28) school budget, reviewed on October 1, 2026, was a 5.35% increase; on November 19 the business administrator said actual health and dental rates had brought it to 4.75% and that cuts would be identified both regardless of the tax cap and then to comply with it, with about $888,000 in reductions then estimated to meet the cap.
+   - citation: Epping School Board, Approved Meeting Minutes, October 1, 2026 and November 19, 2026
+   - source: https://www.sau14.org/school-board/files/26-27%20MINUTES/APPROVED%20PUBLIC%20MEETING%20MINUTES%2011-19-26.pdf
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Epping
-   - note: October 1: "The draft represents a 5.35% increase." November 5: "Christine spoke about the savings from the actual health and dental insurance rates which brought the budget increase down to 4.75%. There was discussion about adjusting the line items to more closely match the actual amount spent in the previous year." The board was "waiting for guidance/feedback from the Budget Committee." The draft document itself was not found online. Raw: raw/money/sau14-minutes-2026-10-01.txt; raw/money/sau14-minutes-2026-11-05.txt
+   - note: November 19: "which brought the budget increase down to 4.75%." "currently estimating roughly $888,000 in reductions to reach compliance." "a budget to identify reductions that would be made regardless of HB 1300 and then will work further to identify cuts to reach compliance." October 1: "The draft represents a 5.35% increase." No December minutes were posted on December 30. Raw: raw/update-2026-12/school-board-minutes-2026-11-19.txt; raw/money/sau14-minutes-2026-10-01.txt
 13. The Epping School District ended FY2026 (2025-26) with a year-end fund balance of $1,981,919.45: 2.5% ($486,491) was retained, $375,000 went to the capital reserve trust fund, $238,678 covered year-end expenses, and the remaining $881,750 is used to offset what is collected from taxpayers the following year.
    - citation: Epping School Board, Approved Public Minutes, August 6, 2026, Financial Business item a, "Year End Balance Update"
    - source: https://www.sau14.org/school-board/files/26-27%20MINUTES/26-27%20POLICIES/APPROVED%20PUBLIC%20MINUTES%208-6-26.pdf
@@ -434,13 +434,13 @@ Part of the Epping research (town/Epping). Gathered November 21, 2026.
    - review_by: 2027-08-15
    - place: district Epping
    - note: Text: "(b) The adjusted budget in the warrant article shall be that of the previous year, adjusted for continuing contracts, but shall not include any pay increases, any benefits cost increases associated with pay increases, any new positions, or any new services that were not in the previous year's approved budget. Notwithstanding RSA 32 and RSA 40:13, the budget adopted by the ... school board for single-district school administrative units, shall not be amended or changed in any way prior to the vote ... (1) For single-district school administrative units, the moderator shall deliver the ballots to the secretary of the school administrative unit. (c) A majority of voters voting in favor shall result in the adoption of the budget proposed ..." How the separate SAU budget fits with the district's operating budget article was not found in any Epping document. Raw: raw/money/rsa-194-C-9.txt
-4. At its October 1, 2026 review of the first draft FY2028 budget, the Epping School Board discussed "legislation that will require a separate SAU budget"; on September 3, 2026 the superintendent had discussed the "newly passed HB 564 which will restrict spending further," and the board discussed HB 564's impacts again on October 15, 2026.
-   - citation: Epping School Board, Approved Meeting Minutes, September 3, October 1 and October 15, 2026
-   - source: https://www.sau14.org/school-board/files/26-27%20MINUTES/APPROVED%20PUBLIC%20MEETING%20MINUTES%2010-1-2026.pdf
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+4. Epping's proposed 2027-28 SAU (central office) budget, which House Bill 564 now requires to be voted separately, was $1,463,822 when the business administrator presented it on November 19, 2026; she said the SAU costs had always been part of the operating budget.
+   - citation: Epping School Board, Approved Meeting Minutes, November 19, 2026
+   - source: https://www.sau14.org/school-board/files/26-27%20MINUTES/APPROVED%20PUBLIC%20MEETING%20MINUTES%2011-19-26.pdf
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Epping
-   - note: October 1: "There was discussion about legislation that will require a separate SAU budget, the budget items, and changes in the budget." September 3: "He discussed the implications of the newly passed HB 564 which will restrict spending further, and also HB 1300 which will do the same if passed." October 15: "There was also some discussion about HB 564 and the impacts it may have." Raw: raw/money/sau14-minutes-2026-10-01.txt; raw/money/sau14-minutes-2026-09-03.txt; raw/money/sau14-minutes-2026-10-15.txt
+   - note: "Christine spoke about HB 564 which requires a separate SAU budget. She clarified that the SAU budget has always existed but was within the operational budget. The 2027-2028 proposed SAU budget is $1,463,822." A December vote on it was not found in posted minutes. Raw: raw/update-2026-12/school-board-minutes-2026-11-19.txt
 5. In Epping's FY2027 budget, the MS-27 line for "SAU Management Services" is $0 and the central office costs appear under "All Other Administration" (function 2320–2399), $708,676, or 2.6% of the operating budget (derived); the budget book's lines there include superintendent administration ($293,688) and superintendent staff salaries ($139,969).
    - citation: NH DRA Form MS-27 (FY2027), Executive Administration; Epping School District Proposed Budget FY2026-2027, accounts 10.2320
    - source: https://www.sau14.org/district/files/Budgets/MS27.pdf
@@ -448,13 +448,13 @@ Part of the Epping research (town/Epping). Gathered November 21, 2026.
    - review_by: 2027-11-21
    - place: district Epping
    - note: MS-27: "2320 (310) SAU Management Services $0 $0 $0 ... 2320-2399 All Other Administration 01 $665,246 $662,458 $708,676" (FY2025 actual, FY2026, FY2027). Budget book: "10.2320.5111 SUPT ADMINISTRATION ... $293,688.00"; "10.2320.5115 SUPT STAFF SALARIES ... $139,969.08." Business administration (function 2500) is $0 on the MS-27. Derived: 708,676 / 27,088,923 = 2.6%. Raw: raw/money/sau14-ms27-fy2027-posted.txt; raw/money/sau14-proposed-budget-fy2027.txt
-6. Because Question 2 passed in Epping (unofficial count), SAU 14's central office budget is limited to 6% of the district's total appropriations from FY2028 under RSA 32:5-i (derived); 6% of the FY2027 operating budget would be about $1.63 million (derived), but the law's definition of central office costs, which the district's slides list (superintendent, business administration, human resources, finance, payroll, purchasing, district IT administration, legal and public relations), does not match one budget line, and no district calculation was found.
-   - citation: RSA 32:5-i, IX (library state-issues.md budget-hb-1300-school-tax-cap fact 7); Epping School District "Tax Cap – Question 2" slides, page 9; Town of Epping general election return, November 3, 2026
-   - source: https://www.sau14.org/school-board/files/School%20Board%20Minutes/Epping_Tax_Cap_Presentation.PDF%20slide.pdf
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+6. Because Question 2 passed in Epping (the result held after a recount), SAU 14's central office budget is limited to 6% of the district's total appropriations from FY2028 under RSA 32:5-i (derived); 6% of the FY2027 operating budget would be about $1.63 million (derived), above the $1,463,822 SAU budget proposed for 2027-28, though the cap's definition of central office costs differs from HB 564's and no district calculation was found.
+   - citation: RSA 32:5-i, IX; Epping School District "Tax Cap – Question 2" slides, page 9; School Board minutes, November 19, 2026
+   - source: https://www.sau14.org/school-board/files/26-27%20MINUTES/APPROVED%20PUBLIC%20MEETING%20MINUTES%2011-19-26.pdf
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Epping
-   - note: Slides: "INCLUDED IN THE DEFINITION • Superintendent and assistant/deputy superintendent services • Business administration, HR, finance, payroll and purchasing • District-level IT administration, legal services and public relations ... EXCLUDED ... • School-based administrative staff • Classroom instruction and instructional support • Special education services • Transportation and food services • Facilities operations and maintenance." Derived: 0.06 × 27,088,923 = 1,625,335. Raw: raw/money/sau14-tax-cap-slides.txt; raw/money/town-general-election-results-2026-11.txt
+   - note: Slides: "INCLUDED IN THE DEFINITION • Superintendent and assistant/deputy superintendent services". Minutes: "The 2027-2028 proposed SAU budget is $1,463,822." Derived: 0.06 × 27,088,923 = 1,625,335. That the two laws define the SAU budget differently follows from the slides and the new law; the district has not published a cap test. Raw: raw/update-2026-12/school-board-minutes-2026-11-19.txt; raw/money/sau14-tax-cap-slides.txt
 7. In March 2024, a petitioned Epping warrant article that first sought to put the SAU budget on its own warrant article was amended at the deliberative session into an advisory request that the School Board investigate separating administrative from educational costs and print the results in the 2025 school district report; voters approved it 1,105 to 417, and no such report was found in the district's 2025 annual report.
    - citation: Epping School District 2024 Annual Report, 2024 Annual Meeting Minutes (Article 06); Epping School District Official Ballot results, March 12, 2024; Epping School District 2025 Annual Report
    - source: https://www.sau14.org/school-board/files/documents/School%20Election%20Results%203.12.2024.pdf

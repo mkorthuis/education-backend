@@ -131,13 +131,13 @@ Part of the Rye research (town/Rye). Gathered November 22, 2026.
    - review_by: 2027-11-22
    - place: district Rye
    - note: "there are pieces that are still unknown at this time, such as the SAU budget and the Portsmouth High School tuition rate"; "fuel oil is up $108,275.00, the cost has gone from $2.55 a gallon to $5.55 a gallon"; "they could probably provide a five year contract at 4.75% each year. She noted the bussing services would go out to bid and would come before the SAU Board"; "Ms. Penny confirmed the potential cuts would be $114,000.00 to transportation, $138,000.00 in out of district tuition, and $116,400.00 for the teacher"; "Mr. Curtin noted he is at about $600,000.00 to $650,000.00 in cuts bringing the increase down to under 5.0% ... He noted the increase is at 4.8% right now"; "Mr. Curtin indicated the board would like to be at 4.0% for an increase." Raw: raw/middle/rye-board-min-1026-draft.txt
-11. The Rye School Board held a special meeting on November 4, 2026 to approve the 2027-28 (FY2028) budget, which the Budget Committee expected before Thanksgiving; as of November 22, 2026 the approved total and the November 4 minutes were not posted, and the minutes were scheduled for approval on November 18.
-   - citation: Rye School Board, agenda of special meeting, November 4, 2026; agenda of regular meeting, November 18, 2026; draft minutes, October 26, 2026
-   - source: https://drive.google.com/file/d/1-qQrPGS_ODloktE41UTLp-_mDYUJsHfA/view
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+11. On November 4, 2026 the Rye School Board approved, 5–0, a 2027-28 (FY2028) operating budget of $19,025,107, about 4.29% over 2026-27, after further cuts that kept the Merrowvista trip; it goes to the Budget Committee and then voters in March 2027.
+   - citation: Rye School Board, draft minutes of special meeting, November 4, 2026
+   - source: https://drive.google.com/file/d/1dT_Za8a6LeAbuqAkmAmtpkonZIb3nCsr/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Rye
-   - note: Agenda: "2.0 APPROVAL OF FY 28 RYE SCHOOL DISTRICT BUDGET". November 18 agenda: "4.3 Approval of Public Minutes from November 4, 2026". October 26: "Ms. Penny noted the budget committee expects the budget before Thanksgiving". The November 4 meeting folder (https://drive.google.com/drive/folders/1gXWX4MWlRAKcHSxjXR9Gn9EQxSY7QWcM) was empty. Raw: raw/money/board/rye-sb-agenda-2026-11-04.txt; raw/money/board/rye-sb-agenda-2026-11-18.txt
+   - note: "the Board voted to approve the FY 28 Rye School District Operating Budget, Article 1, in the amount of $19,025,107.00, an approximate increase of 4.29% over FY 27." "Vote: 5-0" "including the reinstatement of the Merrowvista trip". The minutes call it Article 1; SAU 50's December report says the SAU budget is now Article 1 and the district operating budget Article 2. The minutes were approved November 18. Raw: raw/update-2026-12/rsb-minutes-2026-11-04-draft.txt
 12. Rye's 2025-26 general fund spending was $18,159,290.15 against a $18,649,376 budget, leaving $490,085.85 (2.63%) unspent, 60.7% of it (derived) on the Portsmouth High tuition line ($3,496,078.73 spent of $3,793,625); special education instruction ended $5,815.67 (0.36%) under after $259,397.60 was moved out of it during the year, and the district projected a total fund balance of $473,322.17 at June 30, 2026.
    - citation: Rye School District, Financial Report, General Fund, as of June 30, 2026 (Final), printed September 15, 2026; "Projected Fund Balance 2025-2026," September 16, 2026
    - source: https://ryecivicleague.org/wp-content/uploads/2026/09/1-Rye-FY26-Financial-Statements.pdf
@@ -180,6 +180,13 @@ Part of the Rye research (town/Rye). Gathered November 22, 2026.
    - review_by: 2027-11-22
    - place: district Rye
    - note: Board folder (https://drive.google.com/drive/folders/1lZALWaRq6joYqFefhh2WRl7LQViF4MAY) lists "5.3 Rye Financial Report as of 10.15.2026.pdf", "5.4 Rye HB1300 Summary.pdf" and others; download attempts returned Google's "the owner hasn't given you permission to download this file" page. The Civic League's "2027 School Budget Documents" post lists "1-Rye FY26-Financial Statements ... 2-Rye FY26 Final Fund Balance ... 3-Rye FY26 Federal Grants ... 5-FY27 Trust Fund Balances". The board's page is https://res.sau50.org/en-US/RSD-School-Board (annual report p. 21). Raw: raw/money/board/ (Civic League copies)
+18. On December 16, 2026 the Rye School Board voted 5–0 to put an article on the March 2027 warrant adding $85,000 to the maintenance trust fund, and set a January 6 meeting to finalize warrant wording before the budget hearing.
+   - citation: Rye School Board, draft minutes, December 16, 2026 (Warrant Articles)
+   - source: https://drive.google.com/file/d/1taMeF0RK3kRiaLzj_sxfNSxuwba5x2if/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Rye
+   - note: "create a warrant article to add $85,000.00 to the Maintenance Trust Fund. Vote: 5-0" "Scheduled a brief special meeting for January 6th at 4:00 PM to finalize official warrant article language prior to the public budget hearing." Raw: raw/update-2026-12/rsb-minutes-2026-12-16-draft.txt
 
 ## district-tuition-contracts: How Rye Budgets and Pays Portsmouth High Tuition
 
@@ -222,6 +229,13 @@ Part of the Rye research (town/Rye). Gathered November 22, 2026.
    - review_by: 2027-11-22
    - place: district Rye
    - note: **Derived** share: 3,496,078.73 ÷ 18,159,290.15. Budget by location (transcribed from image): "High School $4,633,754.90 $4,110,420.88 $523,334.02"; pie chart "24.60% High School". See table rye_fy27_budget_by_location. The site's DOE-25 data show $3,577,777.48 of high school regular-program purchased services (tuition) in 2024-25. Raw: raw/money/board/rye-fy27-budget-section3-by-location.txt; raw/money/board/rye-fy26-financial-statements-2026-06-30.txt
+6. Portsmouth's certified 2027-28 AREA high school tuition rate for Rye and the other SAU 50 towns is $26,933 a student, 5.50% above the 2026-27 rate of $25,529; the Rye board used that rate when it approved its budget on November 4, 2026, which added $88,723.
+   - citation: Rye School Board, draft minutes, November 4, 2026; SAU 50 Superintendent, December 2026 Board Meeting Report
+   - source: https://drive.google.com/file/d/1-9Fhjj35PXH_OGiBWz8q67ptHAfOukv7/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Rye
+   - note: November 4: "This resulted in having to recalculate FY28’s tuition rate, increasing the budget by $88,723." "$26,933 per pupil". Report (text recognition): "FY28 Certified AREA Rate:$26,933 per pupil". Raw: raw/update-2026-12/rsb-minutes-2026-11-04-draft.txt; raw/update-2026-12/sau50-superintendent-report-2026-12-ocr.txt
 
 ## district-tax-and-state-aid: Rye's School Taxes, State Aid and What State Changes Could Mean
 
@@ -474,6 +488,13 @@ Part of the Rye research (town/Rye). Gathered November 22, 2026.
    - review_by: 2027-11-22
    - place: district Rye
    - note: October 26 draft: "The increase to the annual school board meeting line was discussed. The increase is due to the voter guide, there has not been one before." January 14 draft: "School Board Member Katherine Errecart provided additional information and mentioned that the School Board will be providing a voter guide, similar to the information the Town provides on warrants." At the same hearing a former board member said a school voter guide had regularly been provided before. Raw: raw/middle/rye-board-min-1026-draft.txt; raw/money/town/budget-committee-school-hearing-2026-01-14-draft.txt
+5. At the November 18, 2026 Rye School Board meeting, one member said they would not seek re-election in March 2027, and the chair and vice chair said they expect to finish their terms in March 2028 and not run again.
+   - citation: Rye School Board, draft minutes, November 18, 2026 (School Board Succession Plan)
+   - source: https://drive.google.com/file/d/1WTSZWrgSIOH_2FzLiv3cz8_TlJRvy5hU/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Rye
+   - note: "Mr. Curtin stated his intention of not seeking re-election. Ms. Errecart expressed a similar intention and the timeline would be both of them finishing their terms in March of 2028. Ms. Belden also stated her intention to not to seek re-election in March of 2027." Raw: raw/update-2026-12/rsb-minutes-2026-11-18-draft.txt
 
 ## town-government-and-civic-spaces: Town and School Articles on Rye's March Ballot
 

@@ -428,7 +428,7 @@ This file covers Gorham Middle High School (Gorham Middle School and Gorham High
    - review_by: 2027-11-22
    - place: district Gorham Randolph Shelburne Cooperative
    - note: Text: "Students in the Gorham Middle School are required to take Physical Education five days a week for one quarter (45 days)."; "Activities include volleyball, speed stacking, bowling, cricket, golf, pickleball, bocce, ultimate frisbee, badminton, goal ball, spikeball, weight training and personal fitness. ... The intramural activities include swimming, aerobics, indoor soccer, pinguard, and alpine skiing." Cross-country (Nordic) skiing and trail networks aren't mentioned. Raw: raw/middle/gmhs-middle-school-program-of-studies.txt
-7. Gorham has a coed varsity alpine ski team, and the school is again offering a $180 Wildcat Mountain student ski pass for 2026-27, with both application forms due at the school by December 11, 2026.
+7. Gorham has a coed varsity alpine ski team, and in fall 2026 the school again offered a $180 Wildcat Mountain student ski pass for 2026-27, with both application forms due at the school by December 11, 2026.
    - citation: Gorham Middle High School website news post, "Wildcat Student Ski Passes Are Back for the 2026–2027 Season!," November 18, 2026; Sports page
    - source: https://www.gmhsnh.org/index.php?pageID=smartSiteFeed&psqFeed=true&articleID=97382593
    - as_of: 2026-11-22

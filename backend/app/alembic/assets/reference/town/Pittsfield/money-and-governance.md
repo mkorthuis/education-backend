@@ -179,13 +179,13 @@ Questions answered wholly by earlier files: 0 of 17. P8.3, P9.2 and P20.1 lean o
    - review_by: 2027-11-22
    - place: district Pittsfield
    - note: Tallies (page images): "Article 6 – Collective Bargaining Agreement ... Yes 290 No 344"; "Article 1 – Collective Bargaining Agreement - Reconsideration ... Ballots Cast 228 ... Yes 98 No 130." Presentation: "Pittsfield has the 7th lowest average teacher salary out of 164 reporting NH School Districts"; "Pittsfield has the 3rd lowest starting teacher salary out of 164 reporting NH School Districts." Minutes: "the School Board felt as though some of the salaries are not competitive and are concerned that it will be difficult to recruit teachers." The budget committee recommended the one-year article 5–4 (June 4, 2026 minutes). The site has the salary schedule and average salary. Raw: raw/money/election-results-2026-03-10-p4.png; raw/money/election-results-2026-08-04-special-p1.png; raw/money/cba-special-meeting-presentation-2026-07-07.txt; raw/money/board-minutes-2026-06-04.txt
-18. For 2027-28 Pittsfield's administrators were preparing two draft budgets in November 2026, one with Pittsfield Middle High School open and one with it closed, and the board heard that health and dental premiums would rise about $160,000 (a 12.4% health rate increase), state adequacy aid would be about $224,000 lower, and heating fuel and bus diesel costs were up 50% to 70%.
-   - citation: Pittsfield School Board Draft Minutes, November 5, 2026, "Finance, Audits, and Budget Planning" and "Health and Dental Insurance Costs and State Aid"
-   - source: https://sau51.org/board/wp-content/uploads/sites/2/2026/11/Nov-5-2026-DRAFT-School-Board-Minutes.docx.pdf
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+18. Pittsfield's superintendent's first proposed 2027-28 general fund budget, posted December 15, 2026, is $12,452,474, up $254,628 (2.1%), and still assumes the district runs its high school (the December 17 vote to discontinue it came later); it estimates the school tax levy would be $1,436,663 over the new tax cap, needing a three-fifths override vote or cuts of about $1.44 million, mostly because state adequacy aid falls by $1,334,871.
+   - citation: Pittsfield School District, FY28 Proposed Superintendent Budget, version 1.0, December 2026 (prepared by the Concord School District business office; posted on sau51.org December 15, 2026)
+   - source: https://sau8-my.sharepoint.com/:b:/g/personal/bedinger_sau8_org/IQCCyndcFKl4QoUbSeIgGBLnAfQcuMoWV-KX0MF2gpMaEO8?e=EGrrjF
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Pittsfield
-   - note: Text: "Projected increases in health insurance will run about $160,000, the state adequacy funding for Pittsfield fell by $224,000, and the costs for heating fuel and diesel for buses are up 50-70%"; "Administrators are preparing two draft budgets: one assuming Pittsfield Middle High School (PMHS) remains open and one assuming it closes. Drafts are expected the following week"; "based on a 12.4% health insurance rate increase." The updated state estimate was expected around November 15; "the end of the 95% hold-harmless provision" was mentioned as a possible factor. Raw: raw/money/board-minutes-2026-11-05.txt
+   - note: "The proposed FY28 General Fund budget is $12,452,474, an increase of $254,628 (2.1%)". "Amount over the cap $1,436,663". "To adopt this budget, the district will need a three-fifths override vote at the annual meeting or reductions of about $1.44 million." "This budget assumes the Pittsfield School District continues to offer a Pre-K/K through grade 12 education in Pittsfield". Health premiums rise 12.4% in the same document. Raw: raw/update-2026-12/fy28-superintendent-proposed-budget-v1-excerpt.txt
 
 19. Pittsfield posts its budget documents on SAU 51's "Budget Information" page: for 2026-27 the budget presentation, budget committee summary, warrant, default budget and budget (MS-27) forms, an adequacy aid comparison, the deficit summaries, the citizen petition, the deliberative session minutes, sample ballots and the annual report, with earlier years' budgets and warrants back to 2024-25.
    - citation: SAU 51 District News, "Budget Information" (posted April 6, 2026)
@@ -215,13 +215,13 @@ Questions answered wholly by earlier files: 0 of 17. P8.3, P9.2 and P20.1 lean o
    - review_by: 2027-11-22
    - place: district Pittsfield
    - note: Read from the rendered page (scanned): "Operating Budget Appropriations $12,197,846 Special Warrant Articles $0 Individual Warrant Articles $1,026,358 Total Appropriations $13,224,204 Less Amount of Estimated Revenues & Credits $592,173 Less Amount of State Education Tax/Grant $4,869,794 Estimated Amount of Taxes to be Raised $7,762,237." The $1,026,358 equals $633,362 + $248,054 + $144,942, the three rejected articles (**derived**). Raw: raw/money/ms27-fy27-p9.png; raw/money/ms27-fy27.txt (and .pdf)
-3. The New Hampshire Department of Revenue Administration had not set Pittsfield's 2026 property tax rate as of October 30, 2026; Pittsfield is not on DRA's list of completed 2026 rates of that date, so the site's tax data (through 2025) is the latest set rate.
-   - citation: NH DRA, "Completed Public Tax Rates 2026 (As of October 30, 2026)"
+3. Pittsfield's 2026 property tax rate was set on December 16, 2026 at $18.38 per $1,000 of assessed value ($10.52 local school, $0.98 state education, $5.31 town and $1.57 county), up from $17.82 in 2025; second-half bills were mailed in late December and are due January 29, 2027.
+   - citation: NH Department of Revenue Administration, 2026 Completed Public Tax Rates (as of December 28, 2026); Town of Pittsfield, "Notice - Property Tax Bills Mailed", December 28, 2026
    - source: https://www.revenue.nh.gov/sites/g/files/ehbemt736/files/documents/2026-municipal-tax-rates.pdf
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: town Pittsfield
-   - note: The two-page list goes from "Pittsburg" to "Plainfield" with no Pittsfield row. Read from the library's saved copy (additional-data/raw/town/dra/2026-municipal-tax-rates.pdf, saved November 8, 2026); DRA's site refuses automated requests. How rates are set and bills issued: library property-tax-bills-and-escrow (Amherst money-and-governance.md). Raw: raw/money/dra-2026-completed-tax-rates-p1.png, raw/money/dra-2026-completed-tax-rates-p2.png
+   - note: State list row: Pittsfield, 12/16/26, municipal $5.31, county $1.57, state ed. $0.98, local ed. $10.52, total $18.38; the 2025 rates are the site's. Raw: additional-data/raw/town/dra/2026-municipal-tax-rates-2026-12-29.pdf and 2026-municipal-tax-rates-2026-12-28.csv. Earlier: "2026 2nd issue property tax bills have been mailed. The due date is January 29, 2027." That the rate is set is inferred from the mailing of final bills. Raw: raw/update-2026-12/town-tax-bills-2026-12-28.txt
 4. Pittsfield property was reassessed in 2025 because state law required it that year: the net assessed value used for the town, county and local school tax rose from $364,367,937 (2024) to $666,707,155 (2025), and the state's equalization median ratio went from 57.50% to 100.30%, so the lower 2025 tax rate does not by itself mean lower bills; the total property tax to be raised went from $10,869,162 to $11,806,556.
    - citation: Town of Pittsfield 2025 Annual Report, Summary Inventory of Valuation (p. 85) and Five-Year Tax Rate Information History (p. 87); 2025 Town Deliberative Session Minutes (pp. 67–68)
    - source: https://www.pittsfieldnh.gov/DocumentCenter/View/1912/2025-annual-town-report
@@ -257,13 +257,13 @@ Questions answered wholly by earlier files: 0 of 17. P8.3, P9.2 and P20.1 lean o
    - review_by: 2027-11-22
    - place: district Pittsfield
    - note: Text: "For each student, if they leave to another district the state adequacy goes to the new school they attend. $4k approx."; "with the vast amount of funding for EFA's, does anyone know if crossover is being discussed - of utilizing that funding to allow for filling in the gaps of costs for students to leave the district? Dr. MacDonald - state has been clear - if a student uses EFA's - they pay, no crossover." Note-style minutes. State rule: library money-efa-funding-link facts 1–2 (the state pays the EFA amount from the education trust fund); FY2027 base adequacy is $4,351 per student (library money-adequacy-aid-amounts). EFA counts for Pittsfield are in the site's data. Raw: raw/money/board-minutes-2026-01-08.txt (and .pdf)
-9. In November 2026 Pittsfield's school board expected state adequacy aid for 2027-28 to be about $224,000 lower than for 2026-27, with an updated state estimate due around November 15, and noted that the state's Department of Revenue Administration might adjust the tax rate for lost revenue, which it said needed checking.
-   - citation: Pittsfield School Board Draft Minutes, November 5, 2026
-   - source: https://sau51.org/board/wp-content/uploads/sites/2/2026/11/Nov-5-2026-DRAFT-School-Board-Minutes.docx.pdf
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+9. Pittsfield's preliminary 2027-28 state adequacy grant is $2,922,556, down $1,334,871 (31.4%) from $4,257,427 in 2026-27, and the superintendent's December 2026 proposed budget estimates the total school tax rate would rise from $11.47 to $14.01 per $1,000 on 2025 assessed value, about $762 more on a $300,000 home.
+   - citation: Pittsfield School District, FY28 Proposed Superintendent Budget, version 1.0, December 2026 (prepared by the Concord School District business office; posted on sau51.org December 15, 2026)
+   - source: https://sau8-my.sharepoint.com/:b:/g/personal/bedinger_sau8_org/IQCCyndcFKl4QoUbSeIgGBLnAfQcuMoWV-KX0MF2gpMaEO8?e=EGrrjF
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Pittsfield
-   - note: Text: "A participant noted that the district is expected to receive $224,000 less from the state next year"; "The updated state adequacy funding estimate was expected around November 15. Property values, declining enrollment, and the end of the 95% hold-harmless provision were mentioned as possible additional factors in reduced funding"; "The budget presenter said the state's DRA may adjust the tax rate to make up for lost revenue, but this required verification." The site's FY2027 adequacy figures are estimates. Raw: raw/money/board-minutes-2026-11-05.txt
+   - note: "Pittsfield's preliminary FY28 Adequacy Grant is $2,922,556, down $1,334,871 (31.4%) from $4,257,427 in FY27." "Total school tax rate (per $1,000) $11.47 $14.01 +$2.54". "School taxes on a $300,000 home $3,441 $4,203 +$762". These are estimates for the budget with the high school kept. Raw: raw/update-2026-12/fy28-superintendent-proposed-budget-v1-excerpt.txt
 10. Pittsfield is the only school district in SAU 51, so its November 3, 2026 Question 2 vote (65.6% yes by WMUR's unofficial tally; the counts are in the site's data) decided both the school tax cap for the district and the 6% cap on SAU central office spending; both reached the 60% needed, so they would first apply to the 2027-28 (FY2028) budget voted in March 2027.
    - citation: WMUR, "Map: See town-by-town Question 2 results" (updated November 9, 2026); RSA 32:5-i, VI and XII (library)
    - source: https://www.wmur.com/article/town-district-question-2-results-nh-110926/74379244
@@ -313,13 +313,13 @@ Questions answered wholly by earlier files: 0 of 17. P8.3, P9.2 and P20.1 lean o
    - review_by: 2027-11-22
    - place: district Pittsfield
    - note: September 3: "Concord Tuition Agreement for Advanced Coursework: Sandra motioned and Tim seconded to approve an agreement allowing Pittsfield students to access advanced courses at Concord School District. Passed 5-0." August 6: "Concord has a boilerplate MOU. The board will discuss rates in a non-public session." June 4: "the Pittsfield School District will propose to Concord for PMHS students to be able to pay tuition for advanced level courses." The rates were not found. Course details belong to the high school file. Raw: raw/money/board-minutes-2026-09-03.txt; raw/money/board-minutes-2026-08-06.txt; raw/money/board-minutes-2026-06-04.txt
-4. Pittsfield has no high school tuition agreement; for comparison, Deerfield's 2026-27 budget set high school tuition at $21,043.15 per student at Concord High, an estimated $21,617 at Coe-Brown Northwood Academy and $18,434.70 at Pembroke Academy, with special education and transportation billed on top, while Pittsfield High's own 2024-25 cost per pupil was $19,729 in the site's data.
-   - citation: Deerfield money-and-governance.md, district-tuition-contracts fact 1 and table deerfield_hs_tuition_rates; site data: district cost per pupil, Pittsfield, 2025
-   - source: https://drive.google.com/file/d/1IwwRSgTX-HpiSXiemtm8JvwnBrN3Uqyk/view
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+4. Pittsfield had no high school tuition agreement on December 30, 2026; after voters ended its high school program from 2027-28, the board began negotiating, with Coe-Brown Northwood Academy, Prospect Mountain, Pembroke Academy, Concord High and Merrimack Valley High under consideration and no rates announced; for comparison, Deerfield's 2026-27 budget set tuition at $21,043.15 per student at Concord High, an estimated $21,617 at Coe-Brown and $18,434.70 at Pembroke Academy, with special education and transportation billed on top.
+   - citation: Concord Monitor, December 18, 2026 (news); SAU 51 notice of December 29, 2026 meeting; Deerfield School District 2026-27 budget
+   - source: https://www.concordmonitor.com/2026/12/18/in-a-bittersweet-decision-pittsfield-votes-to-end-its-high-school-program/
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Pittsfield
-   - note: **Derived** comparison. Tuition and cost per pupil are different measures: NH DOE's cost per pupil leaves out transportation and capital costs, and tuition leaves out special education and transportation, which the sending district pays; a district that tuitions students out also keeps any costs of its building (district-facilities-and-capital facts 8–9). Coe-Brown told Pittsfield it admits students on merit (district-consolidation-history fact 9). No Pittsfield cost estimate had been published by November 22, 2026. Source and quote are Deerfield's (town/Deerfield/raw/money/deliberative-packet-2026-27.txt).
+   - note: "The five schools the district is currently considering are Coe-Brown Northwood Academy, Prospect Mountain High School, Pembroke Academy, Concord High School and Merrimack Valley High School." December 29 notice: "For the purpose of negotiating one or more high school contracts". Deerfield figures from https://drive.google.com/file/d/1IwwRSgTX-HpiSXiemtm8JvwnBrN3Uqyk/view. Raw: raw/update-2026-12/monitor-2026-12-18-vote.txt; raw/update-2026-12/notice-2026-12-29-nonpublic.txt
 5. Pittsfield's High School Options Study Committee concluded in July 2026 that a sending district would likely be responsible for added special education costs under any arrangement, and that any agreement should name all potential added costs, such as paraprofessional support, occupational and physical therapy and behavior analysts; it also weighed transportation, including whether a late bus from a receiving school would be needed.
    - citation: Pittsfield School Board High School Options Study Committee Minutes, June 9 and July 7, 2026
    - source: https://sau51.org/board/wp-content/uploads/sites/2/2026/08/7-07-2026-HS-Options-Study-Committee-Meeting-Minutes.docx.pdf
@@ -369,13 +369,13 @@ Questions answered wholly by earlier files: 0 of 17. P8.3, P9.2 and P20.1 lean o
    - review_by: 2027-11-22
    - place: district Pittsfield
    - note: Text: "FY2027: $260,000 • FY2028: $265,000 • FY2029: $273,000"; "limited to the lesser of three percent (3%) or the Northeast Consumer Price Index"; "Pittsfield shall be responsible for the costs and fees associated with the annual audit." The 2026-27 fee is 2.1% of Pittsfield's $12,197,846 operating budget (**derived**). Concord's November 2026 budget packet shows a $260,000 line labeled "Pittsfield contract" (town/Concord/raw/daily/boe-packet-2026-11-02.txt, line 1330). Raw: raw/money/concord-pittsfield-sau-services-agreement.txt
-6. The Concord agreement treats a Pittsfield board decision to close the high school at Pittsfield Middle High School, or the departure of the principal serving as Superintendent Designee, as a material change, after which the two districts must renegotiate the services and fee within 60 days of written notice (30 days for the designee).
-   - citation: Concord–Pittsfield SAU Services Agreement, section 4
+6. The Concord agreement treats a Pittsfield decision to close the high school, or the departure of the principal serving as Superintendent Designee, as a material change after which the two districts must renegotiate services and fee within 60 days of written notice (30 days for the designee); voters chose on December 17, 2026 to end grades 9–12 from 2027-28, and no renegotiated terms had been posted by December 30.
+   - citation: Concord–Pittsfield SAU Services Agreement, section 4; Concord Monitor, "In a bittersweet decision, Pittsfield votes to end its high school program", December 18, 2026 (news)
    - source: https://files.smartsites.parentsquare.com/8931/pittsfield_signed_agreement.pdf
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Pittsfield
-   - note: Text: "a determination by the Board to close the High School at Pittsfield Middle-High School (PMHS), or any other District school, or the departure of the designated Superintendent Designee (currently the PMHS Principal) would constitute a material change in the scope of services ... the parties agree to initiate good-faith renegotiation of the service scope and annual fee within sixty (60) days." Raw: raw/money/concord-pittsfield-sau-services-agreement.txt
+   - note: Text: "a determination by the Board to close the High School at Pittsfield Middle-High School (PMHS), or any other District school, or the departure of the designated Superintendent Designee (currently the PMHS Principal) would constitute a material change in the scope of services". The agreement words the trigger as a determination by the Board; the December 17 decision was a vote of residents. "voted 183-101 to discontinue Pittsfield’s high school". Raw: raw/money/concord-pittsfield-sau-services-agreement.txt; raw/update-2026-12/monitor-2026-12-18-vote.txt
 7. Pittsfield's school board was told in August 2026 that the New Hampshire Department of Education saw the Concord–Pittsfield arrangement as "trailblazing," and in November 2026 Concord's board asked when Pittsfield's budget work would start so it would not overlap with Concord's.
    - citation: Pittsfield School Board Draft Minutes, August 6, 2026, "Superintendent's Legislative Update"; Concord Board of Education packet, November 2, 2026
    - source: https://sau51.org/board/wp-content/uploads/sites/2/2026/08/August-6-2026-DRAFT-SB-Meeting-Minutes.pdf
@@ -404,13 +404,13 @@ Questions answered wholly by earlier files: 0 of 17. P8.3, P9.2 and P20.1 lean o
    - review_by: 2027-11-22
    - place: district Pittsfield
    - note: Text: "members of the Board are without authority to act independently as individuals in official matters. Thus, questions may be directed to individual Board members, but answers must be deferred pending consideration by the full Board"; "The Board does not engage in discussion or answer questions during public comment. The Superintendent may be asked to follow up on specific concerns after the meeting"; "Community members may submit written comments to the Board through the Superintendent's office. Written submissions will be shared with all Board members"; "members may use public feedback to inform future discussions or agenda items." This is a local policy choice, not a state law. Raw: raw/money/policy-bedh-public-participation.txt; raw/money/policy-bedh-1-public-input-norms.txt
-3. Pittsfield's school board met at 5:30 p.m. in the Pittsfield Middle High School media center, monthly on a Thursday in 2026 (for example January 8, February 5, March 5, April 2, May 7, June 4, July 2, August 6, September 3, October 1 and November 5, with December 3 next), and its policy, facilities and High School Options Study committees also meet in public; agendas and minutes are posted on sau51.org.
-   - citation: SAU 51 District News, "Schedule Board and Committee Meetings through June 2026" (June 23, 2026); Pittsfield School Board minutes, 2026; sau51.org Minutes page
+3. Pittsfield's school board met monthly on a Thursday at 5:30 p.m. in the Pittsfield Middle High School media center in 2026, held a special hearing and vote on the high school on December 17 and a nonpublic session on December 29 to negotiate high school contracts, and set its next regular meeting for January 7, 2027 at 5:30 p.m.; agendas and minutes are posted on sau51.org.
+   - citation: Pittsfield School Board draft minutes, December 3, 2026; SAU 51 notices of the December 17 hearing and the December 29 meeting
    - source: https://sau51.org/board/minutes/
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Pittsfield
-   - note: News post: "School Board Meetings 5:30 in the PMHS Media Center: ... January 8, 2026 February 5, 2026 March 5, 2026 April 2, 2026 May 7, 2026 May 19, 2026 June 4, 2026 June 25, 2026 July 2, 2026"; "Policy Committee Meetings 4:15 in the PMHS Media Center." November 5 minutes: "The next meeting was scheduled for December 3, 2026, at 5:30 p.m." SAU 51's Administration page says meetings are "typically held on the 1st and 3rd Thursday of every month," which matched 2025 (raw/money/sau51-administration-page.txt) but not 2026. Several 2026 minutes linked from the Minutes page return 404 (Not retrieved). Raw: raw/money/sau51-board-minutes-page.txt (and .html); raw/money/board-minutes-2026-11-05.txt
+   - note: December 3 minutes: "Thursday, January 7th, 5:30 - Regular School Board meeting". December 29 notice: "For the purpose of negotiating one or more high school contracts". Raw: raw/update-2026-12/board-minutes-2026-12-03-draft.txt; raw/update-2026-12/notice-2026-12-29-nonpublic.txt
 4. At Pittsfield's public hearings, unlike regular public comment, the chair directs questions to the board member or administrator best able to answer: at the October 27, 2026 hearing on the tax cap, residents asked questions and board members and the business administrator answered them.
    - citation: Pittsfield School District, Public Hearing Minutes, October 27, 2026, pp. 1 and 4–10
    - source: https://sau51.org/board/wp-content/uploads/sites/2/2026/11/10.27.26-PUBLIC-HEARING-MINUTES.pdf
@@ -418,20 +418,20 @@ Questions answered wholly by earlier files: 0 of 17. P8.3, P9.2 and P20.1 lean o
    - review_by: 2027-11-22
    - place: district Pittsfield
    - note: Rules read at the hearing: "All comments should be directed to me, the board chair, who will determine from the board or administration who is best equipped to respond. Additionally, in order to clarify a speaker's comments or questions, members of the board may respond or ask questions." Nine residents spoke. Raw (redacted text only): raw/money/tax-cap-hearing-minutes-2026-10-27.redacted.txt
-5. Pittsfield's High School Options Study Committee has three community members among its nine seats, and in September–October 2026 it ran a community survey on the high school's future, online by QR code and on paper, closing October 19, 2026; its results are to be part of the committee's report to the school board on December 3, 2026.
-   - citation: Pittsfield School Board High School Options Study Committee Minutes, September 22 and October 6, 2026; Agenda, November 17, 2026
-   - source: https://sau51.org/board/wp-content/uploads/sites/2/2026/10/10-06-2026-HS-Options-Study-Committee-Meeting-Minutes.pdf
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+5. Pittsfield's High School Options Study Committee has three community members among its nine seats, and about 140 residents answered its community survey on the high school's future (closed October 19, 2026), in a town of roughly 4,000; the presenter told the board on December 3, 2026 that the results spoke for those who answered, not the whole town.
+   - citation: Pittsfield School Board draft minutes, December 3, 2026; SMART Committee minutes, October 6, 2026
+   - source: https://sau51.org/board/wp-content/uploads/sites/2/2026/12/Dec-3-2026-DRAFT-School-Board-minutes.pdf
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Pittsfield
-   - note: September 22: "Community survey was approved- 9-0"; "Distribution of the survey was discussed- ALMA; town website; district website; Facebook- Positively Pittsfield; flyers at town businesses with QR code." October 6: "The community survey was discussed, including the technical difficulties requiring the 1-day suspension. Hard copies made available. The community survey results will be included as part of the final report. The survey will close on 10/19." Members: "Devin Funk- Pittsfield community member; Weston Martin- Pittsfield community member; Heather Elliott- Pittsfield community member." Raw: raw/money/hs-options-committee-2026-09-22.txt; raw/money/hs-options-committee-2026-10-06.txt; raw/money/hs-options-committee-agenda-2026-11-17.txt
-6. Pittsfield's school district held its 2026 deliberative session on Thursday, February 5, 2026 at 6 p.m. in the Pittsfield Middle High School cafeteria (and its 2025 session at 7 p.m. on Friday, February 7, the snow date), while the Town of Pittsfield held its 2026 deliberative session on Saturday, January 31, 2026 at 10 a.m. in the same building.
-   - citation: Pittsfield School District 2026 and 2025 Deliberative Session Minutes; Town of Pittsfield 2026 Annual Town Meeting Warrant (2025 Annual Report, p. 12)
-   - source: https://www.sau51.org/download/school-district-deliberative-session-minutes_2.pdf
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+   - note: "About 140 residents answered the community survey; Pittsfield has roughly 4,000 residents. The presenter cautioned that the results represented those respondents, not the entire town." The closing date is from https://sau51.org/board/wp-content/uploads/sites/2/2026/10/10-06-2026-HS-Options-Study-Committee-Meeting-Minutes.pdf. Raw: raw/update-2026-12/board-minutes-2026-12-03-draft.txt
+6. Pittsfield's Budget Committee set its public hearing on the 2027 town and school budgets for Wednesday, January 13, 2027 at 6 p.m. in the Pittsfield Middle High School lecture hall (snow date January 14); in 2026 the school deliberative session was Thursday, February 5 and the town's was Saturday, January 31.
+   - citation: Town of Pittsfield, "NOTICE - Public Hearing 2027 Budget Hearing", December 12, 2026; Pittsfield School District deliberative session minutes, 2026
+   - source: https://www.pittsfieldnh.gov/CivicAlerts.aspx?AID=85
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Pittsfield
-   - note: 2026: "called the First Session of the 2026 School District Meeting to order at 6:00 p.m. in the Pittsfield Middle High School Cafeteria, Thursday February 5, 2026." 2025 (Annual Report 2024-25): "called the First Session of the 2025 School District Meeting to order at 7:00 p.m. in the Pittsfield Middle High School Cafeteria Friday, February 7, 2025." Town: "the first session of the annual meeting, to be held in the Pittsfield Middle High School at 23 Oneida Street in said Pittsfield on Saturday, January 31, 2026, at 10:00 a.m." The library's district-practices.md fact 110 has the 2026 dates. Raw: raw/money/deliberative-session-minutes-2026-02-05.txt; raw/money/sd-annual-report-2024-25.txt; raw/money/town-report-2025-pdfp14.png
+   - note: "The Pittsfield Budget Committee will hold a public hearing on the 2027 municipal & school budgets on Wednesday, January 13, 2027, at 6:00 p.m." 2026 dates from https://www.sau51.org/download/school-district-deliberative-session-minutes_2.pdf. Raw: raw/update-2026-12/town-tax-bills-2026-12-28.txt
 7. Residents have asked Pittsfield's school board for a Saturday deliberative session: at the 2025 session board members said the plan was to hold the meeting on a Saturday if voters returned to a traditional district meeting, at the 2026 session a resident said the board had "committed to a Saturday meeting last year," and the board listed "Consideration of 2027 Deliberative session to be held on a Saturday" under old business in May and June 2026; no 2027 date had been posted by November 22, 2026.
    - citation: 2025 Deliberative Session Minutes (Annual Report 2024-25, p. 26); 2026 Deliberative Session Minutes, p. 3; Pittsfield School Board Minutes, May 7 and June 4, 2026 (Old Business)
    - source: https://www.sau51.org/download/05.07.26-Approved-School-Board-public-minutes-Final.pdf
@@ -481,13 +481,13 @@ Questions answered wholly by earlier files: 0 of 17. P8.3, P9.2 and P20.1 lean o
    - review_by: 2027-11-22
    - place: district Pittsfield
    - note: Warrant: "to pursue the potential closure of Pittsfield High School at the conclusion of the 2026-2027 school year, including but not limited to conducting any required studies; providing opportunities for meaningful public input; utilizing objective and publicly disclosed criteria; and developing a transition plan ... and to report its findings, proposed options, and any recommendations back to the voters at a future School District meeting before any final action is taken." Tally: "Article 10 - CITIZENS PETITION ... Yes 395 No 239." At the deliberative session "The majority of the attendees did not support the article" in a non-binding hand vote. Raw: raw/money/school-warrant-2026.txt; raw/money/election-results-2026-03-10-p4.png; raw/money/deliberative-session-minutes-2026-02-05.txt
-5. Pittsfield voters also approved, 483 to 148, a nine-member study committee under RSA 194-C:2 to examine "the long-term future of the Pittsfield School District," including reorganization, governance options and regional partnerships, with a report to the board by December 31, 2026 that "shall not predetermine or require any specific outcome."
-   - citation: Pittsfield School District 2026 Warrant, Article 09; Official Tally Report, March 10, 2026
-   - source: https://www.sau51.org/download/FY27-School-District-Warrant-Signed_2.pdf
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+5. Pittsfield voters also approved, 483 to 148, a nine-member study committee under RSA 194-C:2 to examine "the long-term future of the Pittsfield School District" and report to the board by December 31, 2026 without predetermining any outcome; the committee voted 6 to 3 on November 17, 2026 to explore tuitioning grades 9–12 out of district and presented its report of about 60 pages on December 3.
+   - citation: Pittsfield School District 2026 warrant, Article 9; SMART Committee minutes, November 17, 2026 (draft); Pittsfield School Board draft minutes, December 3, 2026
+   - source: https://sau51.org/board/wp-content/uploads/sites/2/2026/12/Dec-3-2026-DRAFT-School-Board-minutes.pdf
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Pittsfield
-   - note: Warrant: "including but not limited to district organization, reorganization, sustainability, governance options, regional partnerships, and other structural or operational models ... no later than December 31, 2026. The Committee shall consist of nine members appointed by the School Board, including two School Board members, the Superintendent or designee, three staff members, and three community members." Tally: "Article 9 ... Yes 483 No 148." Raw: raw/money/school-warrant-2026.txt; raw/money/election-results-2026-03-10-p4.png
+   - note: Warrant (https://www.sau51.org/download/FY27-School-District-Warrant-Signed_2.pdf): "the long-term future of the Pittsfield School District" and "shall not predetermine or require any specific outcome". December 3 minutes: "six members of the study committee had voted to explore tuitioning out grades 9–12, while three voted to keep PMHS as it was." Raw: raw/money/SD-warrant-2026.pdf.txt; raw/update-2026-12/board-minutes-2026-12-03-draft.txt; raw/update-2026-12/hs-options-minutes-2026-11-17-draft.txt
 6. At the February 2026 deliberative session the school board's vice chair said a plan for the 2027-28 school year was "too tight a timeline," because closing a school, tuitioning, tuition agreements and regionalizing each require processes "at the local level and the state level," and that the petition would "tie their hands."
    - citation: Pittsfield School District 2026 Deliberative Session Minutes, February 5, 2026, pp. 12–13
    - source: https://www.sau51.org/download/school-district-deliberative-session-minutes_2.pdf
@@ -516,13 +516,13 @@ Questions answered wholly by earlier files: 0 of 17. P8.3, P9.2 and P20.1 lean o
    - review_by: 2027-11-22
    - place: district Pittsfield
    - note: October 20: "a) Coe-Brown- will accept students as they accept/enroll all students-merit based Not an option to be district of record if that is the route taken b) Merrimack Valley- responded, but with several follow-up questions that are not able to be answered at this time c) Concord- Can accept all students d) Prospect Mtn and Pembroke have not responded." November 3: "Molly shared information regarding responses from the SAU offices of five focus districts to initial informal outreach re: Letters of Intent." Raw: raw/money/hs-options-committee-2026-10-20.txt; raw/money/hs-options-committee-2026-11-03.txt
-10. Pittsfield's committee planned a final report giving "a range for cost per student" ("How many kids and for how much?"), what is known and unknown about the financial impact, and both reasons to keep the high school open and reasons to tuition students out; about 60–70% was drafted by November 5, 2026, with completion set for December 1 and a presentation at the school board's December 3, 2026 meeting.
-   - citation: Pittsfield High School Options Study Committee Minutes, October 6 and 20, 2026; School Board Draft Minutes, November 5, 2026; Agenda, November 17, 2026
-   - source: https://sau51.org/board/wp-content/uploads/sites/2/2026/11/10-20-2026-HS-Options-Study-Committee-Meeting-Minutes.pdf
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+10. Pittsfield's study committee told the school board on December 3, 2026 that it found no easy or clearly cheaper path: tuition rates, special education billing, transportation, building costs and the effect on taxes were not settled, the schools that replied were about 16 to 37 minutes away and offered more courses, teams and activities, and the committee was concerned that the high school, then with 117 students, could not sustain a full program over the long term.
+   - citation: Pittsfield School Board draft minutes, December 3, 2026
+   - source: https://sau51.org/board/wp-content/uploads/sites/2/2026/12/Dec-3-2026-DRAFT-School-Board-minutes.pdf
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Pittsfield
-   - note: October 20: "the Final Report will include a range for cost per student. How many kids and for how much?"; "Financial impact- The best this committee can do is present as follows: We know this and here is what that means… We don't know this and here is what that may mean…"; "Executive Summary will include both: Reasons to keep the school open, with justifications; Reasons to tuition students out, with justifications." November 5: "About 60–70% of the report is drafted ... working toward a December 1 deadline"; "The High School Options Study Committee report is expected to be a major agenda item" on December 3. The committee also noted RSA 194:3-f, "Discontinuance of Schools-went into effect on 10/08/2026": since then a high school can be closed only by a majority vote of the voters in the towns it serves (library gov-school-closure-votes facts 1–3), here Pittsfield alone. Raw: raw/money/hs-options-committee-2026-10-20.txt; raw/money/hs-options-committee-2026-10-06.txt; raw/money/board-minutes-2026-11-05.txt
+   - note: "The committee did not find an easy or clearly cheaper path." "Tuition rates, special education billing, transportation agreements, building costs and the effect on taxes were not settled." "The schools that responded were about 16 to 37 minutes away." "PMHS had 117 high school students when the report was prepared." Raw: raw/update-2026-12/board-minutes-2026-12-03-draft.txt
 11. In January 2026 Pittsfield's superintendent said the superintendents of three districts, Pembroke, Concord and Belmont (Shaker Regional), were interested in discussions with Pittsfield, as superintendents rather than through their school boards; no current agreement with Barnstead or Epsom on sharing staff or buses was found, though until 2025 Pittsfield's employee health coverage came through a joint Barnstead/Pittsfield HealthTrust agreement, which the board replaced in May 2025 with its own membership agreement at the same cost.
    - citation: Pittsfield School Board Minutes and Public Hearing, January 8, 2026, p. 6; Pittsfield School Board Approved Minutes, May 8, 2025, p. 2
    - source: https://www.sau51.org/download/01.08.26-PITTSFIELD-SCHOOL-BOARD-MEETING-MINUTES-1.pdf
@@ -544,6 +544,20 @@ Questions answered wholly by earlier files: 0 of 17. P8.3, P9.2 and P20.1 lean o
    - review_by: 2027-11-22
    - place: district Pittsfield
    - note: Library text: "Barnstead high school students attend Prospect Mountain High School, which the Barnstead and Alton school districts run together under a Joint Maintenance Agreement (JMA)"; "The Epsom School District runs Epsom Central School; its students attend Pembroke Academy for high school" (source https://sau.sau53.org/pages/10e488d9-2abc-4b3e-a427-2797457471db). Context for P8.3 and P20.2; details are in Barnstead money-and-governance.md and Epsom money-and-governance.md. The library's gov-tuition-towns explains how districts without a high school arrange it. Not re-fetched; the library's raw copies were not re-read.
+14. On December 17, 2026 Pittsfield voters voted 183 to 101, by ballot at a special meeting, to discontinue grades 9–12 at Pittsfield High School and send those students to another district starting in the 2027-28 school year; the receiving school or schools had not been chosen, the school board was to negotiate tuition agreements and bring one to voters in March 2027, and the Concord Monitor expected the elementary and middle grades to share one building, pending a facilities study.
+   - citation: Concord Monitor, "In a bittersweet decision, Pittsfield votes to end its high school program", December 18, 2026 (news; no official minutes of the December 17 meeting were posted on December 30); Pittsfield School District, notice of special public hearing and vote, December 17, 2026; RSA 194:3-f
+   - source: https://www.concordmonitor.com/2026/12/18/in-a-bittersweet-decision-pittsfield-votes-to-end-its-high-school-program/
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Pittsfield
+   - note: "On Thursday, Pittsfield residents voted 183-101 to discontinue Pittsfield’s high school and send students in grades 9-12 to another school district." "After negotiating with these schools, the board will bring an agreement in front of voters in March." "Starting next school year, Pittsfield’s middle and elementary school students would likely attend school in under one roof." The notice gives the ballot question under RSA 194:3-f: "Shall the school district authorize the discontinuation of Pittsfield High School grades 9-12". News is the only source read for the count. Raw: raw/update-2026-12/monitor-2026-12-18-vote.txt; raw/update-2026-12/notice-2026-12-17-hearing-and-vote.txt
+15. Under RSA 194:3-f, a high school that voters discontinue must close no later than the day before the next school year starts, unless it is preserved under RSA 194:3-g, which lets the governing body of the town where the school is (in Pittsfield, the select board) elect by a majority vote on a warrant article at a town meeting to keep the school running under an operating agreement with the school district; no step to do that after Pittsfield's December 17, 2026 vote was found by December 30.
+   - citation: RSA 194:3-f and RSA 194:3-g (both effective October 8, 2026)
+   - source: https://gc.nh.gov/rsa/html/XV/194/194-3-g.htm
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Pittsfield
+   - note: RSA 194:3-f, I: "the elementary or high school shall be closed by the district effective no later than one day prior to the start of the following school year". RSA 194:3-g, II: "the governing body of the municipality in which the school is located shall by a majority vote on a warrant article at a regular or special town meeting elect whether to preserve and continue the operation of the school." The reading that Pittsfield's governing body is its select board follows RSA 194:3-g, I(c). No notice or news of such a vote was found (Concord Monitor and sau51.org searched December 30). Raw: raw/update-2026-12/rsa-194-3-f.txt; raw/update-2026-12/rsa-194-3-g.txt
 
 ## district-facilities-and-capital: Pittsfield's School Buildings, Repairs and What a Closure Would Mean for Them
 

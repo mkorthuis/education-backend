@@ -110,13 +110,34 @@ Part of the Hillsborough research (town/Hillsborough). Gathered November 22, 202
    - review_by: 2027-11-22
    - place: district Hillsboro-Deering Cooperative
    - note: "Superintendent $131,500"; "HS Principal $121,000". The report's graphs of cost per pupil, teacher salary and administrator salaries for 2016–2025 are images without data labels. The superintendent's salary is paid by SAU 34 (district-sau-governance 4). What the report must show: library budget-voter-information 3–4. Raw: raw/money/hd/hd-mandatory-report-school-expenses-2026.txt
-9. The Hillsboro-Deering board received its 2027-28 (FY2028) budget books by November 20, 2026, with workshops November 30 and December 21 (the default budget), a final budget January 4, 2027 and the public hearing January 12, 2027; the board asked for separate warrant articles for projects, and FY2028 planning includes "a single start time for all schools."
-   - citation: Hillsboro-Deering School Board minutes, September 21, 2026 (amended) and November 2, 2026 (draft)
-   - source: https://drive.google.com/file/d/1BvUnLXrRjYGPZfCk2h-0RsfwOfNYkS9U/view
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+9. The Hillsboro-Deering board received its 2027-28 (FY2028) budget books by November 20, 2026, discussed the proposed budget on November 30, December 7 and December 21, and had on its January 4, 2027 agenda a vote to approve the proposed budget for the public hearing on January 12, 2027; the board had also asked for separate warrant articles for projects.
+   - citation: Hillsboro-Deering School Board minutes, September 21, 2026, and draft minutes of December 7 and 21, 2026; board agenda, January 4, 2027
+   - source: https://drive.google.com/file/d/1DjRd2VIPwMXaiHjxC81qcmEBHzZT2cn-/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Hillsboro-Deering Cooperative
-   - note: September 21: "Provide separate warrants for things such as projects."; "Budget Books Distributed by November 20, 2026, No Meeting"; "January 12, 2027, Budget Hearing". November 2: "Changing to a single start time for all schools." On November 22, 2026 the district's FY2028 budget folder held only the timeline, so the proposed amounts weren't available. November 2 minutes: https://drive.google.com/file/d/1MHYP6zcXEi-Kw4_0O5B2P9g_tTgwOX7C/view. Raw: raw/money/hd/hd-board-minutes-2026-09-21-amended.txt (pages 3–4); raw/money/hd/hd-board-minutes-2026-11-02-draft.txt (pages 2–3)
+   - note: "Approve the FY28 Proposed Budget for Public Hearing"; "January 14, 2027, H-DSB to Finalize the Budget for the Warrant". Draft December 7 minutes: https://drive.google.com/file/d/1-XbEIMNl80p8mfyaMuW2YtKDsr3SnP-Y/view; draft December 21 minutes: https://drive.google.com/file/d/1mpbPXxEBkvmFfaWEZoV3yHvpL8R1sWns/view. The September 21 minutes ("Provide separate warrants for things such as projects."): https://drive.google.com/file/d/1BvUnLXrRjYGPZfCk2h-0RsfwOfNYkS9U/view; raw/money/hd/hd-board-minutes-2026-09-21-amended.txt. Raw: raw/update-2026-12/hd-board-agenda-2027-01-04-excerpt.txt
+10. Under the school tax cap that voters adopted on November 3, 2026, Hillsboro-Deering's 2027-28 local school tax is capped at an estimated $15,096,574.39 (the 2026 levy of $14,571,983 plus 3.6% inflation, before any allowance for new property), while the proposed budget needed an estimated $17,859,612.22 on December 21, 2026, so the superintendent showed the board $2,801,913.02 of possible cuts, which the board had not voted on.
+   - citation: Adjustments to Proposed FY28 Hillsboro-Deering Cooperative School District Budget, presented to the board December 21, 2026
+   - source: https://drive.google.com/file/d/1Sk9PwfbUa_K4ebkPoSc8-0s43dEHnTZD/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Hillsboro-Deering Cooperative
+   - note: "Total: $14,571,983.00 x 1.036 = $15,096,574.39"; "$17,859,612.22 - $15,096,574.39 = $2,763,037.83"; "Total Proposed Cuts $2,801,913.02". The document also gives the gap as $2,787,457.78 on page 14, and says the state has not yet supplied the new-property figure, so the cap is a minimum. It says of the cuts: "It is not the position of the District Leadership Team that these reductions are in the best interest". The public hearing is January 12, 2027. NHPR reported the story on December 22: https://www.nhpr.org/education/2026-12-22/tax-cap-school-budget-cuts-students-sports-teachers. Raw: raw/update-2026-12/hd-fy28-adjustments-2026-12-21.txt (OCR of a scanned PDF)
+11. Staff cuts on Hillsboro-Deering's December 21, 2026 list for 2027-28 include three elementary classroom teachers (average K-5 general education class size up from 15.77 to 18.26), a grade 6 teacher, high school math, social studies and world language teachers, one of four art and one of three music teachers, part of high school PE, an unfilled high school special education teacher, the high school alternative program director and special education coordinator, and the middle school behavior support position.
+   - citation: Adjustments to Proposed FY28 Hillsboro-Deering Cooperative School District Budget, presented to the board December 21, 2026
+   - source: https://drive.google.com/file/d/1Sk9PwfbUa_K4ebkPoSc8-0s43dEHnTZD/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Hillsboro-Deering Cooperative
+   - note: "classrooms from 17.35 to 18.26"; "Move from 4 art teachers to 3"; "Reduce from 3 to 2 music teachers"; "Eliminate HS Alternative Program Director". The world language line says it "eliminates the possibility of World Language instruction for grade eight". The list also merges the high school career counselor, business teacher and extended learning coordinator into one half-time business and half-time coordinator post, and has smaller support staff and administrative cuts. Proposals only. Raw: raw/update-2026-12/hd-fy28-adjustments-2026-12-21.txt (OCR of a scanned PDF)
+12. Hillsboro-Deering's December 21, 2026 list of possible 2027-28 cuts would end middle school sports and after-school activities and field trip buses at all three levels, drop six high school sports with fewer than 15 students along with all junior varsity teams and athletic transportation, and run one fewer school bus; it says ending the school resource officer, half-day kindergarten and ending all high school sports were considered and rejected.
+   - citation: Adjustments to Proposed FY28 Hillsboro-Deering Cooperative School District Budget, presented to the board December 21, 2026
+   - source: https://drive.google.com/file/d/1Sk9PwfbUa_K4ebkPoSc8-0s43dEHnTZD/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Hillsboro-Deering Cooperative
+   - note: "MS Sports - Remove"; "Eliminate 6 sports with under 15 students and all"; "JV and all athletic transportation and fund at"; "$8800 per sport" (the scanned table breaks the line); "Consolidate Bus Routes to require one less bus."; "Eliminating High School Sports entirely" is under items "considered and rejected". For middle school sports the list names the Hillsboro Youth Athletic Association as the remaining option. Proposals only. Raw: raw/update-2026-12/hd-fy28-adjustments-2026-12-21.txt (OCR of a scanned PDF)
 
 ## district-tax-and-state-aid: School Taxes and State Aid
 
@@ -264,13 +285,13 @@ Part of the Hillsborough research (town/Hillsborough). Gathered November 22, 202
    - review_by: 2027-11-22
    - place: sau 34
    - note: OCR: "Hillsboro-Deering School District  84.60%  84.25%"; "Hillsboro-Deering School District  $990,016  $1,092,929  $1,096,009"; "*Assessment Based on 50/50 Split of Equalized Valuation and Pupil ADM-A". **Derived:** Hillsboro-Deering's $990,015 SAU share was 4.0% of its $24,782,688 budget with the SAU share. See table sau34_assessment_by_district. The default split method: library budget-sau-budget-vote 1. Raw: raw/money/sau34/sau34-fy28-proposed-budget-book.txt (page 14)
-3. SAU 34's proposed 2027-28 budget is $1,327,244.58 (up $36,318.21, 2.81%), mostly for health and dental rates and two hires; because a 2026 law (HB 564, effective August 18, 2026) returns any year-end fund balance to the districts, it uses no fund balance as revenue, so Hillsboro-Deering's proposed assessment rises to $1,092,929 (84.25%), $102,913 or 10.4% more (derived); the public hearing is December 17, 2026.
-   - citation: SAU #34 FY 2028 Proposed Budget, presented October 29, 2026, pp. 7, 13–14
-   - source: https://drive.google.com/file/d/1BJr9F0CWm_yGlaeW9Psr3cOYVKuJWCrP/view
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+3. SAU 34's proposed 2027-28 budget was cut on December 17, 2026 from $1,327,244.58 to $1,212,717.18 (6.06% below 2026-27's $1,290,926), mainly by not filling an expected new administrative hire, which lowers Hillsboro-Deering's proposed assessment from $1,092,929 to $996,439; the SAU board approved the reductions 7-0 but put off voting on the budget to December 30.
+   - citation: Proposed Adjustments to SAU #34 Budget, presented December 17, 2026; draft SAU #34 Board minutes, December 17, 2026
+   - source: https://drive.google.com/file/d/1xzC_6thjVPRQbNZsFfEwP7RWBfZJhBkd/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: sau 34
-   - note: OCR: "The FY28 Proposed Operating Budget for SAU #34 is $1,327,244.58. This is an increase of $36,318.21 (2.81%)"; "any remaining fund balance at the end of the fiscal year must be returned to the constituent school districts based on their original funding apportionment. Because of this requirement the Proposed FY28 Revenue Budget does not include any revenue from the Fund Balance." The adjusted (fallback) budget is $1,330,900.67. **Derived:** $1,092,929 − $990,016. The board was offered nine health plan options for the new hires that would cut $10,081 to $67,767. Raw: raw/money/sau34/sau34-fy28-proposed-budget-book.txt (pages 8, 14–15)
+   - note: "12-17-2026 Updated Proposal $1,212,717.18"; "10-29-2026 Proposal $1,092,929 $183,819 $20,496"; "12-17-2026 Updated Proposal $996,439 $167,590 $18,687". Draft minutes (https://drive.google.com/file/d/1m66x9Cpb84SXt6YsNUoqOx1F3f93zYTX/view): "The board was in agreement to not vote on the budget tonight". The first proposal (October 29) is https://drive.google.com/file/d/1BJr9F0CWm_yGlaeW9Psr3cOYVKuJWCrP/view; it uses no fund balance as revenue because a 2026 law (HB 564) returns year-end balances to the districts. Raw: raw/update-2026-12/sau34-adjusted-fy28-budget-2026-12-17.txt (OCR); raw/update-2026-12/sau34-draft-minutes-2026-12-17-excerpt.txt
 4. SAU 34's superintendent is paid $131,500 a year, flat for all five years of the current contract (2027-28 is year 3); for 2027-28 the director of curriculum post became an assistant superintendent ($117,300), a new business administrator is budgeted at $110,000, and salaries and benefits were 91.11% of the 2026-27 SAU budget.
    - citation: SAU #34 FY 2028 Proposed Budget, pp. 8–9; FY 27 SAU Proposed Budget (10/30/2025), p. 2
    - source: https://drive.google.com/file/d/1BJr9F0CWm_yGlaeW9Psr3cOYVKuJWCrP/view
@@ -299,13 +320,13 @@ Part of the Hillsborough research (town/Hillsborough). Gathered November 22, 202
    - review_by: 2027-11-22
    - place: sau 34
    - note: "Recombine SAU 24 and SAU 34 Districts into one SAU. Impacts negotiations."; "One area that came up as an area that might allow the two SAUs to test this on a smaller scale is specialized transportation."; "Opportunity to create a tuition agreement to allow for sharing of students across schools (open enrollment)". The signed September 23, 2026 memorandum's terms are in Weare money-and-governance.md district-consolidation-history 3–4 (place sau 24). The SAU 34 board authorized its chairs to move it forward on August 13, 2026 (7-0). Minutes PDF: https://drive.google.com/file/d/1EVC-xe3-IT3D9pryn4MeKxuoNt2xi-aY/view. Raw: raw/money/sau34/sau24-sau34-joint-minutes-2026-03-23.txt; raw/money/sau34/sau24-sau34-mou.txt; raw/money/sau34/sau34-minutes-2026-08-13-draft.txt (page 8)
-8. At the September 23, 2026 joint SAU 24–SAU 34 meeting, the chairs signed the memorandum, noted "There are many things in flux right now that make it difficult to consider collaborations," planned to study a shared specialized transportation service (such as a fleet of mini-buses) and part-time shared positions for Washington and Stoddard, and set the next meeting for December 1, 2026 at Hillsboro-Deering.
-   - citation: Draft minutes, Joint SAU 24–SAU 34 meeting, September 23, 2026
-   - source: https://drive.google.com/file/d/1TwaR_J6k0P6EMH044HFx65VtxgzTfx2X/view
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+8. At the September 23, 2026 joint SAU 24–SAU 34 meeting, the chairs signed a memorandum of understanding, noted "There are many things in flux right now that make it difficult to consider collaborations," and planned to study a shared specialized transportation service and part-time shared positions for Washington and Stoddard; on December 17 the SAU 34 board voted 7-0 to sign a revised memorandum and approved a joint list of legislative priorities with SAU 24.
+   - citation: Draft minutes, Joint SAU 24–SAU 34 meeting, September 23, 2026; draft SAU #34 Board minutes, December 17, 2026
+   - source: https://drive.google.com/file/d/1m66x9Cpb84SXt6YsNUoqOx1F3f93zYTX/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: sau 34
-   - note: OCR: "MOU between SAUs - finalized and signed by SAU Board Chairs"; "There are many things in flux right now that make it difficult to consider collaborations."; "Fleet of mini-buses"; "Meeting Schedule: December 1, 2026 at 7:00 at H-D". The SAU 34 board was to consider SAU 24's legislative positions (more adequacy aid, no unfunded mandates, choice that doesn't hurt district budgets, statewide pooling of health and special education costs) on October 29, 2026. Also: "SAU 34 has had the HB1300 SAU Budget voting for 20 years". Raw: raw/money/sau34/sau24-sau34-joint-draft-minutes-2026-09-23.txt
+   - note: "Authorize the SAU #34 Board Chair and Superintendent to sign the revised Memorandum of Understanding with SAU #24."; "Approve the Joint SAU 24 and 34 Legislative Priorities List". What changed in the memorandum was not read. September 23 minutes: https://drive.google.com/file/d/1TwaR_J6k0P6EMH044HFx65VtxgzTfx2X/view ("There are many things in flux right now that make it difficult to consider collaborations."); raw/money/sau34/sau24-sau34-joint-draft-minutes-2026-09-23.txt. Raw: raw/update-2026-12/sau34-draft-minutes-2026-12-17-excerpt.txt
 
 ## district-board-and-public-input: School Board Meetings and Public Input
 
@@ -460,13 +481,13 @@ Part of the Hillsborough research (town/Hillsborough). Gathered November 22, 202
    - review_by: 2027-11-22
    - place: district Hillsboro-Deering Cooperative
    - note: Results: "any future expenditure of funds from this Expendable Trust Fund shall require a prior vote of the School District Legislative Body (the voters)"; "456  227  683  322  128  450  Pass". Minutes: "Should the Board pursue a warrant article to reestablish the Board as Agents of the Maintenance Trust."; "the Board will need to do a significant amount of community outreach". Raw: raw/money/hd/hd-election-results-2026-03-10.txt; raw/money/hd/hd-facilities-committee-minutes.txt
-7. Hillsboro-Deering received preliminary notice in October 2026 of a state SEED grant of up to $150,000 (80/20 match, project about $176,000) for door replacements, and its November 30, 2026 agenda proposes accepting it on condition that voters approve a warrant article to take the match from the maintenance trust.
-   - citation: Hillsboro-Deering Facilities Committee minutes, October 22, 2026 and August 2025; November 30, 2026 board agenda, item K.1
-   - source: https://drive.google.com/file/d/18gKsgQa-rGgsBSVzYUlm3CRPEueW2XHt/view
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+7. On November 30, 2026 the Hillsboro-Deering board voted 5-0 to accept a state SEED grant of $150,000 toward door replacements (80/20 match, project about $176,000), on condition that voters approve a warrant article to take the matching money from the maintenance trust.
+   - citation: Hillsboro-Deering School Board draft minutes, November 30, 2026; Facilities Committee minutes, October 22, 2026
+   - source: https://drive.google.com/file/d/1TQYEjwzEy4PDEK09TY23jzeTCxsiTmvI/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Hillsboro-Deering Cooperative
-   - note: Minutes: "Preliminary Award Notification Arrived. Match requirement 80/20 For up to 150,000 Total project = approx: 176,000"; the 2025 application was "for MS Doors because the ES door proposal amount was above what the SEED Grant allows". Agenda: "Accept the SEED Grant Award in the amount of $150,000 contingent upon the successful passage of a warrant article to withdraw the required matching funds from the Maintenance Trust." Raw: raw/money/hd/hd-facilities-committee-minutes.txt; raw/money/hd/hd-board-packet-2026-11-30-excerpt-ocr.txt (page 2)
+   - note: "Accept the SEED Grant Award in the amount of $150,000 contingent upon the successful passage of a warrant article to withdraw the required matching funds from the Maintenance Trust." Motion passed 5-0-0. Project total from the committee minutes: "Total project = approx: 176,000"; raw/money/hd/hd-facilities-committee-minutes.txt. Raw: raw/update-2026-12/hd-board-minutes-2026-11-30-excerpt.txt
 8. Hillsboro-Deering pays $192,346.26 in 2026-27 (up from $188,789) on an energy lease with Siemens, which its facilities committee said in April 2025 had "10 more years" to run.
    - citation: FY27 HDSD Budget Book (November 2025), line-by-line budget, line 10.2600.000.442.0; Hillsboro-Deering Facilities Committee minutes, April 24, 2025
    - source: https://drive.google.com/file/d/1bYW_xCy01ZGYcmbMPPiyiyVEAijgOA9k/view
@@ -662,10 +683,10 @@ Part of the Hillsborough research (town/Hillsborough). Gathered November 22, 202
 
 - unit: dollars
 - period: fiscal years 2024-25 to 2027-28 (FY2025–FY2028); year: 2028
-- source: Hillsboro-Deering Annual Report, fiscal year 2024-25, p. 26 — https://drive.google.com/file/d/1UpoV1CNznnN39NxERIQtW-SM-iY44loM/view; SAU #34 FY 2028 Proposed Budget, p. 13 — https://drive.google.com/file/d/1BJr9F0CWm_yGlaeW9Psr3cOYVKuJWCrP/view
-- as_of: 2026-11-22
-- raw: raw/money/hd/hd-annual-report-2025.txt (page 27); raw/money/sau34/sau34-fy28-proposed-budget-book.txt (page 14)
-- note: Value is the district's assessment (the SAU budget less fund balance and indirect-cost revenue, split 50/50 by equalized valuation and pupils). FY2028 is the proposal presented October 29, 2026, before the December 17, 2026 hearing; it uses no fund balance, which explains much of the rise. Percent for FY2025 and FY2026 wasn't given in the sources read. FY2027 amounts differ by $1 between sources ($990,015 and $990,016). See district-sau-governance 2–3.
+- source: Hillsboro-Deering Annual Report, fiscal year 2024-25, p. 26 — https://drive.google.com/file/d/1UpoV1CNznnN39NxERIQtW-SM-iY44loM/view; Proposed Adjustments to SAU #34 Budget, December 17, 2026 — https://drive.google.com/file/d/1xzC_6thjVPRQbNZsFfEwP7RWBfZJhBkd/view
+- as_of: 2026-12-30
+- raw: raw/money/hd/hd-annual-report-2025.txt (page 27); raw/update-2026-12/sau34-adjusted-fy28-budget-2026-12-17.txt
+- note: Value is the district's assessment (the SAU budget less fund balance and indirect-cost revenue, split 50/50 by equalized valuation and pupils). FY2028 is the proposal as cut on December 17, 2026, not yet voted by the SAU board; it uses no fund balance as revenue. Percent for FY2025 and FY2026 wasn't given in the sources read. FY2027 amounts differ by $1 between sources ($990,015 and $990,016). See district-sau-governance 2–3.
 - topic: district-sau-governance
 - place: sau 34
 
@@ -680,9 +701,9 @@ Part of the Hillsborough research (town/Hillsborough). Gathered November 22, 202
 | Hillsboro-Deering Cooperative | 251 | 2027 | 990,016 | 84.60% |
 | Washington | 551 | 2027 | 164,299 | 14.04% |
 | Windsor | 579 | 2027 | 15,915 | 1.36% |
-| Hillsboro-Deering Cooperative | 251 | 2028 | 1,092,929 | 84.25% |
-| Washington | 551 | 2028 | 183,819 | 14.17% |
-| Windsor | 579 | 2028 | 20,496 | 1.58% |
+| Hillsboro-Deering Cooperative | 251 | 2028 | 996,439 | 84.25% |
+| Washington | 551 | 2028 | 167,590 | 14.17% |
+| Windsor | 579 | 2028 | 18,687 | 1.58% |
 
 ## For another file
 

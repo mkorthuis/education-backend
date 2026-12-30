@@ -105,13 +105,13 @@ Part of the Hudson research (town/Hudson). Gathered November 16, 2026.
    - review_by: 2027-11-16
    - place: district Hudson
    - note: Transcribed from image: "The main cost drivers for the FY28 budget are contractual obligations, such as health insurance, and special education expenses such as tuition, transportation, and related services." "The aggregate health insurance increase is projected at 8.25%, and the final costing will be received by December 2026." "The 'Employee' contribution rate is declining from 12.75% to 11.51%. The 'Teacher' contribution rate is declining from 19.23% to 18.26 percent." Raw: raw/money/fy28-bb-ocr-15-30.txt; raw/money/img/fy28-budget-book-p20.png; raw/money/img/fy28-budget-book-p21.png
-6. Hudson's preliminary 2027-28 budget totaled $75,741,459 in all funds, 2.11% above 2026-27; after the School Board's October 19, 2026 cuts and additions it stood at $75,628,480.69 (1.96% higher), with a general fund of $71,129,525.24 (1.76% higher), and the district's first estimate of the 2027-28 default budget is $74,312,778.
-   - citation: Hudson School District, FY28 Preliminary Budget Book, pp. 20 and 345; FY28 Budget Change Order Document, revised October 29, 2026
-   - source: https://www.sau81.org/departments/business-office/files/documents/2027%20-%202028%20Budget/Phase%20One%20-%20School%20Board/FY28%20Change%20Order%20as%20of%2010-29-26.pdf
-   - as_of: 2026-11-16
-   - review_by: 2027-11-16
+6. Hudson's draft 2027-28 warrant, up for School Board approval on January 4, 2027, has a $72,572,641.78 operating budget (default $71,556,006) plus a separate $3,055,838.91 SAU budget; before the split the board's October 19, 2026 figure was $75,628,480.69 in all funds, 1.96% above 2026-27.
+   - citation: Hudson School Board agenda packet for January 4, 2027 (posted December 30, 2026), draft warrant articles 1 and 2; FY28 Change Order as of October 29, 2026
+   - source: https://www.sau81.org/schoolboard/files/2026-2027%20Agendas%20and%20Minutes/2027-01-04%20School%20Board%20Meeting%20Agenda%20packet.pdf
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Hudson
-   - note: Change order text: "New Balance 75,628,480.69$ 71,129,525.24$ Percentage Increase 1.96% 1.76% Dollar Increase 1,454,926.69$ 1,232,404.81$"; net change −$112,978.10 (cuts to textbooks, outdoor speakers, flooring, interactive TVs, long-term substitutes, legal fees, an HMS music room rooftop unit; added $124,866.40 of kindergarten classroom assistant salaries). Default (p. 345, transcribed from image): "Total Appropriation Fiscal Year 2027 (MS-22R) $ 74,173,554 ... SUBTOTAL $ (869,732) ... Health Insurance Increase $ 924,321 ... Special Education Tuition Increase 625,045 Special Education Transportation Increase 196,591 ... Total Default Budget Fiscal Year 2028 $ 74,312,778 This number is the initial ... estimate that will be reviewed by the School Board and Budget Committee." Raw: raw/money/fy28-change-order-10-29.txt; raw/money/fy28-bb-ocr-338-345.txt; raw/money/img/fy28-budget-book-p345.png
+   - note: Draft warrant: "totaling $72,572,641.78", "the default budget shall be $71,556,006", "adopt a school administrative unit budget of $3,055,838.91"; estimated tax rate impact $0.45 (default $0.13). The two articles add up to the $75,628,480.69 in the FY28 Change Order (derived). Draft: the board and Budget Committee recommendations on article 2 were still blank. Raw: raw/update-2026-12/sb-packet-2027-01-04-excerpts.txt; earlier source: https://www.sau81.org/departments/business-office/files/documents/2027%20-%202028%20Budget/Phase%20One%20-%20School%20Board/FY28%20Change%20Order%20as%20of%2010-29-26.pdf
 7. Hudson's Mandatory Report to Voters (January 2026) shows cost per pupil rising from $11,966 in 2015-16 to $19,704 in 2024-25, or from $16,342 to $20,243 in November 2025 dollars, a 23.9% rise after inflation (**derived**).
    - citation: Hudson School District, Mandatory Report to Voters on School Expenses (January 26, 2026) and its FAQ sheet
    - source: https://www.sau81.org/departments/business-office/files/documents/Hudson%20hb1265%201-26-26%20-%20PDF.pdf
@@ -147,13 +147,13 @@ Part of the Hudson research (town/Hudson). Gathered November 16, 2026.
    - review_by: 2027-11-16
    - place: district Hudson
    - note: **Derived** with the query in the scratchpad (hudson-money/doe25_shares.sql, the same method as Dover's table): elementary, middle and high school function lines of the general and special revenue funds; no debt service, construction, transfers or food service. Hudson's total on these lines was $63,599,411. Hudson is a one-district SAU, so its central office costs are its own lines; statewide "General Administration" includes payments to multi-district SAUs. See table hudson_doe25_shares_fy2025.
-12. Hudson's 2027-28 SAU (central office) budget, presented separately under 2026's HB 564, is $3,061,338.91, about 4.0% of the district's preliminary $75.7 million total (**derived**); it covers superintendent services ($820,746), school resources such as finance, human resources and software ($1,747,564), curriculum ($212,675), legal and negotiations ($140,000) and the School Board ($73,504).
-   - citation: Hudson School District, FY28 Preliminary Budget Book, "SAU # 81 Budget Presentation (HB564)," pp. 328–336
-   - source: https://www.sau81.org/departments/business-office/files/documents/2027%20-%202028%20Budget/Phase%20One%20-%20School%20Board/BudgetBookFinal.pdf
-   - as_of: 2026-11-16
-   - review_by: 2027-11-16
+12. Hudson's School Board voted 3–2 after a December 2026 public hearing to adopt a 2027-28 SAU (central office) budget of $3,055,838.91, 4.04% of the district's total under the 6% limit, which goes to voters as its own article, with an adjusted budget of $2,800,024.15 if it fails.
+   - citation: Hudson School Board agenda packet for January 4, 2027 (posted December 30, 2026), draft warrant article 1 and December 7, 2026 draft minutes
+   - source: https://www.sau81.org/schoolboard/files/2026-2027%20Agendas%20and%20Minutes/2027-01-04%20School%20Board%20Meeting%20Agenda%20packet.pdf
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Hudson
-   - note: Text: "SCHOOL RESOURCES $1,747,564 57.08% SUPERINTENDENT SERVICES $820,746 26.81% CURRICULUM $212,675 6.95% LEGAL/NEGOTIATIONS $140,000 4.57% SCHOOL BOARD $73,504 2.40% ... Total Expenditures $3,061,338.91". $3,061,338.91 ÷ $75,741,458.79 = 4.04%; leaving out the $556,171.76 of 2027-28 bond payments, 4.07% (**derived**), under the 6% SAU cap in Question 2 (district-tax-and-state-aid fact 16). The working 2027 warrant puts the SAU budget first, as Article 1. Raw: raw/money/fy28-budget-book.txt; raw/money/img/fy28-budget-book-p328.png
+   - note: Minutes: "SAU portion of the budget is $3,055,838.91. There is a 6% threshold for the SAU portion; the HSD SAU percentage is 4.04%", "Adjusted budget: $2,800,024.15", "Motion passed 3-2". The October budget book's figure was $3,061,338.91 before the board cut $15,000 from legal services. Raw: raw/update-2026-12/sb-packet-2027-01-04-excerpts.txt
 13. The Hudson School District's 2027-28 budget book lists 595 employees (552.94 full-time equivalents), including 246 teachers (239.3 FTE), 96 paraeducators, 32 food service workers, 27 administrative assistants, 26 custodians, 25 service providers, 15 school counselors, 15 principals and 4 SAU administrators; teachers' average base salary for 2026-27 is $66,794.18.
    - citation: Hudson School District, FY28 Preliminary Budget Book, pp. 31–32; "Average Salary By Position Type for School Board" (October 21, 2026)
    - source: https://www.sau81.org/departments/business-office/files/documents/2027%20-%202028%20Budget/Phase%20One%20-%20School%20Board/Average%20Salary%20By%20Position%20Type%20for%20School%20Board%2010-21-26.pdf
@@ -203,13 +203,13 @@ Part of the Hudson research (town/Hudson). Gathered November 16, 2026.
    - review_by: 2027-11-16
    - place: district Hudson
    - note: Text: "2025-26 Teachers Salary Schedule ... 1 48,000 49,200 51,250 52,700 ... 19 76,750 78,750 83,500 86,250" and "2026-27 ... 51,000 52,200 54,250 55,700 ... 19 79,750 81,750 86,500 89,250"; "employees who are not on the top step ... shall receive one step increase for contract years ... 2025-2026 and 2026-2027"; "Teacher Longevity Pay - Effective July 1, 2025, each teacher who has completed twenty (20) or more years of service in the district shall receive longevity". The site has salary schedules; this file gives only the end points. Raw: raw/money/hft-ta-2024.txt
-20. Hudson's teachers' contract expires June 30, 2027, and the School Board is negotiating a new one; the preliminary 2027-28 budget includes no salary increases for the teachers' unit, and an agreement, if reached, would go to voters as a separate warrant article in March 2027.
-   - citation: Hudson School District, FY28 Preliminary Budget Book, Executive Summary, pp. 20–21
-   - source: https://www.sau81.org/departments/business-office/files/documents/2027%20-%202028%20Budget/Phase%20One%20-%20School%20Board/BudgetBookFinal.pdf
-   - as_of: 2026-11-16
-   - review_by: 2027-11-16
+20. Hudson's School Board and the Hudson Federation of Teachers reached a tentative contract, to be reviewed on January 4, 2027 if the union ratifies it that day, that the draft warrant prices at $908,654 more in 2027-28 and $747,977.44 more in 2028-29 at current staffing; voters would decide it in March 2027 as its own article (the current contract ends June 30, 2027).
+   - citation: Hudson School Board agenda packet for January 4, 2027 (posted December 30, 2026), item G.1 and draft warrant article 3; FY28 budget book
+   - source: https://www.sau81.org/schoolboard/files/2026-2027%20Agendas%20and%20Minutes/2027-01-04%20School%20Board%20Meeting%20Agenda%20packet.pdf
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Hudson
-   - note: Transcribed from image: "The Hudson School Board is entering collective bargaining negotiations with the Hudson Federation of Teachers (HFT) ... There are no cost increases to salaries for this unit in the FY28 budget. If an agreement is reached through negotiations, a warrant article would be placed on the ballot." Other units' expirations (same page): secretaries June 30, 2028; Teamsters June 30, 2029; PSRPs June 30, 2028; AFSCME (administrators) June 30, 2029. The November 9, 2026 working warrant has an HFT article (Article 3) with the cost items blank. Raw: raw/money/fy28-bb-ocr-15-30.txt; raw/money/sb-2026-11-09-packet.txt
+   - note: "Contingent upon the HFT ratifying the tentative agreement at their Monday, January 4 afternoon meeting"; article 3: "2027-2028 $908,654.00 2028-2029 $747,977.44", covering teachers, paraeducators, therapists, librarians, nurses and counselors; estimated tax rate impact $0.17 in year one and $0.14 in year two. Raw: raw/update-2026-12/sb-packet-2027-01-04-excerpts.txt
 21. In March 2026 Hudson voters approved contracts for paraeducators and food service workers ($363,639, 1,882 to 875) and custodians and maintenance staff ($56,405, 1,679 to 1,059), and the administrators' contract ($235,082) failed 1,364 to 1,368 on election night but passed 1,368 to 1,359 in a March 23 recount; the Budget Committee had voted not to recommend all three.
    - citation: Hudson School District, 2026 Warrant Articles (Annual Report 2025, pp. 57–59); Town of Hudson, 2026 Town and School Official Results; School District Election Results, March 2026 (updated March 23, 2026)
    - source: https://www.sau81.org/news/1823332/school-district-election-results-march-2026
@@ -378,6 +378,13 @@ Part of the Hudson research (town/Hudson). Gathered November 16, 2026.
    - review_by: 2027-11-16
    - place: district Hudson
    - note: Book: "TAX $51,700,448.00 $54,955,974.79 6.30% $3,255,526.79 ... FUND BALANCE $1,758,420.35 -100.00% -$1,758,420.35". Minutes: "November mid-term election – ballot item regarding a tax cap and associated court case – working with the Town to prepare language if it goes forward" and "topics at the Budget Committee meeting included the impact of House bills, especially HB 1300 – inflation-based cap on school taxes." The cap limits the levy, not this preliminary figure; whether the final 2027-28 budget fits is decided when DRA sets the rate (library fact 10). Book URL: https://www.sau81.org/departments/business-office/files/documents/2027%20-%202028%20Budget/Phase%20One%20-%20School%20Board/BudgetBookFinal.pdf. Raw: raw/money/fy28-budget-book.txt; raw/money/img/fy28-budget-book-p70.png; raw/money/sb-2026-09-08-min.txt
+18. Hudson's business office told the School Board on December 7, 2026 that the district was over its new tax cap by $1,144,332.31, or by $605,667.61 under another way of counting net new property growth, and that action depended on guidance from the state education and revenue departments.
+   - citation: Hudson School Board draft minutes, December 7, 2026, "FY28 Budget Estimated Tax Impact"
+   - source: https://www.sau81.org/schoolboard/files/2026-2027%20Agendas%20and%20Minutes/2027-01-04%20School%20Board%20Meeting%20Agenda%20packet.pdf
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Hudson
+   - note: "HSD is over the cap by $1,144,332.31", "In this case, the overage would be $605,667.61", "Action was dependent on guidance from the DOE and DOR". Raw: raw/update-2026-12/sb-packet-2027-01-04-excerpts.txt
 
 ## district-board-and-public-input: Hudson's Budget Votes, Default Budget and Where to Watch
 
@@ -413,13 +420,13 @@ Part of the Hudson research (town/Hudson). Gathered November 16, 2026.
    - review_by: 2027-11-16
    - place: district Hudson
    - note: Warrant (OCR): "Shall we adopt the provisions of RSA 40:14-b to delegate the determination of the default budget to the municipal budget committee which has been adopted under RSA 32:14? ... Not Recommended by the Hudson School Board 4-1". Results: "Article 12 - Default Budget Determination (By Petition) 1,201 1,436 Failed". The state rule is library budget-default-budget fact 6. The FY28 book says the default is "reviewed by the Hudson School Board and the Town of Hudson Budget Committee" and its timeline has the committee consider "proposed or default budgets" on November 17, 2026. Raw: raw/money/ar-2025-ocr-57-66.txt; raw/money/sau81-election-results-2026.txt; raw/money/fy28-budget-book.txt
-5. Hudson's 2027-28 budget calendar has School Board reviews in October 2026, Budget Committee reviews on October 29 and November 4, 5 and 12 with a wrap-up on November 17, an SAU budget hearing in December, a budget hearing in January 2027, the deliberative session on Saturday, February 6, 2027, and voting on Tuesday, March 9, 2027.
-   - citation: Hudson School District, FY28 Preliminary Budget Book, "Budget Development Timeline," pp. 13–14; working 2027 warrant (pp. 338–339)
+5. Hudson's 2027-28 budget calendar had School Board reviews in October 2026 and Budget Committee reviews in late October and November, held the SAU budget hearing in December, and sets a budget hearing in January 2027, the deliberative session on Saturday, February 6, 2027 and voting on Tuesday, March 9, 2027.
+   - citation: Hudson FY28 budget book (budget calendar); Hudson School Board agenda packet for January 4, 2027 (posted December 30, 2026)
    - source: https://www.sau81.org/departments/business-office/files/documents/2027%20-%202028%20Budget/Phase%20One%20-%20School%20Board/BudgetBookFinal.pdf
-   - as_of: 2026-11-16
-   - review_by: 2027-11-16
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Hudson
-   - note: Text: "October 29, November 4, 5 & 12, 2026 Budget Committee Review ... November 17, 2026 Budget Committee Wrap-Up ... December 2026 - Date TBD Public Hearing ... proposed SAU budget as developed under New Hampshire HB564 ... February 6, 2027 Public Hearing & Deliberative Session ... March 9, 2027 Annual Voting Day". Warrant: deliberative session at the Hudson Community Center, 9:00 am; voting at the Hudson Memorial School gym (Ward 1) or Alvirne cafeteria (Ward 2), 7:00 am to 8:00 pm. Dates "subject to change". Raw: raw/money/fy28-budget-book.txt; raw/money/fy28-bb-ocr-338-345.txt
+   - note: Budget book calendar: School Board reviews in October 2026, Budget Committee reviews October 29 and November 4, 5 and 12 with a wrap-up November 17, an SAU budget hearing in December, a budget hearing in January 2027, deliberative session February 6 and voting March 9, 2027. The December 7 draft minutes record the SAU hearing and vote. Raw: raw/update-2026-12/sb-packet-2027-01-04-excerpts.txt; earlier source: https://www.sau81.org/departments/business-office/files/documents/2027%20-%202028%20Budget/Phase%20One%20-%20School%20Board/BudgetBookFinal.pdf
 6. Hudson voters last rejected a teachers' contract in March 2013 ($460,695, 1,359 to 1,826) and approved teachers' contracts in 2014, 2016, 2021, 2023 and 2025; other units' contracts failed in 2011 (secretaries; custodians and maintenance), 2013 (paraeducators and food service) and 2015 (administrators), and every contract on the ballot from 2016 through 2026 passed (counts **derived**).
    - citation: Town of Hudson, School Election Results 2011–2020; Hudson School District, Election Results 2021–2026
    - source: https://www.hudsonnh.gov/1586/Election-ResultsBallots

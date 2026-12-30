@@ -155,7 +155,7 @@ Part of the Keene research (town/Keene). Gathered November 16, 2026.
    - review_by: 2027-11-16
    - place: district Keene
    - note: Table: "Actual 3424 3384 3170 3133 2935 2933 2,857" for 2019-20 to 2025-26; "K to 12 enrollment for the next school year is projected at 2,624 students." Derived: −567 (−16.6%) from 2019-20 to 2025-26. The public hearing slide 4 uses a different series ("October 1st Student Enrollment," 3,018 in 2025-26 and 2,886 projected), probably with preschool and Career Center students. The site's resident-student counts are lower because they leave out tuition students. Raw: raw/money/ksd-fy27-b-introduction-to-budget.txt
-15. Keene's FY2028 (2027-28) budget calendar has budget books available December 23, 2026, Finance Committee work sessions January 2 and 9, 2027, the public hearing January 19, the first (deliberative) session January 30, and ballot voting March 9, 2027.
+15. Keene's FY2028 (2027-28) budget calendar set budget books to be available December 23, 2026, Finance Committee work sessions January 2 and 9, 2027, the public hearing January 19, the first (deliberative) session January 30, and ballot voting March 9, 2027.
    - citation: SAU 29 Superintendent's Report, October 2026, "Keene" section
    - source: https://drive.google.com/file/d/1AY2hVhsSnR6PDhXKYxp-Y_S0BIipB7Xl/view
    - as_of: 2026-11-16
@@ -246,13 +246,13 @@ Part of the Keene research (town/Keene). Gathered November 16, 2026.
    - review_by: 2027-11-16
    - place: town Keene
    - note: Text: "(Voted Appropriations – All Other Revenue) / Local Total Assessed Property Value x 1,000 = Tax Rate per 1,000 of property value. The certified rate is typically received by the City from the DRA in November. Bills are then issued and due in December." On 2026-11-16 the page still listed tax year 2025 ($34.37) as the latest rate. Library: property-tax-bills-and-escrow. Raw: raw/money/city-tax-rate-information.html/.txt
-10. Keene's city says its 2026 revaluation does not change the total taxes raised, only how they are shared among properties; it warned owners not to apply the old tax rate to their new values, said a new rate would be set that fall, and gave the example that if every assessment doubled with the same amount to raise, the tax rate would be cut in half.
-   - citation: City of Keene, 2026 Revaluation presentation to City Council (August 6, 2026), slide 8; City of Keene, "2026 Revaluation and Taxes" FAQ
-   - source: https://keenenh.gov/wp-content/uploads/2026/08/2026-Revaluation-City-Council.pdf
-   - as_of: 2026-11-16
-   - review_by: 2027-11-16
+10. Keene's 2026 tax rate, the first after the 2026 revaluation, is $23.97 per $1,000 of assessed value ($11.19 local school, $1.03 state school, $9.60 city and $2.15 county), down from $34.37 in 2025; the city had warned owners that the revaluation changes how taxes are shared, not the total raised, and not to apply the old rate to their new values.
+   - citation: City of Keene, Tax Rate Information; 2026 Revaluation presentation to City Council, August 6, 2026
+   - source: https://keenenh.gov/assessing/tax-rate-information/
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: town Keene
-   - note: Slide 8: "The City does not take in more or less taxes as a result of a revaluation • Results of recent budgets already predicted tax increase regardless of revaluation • DO NOT calculate new values with existing tax rate!!! • New Tax Rate will be set by the NH DRA this fall." FAQ: "if the same amount of money is to be raised after the revaluation as the previous year and each assessment doubles, the tax rate would be cut in half." Raw: raw/money/city-2026-revaluation-council-presentation-2026-08-06.pdf/.txt; raw/money/city-2026-revaluation-faq.html/.txt
+   - note: Table row: "2026 TBD $23.97 $11.19 $1.03 $9.60 $2.15" (columns: total, local school, state school, city, county). Earlier source for the warning: https://keenenh.gov/wp-content/uploads/2026/08/2026-Revaluation-City-Council.pdf. A lower rate does not by itself mean a lower bill, since values rose. Raw: raw/update-2026-12/tax-rate-information.txt
 11. Keene's city says that in the 2026 revaluation residential values rose much faster than commercial values, so a larger share of the city, school and county taxes will fall on residential owners, and a property's tax can rise or fall depending on how its value changed compared with the citywide average change.
    - citation: City of Keene, "2026 Revaluation and Taxes" FAQ
    - source: https://keenenh.gov/assessing/2021-revaluation-and-taxes/

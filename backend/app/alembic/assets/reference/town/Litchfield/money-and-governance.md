@@ -61,13 +61,13 @@ Part of the Litchfield research (town/Litchfield). Gathered November 21, 2026.
 - question_type: governance_money
 - description: A district's budget and its trend, what drives increases, what its cost per pupil covers, salary schedules and contracts, and where to find budget documents
 
-1. The Litchfield School District's proposed 2027-28 (FY2028) budget stood at $28,073,982 after the School Board's actions on November 10, 2026, a 2.69% increase over the prior year's budget; the superintendent had proposed $28,202,117, and the board then sent the budget to the Budget Committee, whose vote was expected on December 3, 2026.
-   - citation: Litchfield School District, "Joint School Board & Budget Committee, Tuesday, November 10, 2026 — Meeting Summary" (Budget & School Board Snapshot)
-   - source: https://drive.google.com/file/d/1HcUWtTCSx-5HiLsqc1ptj6HBgPzkc1mD/view
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+1. Litchfield's draft 2027-28 (FY2028) school warrant, presented to the town Budget Committee on December 17, 2026, has a $26,818,735 operating budget (default $26,584,574) and, as a separate article, a $2,283,832 SAU budget; the board's figure after its November 10 cuts had been $28,073,982, and on December 10 the committee voted 5–3–1 to cut $100,000 from salaries and benefits.
+   - citation: Litchfield Budget Committee minutes, December 10 and December 17, 2026; Joint School Board & Budget Committee Meeting Summary, November 10, 2026
+   - source: https://www.litchfieldnh.gov/AgendaCenter/ViewFile/Minutes/_12172026-995
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Litchfield
-   - note: Text: "Superintendent O'Connell's proposed budget: $28,202,117 ... After the Board's motions and actions this evening (net reductions of $132,000), the revised budget stood at $28,073,982, a 2.69% increase over the prior year's budget"; "Budget voting anticipated Thu, Dec 3 · Deliberative Session Jan 31". The summary says it was "prepared from the draft minutes ... approval pending". The base the 2.69% is measured against is not stated. See table litchfield_operating_budget_votes. Raw: raw/money/minutes/snapshot-2026-11-10.txt
+   - note: December 17: Article 3 "totaling $26,818,735", "the default budget shall be $26,584,574", Article 2 "adopt a school administrative unit budget of $2,283,832"; the proposal "remained subject to the budget review and approval process". The November total and the December article are not on the same basis (the SAU budget is now a separate article), so they don't show a cut of the difference. December 10: "Moved to reduce the salary and benefits budget by $100,000", carried 5-3-1. The budget hearing is January 14, 2027. Raw: raw/update-2026-12/budget-committee-2026-12-17-excerpts.txt; raw/update-2026-12/budget-committee-2026-12-10-excerpts.txt; raw/money/minutes/snapshot-2026-11-10.txt
 2. On November 10, 2026 the Litchfield School Board cut $32,000 from health insurance (budgeting an 11.5% rise instead of 12.5%), $50,000 from salaries and benefits for expected staff departures (attrition) and $50,000 from special education programs in the FY2028 budget; it noted the $22,347,551 salary and benefits budget already reflected eliminating 5.5 positions, and that "lower turnover this year" left less room for attrition savings than in past years.
    - citation: Litchfield School District, Joint School Board & Budget Committee Meeting Summary, November 10, 2026, items 3–4
    - source: https://drive.google.com/file/d/1HcUWtTCSx-5HiLsqc1ptj6HBgPzkc1mD/view
@@ -481,13 +481,13 @@ Part of the Litchfield research (town/Litchfield). Gathered November 21, 2026.
    - review_by: 2027-11-21
    - place: district Litchfield
    - note: Town page: "All meetings are published on the Town's YouTube Channel." Feed: "2026-11-19 | School Board Meeting - 11/18/2026"; "2026-11-13 | Budget Committee Meeting - 11/12/2026"; "2026-11-11 | School Board & Budget Committee Joint Meeting - 11/10/2026"; "2026-11-06 | School Board & Budget Committee Joint Meeting - 11/05/2026"; "2026-11-05 | School Board Meeting - 11/04/2026"; "2026-10-29 | Capital Improvement Project Committee Meeting - 10/28/2026"; "2026-10-22 | School Board Meeting - 10/21/2026". The district's 2025 business report: "Residents are welcome to attend or watch on YouTube on LitchfieldTV." The GMS community forum of April 14, 2026 is also on YouTube (project site). Raw: raw/money/town/lctv.txt; raw/money/town/litchfieldtv-youtube-feed-2026-11-21.txt
-8. Litchfield's town Budget Committee, which reviews the school budget, meets at 7:00 p.m. at Town Hall; its agendas offer remote viewing by Webex, but public input is in person only, and in November 2026 it met weekly on the school budget (November 12 and 19), with its budget vote expected December 3.
-   - citation: Litchfield Budget Committee, Meeting Notice and Agenda, November 12, 2026; Joint School Board & Budget Committee Meeting Summary, November 10, 2026
+8. Litchfield's town Budget Committee, which reviews the school budget, meets at 7:00 p.m. at Town Hall; its agendas offer remote viewing by Webex, but public input is in person only, and it met weekly on the school budget in November and December 2026, with school votes on December 3 and 10 and warrant article presentations on December 17.
+   - citation: Litchfield Budget Committee, Meeting Notice and Agenda, November 12, 2026; minutes, December 3, 10 and 17, 2026
    - source: https://www.litchfieldnh.gov/AgendaCenter/ViewFile/Agenda/_11122026-978
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Litchfield
-   - note: Agenda: "Location: In Person @ Town Hall / Public Input: In Person Only / Time: 7:00PM Start / Remote Participation: Meeting Join URL: https://litchfield.webex.com/meet/TownHall ... School Business / School Budget Review ... Next Committee Meeting: November 19, 2026". Members listed: John David Son, Keri Douglas, Doug LaPlante, William Hayes, Brian Bourque, Derek Barka, Joe Lessard, Steve Perry (BOS Rep), Andrew Cutter (School Board Rep). Snapshot: "Thu, Nov 12, 7:00 p.m. — Budget Committee (Town Hall) ... Thu, Nov 19, 7:00 p.m. — Budget Committee · Budget voting anticipated Thu, Dec 3". The town's Agenda Center lists Budget Committee agendas but no 2026 minutes. Budget committee rules: library budget-committees. Raw: raw/money/town/budget-committee-agenda-2026-11-12.txt; raw/money/minutes/snapshot-2026-11-10.txt
+   - note: Agenda: "Public Input: In Person Only", "Remote Participation: Meeting Join URL: https://litchfield.webex.com/meet/TownHall", "Time: 7:00PM Start". The December 3 and 10 minutes record motions on the school budget; the December 17 minutes are of the warrant article presentations, where no votes were taken. Raw: raw/update-2026-12/budget-committee-2026-12-10-excerpts.txt; raw/update-2026-12/budget-committee-2026-12-17-excerpts.txt
 9. In Litchfield's 2026 budget cycle the Budget Committee held the town and school budget hearings on Thursday, January 15, 2026 at 7:00 p.m. in the Campbell High School auditorium, the school deliberative session met Saturday, January 31 at 10:00 a.m., and ballot voting was Tuesday, March 10 from 7:00 a.m. to 7:00 p.m. at Campbell; for 2027 the board's calendar marks Saturdays February 6 and 13 for the budget hearing and deliberative session, while a November 10, 2026 summary lists the deliberative session as "Jan 31."
    - citation: Town of Litchfield Agenda Center (Budget Committee, January 15, 2026); Official Election Results 2026; Litchfield School District 2026-2027 School Board Calendar; Joint School Board & Budget Committee Meeting Summary, November 10, 2026
    - source: https://www.litchfieldnh.gov/AgendaCenter
@@ -527,11 +527,11 @@ Part of the Litchfield research (town/Litchfield). Gathered November 21, 2026.
 ## litchfield_operating_budget_votes: Litchfield School District Operating Budget and Default Budget by Vote, FY2025–FY2028
 
 - unit: dollars
-- period: March votes 2024–2026 for fiscal years 2024-25 to 2026-27, plus the FY2028 budget as of November 10, 2026; year: the fiscal year the budget covers (2027 = 2026-27)
-- source: Litchfield School District official election results (2024, 2026), 2025 warrant, School Board minutes March 19, 2025, and the November 10, 2026 meeting summary — https://www.litchfieldsd.org/FinanceOperations.aspx
-- as_of: 2026-11-21
-- raw: raw/money/district/voting-results-2024.txt; raw/money/district/warrant-2025.txt; raw/money/minutes/minutes-2025-03-19.txt; raw/money/district/voting-results-2026.txt; raw/money/minutes/snapshot-2026-11-10.txt
-- note: Value is the proposed operating budget on the ballot. "Proposed minus default" is **derived**. Tax estimates are the ballot's "Estimated Tax Impact (per $1000)" for the operating budget and the default. 2025 vote counts were not found. The 2028 figure is the board's revised budget before the Budget Committee's review; its default budget and tax estimates were not yet posted. See district-budget-and-cost facts 1, 7 and 10.
+- period: March votes 2024–2026 for fiscal years 2024-25 to 2026-27, plus the FY2028 draft warrant as of December 17, 2026; year: the fiscal year the budget covers (2027 = 2026-27)
+- source: Litchfield School District official election results (2024, 2026), 2025 warrant, School Board minutes March 19, 2025, the November 10, 2026 meeting summary and the Budget Committee minutes of December 17, 2026 — https://www.litchfieldsd.org/FinanceOperations.aspx
+- as_of: 2026-12-30
+- raw: raw/money/district/voting-results-2024.txt; raw/money/district/warrant-2025.txt; raw/money/minutes/minutes-2025-03-19.txt; raw/money/district/voting-results-2026.txt; raw/money/minutes/snapshot-2026-11-10.txt; raw/update-2026-12/budget-committee-2026-12-17-excerpts.txt
+- note: Value is the proposed operating budget on the ballot. "Proposed minus default" is **derived**. Tax estimates are the ballot's "Estimated Tax Impact (per $1000)" for the operating budget and the default. 2025 vote counts were not found. The 2028 figures are from the draft warrant of December 17, 2026, whose operating budget leaves out the SAU budget (a separate article), so it is not comparable with earlier years; tax estimates were not yet posted. See district-budget-and-cost facts 1, 7 and 10.
 - topic: district-budget-and-cost
 - place: district Litchfield
 
@@ -540,7 +540,7 @@ Part of the Litchfield research (town/Litchfield). Gathered November 21, 2026.
 | Litchfield | 315 | 2025 | 26348126 | 26032315 | 315811 | -0.10 | -0.36 | 1359 | 1258 | Passed (March 12, 2024) |
 | Litchfield | 315 | 2026 | 28456055 | 28154937 | 301118 | 1.90 | 1.65 | | | Failed; default used (March 11, 2025); counts not found |
 | Litchfield | 315 | 2027 | 28411138 | 28042731 | 368407 | 0.24 | 0.05 | 755 | 730 | Passed (March 10, 2026), as amended at the deliberative session |
-| Litchfield | 315 | 2028 | 28073982 | | | | | | | School Board's revised budget, November 10, 2026; vote March 9, 2027 |
+| Litchfield | 315 | 2028 | 26818735 | 26584574 | 234161 | | | | | Draft warrant, December 17, 2026, without the SAU budget; vote March 9, 2027 |
 
 ## litchfield_ms27_fy2026_by_function: Litchfield School Board's Proposed 2025-26 Budget by Function (MS-27)
 

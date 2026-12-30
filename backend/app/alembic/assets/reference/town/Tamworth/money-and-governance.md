@@ -364,13 +364,13 @@ Part of the Tamworth research (town/Tamworth). Gathered November 13, 2026.
    - review_by: 2027-11-13
    - place: district Tamworth
    - note: December text: "Superintendent Michael Whaland discussed the Kennett Tuition option. o The Attorney to the District advised that the option should not be put on the warrant. If included on the warrant and voters do not approve, the Board would decide where students would attend ... Dr. Whaland stated that the current agreement allows students to finish their education" (about Moultonborough). February text: "Kennett Negotiations: o Dr. Whaland reported that they are still negotiating." Raw: raw/money/minutes/tsb-tamworth-december-18-2025-approved-minutes.*, tsb-tamworth-february-26-2026-amended-approved-minutes.*
-10. Through fall 2026 the board discussed "High School negotiations with SAU 9" in non-public sessions (September 1 and October 13), its chair told a resident on September 17 that "we are still in negotiations," a "School Tuition Presentation" was scheduled for October 7, 2026 in the Brett gym, and the November 17, 2026 agenda lists "Negotiations," "Community Letter" and "Information Night."
-   - citation: Tamworth School Board minutes, September 1, 2026 (non-public draft, in September 17 packet), September 17, 2026; October 13, 2026 non-public draft minutes and November 17, 2026 agenda (November 17 packet)
-   - source: https://drive.google.com/file/d/1LjBjD-dLSbgSPdRK736L2I9dQgBZT9f-/view
-   - as_of: 2026-11-13
-   - review_by: 2027-11-13
+10. On December 15, 2026 the Tamworth School Board voted 5-0 to put a high school tuition contract with the Governor Wentworth Regional School District (Kingswood) on its March 2027 warrant, after a public meeting with 84 residents attending and data on both Kingswood and Kennett.
+   - citation: Tamworth School Board minutes (draft), December 15, 2026
+   - source: https://drive.google.com/file/d/1vHwjeuSKUoP01zbX1Xf5SWeoDX9UHmVb/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Tamworth
-   - note: Texts: "Discussion regarding High School negotiations with SAU 9" (September 1); "She wants to know where we are at with the Conway School? Shauna Peterson replied 'we are still in negotiations'" (September 17); "School Tuition Presentation: October 7, 2026 @ 6:00 PM, K. A. Brett Gymnasium"; "Session 2: Discussion regarding ongoing negotiations for High School students ... No actions taken" (October 13); agenda "SUPERINTENDENT'S REPORT ... B. Negotiations C. Community Letter D. Information Night." The presentation's content was not posted. Raw: raw/money/packets/tsb-packet-2026-09-17-p15.*, tsb-packet-2026-11-17-p1-2-10-37-38-48-52.*; raw/money/minutes/tsb-tamworth-september-17-2026-public-approved-minutes.*
+   - note: Draft minutes: "motion by Melanie Streeter to move the Kingswood contract to the warrant, seconded by Devon Ames" (all five voted aye); "84 members of the public in person". The voters decide in March 2027. Through fall 2026 the board had held non-public negotiation sessions with SAU 9. Raw: raw/update-2026-12/sb-2026-12-15-draft.txt
 11. As of November 13, 2026, SAU 9's tuition page lists 2027 contracts (approved by the State Board, starting in 2027-28) only for Albany, Bartlett, Eaton and Jackson; Tamworth's listed contract is still the current one.
    - citation: SAU 9, "Tuition Agreement Overview" (Tuition Contracts – Current; Tuition Contracts – Effective 2027)
    - source: https://www.sau9.org/tuitions
@@ -399,13 +399,13 @@ Part of the Tamworth research (town/Tamworth). Gathered November 13, 2026.
    - review_by: 2027-11-13
    - place: district Tamworth
    - note: Text: "Moultonborough shall accept up to ten percent [10%] of eligible high school students residing in Tamworth"; "The term of this contract shall be for one (1) year ... July 1, 2024, and shall terminate on June 30, 2025, unless renewed by mutual agreement." Signatures "FEB 9, 2024 / 2/14/24." Board vote: "A motion to approve the tuition agreement was made by Kathi Padgett and seconded by Kevin Mahoney. The motion passed unanimously." Extended January 16, 2025 ("A motion to extend the contract with the Moultonborough School District ... passed unanimously"). Transcribed from image. Raw: raw/money/packets/tsb-packet-2024-04-18-p37-42-ma-agreement.*; raw/money/minutes/tsb-tamworth-january-16-2025-approved-minutes.*
-15. The 2026-27 Moultonborough agreement, accepted by the Tamworth board unanimously on February 26, 2026 after Moultonborough ratified it, runs July 1, 2026 to June 30, 2027 and requires the two districts to declare by December 10, 2026 whether they intend to renew, expand or let it expire.
-   - citation: High School Tuition Agreement (2026-27), Section 2 (February 26, 2026 packet, pp. 39–44); Tamworth School Board minutes, February 26, 2026
-   - source: https://drive.google.com/file/d/1d8wVyA1kBtoqLZ16nlfdpPyL2ilzcEVP/view
-   - as_of: 2026-11-13
-   - review_by: 2027-11-13
+15. Tamworth's 2026-27 Moultonborough Academy agreement runs July 1, 2026 to June 30, 2027 and called for the two districts to say by December 10, 2026 whether they would renew or expand it; on December 15 the superintendent reported that the board's suggestions were in the latest draft contract and Moultonborough was waiting for a vote on it.
+   - citation: High School Tuition Agreement (2026-27), Section 2; Tamworth School Board minutes (draft), December 15, 2026
+   - source: https://drive.google.com/file/d/1vHwjeuSKUoP01zbX1Xf5SWeoDX9UHmVb/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Tamworth
-   - note: Text: "The term of this contract shall be for one (1) year, and shall commence with the school year beginning July 1, 2026, and shall terminate on June 30, 2027, unless renewed by mutual agreement of the parties. By December 10, 2026, the parties shall meet and declare whether it is their intent to renew and extend this Agreement, enter into another Agreement for attendance by more Tamworth students or permit this ..." Minutes: "Dr. Whaland reported that Moultonborough has ratified this agreement. VOTE: Motion by Dexter Harding to accept and enter into agreement ... The motion passed unanimously." The same minutes announce that the superintendent had accepted the Moultonborough superintendency from July 1, 2026. Transcribed from image. Raw: raw/money/packets/tsb-packet-2026-02-26-p45-50-ma-agreement.*; raw/money/minutes/tsb-tamworth-february-26-2026-amended-approved-minutes.*
+   - note: Draft minutes: "Suggestions and recommendations provided by the Board have been put forth in most recent contract. Moultonborough is anxious to receive vote on the final contract." Agreement text (https://drive.google.com/file/d/1d8wVyA1kBtoqLZ16nlfdpPyL2ilzcEVP/view): "By December 10, 2026, the parties shall meet and declare". Raw: raw/update-2026-12/sb-2026-12-15-draft.txt; raw/money/packets/tsb-packet-2026-02-26-p45-50-ma-agreement.txt
 16. Under both Moultonborough agreements the base tuition is Moultonborough's estimated average cost per high school student (less transportation), capped at the per-student tuition Conway charges Tamworth for the same year, with capital costs included; special education students pay the same base plus the actual cost of extra services in three tiers, and Tamworth pays in three installments (25%, 50%, 25%) with a June true-up.
    - citation: Moultonborough agreements (2024-25 and 2026-27), Sections 4–6
    - source: https://drive.google.com/file/d/1d8wVyA1kBtoqLZ16nlfdpPyL2ilzcEVP/view
@@ -791,6 +791,13 @@ Part of the Tamworth research (town/Tamworth). Gathered November 13, 2026.
    - review_by: 2027-11-13
    - place: district Tamworth
    - note: A statement about the documents searched (terms: middle school, consolidat, cooperative, restructur, regional, grades 6-8). The only cost figures found are the per-student tuition calculations in facts 2–3, which price a few extra students at Brett, not a merger. SAU-wide discussions: SAU 13 fact: see Madison research. Raw: raw/money/web/sau13-tamworth-drive-folder-listings.txt
+9. On December 15, 2026 the Tamworth School Board's chair said Madison was no longer considering sending its middle school students to Tamworth's Brett School and that she wanted to offer a proposal to Madison and Freedom for them; the interim superintendent also suggested offering Madison K–6 places if Madison does not get a budget override.
+   - citation: Tamworth School Board minutes (draft), December 15, 2026, New Business B
+   - source: https://drive.google.com/file/d/1vHwjeuSKUoP01zbX1Xf5SWeoDX9UHmVb/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Tamworth
+   - note: Draft minutes: "Madison School District is no longer considering sending middle school students to Tamworth"; "would like to offer a proposal to both Madison and Freedom to send middle school students to Tamworth"; "recommended to propose a K-6 offers, in the event that Madison does not receive a budget override". Raw: raw/update-2026-12/sb-2026-12-15-draft.txt
 
 ## tamworth_official_enrollment: Tamworth Students on October 1 (Brett K–8 and High School)
 

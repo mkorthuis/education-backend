@@ -381,13 +381,13 @@ Covers the high school grades at Pittsfield Middle High School (PMHS, 23 Oneida 
    - review_by: 2027-11-22
    - place: district Pittsfield
    - note: Report: "we appealed a court decision that the Pittsfield School District was a sending district and required to pay 80% of the receiving district's average cost per pupil. We argued that the Town of Pittsfield had not voted for our district to become an open enrollment school. When we lost the appeal, we were faced with a huge tuition bill at Prospect Mountain." State law sets the payment at 80% of the sending district's average cost per pupil (library open-enrollment-status 4); the opinion itself couldn't be read (Not retrieved). Article 5 results: "Yes 259 1 260 ... No 375 3 378." What happened to the unpaid bill is agent 4's area; Prospect Mountain reported $339,065 in unpaid open enrollment tuition across all districts in September 2026 (Alton money-and-governance.md district-tuition-contracts 7). Raw: raw/high/district/sd-annual-report-2025-26.txt; raw/high/district/fy27-warrant-signed.txt; raw/high/district/2026-election-results-p4.png
-5. On August 6, 2026 the board set Pittsfield's first open enrollment capacity: no seats in kindergarten through grade 6, and 20 seats in grade 9, 12 in grade 10, 11 in grade 11, 4 in grade 12, 2 for the class of 2031 and 6 for the class of 2032; for 2027-28 the procedure sets capacity in June, takes applications May 15 to August 1, and uses a lottery and waitlist if needed.
-   - citation: Pittsfield School Board draft minutes, August 6, 2026; Policy JFABA-R, Open Enrollment Procedures
+5. On August 6, 2026 the board set Pittsfield's first open enrollment capacity for students from other towns (no seats in kindergarten through grade 6, 20 in grade 9, 12 in grade 10, 11 in grade 11, 4 in grade 12, 2 for the class of 2031 and 6 for the class of 2032); voters' December 17, 2026 decision ends grades 9–12 from 2027-28.
+   - citation: Pittsfield School Board draft minutes, August 6, 2026; Policy JFABA-R, Open Enrollment Procedures; Concord Monitor, "In a bittersweet decision, Pittsfield votes to end its high school program", December 18, 2026 (news)
    - source: https://www.sau51.org/download/JFABA-R-Open-Enrollment-Procedure.pdf
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Pittsfield
-   - note: Minutes (transcribed from image): "A motion to approve the open enrollment capacity resolution with zero capacity for grades K-6 passed 5-0. High school and middle school seat capacities were also set (Gr 12: 4, Gr 11: 11, Gr 10: 12, Gr 9: 20; Class of 2031: 2, Class of 2032: 6)." **Derived:** the classes of 2031 and 2032 are grades 8 and 7 in 2026-27. Procedure: "For the 2026-2027 school year only: Applications accepted beginning July 1, 2026"; "Beginning with the 2027-2028 school year: Capacity established in June. Applications accepted May 15 through August 1." How many outside students enrolled wasn't found (November 5, 2026 minutes count "seven out-of-district students" at PMHS, without saying how they came). See table pittsfield_open_enrollment_seats_2026_27. Raw: raw/high/minutes/August-6-2026-DRAFT-SB-Meeting-Minutes.txt; raw/high/district/JFABA-R-Open-Enrollment-Procedure.txt
+   - note: Minutes (transcribed from image): "A motion to approve the open enrollment capacity resolution with zero capacity for grades K-6 passed 5-0. High school and middle school seat capacities were also set (Gr 12: 4, Gr 11: 11, Gr 10: 12, Gr 9: 20; Class of 2031: 2, Class of 2032: 6)." The procedure sets later years' capacity in June. The vote: "voted 183-101 to discontinue Pittsfield’s high school". **Derived:** the classes of 2031 and 2032 are grades 8 and 7 in 2026-27. See table pittsfield_open_enrollment_seats_2026_27. Raw: raw/high/minutes/August-6-2026-DRAFT-SB-Meeting-Minutes.txt; raw/high/district/JFABA-R-Open-Enrollment-Procedure.txt; raw/update-2026-12/monitor-2026-12-18-vote.txt
 
 ## district-student-support: Guidance, College Planning and Scholarship Help at PMHS
 
@@ -458,13 +458,13 @@ Covers the high school grades at Pittsfield Middle High School (PMHS, 23 Oneida 
    - review_by: 2027-11-22
    - place: town Pittsfield
    - note: Read from the page image: "2007 FOSS FAMILY SCHOLARSHIP 1,225,038.50 101,199.52 1,225,038.50 34,070.60 59,787.17 (3,000.00) 90,857.77 1,315,896.27" under the columns Principal (Balance 1/1/2025, Net Activity, Balance 12/31/2025), Income (Balance 1/1/2025, Income, Expended, Balance 12/31/2025) and Grand Total. The report doesn't explain why the principal balance is unchanged despite the "Net Activity" figure, or how scholarships are paid. Other trusts on the page (for example the Gabriel D. Anthony Ski & Snowboard Club Fund, $19,170.00) don't state their purposes. Raw: raw/high/town/town-report-2025-p149-trust-funds.png; raw/high/town/town-report-2025-trustees-of-trust-funds-pp137-150.txt
-4. No source read says what would happen to the Foss Family Scholarship, or other local scholarships, if Pittsfield stopped running its own high school: the published descriptions name both "Pittsfield graduates" and "graduates of Pittsfield Middle High School," and the trust's governing document wasn't found; the district's policy IKG says new awards and scholarships need school board approval.
-   - citation: Pittsfield School District Annual Report 2025-2026, p. 9; Pittsfield School District Policy IKG, Awards and Scholarships (reviewed June 16, 2022)
+4. No source read says what will happen to the Foss Family Scholarship, or other local scholarships, after Pittsfield's December 2026 vote to end its own high school program from 2027-28: the published descriptions name both "Pittsfield graduates" and "graduates of Pittsfield Middle High School," and the trust's governing document wasn't found; the district's policy IKG says new awards and scholarships need school board approval.
+   - citation: Pittsfield School District Annual Report 2025-2026, p. 9; Policy IKG, Awards and Scholarships; Concord Monitor, December 18, 2026
    - source: https://www.sau51.org/sau/wp-content/uploads/2023/07/IKG-Awards-and-Scholarships-new.pdf
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: town Pittsfield
-   - note: Gap statement for P13.3. Searched the district's 2024-25 and 2025-26 annual reports, the town's 2025 report, the board and options-committee minutes (December 2024 to November 2026) and the policy list for "Foss" and "scholarship." IKG: "The Board may offer a variety of awards and scholarships sponsored by groups and individuals. Any new award or scholarship must be approved by the Board." Who could change a trust's terms isn't covered here. Raw: raw/high/district/sd-annual-report-2025-26.txt; raw/high/district/IKG-Awards-and-Scholarships-new.txt
+   - note: Gap statement. IKG: "The Board may offer a variety of awards and scholarships sponsored by groups and individuals. Any new award or scholarship must be approved by the Board." The vote: "voted 183-101 to discontinue Pittsfield’s high school". Raw: raw/high/district/sd-annual-report-2025-26.txt; raw/high/district/IKG-Awards-and-Scholarships-new.txt; raw/update-2026-12/monitor-2026-12-18-vote.txt
 
 ## high-school-outcomes: Pittsfield High Graduates: Graduation Rates and Plans
 

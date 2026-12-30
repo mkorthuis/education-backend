@@ -118,20 +118,20 @@ Part of the Portsmouth research (town/Portsmouth). Gathered November 16, 2026.
    - review_by: 2027-11-16
    - place: district Portsmouth
    - note: Row: "School 10,501,194 26.2% 2,751,313 13,252,507 1,238,374 14,490,881 1,291,735 15,782,616" (FY26 budget, % change, $ change, FY27 proposed budget, use of stabilization reserve, FY27 estimated city cost, employees' contribution, total premium). The May 28, 2026 Q&A slides add: "SchoolCare Assessment is not part of FY27 budget." Raw: raw/money/city-fy27-proposed-budget-excerpt.txt (source page 29); raw/money/city-council-2026-05-28-fy27-budget-qa.txt
-9. SchoolCare's preliminary 2027-28 rate indications (October 2026) averaged a 16.7% medical increase, with each member group expected to land between 5% and 35%; Portsmouth's superintendent wrote that the district's claims have run higher than other groups' and that planning should assume the high end, which would add about $4,638,377 a year at 35%, compared with $2,213,169 at the 16.7% average and $662,625 at 5%.
-   - citation: Superintendent's Update to the School Board, October 23, 2026, item 1
-   - source: https://drive.google.com/file/d/1fI5oC4tXHPaCbYFU1kmtJFcc_XC-SzPL/view
-   - as_of: 2026-11-16
-   - review_by: 2027-11-16
+9. SchoolCare told Portsmouth on November 13, 2026 that its 2027-28 medical rates will rise 24.0%, well above the 12% first assumed in the school budget, adding $3,180,602 to the School Department's FY28 request to the city; the district must sign the renewal by February 1, 2027 while a city task force reviews plan options.
+   - citation: Portsmouth School Department memo "FY28 School Care Rates," Interim Director of Finance, December 1, 2026
+   - source: https://drive.google.com/file/d/1wUG7yPvH82V-a1TwXoZ7o6ZShCp_7s6d/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Portsmouth
-   - note: "The projected average increase is 16.7 percent for medical and 2.6 percent for dental ... Our claims utilization over the last couple of years has run higher than that of other groups in the pool ... I believe the prudent course is to assume we will be closer to the high end of the range". The preliminary FY28 estimate assumed 12% (fact 10). Individual rate packages were due by November 13, 2026; the November 10 Board agenda lists "School Care Rate" but no rate document was found. Raw: raw/money/board/superintendent-update-2026-10-23.txt
-10. The Portsmouth School Department's preliminary FY28 (2027-28) estimate for continuing current services, presented in October 2026, was $75.45 million, $3.75 million or 5.23% more than the FY27 final budget of $71.71 million, assuming a 12% health insurance increase, a preliminary 3.20% cost-of-living rate, lower state retirement rates (teachers 18.26%, down from 19.23%), about 5% more for transportation and 3–5% more for special education; the district lists non-salary lines and requests for new staff and programs as what it can control.
-   - citation: Portsmouth School Department, FY28 Preliminary Continuing Services Budget, Finance Committee slides, October 2, 2026, pp. 5–7; Finance Committee draft minutes, October 2, 2026
+   - note: "On November 13, 2026, we received formal notification from SchoolCare establishing our district’s actual renewal rate increase at 24.0% for the upcoming fiscal year." "The impact of a 24% increase to the FY27 Health Insurance Budget will be $3,180,602" "The School Department must sign the renewal with School Care by February 1, 2027." Initial estimate 12.0%, revised 16.0%. Raw: raw/update-2026-12/schoolcare-rates-memo-2026-12-01.txt
+10. The Portsmouth School Department's preliminary FY28 (2027-28) estimate for continuing current services, presented in October 2026, was $75.45 million, $3.75 million or 5.23% more than the FY27 final budget of $71.71 million, but it assumed a 12% health insurance increase and the actual SchoolCare renewal came in at 24.0%; the superintendent presents the initial budget on January 5, 2027.
+   - citation: Portsmouth School Department, FY28 Preliminary Continuing Services Budget, October 2, 2026; FY28 School Care Rates memo, December 1, 2026
    - source: https://drive.google.com/file/d/1VU0Y0VFlLFJEf5V9543DyRUABS3gfzxD/view
-   - as_of: 2026-11-16
-   - review_by: 2027-11-16
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Portsmouth
-   - note: Slide 7: "PRELIMINARY BUDGET $75.45M ... INCREASE $3.75M ... 5.23% ... WHAT WE CAN CONTROL • Operating Line Items (Items that are not Salary or Benefits) • Requests for new staff and programs". Minutes (draft): "It is a starting point for Board direction, not a budget proposal ... The largest driver is a 12 percent health insurance assumption". Also presented to the full Board October 6, 2026. Minutes: https://drive.google.com/file/d/1iqM5PFilLNWbQ4iv9L9dThMzhILG6DX4/view. Raw: raw/money/board/fin-2026-10-02-cs-slides.txt; raw/money/board/fin-2026-10-02-draft-minutes.txt
+   - note: Slide 7: "PRELIMINARY BUDGET $75.45M ... INCREASE $3.75M ... 5.23%". Memo: "actual renewal rate increase at 24.0%". The January 5 date is from the meeting schedule. Raw: raw/money/board/fin-2026-10-02-cs-slides.txt; raw/update-2026-12/schoolcare-rates-memo-2026-12-01.txt; raw/update-2026-12/fy28-budget-meeting-schedule.txt
 11. The Portsmouth School Department's general-fund staff went from 371.3 full-time equivalents in FY2018 to a high of 384.2 in FY2025 and back to 371.5 in the FY2027 budget after two years of reductions; with grant-funded staff, the total was 457.7 in FY2027, 2.5 fewer than in FY2018.
    - citation: Portsmouth School Department, FY28 Preliminary Continuing Services Budget, Finance Committee slides, October 2, 2026, p. 4
    - source: https://drive.google.com/file/d/1VU0Y0VFlLFJEf5V9543DyRUABS3gfzxD/view
@@ -223,13 +223,13 @@ Part of the Portsmouth research (town/Portsmouth). Gathered November 16, 2026.
 - question_type: governance_money
 - description: What drives a town's school taxes, beyond the site's tax rate and adequacy aid data: how a district's budget, its state aid and the tax rate fit together locally, its own projected rates, revaluations and their reasons, and village precinct rates
 
-1. Portsmouth's adopted FY27 budget projects a tax rate of $12.05 per $1,000 of assessed value for tax year 2026, 54 cents or 4.67% above the FY26 rate of $11.51; the New Hampshire Department of Revenue Administration sets the final rate in the fall, and on November 16, 2026 the city's tax collector page still showed the 2025 rate of $11.51.
-   - citation: City of Portsmouth, FY27 Adopted Budget Resolutions (June 8, 2026), p. 2; City of Portsmouth Tax Collector page
-   - source: https://files.portsmouthnh.gov/finance/fy27/AdoptedBudget6082026%20FINAL.pdf
-   - as_of: 2026-11-16
-   - review_by: 2027-11-16
+1. Portsmouth's 2026 property tax rate (FY27) is $11.96 per $1,000 of assessed value, up 45 cents from $11.51 (derived) and below the $12.05 projected in the adopted budget; the first-half bills are due January 20, 2027 and the second June 1, 2027.
+   - citation: City of Portsmouth Tax Collector page; FY27 Adopted Budget Resolutions (June 8, 2026)
+   - source: https://www.portsmouthnh.gov/tax
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: town Portsmouth
-   - note: "The adopted FY27 budget projects an estimated tax rate of $12.05 per $1,000 of property valuation. This rate would be an increase of 54¢ or 4.67% over the FY26 tax rate of $11.51." The adopted tax calculation projects a municipal and school rate of $10.39, county $0.60 and state education $1.05. Tax page (https://www.portsmouthnh.gov/tax): "The 2025 Property Tax Rate is set at $11.51 per thousand." The City Manager's message says the city "typically announces the final tax rate for the Fiscal Year in November and issues tax bills for the first half of the Fiscal Year due in December." Past rates are in the site's data. Raw: additional-data/raw/districts/batch-8/portsmouth-fy27-adopted-budget.txt; raw/money/city-tax-collector-page.txt
+   - note: "The 2026 Property Tax Rate is set at $11.96 per thousand" "Due Dates: January 20, 2027 and June 1, 2027". Budget: "The adopted FY27 budget projects an estimated tax rate of $12.05 per $1,000 of property valuation." **Derived:** 11.96 − 11.51 = 0.45. The page does not give the split among municipal, school, county and state. Raw: raw/update-2026-12/tax-collector-page.txt; additional-data/raw/districts/batch-8/portsmouth-fy27-adopted-budget.txt
 2. When the FY27 budget was proposed in May 2026 with an estimated tax rate of $12.07 (up 56 cents), Portsmouth estimated the increase at $435.24 a year, or $36.27 a month, for the median single-family home, assessed at $777,200; the adopted budget's estimate is 2 cents lower.
    - citation: City of Portsmouth, FY2027 City Manager's Proposed Budget, Budget Message, p. 6
    - source: https://files.portsmouthnh.gov/finance/fy27/City%20of%20Portsmouth%20FY2027%20City%20Managers%20Proposed%20Budget.pdf
@@ -328,13 +328,13 @@ Part of the Portsmouth research (town/Portsmouth). Gathered November 16, 2026.
    - review_by: 2027-11-16
    - place: town Portsmouth
    - note: "A tax deferral is a postponement for all or part of the taxes due, plus annual interest at five percent (5%) if the tax liability is proven to cause the taxpayer an undue hardship or possible property loss." Raw: raw/money/city-fy27-proposed-budget-excerpt.txt (source page 114)
-16. Raised entirely by property tax, Portsmouth's FY27 increase in School Department health insurance ($2,751,313) would equal about $0.27 per $1,000 of assessed value, or about $211 a year on the median single-family home ($777,200); SchoolCare's preliminary 2027-28 average increase ($2,213,169) would be about $0.22, or $170, and the high end of its range ($4,638,377) about $0.46, or $356 (derived).
-   - citation: City of Portsmouth, FY2027 City Manager's Proposed Budget (assessed value and median home); Superintendent's Update, October 23, 2026 (SchoolCare amounts)
-   - source: https://files.portsmouthnh.gov/finance/fy27/City%20of%20Portsmouth%20FY2027%20City%20Managers%20Proposed%20Budget.pdf
-   - as_of: 2026-11-16
-   - review_by: 2027-11-16
+16. Raised entirely by property tax, Portsmouth's $3,180,602 FY28 health insurance increase for the schools would equal about $0.31 per $1,000 of assessed value, or about $244 a year on the median single-family home ($777,200), compared with about $0.27 for the FY27 increase of $2,751,313 (derived, an upper bound).
+   - citation: City of Portsmouth, FY2027 City Manager's Proposed Budget (assessed value and median home); FY28 School Care Rates memo, December 1, 2026
+   - source: https://drive.google.com/file/d/1wUG7yPvH82V-a1TwXoZ7o6ZShCp_7s6d/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: town Portsmouth
-   - note: **Derived**: dollar increase ÷ FY27 assessed valuation without utilities ($10,135,586,917) × 1,000, then × 777.2, the same way the city turns a rate change into a bill change (fact 2). It is an upper bound: revenue changes, new construction and the city's health stabilization reserve change the actual effect, and the FY28 rates and budget aren't set. Raw: raw/money/city-fy27-proposed-budget-excerpt.txt (source page 134); raw/money/board/superintendent-update-2026-10-23.txt
+   - note: **Derived**: 3,180,602 ÷ 10,135,586,917 (FY27 assessed valuation without utilities) × 1,000 = 0.314; × 777.2 = $244. 2,751,313 gives 0.271. Revenue changes, new construction, the health stabilization reserve and the final budget change the actual effect. Memo: "$3,180,602 to the School’s FY28 Budget Request". Raw: raw/money/city-fy27-proposed-budget-excerpt.txt (source page 134); raw/update-2026-12/schoolcare-rates-memo-2026-12-01.txt
 
 ## district-tuition-contracts: Tuition Contracts With Other Districts and Schools
 
@@ -349,13 +349,13 @@ Part of the Portsmouth research (town/Portsmouth). Gathered November 16, 2026.
    - review_by: 2027-11-16
    - place: district Portsmouth
    - note: "The AREA agreement shall determine the formula for the annual calculation of the tuition rate, the timing and preparation of the billing to the sending towns, and the tuition payment dates ... The estimated tuition rate shall be made available to the sending districts by December 31 of each year ... Other non-resident pupils shall be charged tuition based upon the cost per pupil determined by the Portsmouth School Board each year." The SAU 50 side (policy JFAC) is in the library: district-practices.md, high-school-tuition-options facts 34, 61, 63, 72. AREA law: library gov-area-agreements. Raw: raw/money/policy-DEAA-tuition.txt
-2. Under the Portsmouth AREA agreement, as Portsmouth's superintendent summarized it in October 2026, high school tuition is built from the prior year's qualified high school spending, including special education delivered at the high school, divided by the prior year's average daily membership, plus a building rental charge; an estimated rate is due by December 31 and an official rate by August 15, and tuition is paid in two installments, December 31 and June 30.
-   - citation: Superintendent's Update to the School Board, October 23, 2026, item 2 (AREA Meeting with SAU 50)
-   - source: https://drive.google.com/file/d/1fI5oC4tXHPaCbYFU1kmtJFcc_XC-SzPL/view
-   - as_of: 2026-11-16
-   - review_by: 2027-11-16
+2. Under the Portsmouth AREA agreement, high school tuition is built from the prior year's qualified high school spending divided by average daily membership, plus a building rental charge, with an estimate due by December 31, an official rate by August 15 and payments on December 31 and June 30; SAU 50 reported in December 2026 that the certified 2027-28 rate is $26,933 a student, 5.50% above 2026-27's $25,529.
+   - citation: Portsmouth Superintendent's Update, October 23, 2026; SAU 50 Superintendent, December 2026 Board Meeting Report
+   - source: https://drive.google.com/file/d/1-9Fhjj35PXH_OGiBWz8q67ptHAfOukv7/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Portsmouth
-   - note: "Tuition is built from the prior year's qualified high school expenditures, including special education delivered at the high school, divided by the prior year's average daily membership, plus a building rental charge. An estimated rate is made available by December 31 and an official rate by August 15, and tuition is paid in two installments, on December 31 and June 30." The agreement itself wasn't found online (see Not retrieved); the size of the rental charge isn't given. The city budget says its forecast "incorporates future student population as well as estimated current fiscal year expenditures." Raw: raw/money/board/superintendent-update-2026-10-23.txt
+   - note: Update: "An estimated rate is made available by December 31 and an official rate by August 15, and tuition is paid in two installments, on December 31 and June 30." SAU 50 report (text recognition): "FY28 Certified AREA Rate:$26,933 per pupil" "up from the preliminary $26,355 estimate". Raw: raw/money/board/superintendent-update-2026-10-23.txt; raw/update-2026-12/sau50-superintendent-report-2026-12-ocr.txt
 3. Portsmouth's 2026-27 tuition rate for SAU 50 (AREA) students is $25,529 a high school student and $27,158 a middle school student, up from $23,903 and $24,810 in 2025-26; for other non-resident students the rates are $26,486 (high school), $29,062 (middle) and $28,869 (elementary); the School Board approved the rates 8–0 on November 10, 2026.
    - citation: Portsmouth School Department, memo "2026-2027 Tuition Rates," Interim Director of Finance, October 30, 2026; School Board draft minutes, November 10, 2026, item X.c
    - source: https://drive.google.com/file/d/1uISqEc8ZJ_YeNUpMWEQLPXICrAzLgPMx/view
@@ -384,13 +384,13 @@ Part of the Portsmouth research (town/Portsmouth). Gathered November 16, 2026.
    - review_by: 2027-11-16
    - place: district Portsmouth
    - note: "Portsmouth High School enrolls approximately 339 students from the SAU 50 towns of Greenland, New Castle, Newington, and Rye. Portsmouth Middle School enrolls approximately 12 students from the SAU 50 towns of New Castle and Newington." The book was prepared in early 2025; later counts weren't found. Raw: raw/money/school-fy26-budget-performance-book-excerpt.txt (source page 6)
-7. Portsmouth and SAU 50 hold four AREA meetings in 2026-27 (October 13, December 2, March 10 and May 5) with School Board members from each district and both superintendents; the AREA School Advisory Committee advises on curriculum and programs but has no vote on Portsmouth's decisions, and a New Castle School Board member asked the Portsmouth board on November 10, 2026 to give SAU 50 the tuition rates earlier in the year.
-   - citation: Superintendent's Update to the School Board, October 23, 2026; School Board draft minutes, November 10, 2026, item XIII
-   - source: https://drive.google.com/file/d/1fI5oC4tXHPaCbYFU1kmtJFcc_XC-SzPL/view
-   - as_of: 2026-11-16
-   - review_by: 2027-11-16
+7. Portsmouth and SAU 50 hold four AREA meetings in 2026-27 (October 13, December 2, March 10 and May 5); the December 2 meeting reviewed SAU 50 students' achievement and post-secondary results, curriculum alignment, and Portsmouth's budget pressures and draft 2027-28 calendars, and the advisory committee has no vote on Portsmouth's decisions.
+   - citation: Portsmouth Superintendent's Update, October 23, 2026; SAU 50 Superintendent, December 2026 Board Meeting Report
+   - source: https://drive.google.com/file/d/1-9Fhjj35PXH_OGiBWz8q67ptHAfOukv7/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Portsmouth
-   - note: "An AREA School Advisory Committee, with a board member and the superintendent from each district, offers advice on curriculum and programs. It is advisory and has no vote on Portsmouth's decisions ... December 2, March 10, and May 5." Minutes (draft): "Asked that tuition rates be provided to SAU 50 earlier in the year". SAU 50 posts the committee's agendas (https://www.sau50.org): "to keep lines of communication open between our towns and Portsmouth". Rye's minutes date the first meeting October 15, 2026 (fact 9). Raw: raw/money/board/superintendent-update-2026-10-23.txt; raw/money/board/sb-2026-11-10-draft-minutes.txt; raw/money/sau50-area-meeting-description.txt
+   - note: "December 2, 2026 Joint AREA Committee Meeting Recap" "Dr. McLaughlin shared an overview of SAU 52's upcoming budget season and cost drivers impacting PHS, along with draft options for the 2027-2028 school calendar." Update: "It is advisory and has no vote on Portsmouth's decisions". Raw: raw/update-2026-12/sau50-superintendent-report-2026-12-ocr.txt; raw/money/board/superintendent-update-2026-10-23.txt
 8. Rye's school business administrator used an estimated Portsmouth High School tuition rate of $26,000 a student in drafting Rye's next budget in October 2026, with 39 Rye seniors leaving and 58 ninth graders expected, while waiting for Portsmouth's rate; Rye's 2026-27 tuition came in $238,450 under budget because 14 fewer high school tuition students enrolled than projected, including 10 eighth graders who did not go on to Portsmouth High.
    - citation: Rye School Board, draft minutes, October 26, 2026 (budget work session) and October 21, 2026 (financial report)
    - source: https://drive.google.com/file/d/1MNjRnSUn0m7pc1GFHZeOxNOb-uriF2V9/view
@@ -594,13 +594,13 @@ Part of the Portsmouth research (town/Portsmouth). Gathered November 16, 2026.
    - review_by: 2027-11-16
    - place: district Portsmouth
    - note: October 6: "Members of the public also had the option to join the meeting over Zoom ... A complete recording of the meeting is available for public viewing on YouTube ... Present: ... Teacher Rep Eric Moore, Student Rep Thea Hartley, SAU 50 Representative Laura Belden". October 27 draft: "XII. REOPENING PUBLIC COMMENT (In-person only)". Committee meetings are listed on https://www.portsmouthnh.gov/school/school-board/school-board-archived-meetings-and-material. Raw: raw/money/board/sb-2026-10-06-minutes.txt; raw/money/board/sb-2026-10-27-draft-minutes.txt; raw/money/board/sb-2026-11-10-draft-minutes.txt
-3. For the FY2028 budget, Portsmouth's School Board Finance Committee is redesigning the budget book (sessions on September 18, October 2, November 6 and December 4, 2026) and will help the board weigh scenarios on January 15 and February 5, 2027; in the FY2027 cycle the board held four workshops and two public hearings in January and February, sent its budget to the City Manager, and the City Council held hearings in May and adopted the budget in June.
-   - citation: Portsmouth School Board Finance Committee, draft minutes, September 18, 2026; School Department FY27 Budget Draft presentation, slides 26–28 and 36–37
-   - source: https://drive.google.com/file/d/1g0XFAR2NprtnHXup5eiEtoZrG9eFTWId/view
-   - as_of: 2026-11-16
-   - review_by: 2027-11-16
+3. For the FY2028 school budget, Portsmouth's School Board meets at 6:30 or 7:00 p.m. on January 5 (initial presentation), January 12 (special education), January 19 (facilities), January 26 (first public hearing, high school and career center), February 2 (middle school), February 9 (public hearing, elementary schools) and February 16, 2027 (adoption), before sending its budget to the City Manager.
+   - citation: Portsmouth School Department, "FY 28 School Board Budget Meetings- Draft," in the December 8, 2026 meeting materials
+   - source: https://drive.google.com/file/d/1AVEoSsTe3gPS9Ckw4rZzyEMBYYCTWBRh/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Portsmouth
-   - note: Draft minutes: "September 18, 2026 Listen ... October 2, 2026 Design ... November 6, 2026 Test ... December 4, 2026 Finalize ... January 15, 2027 Support Respond to Board questions and evaluate scenarios. February 5, 2027 Support Test final scenarios before the Board decision." The Committee also agreed "the School Board should signal its budget stance early in the process"; the October 2 minutes list "ESOL staffing capacity, special education costs, and the elementary reading pilot" as "Areas to watch." FY27 public hearings: January 27 and February 10, 2026. The Board adopted an FY28 budget meeting schedule on October 6, 2026, but the schedule document needs a Google sign-in. Raw: raw/money/board/fin-2026-09-18-draft-minutes.txt; raw/money/board/fin-2026-10-02-draft-minutes.txt; raw/money/school-fy27-proposed-budget-excerpt.txt (source pages 26–28, 36–37)
+   - note: "1/5/2027 ... INITIAL FY 28 BUDGET PRESENTATION" ... "ADOPTION OF FY 28 BUDGET". The schedule is marked draft; the meeting dates page lists January 5 and 19 and February 2 and 16 as budget meetings. Topics are matched to dates in the order listed. Sending the budget to the City Manager follows the FY27 cycle (raw/money/school-fy27-proposed-budget-excerpt.txt). Raw: raw/update-2026-12/fy28-budget-meeting-schedule.txt
 4. On October 6, 2026, after a presentation by the city's finance department, Portsmouth's School Board voted 7–0 to recommend that residents vote no on Ballot Question 2, the school tax cap, and to issue a statement saying so.
    - citation: Portsmouth School Board minutes, October 6, 2026, item VII.a
    - source: https://drive.google.com/file/d/1BFZwzZhPw_AShe1o_y29oFwzo1ugzZdg/view

@@ -765,13 +765,13 @@ Questions answered wholly by earlier files: 0 of 13. P11.2 (EFAs) rests mainly o
    - review_by: 2027-11-21
    - place: district Pembroke
    - note: Text: "The Pembroke School Board has five members elected for a three-year term. The chair is elected annually by the members. One member of the board is elected annually to serve on the SAU Executive Board while all members belong to the full SAU board. Executive Board traditionally meets once a month while the Full Board meets twice a year." Raw copy: raw/middle/sau-pembroke.txt
-2. The Pembroke School Board usually meets on the first and third Tuesdays of the month at 6:30 p.m. in the Pembroke Academy library (209 Academy Road), with a few changes such as the November 3, 2026 meeting canceled for the general election; upcoming meetings listed include December 1 and December 15, 2026 and January 5 and January 19, 2027.
+2. The Pembroke School Board usually meets on the first and third Tuesdays of the month at 6:30 p.m. in the Pembroke Academy library (209 Academy Road), with a few changes such as the November 3, 2026 meeting canceled for the general election; the SAU 53 calendar lists a meeting on January 5, 2027 and a tentative one on January 12.
    - citation: SAU 53 board meetings calendar (public feed); Pembroke School Board agenda, November 17, 2026; minutes, September 15, 2026
    - source: https://calendar.google.com/calendar/ical/sau53.org_o4he2bj8q73bibs2kv2edfaucc%40group.calendar.google.com/public/basic.ics
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Pembroke
-   - note: **Derived** pattern from the calendar's 2025–2026 dates (for example Sept. 1 and 15, Oct. 6 and 20, Nov. 17, Dec. 1 and 15, 2026), all at 18:30 at "Pembroke Academy, 209 Academy Rd"; one calendar entry repeats "FREQ=MONTHLY;BYDAY=1TU". Agenda: "TUESDAY, NOVEMBER 17, 2026 ~ 6:30 P.M." and "Pembroke School Board Meeting ~ December 1, 2026~ 6:30 P.M. Pembroke Academy ~ Library". Sept. 15 minutes: "The November 3, 2026 School Board will be cancelled due to the General Election." The SAU home page also lists a tentative meeting on January 12, 2027. Raw copies: raw/middle/sau53-board-meetings-calendar.ics, raw/middle/agenda-2026-11-17.txt, raw/middle/min-09.15.2026-Approved.txt
+   - note: **Derived** pattern from the calendar's 2025–2026 dates (for example Sept. 1 and 15, Oct. 6 and 20, Nov. 17, Dec. 1 and 15, 2026). Calendar entries read December 30: "20270105 Pembroke School Board Meeting" and "20270112 Pembroke School Board Meeting (Tentative)". Sept. 15 minutes: "The November 3, 2026 School Board will be cancelled due to the General Election." Raw: raw/update-2026-12/sau53-board-calendar.txt; raw/middle/min-09.15.2026-Approved.txt
 3. Pembroke School Board agendas give a Webex link and phone number for joining remotely, but say residents "must be present to comment" during the two 15-minute public comment periods at the start and near the end of each regular meeting.
    - citation: Pembroke School Board agenda, November 17, 2026
    - source: https://drive.google.com/file/d/1amZzLv4jfryZlqqyx-nroGzpxtP59wez/view
@@ -793,11 +793,11 @@ Questions answered wholly by earlier files: 0 of 13. P11.2 (EFAs) rests mainly o
    - review_by: 2027-11-21
    - place: district Pembroke
    - note: BEDH: "Requests to have a matter placed on an agenda should be presented in writing to the Superintendent no less than fourteen days prior to the next Board meeting". BEDB: "In order for an item to be placed on the agenda it must be presented to the superintendent by 4:00 P.M. 6 days prior to the meeting." Board page: "If you wish to have an issue presented at a board meeting, please put your concern in writing and send it to the Superintendent's attention at the SAU office. The inclusion of items suggested by citizens shall be at the discretion of the chair." Raw copies: raw/middle/pol-BEDH.txt, raw/middle/pol-BEDB.txt, raw/middle/sau-pembroke.txt
-6. For the 2027–28 budget, the Pembroke School Board set this calendar: principals presented building budgets on October 20, 2026, the full budget review is November 17, the December 1 and 15 meetings are for further work, and the board's materials go to the Municipal Budget Committee on December 17, 2026, which begins its work in January.
+6. For the 2027–28 budget, the Pembroke School Board's calendar set building budget presentations for October 20, 2026, the full budget review for November 17, more work on December 1 and 15, and delivery of the board's materials to the Municipal Budget Committee for December 17, with the committee starting its work in January.
    - citation: Pembroke School Board minutes, September 15, 2026 (approved), "Budget Calendar"
    - source: https://drive.google.com/file/d/17C-snHtOUqcTCNeh4YmO9BvR9EhwcLp2/view
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Pembroke
    - note: Text: "We have some flexibility with the budget presentations with MBC starting in January this year... The principals will present budgets on 10/20. The full budget review will be on 11/17. The 12/1 and 12/15 meetings will be used for further work. Materials prepared and sent to the MBC is planned for 12/17". The November 17 agenda lists "6. Immediate Business A. Budget". Raw copies: raw/middle/min-09.15.2026-Approved.txt, raw/middle/agenda-2026-11-17.txt
 7. The public hearing on Pembroke's school and town budgets is scheduled for February 4, 2027 (snow date February 11; no later than February 12), and the Pembroke School District Meeting, where voters adopt the budget, is Saturday, March 6, 2027, at 9:30 a.m. at Pembroke Academy.

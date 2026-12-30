@@ -276,13 +276,13 @@ Part of the Rochester research (town/Rochester). Gathered November 15, 2026.
    - review_by: 2027-11-15
    - place: town Rochester
    - note: Text: "City Council approved the utilization of a debt service exception clause for the School Department, provided by City Charter 43a, Limitation of Budgetary Increase, Paragraph B. This clause allows debt service to be excluded from the Limitation of Budgetary Increase. The City Council approved this exception as a means to allow the School Department to restore the loss of 15 teaching positions." The post gives no vote count; council minutes were not retrievable. The charter requires a two-thirds vote of all councilors for the exception, which expires with the next budget unless renewed (fact 14). The school district's FY2027 debt service is $2,837,533 (district-budget-and-cost fact 9). State law on such exclusions: budget-city-school-districts facts 2–3. Raw: raw/money/news-city-council-adopts-fy27-city-school-operating-and-capital-improvement-budgets.txt
-6. Rochester estimated in June 2026 that the FY2027 budgets would raise the 2026 tax rate by $0.63 per $1,000, adding about $238 a year for a median single-family home ($378,000), $155 for a median condominium ($246,000) and $110 for a median manufactured home ($175,000); the 2026 rate had not been set by November 15, 2026.
-   - citation: The Rochester Post, "City Council Adopts FY27 City & School Operating and Capital Improvement Budgets," June 5, 2026
-   - source: https://news.rochesternh.gov/city-council-adopts-fy27-city-school-operating-and-capital-improvement-budgets/
-   - as_of: 2026-11-15
-   - review_by: 2027-11-15
+6. Rochester's 2026 tax rate was set at $15.66 per $1,000, $0.36 above 2025's $15.30 and below the $15.93 estimated in the FY27 budget, adding $136.44 a year for a median single-family home ($379,000), $88.67 for a median condominium ($246,300) and $59.22 for a median manufactured home ($164,500); the local school part is $8.20.
+   - citation: The Rochester Post, "2026 City Tax Rate Established at $15.66, Tax Bills To Be Mailed December 18," December 14, 2026
+   - source: https://news.rochesternh.gov/2026-city-tax-rate-established-at-15-66-tax-bills-to-be-mailed-december-18/
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: town Rochester
-   - note: Text: "The estimated 2026 tax rate increase is $0.63. The projected annual impact on the median assessed value is as follows: Single-family homes ($378,000): $238.00 / Condominiums ($246,000): $155.00 / Manufactured/mobile homes ($175,000): $110.00". The 2025 rate was set in December 2025; searches of the city's news site on 2026-11-15 found no 2026 rate announcement. Raw: raw/money/news-city-council-adopts-fy27-city-school-operating-and-capital-improvement-budgets.txt
+   - note: "set the City’s 2026 tax rate at $15.66, an increase of $0.36 over the 2025 tax rate of $15.30"; "School Local: $8.20". In June 2026 the city had estimated a $0.63 increase. Bills were to be mailed December 18, with January 19, 2027 the last day to pay before interest. Raw: raw/update-2026-12/2026-tax-rate-2026-12-14.txt
 7. Rochester's 2025 tax rate was set at $15.30 per $1,000, $0.45 above 2024's $14.85 and $0.06 above the city's budget estimate, mainly because the county tax was $450,000 higher than estimated; the city put the increase at $169.65 for a median single-family home ($377,000) and $52.65 for a median single-wide manufactured home ($117,000).
    - citation: The Rochester Post, "2025 City Tax Rate Established at $15.30, Tax Bills To Be Mailed December 18," December 17, 2025
    - source: https://news.rochesternh.gov/2025-city-tax-rate-established-at-15-30-tax-bills-to-be-mailed-december-18/

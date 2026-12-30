@@ -418,7 +418,7 @@ Part of the Goffstown research (town/Goffstown). Gathered November 16, 2026.
    - review_by: 2027-11-16
    - place: sau 19
    - note: Minutes: "Leadership and Succession Planning - our senior leadership will be retiring over the next few years. We are trying to plan this out." Raw: raw/money/town/goffstown-annual-report-2025.txt (PDF page 187)
-9. SAU 19 serves the Goffstown and New Boston school districts from its central office at 11 School Street in Goffstown; each district keeps its own school board, and the SAU 19 board holds a public hearing on the SAU budget (for 2027-28, on November 10, 2026) before adopting it, with its next meeting set for December 14, 2026 at 7 p.m. at the SAU office.
+9. SAU 19 serves the Goffstown and New Boston school districts from its central office at 11 School Street in Goffstown; each district keeps its own school board, and the SAU 19 board holds a public hearing on the SAU budget (for 2027-28, on November 10, 2026) before adopting it, with a meeting after that set for December 14, 2026 at 7 p.m. at the SAU office.
    - citation: Town of Goffstown 2025 Annual Report, p. 7 (School District); Goffstown School Board agenda, November 16, 2026; SAU 19 board meeting notice, November 10, 2026
    - source: https://www.sau19.org/index.php/files/1349/20261116MeetingandWorkshop/7311/11-16-2026-Agenda---Public-Agenda
    - as_of: 2026-11-16
@@ -502,7 +502,7 @@ Part of the Goffstown research (town/Goffstown). Gathered November 16, 2026.
    - review_by: 2027-11-16
    - place: district Goffstown
    - note: Agenda: "C. A&F Committee Report – Next Meeting 12/07/2026 @ 6:00pm – GHS Library D. C&E Committee Report – Next Meeting 12/14/2026 @ 5:30 pm – SAU E. P&C Committee Report – Next Meeting 12/07/2026 @ 6:00pm – GHS Library F. PRC Committee Report – Next Meeting 12/14/2026 @ 5:30 pm – SAU". Folder names: "Administration & Finance Committee Meetings 2026-2027", "Curriculum & Education Committee Meetings 2026-2027", "Planning & Communications Committee Meetings 2026-2027", "Goffstown Policy Review Committee Meetings 2026-2027". Raw: raw/money/district/gsb-agenda-2026-11-16.txt
-7. For the FY28 (2027-28) Goffstown school budget, the School Board was to approve its budget by November 18, 2026; the Budget Committee then deliberates on the school budget at Goffstown High School at 7 p.m. on December 1, 3, 8 and 10, 2026 and on special warrant articles on December 17, before its public hearing, the deliberative session on February 1, 2027 and the ballot vote on the second Tuesday of March.
+7. Goffstown's FY28 (2027-28) school budget calendar set School Board approval by November 18, 2026 and Budget Committee deliberations on the school budget at Goffstown High School on December 1, 3, 8 and 10 and on special warrant articles on December 17, to be followed by a public hearing, the deliberative session on February 1, 2027 and the ballot vote on the second Tuesday of March.
    - citation: Goffstown School District, FY28 budget packet, October 5, 2026, p. 3; School Budget Process infographic (October 8, 2025); 2026-27 board meeting dates
    - source: https://www.sau19.org/index.php/files/1326/2026-10-05-FY28-Goffstown-Budget-Information-for-presentations-to-SB-andBC/7185/FY28-Goffstown-Presentation-Packet---2026-10-05
    - as_of: 2026-11-16

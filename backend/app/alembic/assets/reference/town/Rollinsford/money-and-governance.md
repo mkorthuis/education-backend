@@ -393,6 +393,13 @@ Part of the Rollinsford research (town/Rollinsford). Gathered November 22, 2026.
    - review_by: 2027-11-22
    - place: sau 104
    - note: Minutes: "She said that if the changes being proposed are put into place, this would have significant impacts on the SAU model Rollinsford is putting in place. The board and the school principal will take on several additional responsibilities, the superintendent for the district is eliminated and becomes a county-wide elected position." The commission's report was not read; the library's state-issues file lists the commission (RSA 194-C:13, repealed with its November 1, 2026 report date). Raw: raw/money/minutes/school-board-2025-11-13.txt
+10. On December 10, 2026 the Rollinsford School Board voted 3-0 to ratify the proposed 2027-28 SAU 104 budget for its own warrant article in March 2027, a step the 2026 law HB 564 requires by the end of December.
+   - citation: Rollinsford School Board, draft minutes of December 10, 2026
+   - source: https://drive.google.com/file/d/1YYJKI8ya6Gyx59ItzOiW-nTHnjOntCv7/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Rollinsford
+   - note: "Dr. Donovan motioned to ratify the proposed FY 2027-2028 SAU 104 Budget for the March 2027"; "Motion passed 3-0-0"; "needs to be"; "ratified by the end of December". Raw: raw/update-2026-12/sb-minutes-2026-12-10-excerpt.txt
 
 ## district-board-and-public-input: School Board Meetings and Public Input
 
@@ -400,13 +407,13 @@ Part of the Rollinsford research (town/Rollinsford). Gathered November 22, 2026.
 - question_type: governance_money
 - description: School board elections and meetings, how residents and tuition towns can give input, and remote or recorded meetings
 
-1. Rollinsford School District's 2027 budget calendar sets the public budget and bond hearing for January 12, 2027 at 6 p.m. (snow date Wednesday, January 13), the deliberative session for Tuesday, February 2, 2027 (snow date Saturday, February 6) and ballot voting for March 9, 2027, with the board's budget presentation to the Budget Committee on December 2, 2026 at 6:30 p.m.
-   - citation: 2026-2027 Rollinsford School Board Meetings and 2027-2028 Budget Creation Schedule, approved May 14, 2026
-   - source: https://rollinsford.nh.us/wp-content/uploads/2026/08/2026-2027-Rollinsford-School-Board-Meetings-and-2027-2028-Budget-Creation-Schedule-FINAL-5-14-26.pdf
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+1. Rollinsford School District's public budget and bond hearing is set for January 12, 2027 at 6:30 p.m. in the grade school gym (snow date January 13), the deliberative session for February 2, 2027 at 6 p.m. and ballot voting for March 9, 2027; the board's proposed budget was presented to the Budget Committee, which suggested no changes before the hearing.
+   - citation: Rollinsford School Board, draft minutes of December 10, 2026; 2027 budget calendar
+   - source: https://drive.google.com/file/d/1YYJKI8ya6Gyx59ItzOiW-nTHnjOntCv7/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Rollinsford
-   - note: Text: "January 12 Public Budget & Bond Hearings, 6 PM (SNOW DATE: Wed, 1/13/27)"; "February 2 (Tues) Deliberative Session (SNOW DATE: Saturday, 2/6/27)"; "March 9 VOTING DAY"; "December 2 (Wed) Budget Presentation to Budget Committee, 6:30 PM". The schedule gives no start time or place for the deliberative session; the 2025 and 2026 sessions began at 6 p.m. at Rollinsford Grade School (fact 3), and board meetings are held in the RGS gym. Raw: raw/money/budget-2026-27/board-meeting-and-budget-schedule-2026-27.txt
+   - note: "January 12, 2027, Rollinsford School Board Public Budget & Bond Hearing, RGS gym, 6:30 p.m."; "the Committee did not make any" recommendations for changes. The March 9 date is from https://rollinsford.nh.us/wp-content/uploads/2026/08/2026-2027-Rollinsford-School-Board-Meetings-and-2027-2028-Budget-Creation-Schedule-FINAL-5-14-26.pdf (the calendar listed the hearing at 6 p.m.). Raw: raw/update-2026-12/sb-minutes-2026-12-10-excerpt.txt
 2. The school board now meets twice a month on Thursdays at 6:00 p.m. in the Rollinsford Grade School gym, and holds budget meetings on October 22, November 5 and November 18 (a Wednesday) of 2026.
    - citation: Rollinsford School Board Newsletter, Fall 2026, p. 1; 2026-2027 Rollinsford School Board Meetings and 2027-2028 Budget Creation Schedule
    - source: https://drive.google.com/file/d/1a5wrKiNU4acYE5W26quj7jrWYgOUsGy0/view

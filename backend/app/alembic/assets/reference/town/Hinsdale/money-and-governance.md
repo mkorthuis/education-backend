@@ -110,20 +110,20 @@ Part of the Hinsdale research (town/Hinsdale). Gathered November 22, 2026.
    - review_by: 2027-11-22
    - place: district Hinsdale
    - note: Text: "Fiscal Year 25-26 : $189,432 (4.46%) Fiscal Year 26-27: $181,597 (4.10%) Fiscal Year 27-28: $182,231 (3.95%)"; passed by voice vote. Budget Committee: "Support Staff CBA is being negotiated this year and will be. voted on at the March meeting." November 10 minutes: "HSSA Negotiations are in process." Raw: raw/money/minutes/hsd-2025-03-annual-meeting.txt; raw/money/town/budget-committee-2026-09-16.txt; raw/money/minutes/hsd-2026-11-10-draft.txt
-8. After Hinsdale adopted the school tax cap, Superintendent David Ryan wrote in November 2026 that the district would "adjust our budgeting process and figures accordingly" and that "we will be making more impactful reductions to accommodate the loss of revenue"; as of November 22, 2026 no list of 2027-28 reductions had been posted.
-   - citation: Superintendent's Report, November 10, 2026 ("HB1300 and Public Discussion"), school board packet pp. 15–17
-   - source: https://www.hnhsd.org/wp-content/uploads/2026/11/Hinsdale-School-District-11-10-2026.pdf
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+8. After Hinsdale adopted the school tax cap, Superintendent David Ryan wrote on December 9, 2026 that the district faces a 2027-28 gap of about $1.9 million (nearly 12%), including a $670,000 drop in state education aid, a $640,000 rise in health insurance costs and the limits of the cap; no list of reductions had been published by December 30.
+   - citation: Hinsdale Superintendent's Report, December 9, 2026
+   - source: https://www.hnhsd.org/wp-content/uploads/2026/12/Hinsdale-School-District-12-9-2026.pdf
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Hinsdale
-   - note: Text: "We now know the Town's decision regarding this ballot question, and we will adjust our budgeting process and figures accordingly. ... we will do our due diligence in meeting the restrictions on the revenue side of the ledger. The budgeting process will follow the same process despite the new restrictions, however we will be making more impactful reductions to accommodate the loss of revenue." The report dates the public forum "Saturday, October 24"; the board minutes and agenda say Tuesday, October 27. Raw: raw/money/packets/hsd-packet-2026-11-10-excerpt.txt
-9. The Hinsdale School Board scheduled 2027-28 budget meetings for December 14, 17 and 21, 2026, at 5:00 p.m., and the business administrator told the town Budget Committee in October 2026 that she hoped to bring the budget to the committee right after the board's December meeting.
-   - citation: Hinsdale School Board minutes, November 10, 2026 (draft); Hinsdale Budget Committee notes, October 21, 2026 (draft)
-   - source: https://www.hnhsd.org/wp-content/uploads/2026/11/HSD-Minutes-11-10-2026-Draft-.pdf
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+   - note: Report: "including a $670,000 reduction in state education aid, rising health insurance costs to the tune of $640,000, and the limits of the recently approved school district tax cap." In November he had written that "we will be making more impactful reductions to accommodate the loss of revenue". Raw: raw/update-2026-12/superintendent-report-2026-12-09.txt
+9. The Hinsdale School Board held 2027-28 budget work sessions on December 14, 17 and 21, 2026, mostly in non-public session, approved the SAU budget on December 21 and set the next budget meeting for January 4, 2027, at 5:30 p.m. in the SAU office.
+   - citation: Hinsdale School Board budget work session minutes (draft), December 14, 17 and 21, 2026
+   - source: https://www.hnhsd.org/wp-content/uploads/2026/12/HSD-Minutes-Budget-Work-Session-3-12-21-2026-Draft-.pdf
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Hinsdale
-   - note: Text: "The Board scheduled Budget Meetings for: Monday, Dec. 14th, 5:00 PM; Thursday, Dec. 17th, 5:00 PM; Monday, Dec. 21st, 5:00 PM". Budget Committee: "Hoping to have the 2027-2028 budget to committee right after the School Board's December Meeting." Raw: raw/money/minutes/hsd-2026-11-10-draft.txt; raw/money/town/budget-committee-2026-10-21-draft.txt
+   - note: December 21 minutes: "MOVED to approve the proposed SAU Budget for 2027-2028 as presented" and "Scheduled a Budget Meeting for January 4, 2027, at 5:30 PM in the SAU Office." Raw: raw/update-2026-12/minutes-2026-12-14.txt; raw/update-2026-12/minutes-2026-12-17.txt; raw/update-2026-12/minutes-2026-12-21.txt
 10. In January 2026, when a Budget Committee member asked whether cutting 10% from the growth in some lines would hurt, Hinsdale's business administrator said supply lines "had been cut in the previous budget and now need to stay" and further cuts "would not have an eye towards education," and Superintendent Ryan's quick estimate of such cuts came to about $9,000.
    - citation: Hinsdale Budget Committee minutes, January 7, 2026 (joint meeting with the School Board)
    - source: https://hinsdalenh.gov/vertical/sites/%7B8C942171-06B1-40C3-B454-A57F3BF70DA5%7D/uploads/Budget_Committee_Minutes_January_7_2026.pdf
@@ -404,13 +404,13 @@ Part of the Hinsdale research (town/Hinsdale). Gathered November 22, 2026.
    - review_by: 2027-11-22
    - place: sau 92
    - note: Slide text: "SAU central-office functions included ●Superintendent services ●Business administration, HR, finance, payroll ●Purchasing, district-level IT administration ●Legal services ●Some curriculum leadership (4.11% for 2026-2027)"; "Important: the law's 6% SAU cap is not a 6% cap on the entire school budget." The vote result (66.8% yes, unofficial) is in the site's Question 2 data; the rule is library state-issues.md budget-hb-1300-school-tax-cap facts 4 and 7. The slides don't show the dollar amount behind 4.11%. Raw: raw/money/budget/hsd-hb1300-community-briefing-2026-10-27.txt
-6. Under HB 564, Hinsdale voters will decide the SAU 92 budget as its own warrant article starting in March 2027, and the school board set the SAU budget's public hearing for December 9, 2026, at 5:30 p.m. in the SAU conference room; the superintendent wrote that voters can deny SAU increases, including raises and new positions, by voting the article down, which leaves it "level funding."
-   - citation: Superintendent's Report, November 10, 2026 ("New Requirement for Separate SAU Budget Article"); school board minutes, November 10, 2026 (draft)
-   - source: https://www.hnhsd.org/wp-content/uploads/2026/11/Hinsdale-School-District-11-10-2026.pdf
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+6. Under HB 564, Hinsdale voters will decide the SAU 92 budget as its own warrant article starting in March 2027; the proposed 2027-28 SAU budget heard on December 9, 2026 is $793,655 ($451,481 SAU office and $342,174 business office), $50,134 or about 6.74% more than this year, and the school board approved it 5-0 on December 21.
+   - citation: Hinsdale Superintendent's Report, December 9, 2026; school board minutes (drafts), public hearing December 9 and budget work session December 21, 2026
+   - source: https://www.hnhsd.org/wp-content/uploads/2026/12/Hinsdale-School-District-12-9-2026.pdf
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: sau 92
-   - note: Report: "HB 564 ... requires towns to approve the SAU portion of the local school district budget as a separate warrant article beginning with the 2027 voting sessions. ... voters can deny increases to the SAU budget including pay raises and new positions by not passing the article and therefore sending it to a 'level funding' status." Minutes: "MOVED to hold the Public Hearing on the SAU budget on December 9th at 5:30 in the SAU Conference Room ... VOTE: 5-0-0". The statute's fallback is last year's budget adjusted for contracts (library facts-terms-and-how-schools-work.md budget-sau-budget-vote facts 2–3). Raw: raw/money/packets/hsd-packet-2026-11-10-excerpt.txt; raw/money/minutes/hsd-2026-11-10-draft.txt
+   - note: Report: "Total $793,655 $50,134" and "approximately 6.74%". Minutes December 21: "MOVED to approve the proposed SAU Budget for 2027-2028 as presented" with "VOTE: 5-0-0". Raw: raw/update-2026-12/superintendent-report-2026-12-09.txt; raw/update-2026-12/hearing-minutes-2026-12-09-excerpt.txt; raw/update-2026-12/minutes-2026-12-21.txt
 7. Hinsdale's school board has five elected members with three-year terms (two seats were on the March 2026 ballot along with a one-year seat to finish a resigned member's term), plus a student board member, and because SAU 92 serves only Hinsdale the same board acts for the SAU.
    - citation: Hinsdale School District, 2026 Annual Meeting Minutes (election results); school board minutes, January 7, 2026 and November 10, 2026
    - source: https://www.hnhsd.org/wp-content/uploads/2026/03/2026-HSD-Annual-Meeting-Minutes.pdf

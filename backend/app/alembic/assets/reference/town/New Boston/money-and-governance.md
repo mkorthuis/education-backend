@@ -86,13 +86,13 @@ Part of the New Boston research (town/New Boston). Gathered November 21, 2026.
    - review_by: 2027-11-21
    - place: town New Boston
    - note: MS-1 text: "21A Net Valuation $1,429,139,091 ... 23A Net Valuation without Utilities $1,416,055,591 ... 2398 2026 11/18/2026 6:21:32 PM". **Derived:** 1,429,139,091 ÷ 966,218,984 − 1 = 47.9%; 1,429,139,091 ÷ 971,050,079 − 1 = 47.2%. The growth mixes the assessment update and new construction; the MS-1 does not separate them. Raw: raw/money/district/nb-fy28-requested-budget-packet-2026-11-18.txt (PDF pages 106–107)
-5. As of November 21, 2026, New Boston's tax collector said the December property tax bills had not been mailed because NH DRA had not yet set the 2026 tax rate, and that the bill will be due 30 days after it is mailed.
-   - citation: Town of New Boston, "2026 Tax Rate Coming Soon" (news page)
+5. New Boston's 2026 property tax rate, confirmed by NH DRA after the town's assessment update, is $16.63 per $1,000 (derived): $4.17 town, $10.54 local school, $0.96 state school and $0.96 county, compared with a total of $23.67 in 2025; the town had held the December tax bills until the rate was set, with payment due 30 days after mailing.
+   - citation: Town of New Boston, "2026 Tax Rate" (news page), and "2026 Tax Rate Coming Soon" (read November 21, 2026)
    - source: https://www.newbostonnh.gov/news/2026-tax-rate-coming-soon
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: town New Boston
-   - note: Page text: "The December property tax bills have not been mailed as the 2026 final tax rate has not been set by the NH Department of Revenue Administration. It will be due 30 days after it is mailed". The page's date label reads "December 11, 2026". Tax year 2026 rates are not yet in the site's data. Raw: raw/money/town/nbtown-2026-tax-rate-coming-soon.txt
+   - note: Page text: "Town Rate…………………….. $ 4.17 Local School Rate……………$10.54 State School Rate……………… $ .96 County Rate…………….……… $ .96 The 2025 tax rate was $23.67." The total is derived by adding the four rates. Earlier text of the page: "It will be due 30 days after it is mailed". A lower rate on much higher assessed values does not by itself mean a lower bill. Raw: raw/update-2026-12/nbtown-2026-tax-rate.txt; raw/money/town/nbtown-2026-tax-rate-coming-soon.txt
 6. The New Boston School District reports that from 2015 to 2025 (DRA figures) its state adequacy aid grew from $2,566,427 to $3,154,956 (2.29% a year), the statewide education property tax from $1,317,014 to $1,331,005 (0.11% a year) and local school property taxes from $9,572,765 to $14,331,442 (4.97% a year), and that in 2025-26 local taxpayers supplied 83.7% of general fund revenue and the state 15.7%.
    - citation: New Boston School District, FY28 Requested Budget packet, November 18, 2026, p. 3 (slides 5–6)
    - source: https://www.sau19.org/index.php/files/726/Proposed-Budgets-in-Progress/7327/NB-FY28-Requested-Budget-Packet-Full-Packet

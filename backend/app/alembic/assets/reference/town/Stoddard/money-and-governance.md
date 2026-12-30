@@ -340,11 +340,11 @@ Part of the Stoddard research (town/Stoddard). Gathered December 5, 2026.
    - review_by: 2027-12-05
    - place: district Stoddard
    - note: Minutes: "[resident] asked if there would be any benefit for Stoddard to join SAU 29 rather than staying in SAU 24. Vice Chair ... replied that Stoddard is an equal part of SAU 24. The support and services we receive from SAU 24 are more than what we would receive from SAU 29." SAU 29 serves seven districts with a 2026-27 budget of $4,512,627 (Keene's file, district-sau-governance 1). State rules: library gov-sau-forming-and-withdrawing 1–4 (a withdrawing district needs a plan reviewed by the State Board and a 3/5 vote in its own district) and gov-area-agreements 1–2. Searched the SAU 24 site (about, board and Stoddard pages, site map), the district's annual reports 2024 and 2025 and a web search; older SAU 24 strategic plan PDFs returned HTTP 404. Raw: raw/money/stoddard-sd/annual-report-2025-cleaned-excerpt.txt (page 23)
-8. SAU 24 rents its central office at 258 Western Avenue in Henniker, and the SAU 24 Board's December 14, 2026 agenda lists "SAU Relocation" (no details on the agenda) along with a 7:00 p.m. public hearing on the 2027-28 SAU 24 budget at the John Stark cafeteria and a reminder that school board annual reports are due January 15, 2027.
+8. SAU 24 rents its central office at 258 Western Avenue in Henniker, and the SAU 24 Board's December 14, 2026 agenda listed "SAU Relocation" (no details on the agenda) along with a 7:00 p.m. public hearing on the 2027-28 SAU 24 budget at the John Stark cafeteria and a reminder that school board annual reports are due January 15, 2027.
    - citation: SAU 24 Board agenda, December 14, 2026, items 10, 11 and 13 (posted at stoddardnh.org); Weare's file (district-sau-governance 4)
    - source: https://www.stoddardnh.org/AgendaCenter/ViewFile/Agenda/_12142026-382
-   - as_of: 2026-12-05
-   - review_by: 2027-12-05
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: sau 24
    - note: Agenda: "10. SAU Relocation ... 11. **Recess at 7:00pm - PUBLIC HEARING ~ 2027-2028 SAU 24 Budget 12. New Business A. SAU 24 Budget 2027-2028 (Board Action Required) B. School Board Members at Polls (RSA 671:28-a) 13. Other A. Reminder: Annual School Board Report (Deadline 1/15/27) B. FYI: Next meeting: April 5, 2027 - 6:00pm (JSR Room 144)". Weare's file: the budget carries $45,000 a year for rental of the office and no SAU 24 document found explains why the office is in Henniker. What the relocation is, and its cost, were not found. Raw: raw/money/town/sau24-board-agenda-2026-12-14.txt
 9. Since August 18, 2026 each SAU budget goes to voters in every member district as its own warrant article that cannot be amended, with all the districts' votes added together, and SAU 24's October 2026 slides say the SAU budget "also appears on each district warrant in March," so Stoddard's March 2027 warrant is to carry the SAU 24 budget as a separate article.
@@ -425,13 +425,13 @@ Part of the Stoddard research (town/Stoddard). Gathered December 5, 2026.
    - review_by: 2027-12-05
    - place: district Stoddard
    - note: Page text (transcribed from image): "February 12 is the public hearing of the proposed budget. I will outline the increases and decreases being proposed and the public can give their input. The Board will then decide what to bring to the voters at the School District Annual Meeting on March 19. At the Annual Meeting, participants can amend the budget." The saved copy keeps only the superintendent's reply; the resident's name, address and message are removed. Raw: raw/money/stoddard-sd/email-budget-data-requests-2026-02-02-superintendent-reply-redacted.txt
-9. The Stoddard School Board's 2026-27 goals include to "foster clear, accessible updates on the budget, budget process and the JFES student experience through multiple channels," and its first discussion of the 2027-28 budget was on its December 7, 2026 agenda ("Initial Budget Discussion"), with a budget work session at 4:00 p.m. on January 4, 2027; the dates of the 2027 public hearing and the March 2027 annual meeting had not been posted by December 5, 2026.
-   - citation: Stoddard School Board agenda, December 7, 2026, items 12A and 17 and "School Board Goals 2026-2027"
-   - source: https://www.stoddardnh.org/AgendaCenter/ViewFile/Agenda/_12072026-381
-   - as_of: 2026-12-05
-   - review_by: 2027-12-05
+9. The Stoddard School Board's 2026-27 goals include to "foster clear, accessible updates on the budget, budget process and the JFES student experience through multiple channels"; after a first budget discussion on its December 7, 2026 agenda, it set a budget work session for 4:00 p.m. on January 4, 2027, a draft 2027-28 budget and warrant articles for the meeting that evening, and the public hearing for February 11, 2027 at 6:00 p.m.
+   - citation: Stoddard School District Board Meeting agenda, January 4, 2027
+   - source: https://www.stoddardnh.org/AgendaCenter/ViewFile/Agenda/_01042027-387
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Stoddard
-   - note: Agenda: "12. New Business A. Initial Budget Discussion B. Student Achievement Data C. ATSI Designation D. School Bus Discussion"; "School Board Goals 2026-2027 The Board will foster clear, accessible updates on the budget, budget process and the JFES student experience through multiple channels. The Board will support the development of a sustainable model of multi-age instruction at JFES." The pattern in recent years: work sessions on January 13, 2025 and on January 5 and 28, 2026; public hearings on February 13, 2025 and February 12, 2026; the signed warrant and budget form posted on February 28, 2024, March 3, 2025 and March 2, 2026; and the annual meeting in the third week of March. Library budget-traditional-district-meeting 1–3: the meeting must be held between March 1 and 25, a budget hearing at least 25 days before, and the warrant posted 14 days before. Raw: raw/money/town/stoddard-school-board-packet-2026-12-07-with-unapproved-minutes-of-2026-11-02.txt; raw/money/sau24/stoddard-drive-folder-listings-2026-12-05.txt
+   - note: "B. Draft Budget FY28"; "C. Warrant Articles for Annual School District Meeting"; "Next Meeting Date: February 11, 2027 - Public Hearing (6pm)". The goal quote is on the same agenda. December 7 agenda: https://www.stoddardnh.org/AgendaCenter/ViewFile/Agenda/_12072026-381. The date of the March 2027 annual meeting had not been found. Raw: raw/update-2026-12/stoddard-board-agenda-2027-01-04.txt
 
 ## local-tax-and-budget-caps: Local Tax Caps and School Budget Caps in New Hampshire Law
 

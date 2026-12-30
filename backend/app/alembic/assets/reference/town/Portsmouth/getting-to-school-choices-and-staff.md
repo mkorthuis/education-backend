@@ -53,13 +53,13 @@ Questions answered wholly by earlier files: none. Earlier files and the library 
    - review_by: 2027-11-16
    - place: district Portsmouth
    - note: Page text: "Portsmouth School District bus routes are established in partnership with Student Transportation of America (STA)"; "Email: psdtransportation@ridesta.com"; "Dispatch & Emergency Contact ... Phone: 603-433-1761"; "Bus routes for 2026-2027 Updated August 25, 2026". The page also links SAU 50's own bus routes for students from Greenland, New Castle, Newington and Rye. Raw: raw/daily/sau52-bus-routes.txt
-2. In fall 2026 the Portsmouth School Department paused the live bus-tracking feature of the MyRide K-12 app while it and its bus company fixed "technical sync issues," saying routes would keep running as scheduled; it had not announced that tracking was restored when checked on November 16, 2026.
+2. In fall 2026 the Portsmouth School Department paused the live bus-tracking feature of the MyRide K-12 app while it and its bus company fixed "technical sync issues," saying routes would keep running as scheduled; its bus page still showed the pause on December 30, 2026.
    - citation: Portsmouth School Department, School Bus Routes page, "Important Update - My Ride K-12 Student Transportation App"
    - source: https://www.cityofportsmouth.com/school-1
-   - as_of: 2026-11-16
-   - review_by: 2027-11-16
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Portsmouth
-   - note: Page text: "The Portsmouth School District and our bus transportation provider are currently resolving technical sync issues with the MyRide mobile app. To prevent confusion while system updates are being finalized, access to the live tracking feature is temporarily paused . Bus routes and daily student transportation will continue operating as scheduled without interruption." The page is undated; the update sits above the August 25, 2026 route list. No on-time or late-bus figures were found in board minutes from August 2025 to November 2026. Raw: raw/daily/sau52-bus-routes.txt
+   - note: Page text: "access to the live tracking feature is temporarily paused" "Bus routes and daily student transportation will continue operating as scheduled". The notice is undated. Raw: raw/update-2026-12/school-bus-routes-page.txt
 3. Portsmouth School Board policy EEA (revised November 15, 2016) says the district provides transportation "in accordance with state law" (RSA 189:6), lets the superintendent approve busing for shorter distances "for safety reasons and other extenuating circumstances," and lets principals suspend riding privileges, with Board approval needed for suspensions longer than 20 days.
    - citation: Portsmouth School Board Policy EEA, Transportation/Purpose(s), revised and approved November 15, 2016
    - source: https://drive.google.com/file/d/1tYtBQbVIKBVBLBXIdODU2lExnH2blWZq/view
@@ -192,13 +192,13 @@ Questions answered wholly by earlier files: none. Earlier files and the library 
    - review_by: 2027-11-16
    - place: district Portsmouth
    - note: Memo text: "Seven early release days follow my standing pattern, with none in January. Six Wednesdays plus the last day before holiday break make seven."; "No APT provision limits the number of early release days, but each afternoon is professional development time, so I will review Articles 19.1(F) and 19.3 with counsel. These afternoons mean childcare, a disrupted lunch for students who eat at school, and changed transportation for students with disabilities." The seven days "cost between 994 and 1,085 minutes (roughly 17 to 18 hours) by school". Raw: raw/daily/sau52-calendar-memo-2027-28-draft-2026-11-04.txt
-8. Portsmouth's proposed 2027-28 calendar, presented November 10, 2026 and not yet adopted, starts August 26, 2027 for grades 1–6 and 9, has seven early-release days (six Wednesdays and December 23), closes schools on three projected election days, and leaves room for one snow day; board policy IC calls for the Board to approve the calendar by March 1.
-   - citation: Superintendent's memo, November 4, 2026, with "Portsmouth School Department 2027-2028 Calendar, PROPOSED DRAFT, NOT ADOPTED"
-   - source: https://drive.google.com/file/d/1TSKhkTuh75VlIxgJ1nkJ0Z7LiQG7vDo_/view
-   - as_of: 2026-11-16
-   - review_by: 2027-11-16
+8. On December 8, 2026 the Portsmouth School Board approved the 2027-28 school calendar 7–1: grades 1–6 and 9 start August 26, 2027, grades 7–8 and 10–12 August 27 and kindergarten and PEEP August 30, there is no school September 3, and the last student day is June 12, 2028 if no snow days are used.
+   - citation: Portsmouth School Department 2027-2028 Calendar, "School Board Approved 12-8-26"; School Board draft minutes, December 8, 2026
+   - source: https://drive.google.com/file/d/12pWQd-F1vvu-mqi7JCGnj_tozbYFRu8Z/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Portsmouth
-   - note: Memo: "Grades 1 to 6 and 9 start Thursday, August 26, and grades 7 and 8 and 10 to 12 start Friday, August 27"; "There is room for one snow day"; "Election days set three of the seven student free days. They are Tuesday, November 2, Tuesday, January 25 and Tuesday, June 13 ... The January 25 and June 13 dates are projections"; "Board policy IC calls for me to submit the calendar by February 1 and for the Board to approve it by March 1." Draft early releases: September 22, October 20, December 23, February 16, March 22, April 19, May 17. The memo says the dates will be shared early with SAU 50, whose high school students attend PHS. Raw: raw/daily/sau52-calendar-memo-2027-28-draft-2026-11-04.txt
+   - note: Minutes: "To approve the 2027-2028 School Calendar" ... "VOTE: 7-1, approved." Calendar: "School Board Approved 12-8-26" "26 1st Day Grades 1-6 and 9" "12 Last Day for Students (full day)" "Any full snow day missed requires an additional day of school to be made up." The posted file still carries a "Proposed draft" footer. Raw: raw/update-2026-12/school-calendar-2027-28-approved.txt; Raw: raw/update-2026-12/school-board-minutes-2026-12-08-draft.txt
 9. Until 2017, Portsmouth Middle and High schools started at 7:30 a.m.; after a School Start Time Committee of parents, teachers, administrators, board members and athletics staff began meeting in October 2015, the School Board voted 8-1 on November 29, 2016 to start the high school at 8:25 and the middle school at 8:30 from 2017-18, with more buses at an estimated cost of about $150,000.
    - citation: Portsmouth School Board minutes, November 29, 2016; Portsmouth School Start Time Forum presentation, November 15, 2016 (linked from the School Department's "School Start Time Information" page)
    - source: https://files.portsmouthnh.gov/agendas/2016/sb/sb112916m.pdf
@@ -283,13 +283,13 @@ Questions answered wholly by earlier files: none. Earlier files and the library 
    - review_by: 2027-11-16
    - place: district Portsmouth
    - note: Text: "Currently Little Harbour is using 19 of the 24 designed classroom spaces as primary classrooms. Dondero is using 19 of 19, plus the addition of 2 modular classrooms. New Franklin is using 15 of 16."; "Overall new housing has had few school age children, while older high density housing areas have increased in number of elementary aged students."; "Rising Kinder Data 1 shows incoming distributions to be 39.22% for DON, 32.35% for LHS, and 28.43% for NFS." The redistricting plan itself is agent 1's (elementary-schools.md). Research on students per housing unit: Dover money-buildings-and-governance.md, research-housing-and-school-enrollment facts 1–3. Raw: raw/daily/sau52-redistricting-fact-sheet.txt
-6. The Portsmouth School Board's finance committee noted on September 18, 2026 that enrollment "is currently flattening after a long period of regional decline," and the board's facilities committee put an elementary enrollment-trends review, with a housing and development review by the City Planning Director, on its November 13, 2026 agenda; updated NESDEC projections were scheduled for the board's December 8, 2026 meeting.
-   - citation: Portsmouth School Board Finance Committee minutes (draft), September 18, 2026; Facilities Committee agenda, November 13, 2026; School Board draft minutes, November 10, 2026
-   - source: https://drive.google.com/file/d/1dxca_1scAiVsEH2m52VhMddkr8k3o_fP/view
-   - as_of: 2026-11-16
-   - review_by: 2027-11-16
+6. A NESDEC projection presented to the Portsmouth School Board on December 8, 2026 counted 2,379 K-12 students in 2026-27, up 6 and the first increase since 2018-19, and projects enrollment holding between roughly 2,350 and 2,400 through 2036-37, after the previous report had projected a decline.
+   - citation: Superintendent's memo on the 2026-27 NESDEC enrollment projection, November 17, 2026; NESDEC report, SAU 52
+   - source: https://drive.google.com/file/d/1hnRJZWFq00lXjbCD1II5Ua_iTkhhKMgd/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Portsmouth
-   - note: Finance minutes: "Risks identified include uncertainty in healthcare and CPI, and enrollment, which is currently flattening after a long period of regional decline and will continue to be monitored." Agenda: "2. Enrollment trends review, elementary focus / a. Housing and development review with City Planning, Peter Britz Planning Director". November 10 draft minutes: "FUTURE AGENDA REQUEST a. DECEMBER 8: UPDATED NESDEC ENROLLMENT PROJECTIONS". The October 9 facilities minutes (draft) list "Population growth presentation with the City Planning Department, cross-referenced with school enrollment data." No minutes of the November 13 meeting were posted when checked. Raw: raw/daily/sau52-sb-finance-committee-minutes-2026-09-18-draft.txt; raw/daily/sau52-sb-facilities-committee-agenda-2026-11-13.txt; raw/daily/sau52-sb-minutes-2026-11-10-draft.txt; raw/daily/sau52-sb-facilities-committee-minutes-2026-10-09-draft.txt
+   - note: "Enrollment has stopped declining and is projected to hold between roughly 2,350 and 2,400 students through 2036-37." "Actual enrollment is 2,379, up 6 from last year. It is the first increase since 2018-19." "The 2024-25 report projected a 7.8% decline over its ten years." The NESDEC count leaves out ungraded students. Raw: raw/update-2026-12/nesdec-memo-2026-11-17.txt; Raw: raw/update-2026-12/nesdec-enrollment-report-2026-27.txt
 7. At its May 12, 2026 retreat the Portsmouth School Board set a facilities committee goal to update the board by September with current K–12 enrollment and class-size data and any available projections, and approved a plan to review moving the district's central offices from City Hall to Portsmouth High in fiscal 2028.
    - citation: Portsmouth School Board Retreat minutes, May 12, 2026
    - source: https://drive.google.com/file/d/1JoDiFxw1MkjhnZGbgwjxClT0wycIkGh4/view
@@ -600,6 +600,13 @@ Questions answered wholly by earlier files: none. Earlier files and the library 
    - review_by: 2027-11-16
    - place: district Portsmouth
    - note: Posting text: "Portsmouth offers a competitive salary and benefits, as well as the opportunity for paraeducators to work toward their teaching certification as an apprentice through our Educator Registered Apprenticeship Program"; "This is an exciting program that allows you to work full-time in a school district as a paraeducator, take 8-week classes online or at your local community college that fit with your schedule, and earn a salary and benefits while gaining this valuable experience, including pay increases as you progress through the apprenticeship. As a member of this program you're also eligible to receive additional funding for tuition, books, supplies and/or childcare." The postings also list UNH classroom internships. State licensing routes: educator-licensing-pathways (Concord buildings-staff-and-comparisons.md; Madison money-and-governance.md; Nashua pathways-and-adult-learning.md). Raw: raw/daily/applitrack-sau52-openings-2026-11-16.js.html
+9. On December 8, 2026 the Portsmouth School Board voted 8–0 to let the superintendent negotiate a one-time retirement incentive of up to $15,000 for staff who retire at the end of 2026-27.
+   - citation: Portsmouth School Board draft minutes, December 8, 2026 (New Business)
+   - source: https://drive.google.com/file/d/1QVyWjeqNd2XLGEhA-KCnADtlh47jpD3i/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Portsmouth
+   - note: "To authorize the superintendent to negotiate a one-time retirement incentive of up to $15,000 to be paid for retirement at the end of the 26-27 school year" ... "VOTE: 8-0, approved". Raw: raw/update-2026-12/school-board-minutes-2026-12-08-draft.txt
 
 ## town-housing: Where People Who Work in Portsmouth Live
 

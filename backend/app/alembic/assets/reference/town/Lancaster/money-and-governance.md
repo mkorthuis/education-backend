@@ -174,13 +174,13 @@ Part of the Lancaster research (town/Lancaster). Gathered November 22, 2026. Wri
    - review_by: 2027-11-22
    - place: district White Mountains Regional
    - note: Page text: "Annette stated that our teacher salaries are the lowest 25% in the State and that we need to do better. Bob pointed out that in the last CBA they made great gains." The minutes are the board's own record of what members said; they give no source for the 25% figure (compare fact 14). Raw: raw/money/minutes/wmrsd-board-minutes-2025-12-18.txt (cleaned excerpt)
-16. The board received an intent to bargain from the teachers' union president in August 2026, negotiations on the next teachers' contract began September 24, 2026, and on November 5, 2026 the board's personnel committee reported the next session on November 30 with "many monetary figures (healthcare and tax cap information)" still pending.
-   - citation: White Mountains Regional School Board, minutes, August 13, September 10 and November 5, 2026
-   - source: https://aptg.co/XsrpLb
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+16. White Mountains Regional's teacher contract talks began September 24, 2026, and the school board's December 17, 2026 agenda listed a vote to ratify a one-year teachers' contract; no result was posted, and the board had earlier been waiting on health care and tax cap figures.
+   - citation: White Mountains Regional School Board amended agenda, December 17, 2026 (posted by the Town of Dalton); board personnel committee report, November 5, 2026
+   - source: https://townofdaltonnh.gov/wp-content/uploads/2026/12/AMENDED-SB-Agenda-12-17-2026.pdf
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district White Mountains Regional
-   - note: Page text, August 13: "Mr. Scott noted that he has received an intent to bargain from the WMEA Union President." September 10: "Negotiations will commence on 9/24". November 5: "in negotiations with WMEA 11/30 next meeting date pending many monetary figures (healthcare and tax cap information)." Under state law only a contract's cost items go to voters, who can accept or reject them as a whole (library: budget-teacher-contracts facts 2-3). Raw: raw/money/minutes/wmrsd-board-minutes-2026-08-13.txt; wmrsd-board-minutes-2026-09-10.txt; wmrsd-board-minutes-2026-11-05.txt
+   - note: Agenda: "Action Agenda Item 8 Ratify, Teacher Collective Bargaining Agreement (1-Year)". November 5 record (https://aptg.co/XsrpLb): negotiations began September 24 with "many monetary figures (healthcare and tax cap information)" pending. Raw: raw/update-2026-12/wmrsd-agenda-2026-12-17.txt
 17. On November 19, 2026 the superintendent told the board that health insurance costs for the budget now being built would rise 24.2% (just under $1.1 million) and that, with the state aid loss shown in the district's FY2028 adequacy estimate, building the budget meant "tough decisions."
    - citation: White Mountains Regional School Board, draft minutes, November 19, 2026
    - source: https://aptg.co/KkqhP5
@@ -195,6 +195,13 @@ Part of the Lancaster research (town/Lancaster). Gathered November 22, 2026. Wri
    - review_by: 2027-11-22
    - place: district White Mountains Regional
    - note: Page text lists "FY '27 Proposed Budget Handout", "FY '27 Proposed Budget Report from Accounting System (Detail)", "FY' 27 Default Budget Report (draft MS-DSB)", "School Finance Training Handout 1/7/2026" and "Mandatory Report to Voters on School Expenses Poster". The document links are short links (aptg.co) to PDFs. Saved copy of the page: additional-data/raw/districts/batch-3/wmrsd-budget-2026-27.txt (library, November 9, 2026). Raw: raw/money/district-docs/ (the PDFs named in facts 1-11)
+19. White Mountains Regional scheduled its 2027-28 budget hearing for January 6, 2027 (snow date January 7) and its deliberative session for February 3, 2027; a hearing on the SAU budget, with a board vote on it listed, was set for December 17, 2026.
+   - citation: White Mountains Regional School Board amended agenda, December 17, 2026 (posted by the Town of Dalton)
+   - source: https://townofdaltonnh.gov/wp-content/uploads/2026/12/AMENDED-SB-Agenda-12-17-2026.pdf
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district White Mountains Regional
+   - note: Agenda: "SAU Budget Hearing Preceding Regular Meeting Thursday, December 17, 2026"; "Action Agenda Item 1 Approve, Proposed FY 2027-2028 SAU Budget"; "January 6, 2027- Budget Hearing preceding the meeting (1/7/2027 Snow Date)"; "February 3, 2027 - Deliberative Session (2/4/2027 Snow Date)". Raw: raw/update-2026-12/wmrsd-agenda-2026-12-17.txt
 
 ## district-tax-and-state-aid: School Taxes and State Aid
 

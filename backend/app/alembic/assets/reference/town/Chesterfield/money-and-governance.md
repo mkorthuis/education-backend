@@ -179,13 +179,13 @@ Part of the Chesterfield research (town/Chesterfield). Gathered November 22, 202
    - review_by: 2027-11-22
    - place: sau 29
    - note: Minutes: "One big concern was that the budget is passed in March and the tax rate is set in November. It was not known if that means, if passed, budget adjustments had to be made during the year." Library budget-hb-1300-school-tax-cap fact 10 says the Department of Revenue Administration may not approve a rate above a district's certified cap without an override or a cut. Raw: raw/money/area-minutes-2026-10-14.txt
-4. As of November 22, 2026 the town had not posted its 2026 tax rate; the town's Preliminary Values page says the 2026 values "are preliminary and final values will be posted at a later date" and "The tax rate will change as a result of this update," and the town's 2026 warrant included $58,000 for the "fifth year of the full cyclical revaluation."
-   - citation: Town of Chesterfield, Preliminary Values page; Town Budget Committee minutes, January 13, 2026 (Article 14)
-   - source: https://www.chesterfield.nh.gov/256/Preliminary-Values
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+4. As of late December 2026 Chesterfield's 2026 tax rate had not been set: it was not on the state's December 28 list of completed rates, and on December 30 the town's website said tax bills had not been mailed and will be due 30 days after they are printed.
+   - citation: NH Department of Revenue Administration, 2026 Completed Public Tax Rates (as of December 28, 2026); Town of Chesterfield, News Flash "Tax Bills"
+   - source: https://www.revenue.nh.gov/sites/g/files/ehbemt736/files/documents/2026-municipal-tax-rates.pdf
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: town Chesterfield
-   - note: Page text: "Preliminary Values by Owner 2026 (PDF) ... Disclaimer: The values are preliminary and final values will be posted at a later date. Reminder: The tax rate will change as a result of this update." The owner lists weren't downloaded. Article 14: "$58,000 fifth year of the full cyclical revaluation and authorize the withdrawal of the sum of $58,000 from the Revaluation Capital Reserve Fund." Assessor: Marazoff Assessing Services (town Assessor Information page). The site's data (equalization ratio, assessed value) shows the town's rates by year; tax year 2026 rates are not loaded. Raw: raw/money/town-preliminary-values-page.txt; raw/money/budget-committee-minutes-2026-01-13.txt
+   - note: Chesterfield has no row on the state's list of completed 2026 rates. Raw: additional-data/raw/town/dra/2026-municipal-tax-rates-2026-12-29.pdf. Earlier: Text: "Tax bills have NOT been mailed out. The tax rate has not been set yet." Raw: raw/update-2026-12/news-tax-bills.txt
 
 ## district-tuition-contracts: Tuition Contracts With Other Districts and Schools
 
@@ -326,20 +326,20 @@ Part of the Chesterfield research (town/Chesterfield). Gathered November 22, 202
 - question_type: governance_money
 - description: School board elections and meetings, how residents and tuition towns can give input, and remote or recorded meetings
 
-1. The next regular Chesterfield School Board meeting is Monday, December 14, 2026 at 6:30 p.m. at Chesterfield School (535 Old Chesterfield Road), with the Finance Committee meeting at 6:15 p.m. the same evening and a budget work session on Thursday, December 10 at 5:00 p.m.; regular meetings are on the second Monday of the month unless noted.
-   - citation: Chesterfield School Board, Full Board Meeting Schedule 2026-2027; Finance Committee Meeting Schedule 2026-2027; School Board minutes, October 12, 2026 (Future Agendas)
+1. The Chesterfield School Board's 2026-27 schedule has regular meetings on the second Monday of the month at 6:30 p.m. at Chesterfield School (535 Old Chesterfield Road) unless noted, with meetings after December 14, 2026 on January 11, February 8, March 13 (with the district meeting), April 12, May 10 and June 14, 2027.
+   - citation: Chesterfield School Board Full Board Meeting Schedule 2026-2027
    - source: https://docs.google.com/document/d/1G8jxk12TBYXZHHf6su9k1GHzYXZjXu9gsa_4U3hQGL0/edit
-   - as_of: 2026-11-22
-   - review_by: 2027-06-30
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Chesterfield
-   - note: Schedule: "October 12, 2026 - Regular Meeting; November 9, 2026; December 14, 2026; January 11, 2027; February 8, 2027; March 13, 2027 - Regular Meeting and District Meeting at TBD; April 12; May 10; June 14, 2027 ... held at the Chesterfield School ... on the Second Monday of every month unless otherwise noted. Regular meetings begin at 6:30 pm." The September 21, 2026 meeting was cancelled on September 18. Meetings can change; the school's Board page says dates and times "are subject to change by the Chesterfield School Board," and policy BEA requires changes from normal dates to be advertised at least 24 hours ahead. The school's Board page says agendas are posted before each meeting and unofficial minutes after; paper copies are at the SAU 29 Central Office, 193 Maple Avenue, Keene, (603) 357-9002 ext. 225. Raw: raw/money/che-board-meeting-schedule-2026-27.txt; raw/money/che-finance-committee-schedule-2026-27.txt; raw/money/che-school-board-page.txt; raw/money/che-policy-bea-regular-meetings.txt; raw/money/che-board-minutes-2026-10-12.txt
-2. The 2027 budget calendar on the board's agenda list is: a budget work session December 10, 2026 at 5:00 p.m.; preparation for the public hearing January 11; district office filing January 20 to 29; the Budget Committee public hearing Saturday, January 23, 2027 at 10:00 a.m.; budget and warrant finalization February 8; election of officials Tuesday, March 9; and the annual district meeting Saturday, March 13, 2027.
-   - citation: Chesterfield School Board minutes, October 12 and November 9, 2026 (Future Agendas)
-   - source: https://docs.google.com/document/d/1uer33Lu0Tf6QESRWbhSPkBFhgMflVrKJwn5z4J4WtuI/edit
-   - as_of: 2026-11-22
-   - review_by: 2027-06-30
+   - note: Schedule: "January 11, 2027 - Regular Meeting" and "Regular meetings begin at 6:30 pm unless otherwise noted." Raw: raw/update-2026-12/board-meeting-schedule-2026-27.txt
+2. Chesterfield's public hearing on its 2027-28 school budget and warrant is Saturday, January 30, 2027 at 1:00 p.m. at Chesterfield School, according to SAU 29's notice updated December 4, 2026 (the board's earlier calendar had January 23 at 10:00 a.m.); filing for district offices runs January 20 to 29, the budget and warrant are finalized February 8, officials are elected Tuesday, March 9, and the annual district meeting is Saturday, March 13, 2027.
+   - citation: SAU 29, Notice of Public Hearings and Filing Period, updated December 4, 2026; Chesterfield School Board agenda list, 2027 budget calendar
+   - source: https://docs.google.com/document/d/1AowtF-AGfG77AdxObHcNBKyMLjoZcT_MK44819fOLqM/edit
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Chesterfield
-   - note: Minutes: "January 23, 2027 * Public Hearing at 10:00 am ... March 9, 2027 - Election of Officials / March 13, 2027 * Regular Meeting - TBD * Annual District Meeting - TBD." The 2027-28 budget schedule was approved 4-0 on November 9, 2026; the budget calendar spreadsheet it links requires a sign-in and wasn't read. In 2026 the sequence was the January 24 hearing, the March 10 election and the March 14 district meeting. Library district-practices budget-form-and-vote-dates fact 19 has Chesterfield's form. Raw: raw/money/che-board-minutes-2026-10-12.txt; raw/money/che-board-minutes-2026-11-09.txt
+   - note: Notice: "Chesterfield Saturday, January 30, 2027 1:00PM Chesterfield School"; "between Wednesday, January 20 and Friday, January 29, 2027". Raw: raw/update-2026-12/sau29-public-hearings-2027.txt. Earlier: Minutes: "January 23, 2027 * Public Hearing at 10:00 am ... March 9, 2027 - Election of Officials / March 13, 2027 * Regular Meeting - TBD * Annual District Meeting - TBD." The 2027-28 budget schedule was approved 4-0 on November 9, 2026; the budget calendar spreadsheet it links requires a sign-in and wasn't read. In 2026 the sequence was the January 24 hearing, the March 10 election and the March 14 district meeting. Library district-practices budget-form-and-vote-dates fact 19 has Chesterfield's form. Raw: raw/money/che-board-minutes-2026-10-12.txt; raw/money/che-board-minutes-2026-11-09.txt
 3. Chesterfield's board policy on public participation (BEDH) sets aside the first 15 minutes of a meeting for citizens to address the Board (extendable by a majority vote), asks speakers to give their name, address and any group represented and keep remarks brief (written remarks are encouraged), sends complaints about individual employees or students to the superintendent, requires civil conduct, lets the chair end a speaker's remarks, and says individual members can't answer for the Board, so answers wait for the full board.
    - citation: Chesterfield School District Policy BEDH, Public Participation at Board Meetings (adopted October 8, 2007)
    - source: https://drive.google.com/file/d/1vA-AB3rTjrGKC1YtJXjLQ8UUrOkvUMu-/view

@@ -301,6 +301,13 @@ This file also adds facts to four library topics: `budget-traditional-district-m
    - review_by: 2027-08-15
    - place: district Hart's Location
    - note: Derived: district pays 3.5 × $21,520 = $75,320, plus 20% of ($215,200 − $75,320) = $27,976, total $103,296. The state pays 80% of $139,880 = $111,904 plus everything above 10 times ($300,000 − $215,200 = $84,800), total $196,704. The $300,000 is SAU 9's February 2026 upper figure, not an actual case. Aid may be prorated down to 80% of the entitlement, and rules change for costs from 2027-28 (library). NH DOE's actual figures for aid paid in FY2026 are in the site's data (special_education_aid): a threshold of $75,319.68 (3.5 times $21,519.91) and a proration of 91.14%; Hart's Location has no row in its files for FY2021-FY2026. Raw: raw/money/rsa/toc-186-C.txt
+15. Hart's Location's draft 2027-28 operating budget, reviewed by its school board on December 8, 2026, is $33,617, down $3,033 (8.28%) from $36,650, with $22,500 for high school tuition, $6,650 for transportation and no SAU 9 share line, since the SAU budget now goes to voters as its own article; the board said it would revisit the draft, and about $88,000 sits in the tuition reserve fund.
+   - citation: Hart's Location School Board draft minutes, December 8, 2026, item 5.c and attached budget
+   - source: https://drive.google.com/file/d/1gw1pIydjX-1VVrRTETU6ow0FaRZT1d8b/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Hart's Location
+   - note: Draft minutes: "There is about $88,000 in the capital reserve fund for tuition ... The Board decided to wait and revisit at the next meeting." Attached draft: "TOTAL 61 GENERAL FUND 45,097 $ 35,395 $ 36,650 $ 33,617 $ (3,033) $ -8.28%". The draft has no elementary tuition. Raw: raw/update-2026-12/sb-2026-12-08-draft.txt
 
 ## district-tax-and-state-aid: Hart's Location's School Tax, the Statewide Education Tax, Aid and Federal Land Payments
 
@@ -469,13 +476,13 @@ This file also adds facts to four library topics: `budget-traditional-district-m
    - review_by: 2027-11-13
    - place: district Hart's Location
    - note: 2009 text: "The meeting was held in the conference room at the Josiah Bartlett Elementary School. (1) The meeting was called to order by Chair Nancy Ritger at 8:15 a.m." and "The next meeting will be held on January 12, 2010 at 8:15 a.m. in Bartlett." The SAU 9 board meets in the evening (6 p.m.). The "no reason given" statement covers the minutes read: 2009–2010 and September 2024 to September 2026. Raw: raw/money/district/hsb-2009-06-09.txt, hsb-2009-11-10.txt, hsb-2010-01-12.txt, hsb-2024-09-10.txt
-2. SAU 9's page still says the Hart's Location board "Meets on the second Tuesday of every other month at 8:00 a.m. at the Josiah Bartlett Elementary School," but in April 2026 the board agreed to meet quarterly on Wednesday mornings at 8 a.m. at JBES, plus a February budget hearing and the March meeting; its next meetings are Wednesday, November 18 and Tuesday, December 8, 2026 at 8 a.m.
-   - citation: SAU 9, Hart's Location School Board page; Hart's Location School Board Minutes, April 24, 2026; Agenda, November 18, 2026
-   - source: https://www.sau9.org/harts-location
-   - as_of: 2026-11-13
-   - review_by: 2027-11-13
+2. SAU 9's page still says the Hart's Location board "Meets on the second Tuesday of every other month at 8:00 a.m. at the Josiah Bartlett Elementary School," but in April 2026 the board agreed to meet quarterly on Wednesday mornings at 8 a.m. at JBES, plus a February budget hearing and the March meeting; it met on Tuesday, December 8, 2026, and scheduled its next meeting for late January 2027 (the draft minutes print January 26, 2026).
+   - citation: SAU 9, Hart's Location School Board page; Hart's Location School Board Minutes, April 24, 2026; draft minutes, December 8, 2026
+   - source: https://drive.google.com/file/d/1gw1pIydjX-1VVrRTETU6ow0FaRZT1d8b/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Hart's Location
-   - note: Minutes: "The Board agreed to meet quarterly on Wednesday mornings at 8 a.m. at Josiah Bartlett Elementary School. They will add a meeting for the budget hearing in February and the annual meeting in March." Agenda: "Hart's Location School Board - Tuesday, December 8, 2026 at 8 a.m." The page also says: "Please check the events calendar to verify the schedule of upcoming meetings." Raw: raw/money/sau9/harts-location-board.txt; raw/money/district/hsb-2026-04-24.txt, hsb-agenda-2026-11-18.txt
+   - note: Draft minutes, December 8: "The next meeting is scheduled for January 26, 2026 at 8 a.m." (the year is evidently a slip for 2027). April 24 minutes: "The Board agreed to meet quarterly on Wednesday mornings at 8 a.m. at Josiah Bartlett Elementary School." Page: https://www.sau9.org/harts-location. Raw: raw/update-2026-12/sb-2026-12-08-draft.txt; raw/money/district/hsb-2026-04-24.txt; raw/money/sau9/harts-location-board.txt
 3. Hart's Location holds its budget hearing and annual business meeting at the Hart's Location Town Hall, with exceptions: the 2021 meeting was at the JBES gym and the 2023 meeting moved to the Notchland Inn after the moderator, consulting the Secretary of State, postponed it for a winter storm.
    - citation: Hart's Location Annual School District Meeting Minutes, March 9, 2021 and March 28, 2023; School Board Minutes, November 10, 2009 and February 10, 2026
    - source: https://drive.google.com/file/d/1MMw6sII4au1fRWbAYarXtIXkk43Qd7O9/view
@@ -483,13 +490,13 @@ This file also adds facts to four library topics: `budget-traditional-district-m
    - review_by: 2027-11-13
    - place: district Hart's Location
    - note: 2023 text: "Les Schoof, Town and School Moderator, in consultation with the NH Secretary of State's office, rescheduled the meeting on March 13th, due to an active Winter Storm Warning for March 14th ... rescheduled to Tuesday March 28th, 2023 at 4:30pm at the Notchland Inn." 2021 heading: "Josiah Bartlett Elementary School Gym, US Route 302, Bartlett, NH, 4:30 p.m." Raw: raw/money/district/har-2024.txt, har-2022.ocr.txt, hsb-2009-11-10.txt, hsb-2026-02-10.txt
-4. Hart's Location's 2026 budget hearing (February 10) came 28 days before the March 10 annual meeting, and its 2027 hearing (February 9 at 5 p.m.) is set 28 days before the March 9 meeting, more than the 25 days RSA 32:5 requires (**derived**); minutes and agendas are posted in the board's Drive folder, but where paper notices are posted in town was not found.
-   - citation: Hart's Location School Board Minutes, February 10, 2026; Agenda, November 18, 2026; RSA 32:5, I (library budget-traditional-district-meeting fact 2); RSA 91-A:2, II
-   - source: https://drive.google.com/file/d/1OSkFvkdZPEQCYwQRCTTq1v6gDPHUXHhO/view
-   - as_of: 2026-11-13
-   - review_by: 2027-11-13
+4. Hart's Location's 2026 budget hearing (February 10) came 28 days before the March 10 annual meeting, and its 2027 hearing (February 9, moved on December 8, 2026 to 4:30 p.m.) is set 28 days before the March 9 meeting, more than the 25 days RSA 32:5 requires (**derived**); minutes and agendas are posted in the board's Drive folder, but where paper notices are posted in town was not found.
+   - citation: Hart's Location School Board Minutes, February 10, 2026; draft minutes, December 8, 2026; RSA 32:5, I (library budget-traditional-district-meeting fact 2); RSA 91-A:2, II
+   - source: https://drive.google.com/file/d/1gw1pIydjX-1VVrRTETU6ow0FaRZT1d8b/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Hart's Location
-   - note: Derived from the dates. RSA 32:5 requires a hearing at least 25 days before the meeting with 7 days' notice. RSA 91-A:2, II requires each meeting's notice to be "posted in 2 appropriate places one of which may be the public body's Internet website ... at least 24 hours, excluding Sundays and legal holidays." RSA 197:7 requires the warrant to be posted 14 days ahead at the meeting place and one other place. Raw: raw/money/district/hsb-2026-02-10.txt, hsb-agenda-2026-11-18.txt; raw/money/rsa/rsa-91-A-2.txt, ch-32.txt
+   - note: Draft minutes: "Budget Hearing - Tuesday, February 9, 2027 at 5 p.m. The dates were reviewed. The Board agreed to shift the time of the Budget Hearing to 4:30 p.m." Days derived from the dates. RSA 32:5 requires a hearing at least 25 days before the meeting with 7 days' notice; RSA 91-A:2, II requires meeting notices in 2 places. Raw: raw/update-2026-12/sb-2026-12-08-draft.txt; raw/money/district/hsb-2026-02-10.txt; raw/money/rsa/rsa-91-A-2.txt, ch-32.txt
 5. Few residents attend Hart's Location board meetings: the October and December 2025 minutes record no public present, and at the February 11, 2025 budget hearing only one board member came, so "No other Board decisions were made, as there was not a quorum."
    - citation: Hart's Location School Board Minutes, February 11, 2025, October 7, 2025 and December 9, 2025
    - source: https://drive.google.com/file/d/1Fdw01iHd_g-b0Gvdn638JqzZQplkzVa5/view
@@ -525,13 +532,13 @@ This file also adds facts to four library topics: `budget-traditional-district-m
    - review_by: 2027-11-13
    - place: district Hart's Location
    - note: Text: "The superintendent or designee shall assign resident pupils to their appropriate public school ... Size of the school will not be considered a factor unless other extenuating factors also apply ... Parents aggrieved by the decision of the board may appeal to the State Board of Education Authority: RSA 193:3; ED 320.01". The comparison with the 2025 law is our reading of the dates. Raw: raw/money/policies/harts-policy-JECA.pdf, .txt
-10. The 2027 school calendar for Hart's Location: filing for office January 20 to 29, last day for petitioned articles February 5, budget hearing February 9 at 5 p.m., annual report public March 2, and the annual meeting and officer election Tuesday, March 9, 2027 (business at 4:30 p.m.).
-   - citation: Hart's Location School Board Agenda, November 18, 2026, item 7.b
-   - source: https://drive.google.com/file/d/1OSkFvkdZPEQCYwQRCTTq1v6gDPHUXHhO/view
-   - as_of: 2026-11-13
-   - review_by: 2027-11-13
+10. The 2027 school calendar for Hart's Location: filing for office January 20 to 29, last day for petitioned articles February 5, budget hearing February 9 at 4:30 p.m. (moved from 5 p.m.), annual report public March 2, and the annual meeting and officer election Tuesday, March 9, 2027 (business at 4:30 p.m.).
+   - citation: Hart's Location School Board draft minutes, December 8, 2026, item 8.d
+   - source: https://drive.google.com/file/d/1gw1pIydjX-1VVrRTETU6ow0FaRZT1d8b/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Hart's Location
-   - note: Text: "Filing Dates for Office - Wednesday, January 20 to Friday, January 29, 2027 ii. Last Day for Petitioned Articles - Friday, February 5, 2027 iii. Budget Hearing - Tuesday, February 9, 2027 at 5 p.m. iv. Annual Report Available to Public - Tuesday, March 2, 2027 v. School District Annual Meeting - Tuesday, March 9, 2027 at 4:30 p.m." The same agenda asks the board to appoint a representative to SAU 9's School Start Time Ad Hoc Committee. Raw: raw/money/district/hsb-agenda-2026-11-18.pdf, .txt
+   - note: Draft minutes: "Filing Dates for Office - Wednesday, January 20 to Friday, January 29, 2027"; "The Board agreed to shift the time of the Budget Hearing to 4:30 p.m."; "School District Annual Meeting - Tuesday, March 9, 2027 at 4:30 p.m." Raw: raw/update-2026-12/sb-2026-12-08-draft.txt
 11. Hart's Location residents vote on their own district's budget, tuition articles and trust deposits, but not on Bartlett's budget, which sets the cost base for their K–8 tuition, or on Conway's Kennett budget or capital plan; Hart's Location has no Kennett contract, so it pays no share of the Kennett maintenance fund.
    - citation: Bartlett – Hart's Location Tuition Agreement, Sections 4 and 7; SAU 9 Tuition Agreement Overview; Conway file district-tuition-contracts fact 6
    - source: https://drive.google.com/file/d/1oWuL7vKJ-z1Ol7rVY8wjGpnbQj1S9AwS/view

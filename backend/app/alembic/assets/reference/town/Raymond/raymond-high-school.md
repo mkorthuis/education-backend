@@ -284,6 +284,13 @@ This file covers Raymond High School (RHS, grades 9–12, 45 Harriman Hill Road)
    - review_by: 2027-11-21
    - place: district Raymond
    - note: Text: "RHS remains fully committed to SST, and our top students will continue to attend their excellent programs. However, none of these advanced manufacturing CBAM courses are offered at SST. By running this program directly at RHS, we maximize access for the students who remain on our campus." SST's program list (Exeter file cte-center-programs 2) has Engineering and Electrical Technologies but no manufacturing program. Raw: raw/high/rhs-technology-education-presentation-2026-10-21.txt
+7. On November 18, 2026, Raymond's representative on the Seacoast School of Technology board reported that the center is cutting its computer science program, offering the teacher a part-time contract next year so that current students can finish.
+   - citation: Raymond School Board minutes, November 18, 2026 (Committee Reports), approved December 2, 2026
+   - source: https://files.smartsites.parentsquare.com/13245/november_18_2026_minutes_approved.pdf
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Raymond
+   - note: "They are cutting the computer science program. They will offer the teacher a part time contract to finish out the program next year for current students." This is a board member's report; no Seacoast School of Technology or Exeter notice was checked. Raw: raw/update-2026-12/school-board-minutes-2026-11-18.txt
 
 ## district-transportation: Getting Raymond Students to the Seacoast School of Technology
 

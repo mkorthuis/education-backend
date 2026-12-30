@@ -239,6 +239,20 @@ Part of the Laconia research (town/Laconia). Gathered November 16, 2026.
    - review_by: 2027-11-16
    - place: district Laconia
    - note: Text (October 20): "Educator Assistants of Laconia (EAL): Board Chair Anderson reported that the organizational meeting for EAL negotiations is scheduled for November 3, 2026, at 4:00 PM." The HR page (https://www.sau30.org/human-resourcesstaff.html) lists "LEA Agreement 2025-2028" and "EAL Agreement 2024-2027". Raw: raw/money/sb-minutes-october-20-2026.txt; raw/money/sau30-human-resources-page.txt; raw/money/lea-agreement-2025-2028.txt
+26. Laconia's school district was under a budget freeze for 2026-27 (FY27) in December 2026: the superintendent told a board committee on December 7 that he aimed to limit it to four to six weeks, that students' health and safety needs would stay a priority and that necessary spending requests go to him or the business administrator.
+   - citation: Laconia School Board Budget and Personnel Committee minutes, December 7, 2026
+   - source: https://docs.google.com/document/d/1HFpfEo7BTsCaVWOd1afBAk1QM-fFF6Hq8wQGuqs_2jM/edit
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Laconia
+   - note: Text: "FY27 Budget Freeze"; "despite the budget freeze, the health and safety needs of students will remain a top priority"; "he would aim to limit the budget freeze to four to six weeks". The minutes also report 18 students needing one-to-one services who enrolled over the summer; they do not say what caused the freeze. Raw: raw/update-2026-12/budget-personnel-committee-2026-12-07.txt
+27. Laconia's superintendent presented a proposed FY2028 SAU administrative budget on December 1, 2026, up 3.3%, ahead of a public hearing set for December 15.
+   - citation: Laconia School Board minutes, December 1, 2026
+   - source: https://docs.google.com/document/d/1fNBOpxeNUyiRtn0kyPS-D9vn6x1xpI9eofaqzGFKyMU/edit
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Laconia
+   - note: Text: "proposed FY28 SAU Administrative Budget in preparation for the December 15, 2026, public hearing"; "represents a 3.3% increase over the current budget". No minutes of December 15 were posted on December 30. Raw: raw/update-2026-12/laconia-board-minutes-2026-12-01.txt
 
 ## district-tax-and-state-aid: School Taxes and State Aid
 
@@ -526,13 +540,13 @@ Part of the Laconia research (town/Laconia). Gathered November 16, 2026.
    - review_by: 2027-11-16
    - place: district Laconia
    - note: Text (September 15): "work at the Laconia High School snack shack has been completed. The high school stadium bathrooms are currently closed, and portable restroom facilities will be utilized in the interim." (July 27): "LHS Snack Shack Grease trap installed". (October 23): "the current condition of the Snack Shack, which is approximately 15 years old". Why the bathrooms closed and when they reopen are not stated. Raw: raw/money/sb-minutes-september-15-2026-public.txt; raw/money/fac-minutes-july-27-2026.pdf/.txt; raw/money/fac-minutes-october-23-2026.txt
-4. Laconia High School's sewer line is too small for the building's needs, according to the October 23, 2026 Facilities Committee, which discussed backups in second-floor bathrooms and how to buy the repair; a larger-pipe project was put on hold in July 2026 while the grease trap was fixed first.
-   - citation: Laconia School District, Facilities Committee minutes, October 23, 2026; Budget and Personnel Committee minutes, July 9, 2026
-   - source: https://docs.google.com/document/d/1ZKVCClL52LgVt6D2aSJjKiJpiUJSf8ypWQcNS9_sJFE/edit
-   - as_of: 2026-11-16
-   - review_by: 2027-11-16
+4. Laconia High School's sewer line is too small for the building's needs, the Facilities Committee recorded on October 23, 2026 while discussing backups in second-floor bathrooms; on November 20 it discussed hiring an engineering firm to help with the design.
+   - citation: Laconia School District, Facilities Committee minutes, October 23 and November 20, 2026
+   - source: https://docs.google.com/document/d/1b09ZFxI3ZkjG9boeQ2-C22YAe3aPh85JGFzpeANlyeY/edit
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Laconia
-   - note: Text (October 23): "Concerns included second-floor bathrooms experiencing backups, obstructions caused by flushed materials affecting the pipe invert, and the existing sewer line's capacity being insufficient to meet the building's needs." (July 9, OCR): "this project will not use Impact Fees and is currently on hold of switching the pipes from 2 to 4 inch pipes as work on the grease trap will be done first". Raw: raw/money/fac-minutes-october-23-2026.txt; raw/money/bp-minutes-july-9-2026.txt
+   - note: October 23 (https://docs.google.com/document/d/1ZKVCClL52LgVt6D2aSJjKiJpiUJSf8ypWQcNS9_sJFE/edit): "the existing sewer line's capacity being insufficient to meet the building's needs". November 20: "Laconia High School Sewer Update: Discussion on engineering firm, Rist Frost, Shumway for consultation for design and what will be needed." Raw: raw/money/fac-minutes-october-23-2026.txt; raw/update-2026-12/facilities-committee-2026-11-20.txt
 5. Laconia School District's submission to the city's FY2028–2033 capital improvement plan lists 29 projects totaling $15,395,000 in FY2028, $2,050,000 in FY2029, $2,010,000 in FY2030, $815,000 in FY2031, $1,270,000 in FY2032 and $16,115,000 in FY2033; the largest are $13,000,000 to dehumidify the elementary schools (FY2028), $15,000,000 for a new SAU office building (FY2033) and $2,250,000 for an access road to Elm Street School (FY2028–2029).
    - citation: City of Laconia, Capital Improvement Committee, "CIP FY2028 – FY2033, School District (SAU #30)" (department submission)
    - source: https://www.laconianh.gov/DocumentCenter/View/13069/CIP-Schools-FY28pdf
@@ -547,13 +561,13 @@ Part of the Laconia research (town/Laconia). Gathered November 16, 2026.
    - review_by: 2027-11-16
    - place: district Laconia
    - note: Transcribed from image: "SAU 08 ... Stadium turf replacement ... N ... D ... TURF REPLACEMENT LHS ... REPLACE TURF AT LHS TO MAINTAIN THE HEALTH AND CONDITION OF THE TURF TO SUPPORT SAFETY WHILE IN USE AND MINIMIZE INJURY ... $ 750,000" (2030 column); "SAU 05 ... Underground plumbing ... U ... UNDERGROUND DRAINAGE FOR LHS STADIUM ... $ 60,000" each year; "SAU 20 ... Fencing ... D ... ADD CHAIN LINK FENCING AROUND FOOTBALL STADIUM AND PLAYGROUNDS". No locker room item is listed. In May 2026 the business administrator said that if 2025-26 ended with any fund balance, "the turf account would be a priority" (raw/money/bp-minutes-may-18-2026.txt). Raw: raw/money/cip-schools-fy28-fy33.txt
-7. Laconia's Capital Improvements Committee heard the SAU's capital requests on October 22, 2026, with a public hearing on its rankings on November 5, 2026 and a presentation to the Planning Board on December 1, 2026; only the projects the City Council puts in an adopted budget are funded.
-   - citation: City of Laconia, Capital Improvements Committee Meeting Schedule 2026; FY2027 Approved Budget (Resolution 2026-07)
-   - source: https://www.laconianh.gov/DocumentCenter/View/13021/Capital-Improvements-Committee-Meeting-Schedule-2026pdf
-   - as_of: 2026-11-16
-   - review_by: 2027-11-16
+7. Laconia's Planning Board voted unanimously on December 1, 2026 to adopt the FY2028 Capital Improvements Program and the project rankings recommended by the Capital Improvements Committee, which had taken the school district's requests in October; only projects the City Council puts in an adopted budget are funded.
+   - citation: Laconia Planning Board minutes, December 1, 2026 (draft); FY2027 Approved Budget (Resolution 2026-07)
+   - source: https://www.laconianh.gov/AgendaCenter/ViewFile/Minutes/_12012026-3284
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: town Laconia
-   - note: Text: "Thursday, October 22, 2026 Department Presentations - Fire - SAU - Administration / Finance - Planning ... Thursday, November 5, 2026 Review of Rankings & Public Hearing Tuesday, December 1, 2026 Present to Planning Board". The committee's rankings were not found. Raw: raw/money/cip-committee-schedule-2026.pdf/.txt
+   - note: Text: "Motion: Adopt the Capital Improvements Plan and associated rankings as presented." ... "The motion was approved unanimously." Schedule (https://www.laconianh.gov/DocumentCenter/View/13021/Capital-Improvements-Committee-Meeting-Schedule-2026pdf): SAU presentations October 22. Raw: raw/update-2026-12/planning-board-minutes-2026-12-01-draft.txt; raw/money/cip-committee-schedule-2026.txt
 8. On September 14, 2026 the Laconia City Council voted 6-0 to let the school district use up to $112,000 from the Capital Reserve Fund for School Construction and/or Renovation to replace the Huot Center's two boilers, installed in 2012, after one failed and parts were no longer available, leaving $302,032.32 in that fund.
    - citation: City of Laconia, City Council minutes, September 14, 2026, Resolution 2026-14
    - source: https://www.laconianh.gov/AgendaCenter/ViewFile/Minutes/_09142026-3201

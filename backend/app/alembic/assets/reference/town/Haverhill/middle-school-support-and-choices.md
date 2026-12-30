@@ -288,13 +288,13 @@ This file covers Haverhill Cooperative Middle School (HCMS, 175 Morrill Drive, N
    - review_by: 2027-11-22
    - place: district Haverhill Cooperative
    - note: List rows (names omitted here): "Social Studies HCMS [filled] Resignation (FY27)"; "Music HCMS 5/11 [filled]"; "Tech Ed HCMS [filled] NEW (2027) FCS"; "Art HCMS 4/4 [filled] Retirement (FY27)"; "Math HCMS [filled] Resignation reassignment"; "Grade 5/6 HCMS Reassignment"; "School Counselor HCMS [name] Retirement"; "MS English HCMS OPEN Resignation"; "Permanent Sub DISTRICT OPEN NEW (2026)"; "School nurse WHS interviewing". On August 10 the superintendent "noted that there are still open positions in grades 7-8, as well as a nurse." November 9 minutes (https://drive.google.com/file/d/195GXD8d7I-DLhbhsHq3PVWB_fKmRFohG/view): "There are currently two open positions." The list has no special education rows. Raw: raw/middle/hcsd-open-positions-2026-27.pdf (.txt); raw/middle/minutes/hcsb-minutes-2026-08-10.txt; raw/middle/hcsb-minutes-2026-11-09.pdf (.txt).
-8. On October 26, 2026, the district's facilities committee reviewed whether HCMS could house grades K–8 or K–6 and recommended exploring a K–6 HCMS further, with more meetings set for November 30, 2026 and January 25, March 22 and April 26, 2027; no decision has been made.
-   - citation: HCSD Facilities Committee Meeting Minutes, October 26, 2026 (board packet, November 9, 2026, PDF page 108)
-   - source: https://drive.google.com/file/d/15YGqEMG0YScF9mVxf20wT6RXxFxd93-_/view
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+8. The district's facilities committee recommended in October 2026 exploring a K–6 middle school and reported on December 7 that it had reviewed K–6 in the current middle school building with grades 7–8 at the high school; meetings were also set for January 25, March 22 and April 26, 2027, and no decision has been made.
+   - citation: Haverhill Cooperative School Board minutes, December 7, 2026; HCSD Facilities Committee Meeting Minutes, October 26, 2026
+   - source: https://docs.google.com/document/d/1FPXgGsw_wfoAdPDS0vQ9SMx0GUXx1qmu43x0USeRDR4/edit
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Haverhill Cooperative
-   - note: Text: "5. Activity: Possibilities of reconfiguring HCMS - the committee reviewed the feasibility of exploring housing K-8 or K-6 students at HCMS. The committee recommended further exploration into the possibility of housing K-6 students at HCMS. The committee is also looking at other possible uses of space." In January 2026 the superintendent asked for a task force to decide "if it's feasible to maintain three buildings" (minutes, January 12, 2026). Raw: raw/middle/hcsb-board-packet-2026-11-09.txt; raw/middle/minutes/hcsb-minutes-2026-01-12.txt.
+   - note: Minutes, December 7: "the committee reviewed the possibility of serving grades K–6 in the current middle school building and grades 7–8 in the high school ... The committee will continue exploring options". The October 26 minutes (https://drive.google.com/file/d/15YGqEMG0YScF9mVxf20wT6RXxFxd93-_/view) listed later meetings for November 30, January 25, March 22 and April 26. Raw: raw/update-2026-12/hcsb-2026-12-07.txt; raw/middle/hcsb-board-packet-2026-11-09.txt
 
 ## school-programs-after-grade-6: Starting HCMS, Activities, Online Courses and the Move to Woodsville High
 

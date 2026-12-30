@@ -91,13 +91,13 @@ Part of the Concord research (town/Concord). Gathered November 15, 2026.
    - review_by: 2027-11-15
    - place: district Concord
    - note: Text: "reporting a $191,920 (0.17%) increase in the General Fund and an overall net decrease across all funds. He clarified the minimal tax rate change and explained that local taxpayers are absorbing a portion of lost state revenue ... all funds totaling $123,983,665 with a general fund budget of $115,205,146 appropriating $79,595,688 in local taxes and $7,617,387 in state taxes ... By roll call, the Board voted 9-0". The motion let the administration adjust the budget to reflect the Board's intent. Raw: raw/money/sau8/boe-minutes-2026-03-31.pdf/.txt
-5. For 2026-27, Concord's employee health plan (SchoolCare) renewed at an average rate increase of 10.2% over 2025-26; a competing bid from Cigna Direct was 27.6% higher, and the Board voted 9–0 on January 28, 2026 to renew with SchoolCare.
-   - citation: Concord School District, Special Board of Education Meeting minutes, January 28, 2026, pp. 1–3 (in the February 2, 2026 board packet, pp. 31–34)
-   - source: https://files.smartsites.parentsquare.com/8931/february_2_2026_boe_book.pdf
-   - as_of: 2026-11-15
-   - review_by: 2027-11-15
+5. For 2026-27, Concord's employee health plan (SchoolCare) renewed at an average 10.2% increase over 2025-26 (a Cigna Direct bid was 27.6% higher; the Board voted 9–0 on January 28, 2026 to renew); for 2027-28 rates are expected to rise 18%, and the Board must decide early in 2027 whether to renew.
+   - citation: Concord Board of Education minutes, January 28, 2026; Concord Monitor, December 10, 2026 (news)
+   - source: https://www.concordmonitor.com/2026/12/10/concord-school-board-weighs-health-care-contract-amid-rising-costs/
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Concord
-   - note: Text: "The average rate increase for the SchoolCare renewal for 2026–2027 is 10.2% over the current 2025–2026 rates. The bid received from Cigna Direct for 2026–2027 reflects a 27.6% increase ... The Board voted 9-0 to renew the contract with SchoolCare". Raw: raw/money/sau8/boe-book-2026-02-02.pdf/.txt
+   - note: "Early next year, the Concord School District must decide whether or not to renew its contract with SchoolCare" "Rates are expected to increase by 18% next school year". The 2026-27 figures are from the January 28, 2026 minutes. Raw: raw/update-2026-12/monitor-2026-12-10-health.txt
 6. In Concord's February 2026 FY27 draft, revenue from every source other than local property taxes fell from $44,078,937 in FY26 to $36,880,292, down $7,198,645 (16.33%): state revenue down $3,425,892, local non-tax revenue down $337,576, federal down $316,651, transfers down $584,150 and unassigned fund balance used down $1,600,000 (from $2,800,000 to $1,200,000).
    - citation: Concord School District, Board Work Session #2 "Grants and Revenue," February 16, 2026, pp. 18–19
    - source: https://files.smartsites.parentsquare.com/8931/2026-02-16_fy27_-_grants_and_revenue.pdf
@@ -182,13 +182,13 @@ Part of the Concord research (town/Concord). Gathered November 15, 2026.
 - question_type: governance_money
 - description: What drives a town's school taxes, beyond the site's tax rate and adequacy aid data: how a district's budget, its state aid and the tax rate fit together locally, its own projected rates, revaluations and their reasons, and village precinct rates
 
-1. Concord School District's projected local school tax rate for tax year 2026 moved from $14.81 (2025) to $18.61 in the February 11, 2026 draft, $16.59 in the March 9 posted budget, $16.58 to $16.62 at the March 31 vote (on the 2025 school-district valuation of $4,789,682,110), and a projected $11.01 on October 26, 2026 after the citywide revaluation raised valuations.
-   - citation: Concord School District, Public Hearing presentation, March 23, 2026, p. 13; Finalize Preliminary Budget presentation, March 31, 2026, p. 7; Special Board Meeting minutes, October 26, 2026, p. 3
-   - source: https://files.smartsites.parentsquare.com/8931/2026-03-31_fy27_-_finalize_preliminary_budget_-_presentation.pdf
-   - as_of: 2026-11-15
-   - review_by: 2027-11-15
+1. The Concord School District's 2026 school tax rate is $11.01 per $1,000 of assessed value in Concord (plus $1.09 for state education), down from $14.81 in 2025 because the citywide revaluation raised values; Concord's total rate is $20.68, and the school district's tax levy rose about 12.5%.
+   - citation: Concord Monitor, "Concord's new tax rate is out. Here's what it means.", November 17, 2026 (news); Concord School District Special Board Meeting minutes, October 26, 2026
+   - source: https://www.concordmonitor.com/2026/11/17/concords-new-tax-rate-is-out-heres-what-it-means/
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Concord
-   - note: Text (Mar 31): "11.951.7716.5814.81 Local ... includes real growth of .25% ... 12.221.8116.6214.81 Local ... No real growth. The city valuation for the Concord School District portion is $4,789,682,110." Oct 26 minutes: "Local education tax rate projected to decrease from $14.81 to $11.01 per $1,000 valuation. Combined education tax rate projected to decrease from $16.39 to $12.10". DRA had not set the 2026 rate by November 15, 2026. See table concord_local_school_rate_fy27. Raw: raw/money/sau8/fy27-public-hearing-2026-03-23.txt; raw/money/sau8/fy27-finalize-2026-03-31.txt; raw/money/sau8/boe-minutes-2026-10-26.txt
+   - note: "The rate for Concord is $20.68 per thousand of assessed value. This number is made up of a combination of rates: $6.89 for the city, $11.01 to the Concord School District, $1.69 to the county and $1.09 for state education funds." "the Concord School District’s jumped by around 12.5%". The 2025 rate of $14.81: https://files.smartsites.parentsquare.com/8931/2026-03-31_fy27_-_finalize_preliminary_budget_-_presentation.pdf. News is the source for the set rate (DRA refuses automated requests). Earlier estimates are in table concord_local_school_rate_fy27. Raw: raw/update-2026-12/monitor-2026-11-17-tax-rate.txt; raw/money/sau8/boe-minutes-2026-10-26.txt
 2. The Concord School District's local property tax levy rose from about $70.93 million in FY26 to $79,595,688 in the March 31, 2026 vote (+12.2%) and about $80.65 million after the October 26 changes (+13.7%) (**derived**).
    - citation: Concord School District, Public Hearing presentation, March 23, 2026, p. 8 and "Grants and Revenue," February 16, 2026, p. 14 (FY26 local revenue); Work Session #13 minutes, March 31, 2026; October 2026 budget adjustment sheet
    - source: https://files.smartsites.parentsquare.com/8931/2026-03-23_fy27_budget_public_hearing.pdf
@@ -616,6 +616,13 @@ Part of the Concord research (town/Concord). Gathered November 15, 2026.
    - review_by: 2027-11-15
    - place: district Concord
    - note: Text: "the parties have entered into this new Memorandum of Understanding effective October 26, 2026, which supersedes and replaces the Memorandum of Understanding entered into by the parties on February 5, 2024"; "Concord shall accept all resident high school students from Deerfield"; "The term of this agreement shall be in effect for one year(s) which shall begin July 1, 2027 and which shall end on June 30, 2028"; "For the 2027-2028 school year, the base tuition rate shall be $18,557.59 per student. The Final Rate shall be determined by taking the total Concord High School expenditures ..."; "those students who have entered Concord at whatever grade shall be guaranteed a space at Concord until graduation or age 22". The packet lists "VOTE a. Deerfield Contract"; the November 2 minutes weren't posted by November 15, and the agreement still needs the State Board's approval (RSA 194:22). The packet is linked from the board's 2026 agendas page (read in Chrome in the browser pass). Raw: raw/middle-school-project/browser-pass/boe-2026-11-02-board-packet.pdf (.txt)
+2. Concord High may receive students from Pittsfield: after voting on December 17, 2026 to end its high school program from 2027-28, Pittsfield was considering Concord High and four other high schools, and no tuition agreement had been announced by December 30.
+   - citation: Concord Monitor, "In a bittersweet decision, Pittsfield votes to end its high school program", December 18, 2026 (news)
+   - source: https://www.concordmonitor.com/2026/12/18/in-a-bittersweet-decision-pittsfield-votes-to-end-its-high-school-program/
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Concord
+   - note: "voted 183-101 to discontinue Pittsfield’s high school and send students in grades 9-12 to another school district." "The five schools the district is currently considering are Coe-Brown Northwood Academy, Prospect Mountain High School, Pembroke Academy, Concord High School and Merrimack Valley High School." "the board will bring an agreement in front of voters in March." News is the only source read. Raw: raw/update-2026-12/pittsfield-monitor-2026-12-18.txt
 
 ## concord_local_school_rate_fy27: Concord School District Local School Tax Rate, FY27 Budget Steps
 

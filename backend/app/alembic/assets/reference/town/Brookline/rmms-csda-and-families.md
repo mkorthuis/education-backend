@@ -464,13 +464,13 @@ This file covers the Brookline School District's two schools: Richard Maghakian 
    - review_by: 2027-11-21
    - place: district Brookline
    - note: August: "Staffing Needs RMMS; 1 Paraeducator CSDA; 3 Paraeducators."; "had 6 contracted Paraeducators at the end of last year and currently have 5". September: "We are 1 Paraeducator short at RMMS and 3 at CSDA. Assistant Principal Flamino remarked we are down to 3 contracted Paraeducators." The applicant pool was described as "stronger than in prior years." Raw: raw/elementary/bsb-minutes-2026-08-26.txt; raw/elementary/bsb-minutes-2026-09-30.txt
-6. The FY28 (2027-28) Brookline "new items" draft presented November 18, 2026 lists cuts of one RMMS classroom teacher (−$110,295), a half-time MTSS interventionist at each school (−$55,148 each) and an RMMS case manager (−$90,000), and drops to $0 the Round 1 requests for full-time music and art teachers in each building, a guaranteed substitute and recess and lunch assistants; these were drafts, not an adopted budget.
-   - citation: FY28 BSD New Items, Round 1 and Round 2 (attached to the November 18, 2026 Brookline School Board agenda); Brookline School Board minutes, September 30 and October 28, 2026
-   - source: https://sau41.community.highbond.com/document/22825
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+6. Brookline's FY28 (2027-28) "new items" draft of November 18, 2026 would have cut an RMMS classroom teacher, a half-time MTSS interventionist at each school and an RMMS case manager; the December 22 draft kept the teacher and case manager cuts but restored the interventionists (MTSS is the schools' layered extra help in reading, math and behavior), and still leaves out the new music, art, recess and substitute positions.
+   - citation: FY28 BSD New Items, Round 1 and Round 2; Brookline School Board draft minutes, December 22, 2026
+   - source: https://sau41.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=727
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Brookline
-   - note: Round 2: "RMMS Classroom teacher RIF -$110,295 MTSS Interventionist 0.5 RIF -$55,148 RIF - Case Manager -$90,000 Music Educator $0 Art Educator $0 Recess Assistant $0 Guaranteed Substitute $0"; "CSDA MTSS Interventionist 0.5 RIF -$55,148". October minutes: "a reduction of ($67,711) associated with a classroom teacher Reduction In Force (RIF) based on enrollment." In September the RMMS principal had proposed "a classroom teacher due to increasing enrollment"; the minutes say the shared music and art teachers were full-time and split between buildings. RIF = reduction in force. Budget and tax cap context belongs to the money file. Raw: raw/elementary/fy28-bsd-new-items-round2.txt; raw/elementary/bsb-minutes-2026-10-28.txt; raw/elementary/bsb-minutes-2026-09-30.txt
+   - note: Round 2 listed the RMMS classroom teacher (−$110,295), interventionists (−$55,148 each) and RMMS case manager (−$90,000). December 22 draft minutes: "reinstating the MTSS position, reduction in the case manager position", "the reduction of a classroom teacher (based on enrollment)". Drafts, not an adopted budget. Raw: raw/update-2026-12/brookline-sb-2026-12-22-minutes-excerpts.txt
 7. Brookline's class-size policy IIB, adopted October 25, 2016, sets guidelines of 17 students for kindergarten and grade 1, 20 for grades 2–3 and 23 for grades 4–6; when a class goes over, the superintendent and principal review it before deciding whether to add staff or other resources, and the board takes up class size no later than its December meeting.
    - citation: Brookline School Board Policy IIB, Class Size (adopted October 25, 2016)
    - source: https://sau41.community.highbond.com/home/policies/policydoc/1a9c8735-8d31-4dad-b3bb-5e185dfa67ef

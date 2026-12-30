@@ -158,6 +158,13 @@ Part of the Cornish research (town/Cornish). Gathered December 5, 2026.
    - review_by: 2027-12-05
    - place: district Cornish
    - note: Board chair's report: "Moving from benefited positions to contracted services would reduce expenses while maintaining required services." April 13: "There will not be a facilities director as of July 1." June 15: "Next year the CIA Director position will be discontinued and the district will look to other ways to cover the responsibilities." The facilities director was a shared position with Plainfield, whose file says the shared facilities director and curriculum director were removed (Plainfield `money-and-governance.md`, district-budget-and-cost 9). Raw: raw/money/cornish-town-report-2025-school-pages-ocr.txt (printed p. 111); raw/money/cornish-board-minutes-2026-04-13-approved.txt; raw/money/cornish-board-minutes-2026-06-15-approved.txt
+14. Cornish's draft 2027-28 school budget of December 14, 2026 is $6,483,681, up $799,325 (14.06%) from the 2026-27 voted $5,684,356, mainly from high school tuition (8 more students), an out-of-district special education placement and benefits for new staff; with less non-tax revenue, the local tax money needed would rise 22.07%.
+   - citation: Cornish School Board minutes, December 14, 2026 (draft); Cornish FY28 Budget Analysis, draft December 14, 2026
+   - source: https://drive.google.com/file/d/1TftUMp23xU3O1q1QrsUEtPMAGxHbrBdz/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Cornish
+   - note: Minutes: "The FY27 budget was $5,684,356 and the FY28 proposed budget is $6,483,681 which is an increase of $799,325. The main drivers include high school tuition where there is a net of 8 additional students (small graduating class and large eighth grade class), an out-of-district student placement, and benefit increases associated with the new staff." and "a net increase of 22.07%". Vermont tuition rates were not to be final until mid-January. A draft, to be discussed January 11 and heard January 25, 2027. Raw: raw/update-2026-12/cornish-board-minutes-2026-12-14-draft.txt; raw/update-2026-12/cornish-fy28-budget-draft-2026-12-14.txt
 
 ## district-tax-and-state-aid: School Taxes and State Aid
 
@@ -242,6 +249,13 @@ Part of the Cornish research (town/Cornish). Gathered December 5, 2026.
    - review_by: 2027-12-05
    - place: town Cornish
    - note: MS-1 lines: "Blind(1) ($15,000) ($15,000)", "Elderly (3) ($165,000) ($240,000)" (2025 and 2024). Tax collector page: "If you are elderly, disabled, blind, a veteran or veteran’s spouse, you may be eligible for a tax exemption or credit. For details and application information, contact the Select Board office at (603) 675-5611 or e-mail." and "A taxpayer who is unable to pay taxes (due to poverty or another reason) may apply in writing to the Select Board office for a tax abatement or deferral." State rules for exemptions and credits: library and earlier files `property-tax-relief`. Raw: raw/money/cornish-town-report-2025-town-tax-pages-ocr.txt (PDF page 39); raw/money/cornish-town-site-tax-collector.txt
+12. Cornish's draft 2027-28 budget analysis of December 14, 2026 projects a local school tax rate of $13.82 per $1,000, up $2.50 (22.09%) from $11.32, or about $750 more a year on a $300,000 property, with the state adequacy grant falling from $710,692 to $601,697.
+   - citation: Cornish FY28 Budget Analysis, draft December 14, 2026, pages 6 and 14
+   - source: https://drive.google.com/file/d/1WCCRmiaEcOzbQ6qN0cMi2kSVMscD0I1g/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Cornish
+   - note: "The tax impact worksheet projects a local school tax rate of $13.82 per $1,000, up $2.50 (22.09%) from $11.32." "$300,000 $3,396 $4,146 $750" "NH Adequacy Grant 710,692 710,692 601,697 (108,995) -15.34%". The estimate uses a $362,655,000 valuation and is for the operating budget draft only. Raw: raw/update-2026-12/cornish-fy28-budget-draft-2026-12-14.txt
 
 ## district-sau-governance: Sharing an SAU: Seats, Votes and Costs
 
@@ -256,13 +270,13 @@ Part of the Cornish research (town/Cornish). Gathered December 5, 2026.
    - review_by: 2027-12-05
    - place: sau 100
    - note: Budget line: "Total SAU Office 321,203 $ 397,714 $ 414,450 $ 414,450 $ 380,088 $ (34,363) $ -8.29%" (2023-24 and 2024-25 actual, 2025-26 voted and estimate, 2026-27). Other 2026-27 lines: professional contracted service $6,000, legal $3,000, software and equipment $4,000. The draft for 2027-28: "FY2028 proposed Cornish SAU office budget: $396,390, an increase of $16,303 (4.29%) over the FY2027 voted budget of $380,087." Plainfield's own revenue line from Cornish ($422,137 in 2026-27, $560,027 in 2025-26) is a different measure: it also pays for the custodian, technology director, art teacher and COTA cost share (Plainfield `money-and-governance.md`, district-sau-governance 3). The Cornish SAU line is 6.7% of the $5,699,556 budget (**derived**). Raw: raw/money/cornish-fy27-expense-budget-recommended-2026-02-02.txt; raw/money/cornish-sau-budget-draft-2026-11-16.txt
-2. Cornish's SAU office spending grew from $224,701 in 2020-21 to $411,688 in 2025-26 (up 83%, derived), the 2026-27 voted budget is $380,087 with $384,163 estimated, and $396,390 is drafted for 2027-28, of which contracted services (Plainfield's shared staff) are 66.06% and salaries and benefits 29.6%.
-   - citation: Cornish School District, SAU Office Proposed 27-28 Budget (Cornish draft), Projected SAU Budget 11/16/26, page 1
-   - source: https://drive.google.com/file/d/184-esaPmm3QJLuq3QkkazH2ZeK9r38cd/view
-   - as_of: 2026-12-05
-   - review_by: 2027-12-05
+2. Cornish's SAU office spending grew from $224,701 in 2020-21 to $411,688 in 2025-26 (up 83%, derived), the 2026-27 voted budget is $380,087, and on December 14, 2026 the Cornish School Board approved a 2027-28 SAU budget of $393,819 (up 3.6% from 2026-27), of which contracted services (Plainfield's shared staff) are about 66% and salaries and benefits about 30% (derived).
+   - citation: Cornish School Board minutes, December 14, 2026 (draft); Cornish FY28 Budget Analysis, draft December 14, 2026; SAU Office budget table, November 16, 2026
+   - source: https://drive.google.com/file/d/1TftUMp23xU3O1q1QrsUEtPMAGxHbrBdz/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: sau 100
-   - note: Draft table: FY21 $224,701, FY22 $264,978, FY23 $314,023, FY24 $321,203, FY25 $397,714, FY26 $411,688 (actuals), FY27 voted $380,087, FY27 estimated $384,163, FY28 proposed $396,390. Text: "The FY2028 proposal is $15,298 (3.7%) below FY2026 actual expenditures of $411,688." and "Salaries and benefits total $117,514, or 29.6% of the FY2028 proposal and contracted services accounts for 66.06% of the FY2028." The 83% (411,688 ÷ 224,701 = 1.832) is **derived**. Plainfield's file explains that the shared superintendent became full time in 2022-23 and a curriculum director was added and then removed (Plainfield `money-and-governance.md`, district-sau-governance 4). See table cornish_sau_office_spending_fy21_fy28. Raw: raw/money/cornish-sau-budget-draft-2026-11-16.txt
+   - note: Minutes: "A motion was made by Jason Tetu and seconded by Alexys Wilbur to approve the FY28 SAU Budget in the amount of $393,819 as presented. The motion was approved." Budget analysis: "Total SAU Office 380,087 384,163 393,819 13,731 +3.61%", "SAU Contracted Service 264,476 254,674 258,587". **Derived:** 258,587 / 393,819 = 65.7%; (80,348 + 37,884) / 393,819 = 30.0%; 411,688 / 224,701 = 1.832. Earlier years: https://drive.google.com/file/d/184-esaPmm3QJLuq3QkkazH2ZeK9r38cd/view (raw/money/cornish-sau-budget-draft-2026-11-16.txt). See table cornish_sau_office_spending_fy21_fy28. Raw: raw/update-2026-12/cornish-board-minutes-2026-12-14-draft.txt; raw/update-2026-12/cornish-fy28-budget-draft-2026-12-14.txt
 3. Under the Administrative Services Agreement between Plainfield (SAU 32) and Cornish (SAU 100) effective July 1, 2026, Cornish contracts for 0.45 of a superintendent, 0.40 of a business administrator and 0.40 of a director of student services, pays Plainfield a pro rata share of their salaries, benefits and direct costs in four quarterly installments, and may ask for all records and audits behind the charges; the agreement runs two years to June 30, 2028 and renews for two years unless either side gives notice by July 1 of the year before.
    - citation: Administrative Services Agreement between Plainfield School District (SAU 32) and Cornish School District (SAU 100), effective July 1, 2026 (draft in the board's October 19, 2026 folder); Cornish School Board minutes, September 14 and October 19, 2026
    - source: https://drive.google.com/file/d/1jCYS1mbIDbh0lyLLlAuB-QEEYxdaibyn/view
@@ -291,13 +305,13 @@ Part of the Cornish research (town/Cornish). Gathered December 5, 2026.
    - review_by: 2027-12-05
    - place: sau 100
    - note: Transcribed from image (printed p. 152, a rotated table). Totals: $147,680, $128,839, $101,659, $99,718 and $65,299; Plainfield's FTE .55, .6, .4, .6 and .5. The figures are the January 2026 proposal, before Plainfield asked to change its shares and before the curriculum director and facilities director positions were removed (Plainfield `money-and-governance.md`, district-budget-and-cost 9; district-sau-governance 2 for the November 2026 draft, where the student services director is shared 60% and 40%). The sum of Cornish's shares, $241,358, is **derived**. See table cornish_shared_sau_positions_fy27. Raw: raw/money/town-report-2025-image-transcriptions.txt
-7. Cornish's 2027-28 SAU budget will be a separate warrant article, drafted at $396,390, with a public hearing at 5:30 p.m. on Monday, December 14, 2026 in the CES library (the draft report says December 15) followed by the 6:00 p.m. board meeting, whose 6:30 p.m. items include approving it, and the main school budget hearing is set for January 25, 2027.
-   - citation: Cornish School District, "Public Hearing on Proposed 2027-2028 SAU Budget" (posted November 19, 2026); Cornish School Board agenda, December 14, 2026; Superintendent Communication After 11-3-2026 Vote (November 9, 2026); Cornish School Board minutes, November 16, 2026 (draft)
-   - source: https://www.cornishschool.org/apps/news/show_news.jsp?REC_ID=1040546&id=0
-   - as_of: 2026-12-05
-   - review_by: 2027-12-05
+7. Cornish's 2027-28 SAU budget will be a separate warrant article: after a public hearing on December 14, 2026, the school board approved it at $393,819 (a November draft was $396,390), and if voters reject it the district reverts to the prior year's budget.
+   - citation: Cornish School Board minutes, December 14, 2026 (draft)
+   - source: https://drive.google.com/file/d/1TftUMp23xU3O1q1QrsUEtPMAGxHbrBdz/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: sau 100
-   - note: Notice: "Public Hearing on Proposed Cornish School District 2027-2028 SAU Budget Monday, December 14, 2026 at 5:30 PM in CES Library". Agenda: "5:30 p.m. Public Hearing on the Proposed 2027-2028 SAU Budget" and "6:30 p.m. Discussion & Action Items" with "A. FY28 SAU Budget Discussion and Approval". Draft report: "SAU Budget Hearing Scheduled December 15, 2026". Draft minutes, November 16: "the school district budget will be on two separate Warrant Articles with one of the articles dedicated to the SAU expenses." The superintendent's letter lists "January 25, 2027 – School District Budget Public Hearing". State rule for a separate SAU article: library budget-sau-budget-vote 2. Raw: raw/money/cornish-news-sau-budget-hearing-2026-12-14.txt; raw/money/cornish-board-agenda-2026-12-14.txt; raw/money/cornish-news-superintendent-after-2026-11-03-vote.txt; raw/money/cornish-sau-budget-draft-2026-11-16.txt
+   - note: "The proposed FY28 SAU budget will be voted on a Warrant Article separated from the proposed FY28 school district budget in Cornish." "The proposed SAU budget for FY28 is $393,819." "If the vote fails to pass, the district will revert to the prior year’s budget." State rule: library budget-sau-budget-vote 2. Raw: raw/update-2026-12/cornish-board-minutes-2026-12-14-draft.txt
 
 ## district-consolidation-history: Consolidation and Cooperative District Studies
 
@@ -347,13 +361,13 @@ Part of the Cornish research (town/Cornish). Gathered December 5, 2026.
    - review_by: 2027-08-15
    - place: district Cornish
    - note: Library (gov-school-closure-votes 1): from October 8, 2026 no elementary or high school may be closed or moved except by a majority vote of voters in all the municipalities it serves. Draft minutes: "It was recommended that the CES building should be maintained." and "Educational services considered for CES as part of a cooperative with Plainfield include some special education services, the SAU offices, child care and preschool, and kitchen service facilities." The Phase I report recommends one K-8 school at Plainfield and lists "PreK, Kitchen, SAU space, gymnasium" for the Cornish building (Plainfield `money-and-governance.md`, district-consolidation-history 6); the draft minutes are unapproved. The Ask can answer the state rule from the library. Raw: raw/money/cornish-board-minutes-2026-11-16-draft.txt; raw/money/cooperative-phase-I-report.txt
-7. The superintendent's 2026 reports say the two boards' August 11 retreat asked the Cooperative Committee for a final decision on a one-school model, the committee voted unanimously on September 15 to recommend one K-8 school at Plainfield's 92 Bonner Road site, voters in both towns would vote on the cooperative in March 2027 with specific budget and bonding requests possibly on the March 2028 ballot, the committee meets December 15 to finish an FAQ, and an information meeting for voters in both towns is planned for January 2027.
-   - citation: Plainfield/Cornish Board Reports, September, October, November and December 2026 (Superintendent David Baker)
-   - source: https://drive.google.com/file/d/1CqAc3X0vhSflTKq_ZOiY0sYr21_Tf1JR/view
-   - as_of: 2026-12-05
-   - review_by: 2027-12-05
+7. The Cornish-Plainfield Cooperative Committee, which voted on September 15, 2026 to recommend one K-8 school at Plainfield's 92 Bonner Road site, plans a March 2027 warrant article asking each town to fund a Phase 2 study at $55,000 per town, with public forums set for February 16 in Plainfield and February 18 in Cornish (6 to 7 p.m.).
+   - citation: Cooperative Study Committee minutes, December 15, 2026 (draft); Plainfield/Cornish Board Report, October 2026
+   - source: https://drive.google.com/file/d/17fPPkgKR9mvwm-fLm0B8O_iQzAWk7f7L/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Cornish
-   - note: October report: "The vote was unanimous to recommend that model and to establish that all K-8 instruction would happen at 92 Bonner Road."; "Those specific budget requests could be on the ballot for March of 2028." September: "the SAU 100 & SAU 32, joint boards at their retreat on August 11th, decided that it is time to make a final decision on a Cooperative model." and "Both districts give up autonomy over their SAU and their schools." December: "We have another Cooperative Committee meeting on December 15th where we will finalize the document."; "We have to gear up for another informational meeting in January to present the Cooperative information to the voters in both towns". The Cooperative Committee's November draft report and articles are cited in facts 1-3 and in Plainfield's district-consolidation-history 6-7. Raw: raw/browser/plainfield-cornish-superintendent-board-report-2026-09.txt; raw/browser/plainfield-cornish-superintendent-board-report-2026-10.txt; raw/browser/plainfield-cornish-superintendent-board-report-2026-12.txt
+   - note: December 15: "the Warrant Article that will request voters to decide about funding Phase 2 of the Cooperative Study Committee work at the cost of $55,000 per town." "The public forums were scheduled for 6:00-7:00 PM on Tuesday, February 16 in Plainfield and Thursday, February 18 in Cornish." September vote: "The vote was unanimous to recommend that model" (raw/browser/plainfield-cornish-superintendent-board-reports, October report, https://drive.google.com/file/d/1CqAc3X0vhSflTKq_ZOiY0sYr21_Tf1JR/view). The superintendent's December report had mentioned an information meeting in January 2027. Raw: raw/update-2026-12/cornish-coop-committee-minutes-2026-12-15-draft.txt
 
 ## district-tuition-contracts: Tuition Contracts With Other Districts and Schools
 
@@ -445,13 +459,13 @@ Part of the Cornish research (town/Cornish). Gathered December 5, 2026.
    - review_by: 2027-12-05
    - place: district Cornish
    - note: Minutes: "Mr. Tetu explained that the Board agrees that this appropriation should be enough to keep the building operating safely while the town determines the longer-term future of the building." and "The estimated tax impact of the ETF is $0.14 per $1,000 appraised value, or approximately $56.00 for a $400,000 property." February 23: "authorize a transfer of up to $20,000 from the School Facilities Expendable Trust Fund for the Boiler Circulator Pump replacement project." The budget line "Warrant Article 7 - Facilities" is $50,000 for 2025-26 and nothing for 2026-27. The fund's balance was not found (the 2026 annual report is not out). Raw: raw/money/cornish-town-report-2025-school-pages-ocr.txt (printed p. 104); raw/money/cornish-board-minutes-2026-02-23-draft.txt; raw/money/cornish-fy27-expense-budget-recommended-2026-02-02.txt
-8. After the bond failed, Cornish's Facilities Committee said on November 16, 2026 that a partial roof project (area C, about $500,000 in a preliminary estimate) would have a similar tax effect as a larger bond done in one year while avoiding an outstanding bond going into a cooperative, and the board agreed by consensus to seek a quote; the modular "Outback" building was removed in July 2026 and no capital projects were planned for summer 2026.
-   - citation: Cornish School Board minutes, May 18, June 15, October 19 and November 16, 2026 (draft)
-   - source: https://drive.google.com/file/d/1vWa6RTtOrJ4t3akqCwxnEF_0Vk9nqTIx/view
-   - as_of: 2026-12-05
-   - review_by: 2027-12-05
+8. After the bond failed, Cornish's Facilities Committee recommended a partial roof project (section B) with a proposed warrant article of $218,876 for March 2027, according to the December 14, 2026 board minutes, which also give $789,000 as the cost of repairing the roof above the gym; the modular "Outback" building was removed in July 2026.
+   - citation: Cornish School Board minutes, December 14, 2026 (draft); minutes of November 16 and May 18, 2026
+   - source: https://drive.google.com/file/d/1TftUMp23xU3O1q1QrsUEtPMAGxHbrBdz/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Cornish
-   - note: Draft minutes: "the preliminary estimate for the area C of the building roof would be about $500,000 and it would have a similar impact on Cornish taxes compared to a larger project bond if done in one year that would avoid bringing an outstanding bond into the possible cooperative school district. A quote for the projects will be sought. There was a Board consensus on the roof project." June 15: "There are no capital projects planned on the facility during the summer." May 18: "The Outback modular building will be disconnected on June 23 and it will be removed from the property by the end of July." In March 2026 the board said "Small projects can be done on the building within the budget." No warrant article for the roof was found; a bond over $100,000 needs a public hearing and 60% (library budget-school-bonds 1, 3). Raw: raw/money/cornish-board-minutes-2026-11-16-draft.txt; raw/money/cornish-board-minutes-2026-06-15-approved.txt; raw/money/cornish-board-minutes-2026-05-18-approved.txt; raw/money/cornish-board-minutes-2026-03-16-approved.txt
+   - note: "A partial roof project (B section) is among the Facilities Committee recommendations. A Warrant Article for the proposed roof project would be in the amount of $218,876." "a project to repair the roof area above the gym would cost $789,000." On November 16 the committee had spoken of area C at about $500,000 (raw/money/cornish-board-minutes-2026-11-16-draft.txt). Removal: May 18 minutes, "it will be removed from the property by the end of July". The board had not voted the article when these minutes were taken. Raw: raw/update-2026-12/cornish-board-minutes-2026-12-14-draft.txt
 9. Cornish's board told voters that waiting would raise the cost, at 5 to 6% a year (6% at the hearing), with a 5-year phased project estimated at $13.74 million against $11.47 million in 2026 and a 10-year phase at more than $18 million.
    - citation: Cornish School Board minutes, January 12, February 2 and February 23, 2026
    - source: https://drive.google.com/file/d/1DsFDFJicshRwwy-RXJe_sjMjA8aG97J-/view
@@ -529,13 +543,13 @@ Part of the Cornish research (town/Cornish). Gathered December 5, 2026.
    - review_by: 2027-12-05
    - place: district Cornish
    - note: Budget page: PDFs of the FY27 expense budget, the FY27 revenue budget, the proposed warrant articles for 2026 and the estimated tax rate. Right-to-know page: "Response Time – We will respond within five business days". CCPTO report: "Baby-sitting services for annual town and school meetings". The 2025 annual report (school section) is posted as a scanned PDF with no text layer. State law requires a Mandatory Report to Voters on School Expenses before a budget meeting (library budget-voter-information 3-4); it is in the annual report. Raw: raw/money/cornish-site-budget-materials-page.txt; raw/money/cornish-site-school-board-page.txt; raw/money/cornish-site-community-information-requests-page.txt; raw/money/cornish-town-report-2025-school-pages-ocr.txt (printed p. 117)
-9. The superintendent's December 2026 report gives Cornish's budget dates for 2027-28: the SAU budget public hearing and a budget-focused board meeting on December 14, 2026, a board budget discussion on January 11, 2027, the school district budget public hearing on January 25, 2027, and both the school district election and the annual school district meeting on March 6, 2027.
+9. Cornish's budget dates for 2027-28, after the December 14, 2026 SAU budget hearing, are a board budget discussion on January 11, 2027, the school district budget public hearing on January 25, 2027, and both the school district election and the annual school district meeting on March 6, 2027.
    - citation: Plainfield/Cornish Board Report, December 2026 (Superintendent David Baker), Cornish dates
-   - source: https://drive.google.com/file/d/1t5auWDmTTzNzE0jFb-cQWudiMiSz6qYK/view
-   - as_of: 2026-12-05
-   - review_by: 2027-12-05
+   - source: https://drive.google.com/file/d/1aWvzjOmgG0ixnvLyMUbA-2YJfqXDgOPJ/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Cornish
-   - note: Report: "December 14, 2026 - SAU Budget Public Hearing: Opportunity for community members to review and provide input on the proposed SAU administrative budget. (RSA 194-C:10)"; "January 11, 2027 School Board Meeting: Budget Discussion"; "January 25, 2027 - School District Budget Public Hearing: Presentation and public discussion of the proposed FY2028 school district budget."; "March 6, 2027 - School District Election: Community voting on matters presented on the official school district ballot." The hours of the January 25 hearing and the March 6 meeting are not given. The same report says of both towns, "we make all of our decisions on the floor at school meetings." Opened from the board's Drive folder in Chrome on December 5, 2026. Raw: raw/browser/plainfield-cornish-superintendent-board-report-2026-12.txt
+   - note: Report: "January 11, 2027 School Board Meeting: Budget Discussion"; "January 25, 2027 – School District Budget Public Hearing: Presentation and public discussion of the proposed FY2028 school district budget."; "March 6, 2027 – School District Election: Community voting on matters presented on the official school district ballot." The hours of the January 25 hearing and March 6 meeting are not given. Raw: raw/update-2026-12/plainfield-cornish-superintendent-report-2026-12-excerpt.txt
 
 ## district-purchasing-and-bidding: How School Districts Buy Goods and Services and Post Bids
 
@@ -778,9 +792,9 @@ Part of the Cornish research (town/Cornish). Gathered December 5, 2026.
 - unit: dollars
 - period: 2020-21 to 2027-28 (actual, voted, estimated and proposed); year: 2028
 - source: Cornish School District, SAU Office Proposed 27-28 Budget (draft), Projected SAU Budget 11/16/26 — https://drive.google.com/file/d/184-esaPmm3QJLuq3QkkazH2ZeK9r38cd/view
-- as_of: 2026-12-05
+- as_of: 2026-12-30
 - raw: raw/money/cornish-sau-budget-draft-2026-11-16.txt
-- note: Value = SAU 100 office spending (function 2320) for the fiscal year. The basis column says whether it is an actual, a voted budget, an estimate or a proposal. The 2027-28 figure is a draft, not voted. The year is the year the fiscal year ends (2028 = 2027-28). See district-sau-governance fact 2.
+- note: Value = SAU 100 office spending (function 2320) for the fiscal year. The basis column says whether it is an actual, a voted budget, an estimate or a proposal. The 2027-28 figure was approved by the school board on December 14, 2026 (raw/update-2026-12/cornish-board-minutes-2026-12-14-draft.txt); voters have not decided it. The year is the year the fiscal year ends (2028 = 2027-28). See district-sau-governance fact 2.
 - place: sau 100
 
 | Place | Year | Value | Basis | Note |
@@ -792,7 +806,7 @@ Part of the Cornish research (town/Cornish). Gathered December 5, 2026.
 | SAU 100 | 2025 | 397714 | Actual | |
 | SAU 100 | 2026 | 411688 | Actual | |
 | SAU 100 | 2027 | 380087 | Voted | Estimated actual $384,163 |
-| SAU 100 | 2028 | 396390 | Proposed | Draft of November 16, 2026 |
+| SAU 100 | 2028 | 393819 | Board-approved | Approved December 14, 2026; voters decide in March 2027. |
 
 ## cornish_shared_sau_positions_fy27: Shared SAU Positions, Cornish and Plainfield Shares, Proposed for 2026-27
 

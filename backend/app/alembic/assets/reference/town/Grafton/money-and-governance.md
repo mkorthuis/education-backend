@@ -188,20 +188,20 @@ Part of the Grafton research (town/Grafton). Gathered December 5, 2026.
    - review_by: 2027-11-22
    - place: district Mascoma Valley Regional
    - note: Annual report table: "06-07 15 75 122 108 117 99 110 111 129 122 110 125 97 126 1466" (preschool, kindergarten to grade 12 and 13) and "94-95 143 155 121 141 113 121 152 115 140 123 114 84 107 1629". The 2026-27 count of 989 includes 79 in preschool (PK3 33, PK4 46) per Enfield's fact 14; 1,466 − 15 = 1,451 and 989 − 79 = 910. **Derived:** 989 ÷ 1,466 − 1 = −32.5%; 910 ÷ 1,451 − 1 = −37.3%; 989 ÷ 1,629 − 1 = −39.3%. The district's general fund school spending rose 40.0% from 2014-15 to 2024-25 while the five towns' resident students fell 16.1% (Enfield's district-budget-and-cost fact 13). Raw: raw/money/mvrsd-2026-annual-report-excerpts.txt
-5. Mascoma's draft default budget for 2027-28 (state form MS-DSB, a draft generated November 24, 2026 and not yet submitted) is $32,027,677: the $31,359,519 adopted for the prior year plus $790,026 of increases for salaries, benefits, debt principal and contracts, less $121,868 of one-time items.
-   - citation: NH DRA Form MS-DSB, Default Budget of the Regional School, Mascoma, 2027, DRAFT (November 24, 2026), pp. 3-4
-   - source: https://drive.google.com/file/d/103v18_m5-OmSpGkjklHUiBPT67T57NWc/view
-   - as_of: 2026-12-05
-   - review_by: 2027-12-05
+5. Mascoma's draft default budget for 2027-28 (state form MS-DSB, a draft of December 3, 2026) is $32,022,037, which is $75,942 less than the $32,097,979 proposed budget: the $31,359,519 adopted for the prior year plus $790,386 of increases for salaries, benefits, debt principal and contracts, less $127,868 of one-time items.
+   - citation: NH DRA Form MS-DSB, Default Budget, Mascoma, 2027, DRAFT (December 3, 2026); Business Administrator Report, December 8, 2026
+   - source: https://drive.google.com/file/d/16J70u8mJdx_08thyFdSS8Z5tlc3WHw79/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Mascoma Valley Regional
-   - note: Form: "Total Operating Budget Appropriations $31,359,519 $790,026 ($121,868) $32,027,677" (columns prior year adopted budget, reductions or increases, one-time appropriations, default budget); the form says "DEFAULT BUDGET NOT SUBMITTED" and "THIS COPY FOR REVIEW PURPOSES ONLY", and the reasons listed include "Removal of SAU staff salary/benefit increases previously budgeted in the district-wide line", so the SAU's cost is not in this total (the SAU budget is a separate warrant article this year). The superintendent's proposed 2027-28 district budget is $32,149,618 (Enfield file money-and-governance.md, district-budget-and-cost 17), $121,941 above the draft default (derived). The default is what the district can spend if voters turn the budget down (RSA 40:13, IX (b), quoted on the form). The board and budget committee's November 30 votes were not posted on December 5, 2026. Raw: raw/browser/mvrsd-fy28-default-budget-ms-dsb-draft-2026-11-24.txt (.pdf); raw/browser/mvrsd-budget-committee-agenda-2026-11-30.txt
-6. For 2027-28 the Mascoma SAU's budget will be its own article on the ballot for the first time, as state law now requires; if voters turn it down the SAU runs on an adjusted budget that the business administrator said is about $10,000 lower than the one presented, and the SAU budget public hearing is Monday, December 7, 2026 at 6 p.m. in the high school library, the day before the school board's December 8 meeting.
-   - citation: Mascoma Valley Regional Budget Committee meeting minutes, November 23, 2026, section IV; Mascoma School Board Meetings page (calendar), December 5, 2026
-   - source: https://www.mascomaschools.org/school-board/school-board-meetings
-   - as_of: 2026-12-05
-   - review_by: 2027-12-05
+   - note: Form: "Total Operating Budget Appropriations $31,359,519 $790,386 ($127,868) $32,022,037"; BA report: "The calculated default budget is $32,022,037 which is $75,942 less than the proposed budget." The default is what the district can spend if voters turn the budget down (RSA 40:13, IX (b)). The SAU budget is a separate article and not in this total. The board's vote was not found posted on December 30, 2026. Raw: raw/update-2026-12/mvrsd-fy28-default-budget-draft-2026-12-03.txt; raw/update-2026-12/mvrsd-ba-report-2026-12-08.txt
+6. For 2027-28 the Mascoma SAU's budget will be its own article on the ballot for the first time, as state law now requires: voters will be asked to adopt $1,723,470, and if the article fails an adjusted budget of $1,704,559, $18,911 less, takes effect; the public hearing on it was set for December 7, 2026.
+   - citation: FY28 SAU Budget presentation (December 7, 2026 hearing); Business Administrator Report, December 8, 2026
+   - source: https://drive.google.com/file/d/1Pr68MppBwdqDLwyPRnUCAasdLY8uX7Xe/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Mascoma Valley Regional
-   - note: Minutes: "the SAU budget will be its own warrant on the ballot for the first time this year as mandated by law. If the SAU budget does not pass it will operate on an adjusted budget." and "the difference between the presented and adjusted SAU budgets is about $10,000"; "on December 7th we will be presenting the SAU budget" "as a public hearing as required by law". Calendar: "Dec 7 2026 SAU Budget Public Hearing 6:00 PM - 7:00 PM MVRHS-Library" and "Dec 8 2026 SB - School Board Meeting 6:00 PM - 9:00 PM". The SAU budget in the November 30 folder is named "FY28 SAU Superintendent Proposed Budget- revised" and "FY28 SAU ADJUSTED BUDGET"; their figures were not read. Raw: raw/browser/mvrsd-budget-committee-minutes-2026-11-23.txt; raw/browser/mvrsd-board-and-budget-committee-pages-2026-12-05.txt
+   - note: "If the warrant article does not receive a majority vote, the FY28 adjusted budget of $1,704,559 is automatically adopted." "The SAU Adjusted Default Budget is $1,704,559, which is $18,911 less than the proposed SAU budget." No minutes of the December 7 hearing were posted on December 30, 2026. Raw: raw/update-2026-12/mvrsd-fy28-sau-budget-2026-12.txt; raw/update-2026-12/mvrsd-ba-report-2026-12-08.txt
 
 ## town-government-and-civic-spaces: Where and How Grafton Votes on the School Budget
 

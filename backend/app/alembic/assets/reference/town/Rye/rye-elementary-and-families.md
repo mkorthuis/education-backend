@@ -100,6 +100,13 @@ Covers Rye Elementary School (RES, preschool to grade 4, SAU 50) from a young fa
    - review_by: 2027-11-21
    - place: district Rye
    - note: Draft minutes text: "Ms. Errecart discussed her meeting with Ms. Kirby and Ms. Penny about the preschool. She noted a conversation that needs to occur with the board about setting tuition. This could be added to the November or December agenda." The minutes are marked DRAFT. No 2027–28 tuition was posted as of 2026-11-21. Raw: raw/elementary/rye-school-board-draft-minutes-2026-10-26.txt
+7. On November 18, 2026 the Rye School Board voted 5–0 to set 2027-28 tuition at $1,000 a month ($10,000 a year) for residents and $1,100 a month ($11,000 a year) for non-residents in Rye Pre-K, and $550 a month for the preschool, up from $825 (Rye Pre-K), $900 (non-Rye Pre-K) and $400 (4-half-day preschool).
+   - citation: Rye School Board, draft minutes, November 18, 2026 (New Business)
+   - source: https://drive.google.com/file/d/1WTSZWrgSIOH_2FzLiv3cz8_TlJRvy5hU/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Rye
+   - note: "the Board voted to approve the annual tuition rates of $1000/month for residents ($10,000/year), $1100/month for non-residents ($11,000/year) for Rye Pre-K and $550/month for Preschool. Vote: 5-0." Earlier rates: "($825/month for Rye Pre-K, $900/month for Non-Rye Pre-K, and $400/month for 4-half-day Preschool)". A December 16 discussion looked again at monthly preschool pricing and a lower enrollment deposit, with no vote recorded. Raw: raw/update-2026-12/rsb-minutes-2026-11-18-draft.txt
 
 ## kindergarten-day-length: Kindergarten's School Day at Rye Elementary
 
@@ -135,13 +142,13 @@ Covers Rye Elementary School (RES, preschool to grade 4, SAU 50) from a young fa
    - review_by: 2027-11-21
    - place: district Rye
    - note: **Derived** counts from the staff cards' titles ("Kindergarten Teacher" ×3, "First Grade Teacher" ×3, "Second Grade Teacher" ×2, "Third Grade Teacher" ×3, "Fourth Grade Teacher" ×2, "Paraprofessional" ×8). The page also lists SAU 50 central office staff and five people with no title, and a substitute art teacher. A staff page may lag changes; on October 21, 2026 the board accepted the retirement of one of the listed kindergarten teachers (no date given in the minutes). The school describes its size as "just under 200 students" (principal's page) and "about 220 students" (2026–27 handbook, p. 5). Enrollment by grade and average class sizes are in the site's data. Raw: raw/elementary/res-teachers-staff-list.txt; raw/elementary/res-our-principal.txt; raw/elementary/rye-school-board-draft-minutes-2026-10-21.txt
-2. At the Rye School Board's October 26, 2026 budget work session, the RES principal said the number of incoming kindergartners for 2027–28 was unknown, that kindergarten registration starts in January, and that whether two or three kindergarten classes will be needed was not yet known; she noted that families were choosing RES for preschool and kindergarten instead of private schools.
-   - citation: Rye School Board, draft minutes of special meeting and budget work session, October 26, 2026, p. 6
-   - source: https://drive.google.com/file/d/1MNjRnSUn0m7pc1GFHZeOxNOb-uriF2V9/view
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+2. At the Rye School Board's October 26, 2026 budget work session the incoming 2027-28 kindergarten numbers were unknown; on November 4 the board discussed a kindergarten teacher's upcoming retirement and a plan not to refill the position, which would likely mean one fewer kindergarten-to-grade-4 classroom position, with no grade yet named.
+   - citation: Rye School Board, draft minutes, October 26 and November 4, 2026
+   - source: https://drive.google.com/file/d/1dT_Za8a6LeAbuqAkmAmtpkonZIb3nCsr/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Rye
-   - note: Draft minutes text: "Dr. Pitts spoke about the unknown number of incoming kindergarten students, noting there is an uncertainty, like in special education, of how many students. She noted starting the registration process in January. The need for two or three classes is unknown at this time. She noted families choosing RES for preschool and kindergarten instead of private schools." State rule: no more than 25 students per educator in K–2, striving for 20 (library kindergarten-rules 4). Raw: raw/elementary/rye-school-board-draft-minutes-2026-10-26.txt
+   - note: "an upcoming Kindergarten retirement and the plan not to refill the position. Due to anticipated class sizes, this reduction will likely result in an overall reduction of one K–4 classroom position rather than being strictly isolated to Kindergarten. No grade level is defined right now." October 26: kindergarten registration starts in January. Raw: raw/update-2026-12/rsb-minutes-2026-11-04-draft.txt; raw/elementary/rye-school-board-draft-minutes-2026-10-26.txt
 3. Rye Elementary forms the next year's classes starting in early May, with the principal meeting grade-level staff and specialists to build balanced classes; families get placement letters in August, the school says placements are final and cannot be changed, families were asked to email any extenuating circumstances by April, and the 2026–27 handbook says the principal's final placement decision can be appealed to the superintendent and then the school board.
    - citation: Rye School District Student and Family Handbook 2026-2027, "Student Placement", p. 16; RES Reporter, August Update 2026
    - source: https://drive.google.com/file/d/14mPZwfu0eq4xmBcODUstCyrON5ly6yJn/view

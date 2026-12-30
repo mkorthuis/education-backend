@@ -212,13 +212,13 @@ This file covers how Nashua students get to school and how the school day and sc
    - review_by: 2027-11-15
    - place: district Nashua
    - note: Handbook text: "Walking students or those dropped off by parents should not arrive at school until 15 minutes prior to the start of the instructional school day. Please make every effort to adhere to this time frame because no school supervision is provided before this time"; "When discharging or picking up students, please do not use the bus area." Individual schools' pages give their own times (facts 1, 3). Raw: raw/daily/nsd-elementary-handbook-2026-27.txt
-3. Mount Pleasant Elementary School's first bell is at 8:00 a.m., with no adult supervision before 8:00; the school day starts at 8:15 a.m. and dismissal is at 2:40 p.m.
-   - citation: Mount Pleasant Elementary School, Bell Schedule page
+3. Mount Pleasant Elementary School, which the school board voted on December 14, 2026 to close at the end of 2026-27, has its first bell at 8:00 a.m. with no adult supervision before then, starts the school day at 8:15 a.m. and dismisses at 2:40 p.m.
+   - citation: Mount Pleasant Elementary School, Bell Schedule page; Nashua Ink Link (December 14, 2026) for the closing vote
    - source: https://mountpleasant.nashua.edu/about/bell-schedule
-   - as_of: 2026-11-15
-   - review_by: 2027-11-15
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Nashua
-   - note: Page text: "First Bell- 8:00 am / Please know there is no adult supervision until 8:00 am / Start of School Day- 8:15 am / Dismissal-2:40 pm". Raw: raw/daily/mountpleasant-bell-schedule.txt
+   - note: Page text: "First Bell- 8:00 am / Please know there is no adult supervision until 8:00 am / Start of School Day- 8:15 am / Dismissal-2:40 pm". News report: "voted 6-3 to close Mount Pleasant Elementary School at the end of the school year". Raw: raw/daily/mountpleasant-bell-schedule.txt; raw/update-2026-12/inklink-2026-12-14-vote.txt
 4. In 2026-27 Nashua High School North and Nashua High School South share one bell schedule of five blocks: a regular day runs 7:20 a.m. to 2:03 p.m., an early-release day 7:20 to 11:40 a.m., and a delayed opening 9:20 a.m. to 2:03 p.m.; North's main entrance opens at 6:30 a.m. and its doors lock at 7:20.
    - citation: Nashua High School South, Bell Schedule 2026-2027; Nashua High School North, Bell Schedule page (image "Nashua High School Bell Schedule") and 2026-27 Student Handbook
    - source: https://resources.finalsite.net/images/v1789138774/nashuaedu/vcyrvadqxn5ckxo8nl6p/BellSchedule_2026.pdf
@@ -373,13 +373,13 @@ This file covers how Nashua students get to school and how the school day and sc
    - review_by: 2027-11-15
    - place: district Nashua
    - note: Minutes text: "Ms. Bishop amends the motion to reflect 5 students out and 20 students in, with a clarification that it applies only to high schools ... to allow admitted nonresident students to make up no more than 0.2% up to 20 students of the total enrollment in the Nashua School District, and further to limit the number of its resident students who may attend open enrollment schools located outside the district, 0.05%, up to 5 students. Motion passes 8-0." The draft said transportation is not provided and a lottery would be used if requests exceed seats (raw/daily/boe-agenda-2026-02-09.txt, p. 64). Raw: raw/daily/boe-minutes-2026-03-09-special.txt
-11. In 2023 the Nashua School District worked with a consultant on elementary redistricting, including boundary lines that would close one school, "most likely Mount Pleasant"; on July 24, 2023 the Board of Education voted 6–2 to delay elementary redistricting for two years, "until the end of the school year 2025," and no later vote redrawing elementary lines was found.
-   - citation: Nashua Board of Education minutes, March 27, 2023 and July 24, 2023
+11. In 2023 the Nashua School District studied elementary redistricting with a consultant, including lines that would close one school, "most likely Mount Pleasant", and on July 24, 2023 the Board of Education voted 6–2 to delay elementary redistricting for two years; the board voted to close Mount Pleasant on December 14, 2026.
+   - citation: Nashua Board of Education minutes, March 27, 2023 and July 24, 2023; Nashua Ink Link, "Breaking News" (December 14, 2026)
    - source: https://www.nashua.edu/our-district/board-of-education/boe-meeting-agendas-and-minutes
-   - as_of: 2026-11-15
-   - review_by: 2027-11-15
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Nashua
-   - note: March 27, 2023 text: "The elementary redistricting committee is just beginning its work and will be reviewing current boundary lines and boundary lines that would include close one of our schools, most likely Mount Pleasant." July 24, 2023: "Ms. Giglio moved, seconded by Ms. Lamphier, to delay elementary school redistricting for two years, until the end of the school year 2025 ... Motion passes by roll call vote 6-2." Minutes from August 2023 to October 28, 2026 were searched for "redistrict" and "boundar"; the later mentions are the middle school votes (fact 12 and middle-schools.md), an April 2025 suggestion to "look into redistricting," and the facilities plan (facts 13–16). Raw: raw/daily/boe-minutes-2023-03-27.txt; raw/daily/boe-minutes-2023-07-24.txt
+   - note: March 27, 2023 text: "The elementary redistricting committee is just beginning its work and will be reviewing current boundary lines and boundary lines that would include close one of our schools, most likely Mount Pleasant." July 24, 2023: "Ms. Giglio moved, seconded by Ms. Lamphier, to delay elementary school redistricting for two years, until the end of the school year 2025 ... Motion passes by roll call vote 6-2." News report of December 14, 2026 (https://nashua.inklink.news/breaking-news-the-board-of-education-vote-to-close-mount-pleasant-elementary-school/): "the Board of Education voted 6-3 to close Mount Pleasant Elementary School". Raw: raw/daily/boe-minutes-2023-03-27.txt; raw/daily/boe-minutes-2023-07-24.txt; raw/update-2026-12/inklink-2026-12-14-vote.txt
 12. Nashua's middle school zones were redrawn for McCarthy Middle School's opening in 2024-25 in three votes: June 26, 2023 (new lines, 5–4), January 29, 2024 (Broad Street's area to Pennichuck, 5–4) and July 22, 2024, when the board voted 4–3 to move Pennichuck's southern boundary based on July class-size projections, with the district to contact every affected family.
    - citation: Nashua Board of Education minutes, June 26, 2023, January 29, 2024 and July 22, 2024
    - source: https://www.nashua.edu/our-district/board-of-education/boe-meeting-agendas-and-minutes
@@ -408,13 +408,20 @@ This file covers how Nashua students get to school and how the school day and sc
    - review_by: 2027-11-15
    - place: district Nashua
    - note: Presentation text: "Strong Opposition to Closing New Searles"; "Walkability vs. bus-dependency • Transportation & Operational Costs • Bussing costs & effects on current walking students • Traffic impacts"; "Redistrict/Rebalance Enrollment Before Considering Closure • Redistrict first, then reevaluate enrollment • Only consider closure if necessary after seeing results • Transportation Concerns • Increased bussing costs • Longer ride times • Loss of walkable schools ... • Bus driver shortages"; also "Concern that closing a Title I school may be seen as targeting the most vulnerable population in the city." Feedback came from forums (February 6 and May 20, 2026) and an options poll listed on the district's Facilities Master Plan page (raw/daily/nsd-facilities-master-plan-2025.txt). Raw: raw/daily/fmp-harriman-presentation-2026-10-21.txt
-16. The Nashua Board of Education held a public hearing on October 28, 2026 on school facilities, possible closures, redistricting, enrollment and the effects on students and neighborhoods, with 27 speakers; that night's regular minutes refer to "the vote in November on potential school closures," but the November 16, 2026 agenda lists no facilities vote, and the next meeting after it is December 14, 2026.
-   - citation: Nashua Board of Education minutes, October 28, 2026 (public hearing and regular meeting); agenda, November 16, 2026
-   - source: https://www.nashua.edu/our-district/board-of-education/boe-meeting-agendas-and-minutes
-   - as_of: 2026-11-15
-   - review_by: 2027-11-15
+16. On December 14, 2026 the Nashua Board of Education voted 6–3 to close Mount Pleasant Elementary School at the end of the 2026-27 school year; its students will move to Charlotte Avenue, Amherst Street or Dr. Crisp Elementary (124, 73 and 43 students in the plan the board chose), and a public hearing on October 28, 2026 on closures and redistricting had drawn 27 speakers.
+   - citation: Nashua School District, Mount Pleasant Closure Press Release, December 17, 2026; Nashua Ink Link, December 2026
+   - source: https://www.nashua.edu/news/news-details/~board/district-news/post/mount-pleasant-closure-press-release
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Nashua
-   - note: Hearing text: "The public hearing's purpose is to gather community testimony and board responses on Nashua school facilities, possible closures, redistricting, enrollment, and the effects on students and neighborhoods." Speaker count is **derived** from the list (names not repeated here). Regular minutes: "Board members questioned that the approval of this motion considering the vote in November on potential school closures." The November 9, 2026 Finance and Operations minutes list "school consolidation considerations" in the FY2028 budget outlook (raw/daily/fo-minutes-2026-11-09.txt). Raw: raw/daily/boe-minutes-2026-10-28-public-hearing.txt; raw/daily/boe-minutes-2026-10-28.txt; raw/daily/boe-agenda-2026-11-16.txt
+   - note: District release: "voted on December 14th, 2026 to close Mount Pleasant Elementary School at the conclusion of the current school year"; "will transition to Charlotte Avenue, Amherst Street, and/or Dr. Crisp Elementary Schools." The vote count and student numbers are from the news. Raw: raw/update-2026-12/nashua-mount-pleasant-closure-release-2026-12-17.txt. Earlier: News reports; the district's minutes of December 14 were not read (nashua.edu refuses automated requests). "voted 6-3 to close Mount Pleasant Elementary School at the end of the school year"; "73 students would be reassigned to Amherst Street Elementary School; 124 students would be reassigned to Charlotte Ave; and 43 students would be reassigned to Dr. Crisp" (Scenario 1, which the story says the board chose). The speaker count is derived from the list in the October 28 hearing minutes. Raw: raw/update-2026-12/inklink-2026-12-14-vote.txt; raw/update-2026-12/inklink-2026-12-15-vote.txt; raw/daily/boe-minutes-2026-10-28-public-hearing.txt
+17. After voting to close Mount Pleasant Elementary, the Nashua School District said on December 17, 2026 that it would hold a community forum for families within about a month, arrange spring visits to the new schools and send school assignments and transportation details as they are settled; it said the closing will not by itself end the district's expected budget shortfall.
+   - citation: Nashua School District, Mount Pleasant Closure Press Release, December 17, 2026
+   - source: https://www.nashua.edu/news/news-details/~board/district-news/post/mount-pleasant-closure-press-release
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Nashua
+   - note: "Within the next month, the Nashua School District will host a community forum"; "it will not eliminate the gap entirely." Raw: raw/update-2026-12/nashua-mount-pleasant-closure-release-2026-12-17.txt
 
 ## town-streets-and-safe-routes: Crossing Guards Near Nashua Schools
 

@@ -586,13 +586,13 @@ This file covers the two Vermont high schools Cornish families choose that had n
 - question_type: governance_money
 - description: Studies, votes and discussions about cooperative districts, consolidation or sharing schools
 
-1. Hartford's district page on Vermont's Act 170 gives these board milestones: administration's analysis of models on October 21, 2026, narrowing to two models on November 18, a final model on December 16, and a final budget approved on January 13, 2027, with a district merger study committee representative named.
-   - citation: Hartford School District, Act 170 & the Hartford School District
-   - source: https://hsdvt.com/act-170
-   - as_of: 2026-12-05
-   - review_by: 2027-12-05
+1. Hartford's school board voted on December 2, 2026 to plan on two elementary schools instead of three without naming which to close; snow cancelled its December 16 meeting, and the Valley News reported it must choose a school by its January 13, 2027 meeting, when the district hopes to finalize its budget.
+   - citation: Valley News, "Winter weather punts Hartford school closure decision to January," December 20, 2026; Valley News, "Hartford School Board votes to close one elementary school," December 3, 2026
+   - source: https://vnews.com/2026/12/20/winter-weather-punts-hartford-school-closure-decision-to-january/
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: vermont Hartford High School
-   - note: Text: "October 21, 2026 HSD Administration presents in-depth analysis on selected models; November 18, 2026 Board narrows focus to 2 revised models with updated financial figures; December 16, 2026 Board selects ONE final model/ approach to build the budget around; January 13, 2027 Board presents and approves final budget to put forward to the community." The page does not mention students from New Hampshire. Raw: raw/vermont/hsd-act-170-page.txt
+   - note: News is the only source read. December 20: "Snowflakes and icy roads forced Hartford to cancel that night’s school board meeting" and "The board needs to decide on a school to close by then because the district hopes to finalize its budget by the middle of the month." December 3: "plan to run two elementary schools instead of three". The district's Act 170 page had listed December 16 for choosing a final model and January 13 for the budget (https://hsdvt.com/act-170, raw/vermont/hsd-act-170-page.txt). The closure concerns elementary schools, not Hartford High. Raw: raw/update-2026-12/vnews-hartford-closure-2026-12.txt
 2. Windsor Southeast Supervisory Union's Act 170 page says Hartland, Weathersfield, West Windsor and Windsor will decide by March 2028 whether to merge, that the union is grouped with Hartford and Mountain Views (Woodstock) in merger committee Group 8, and that "how high school tuition transitioning is handled" would be written by a merger committee.
    - citation: Windsor Southeast Supervisory Union, Act 170 in Windsor Southeast SU
    - source: https://act170.wsesu.net

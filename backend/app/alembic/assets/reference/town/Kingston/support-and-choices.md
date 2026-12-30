@@ -152,13 +152,13 @@ This file covers the Kingston residents' questions on IEPs and paraprofessional 
 - question_type: governance_money
 - description: A district's budget and its trend, what drives increases, what its cost per pupil covers, salary schedules and contracts, and where to find budget documents
 
-1. Sanborn's FY28 (2027-28) proposed budget, presented November 4, 2026, totals $41,971,299, of which $29,886,298 (71.2%) is personnel salaries and benefits and $5,089,713 (12.1%) is special education, with personnel shown separately from the special education and other allocations.
-   - citation: Sanborn Regional School District FY28 Budget Presentation, November 4, 2026, slides 31 and 34
-   - source: https://drive.google.com/file/d/1ShwVBekP9xcZpDTZ6AA6rogxSU654W1g/view
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+1. Sanborn's FY28 (2027-28) budget as first proposed on November 4, 2026 totaled $41,971,299, of which $29,886,298 (71.2%) was personnel salaries and benefits and $5,089,713 (12.1%) special education; in December the School Board cut it to meet the new tax cap, approving $38,647,048.45 for operations and $2,066,121.27 for the SAU.
+   - citation: Sanborn FY28 budget presentation, November 2026; Budget Committee and School Board minutes, December 2026
+   - source: https://drive.google.com/file/d/16pyxKn4h5I20FfEWK2hHsq0cDr-udzHc/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Sanborn Regional
-   - note: Slide 34 "Where the proposed spending goes": "Personnel – Salary and Benefits $29,886,298 (71.2%) Special Education $5,089,713 (12.1%) SAU / District-Wide $3,078,355 (7.3%) Facilities $1,529,329 (3.6%) School Allocations $929,883 (2.2%) Athletics / Curriculum / Technology $1,457,720 (3.5%) Personnel is shown separately from school and department allocations." Slide 14 lists "Student needs: Special education, individual supports and safety" among the drivers of staffing. The full budget belongs to the money file (agent 4). Raw: raw/support/fy28-budget-presentation.txt
+   - note: Budget Committee minutes, December 3: "Proposed Operating Budget appropriation at $38,647,048.45"; the default it set was $38,896,770.53 and the SAU budget $2,066,121.27, each 6-0. December 16 minutes: "approximately $364,000 below the current adopted". Raw: raw/update-2026-12/sanborn-joint-2026-12-16.txt; raw/update-2026-12/sanborn-budget-committee-2026-12-03.txt Earlier note: Slide 34 "Where the proposed spending goes": "Personnel – Salary and Benefits $29,886,298 (71.2%) Special Education $5,089,713 (12.1%) SAU / District-Wide $3,078,355 (7.3%) Facilities $1,529,329 (3.6%) School Allocations $929,883 (2.2%) Athletics / Curriculum / Technology $1,457,720 (3.5%) Personnel is shown separately from school and department allocations." Slide 14 lists "Student needs: Special education, individual supports and safety" among the drivers of staffing. The full budget belongs to the money file (agent 4). Raw: raw/support/fy28-budget-presentation.txt
 2. Reporting to the school board on December 17, 2025, the Budget Committee chair said the committee saw "the known risks being aging facilities and the unknown risk being special ed," and that it had discussed paying for such needs through warrant articles, including one to increase the Special Ed expendable trust fund.
    - citation: Sanborn Regional School Board minutes, December 17, 2025, item 3 (Presentation by Budget Committee)
    - source: https://drive.google.com/file/d/1dBPc4R_LWu7RMWAUenQf2w1Tl4K_9qwA/view

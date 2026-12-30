@@ -412,6 +412,13 @@ This file covers Oyster River Middle School (grades 5–8) and Oyster River High
    - review_by: 2027-11-21
    - place: district Oyster River Coop
    - note: Student handbook: "Students must be in attendance within 10 minutes of the beginning of their first class of the day and attend all classes on a given day to participate in practices, games, or performances held on that day. Exceptions must be approved by an administrator." Athletics handbook (https://www.orcsd.org/orhs/students/files/documents/2026-2027%20ORHS%20Handbooks/2026-2027%20Handbook%20-%20Athletics%20Co-Curricular.pdf): "Students must be present in class by 8:15 a.m. and attend all classes on a given day to be eligible ... There is no rule requiring students to be in attendance on the day before a weekend or holiday game or practice." Raw copies: raw/high/orhs-handbook-2026-27.txt; raw/high/orhs-athletics-handbook-2026-27.txt
+14. A draft 2027-28 Oyster River school calendar, set for a school board vote on January 6, 2027, has students' first day on August 30, 2027, winter break from December 24 to 31 with an early release on December 23, February break February 28 to March 3, 2028, April break April 24 to 28, and an anticipated last day of June 21 with no snow days used.
+   - citation: ORCSD, draft 2027-2028 School Calendar (version 3), in the School Board packet for January 6, 2027
+   - source: https://www.orcsd.org/school-board/files/documents/2026-2027%20SB%20Meetings/01%2006%2027%20Regular%20Meeting/01%2006%2027%20Agenda%20%26%20Back%20up.pdf
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Oyster River Coop
+   - note: "School Board Approved – TBD" "8/30 1st Day for All Students (PK-12)" "2/28 - 3/3 February Break" "4/24 – 4/28 April Break" "Anticipated last day for students is 6/21." Agenda: "Motion to approve the 2027-2028 School Calendar." The December 2 minutes say Rochester and Somersworth calendars were still awaited. Raw: raw/update-2026-12/orcsd-2027-draft-warrant-calendar.txt
 
 ## district-transportation: Athletic, Activity and Late Buses for the Middle and High School
 
@@ -475,13 +482,13 @@ This file covers Oyster River Middle School (grades 5–8) and Oyster River High
    - review_by: 2027-11-21
    - place: district Oyster River Coop
    - note: October 6: "the request was for a $1.7 million bond ... Libby Simmons requested two different bond durations from NHMBB, a 5-year and a 10-year, with the first year of repayment being interest only and equal to approximately $42,000 and with the 2nd year payment being approximately $385,000 for the 5-year bond and approximately $220,000 for the 10-year ... the five years may be the better option as the Middle School's turf will be close to end of life." November 12 (https://www.orcsd.org/school-board/files/documents/2026-2027%20SB%20Meetings/2026-2027%20Finance%20Committee/11%2012%2026%20Finance%20Committee/11%2012%2026%20Finance%20Mtg.%20Minutes.pdf): "Bonding for field ... The committee discussed a 5-year bond for the field." Raw copies: raw/high/minutes/10_06_26_Finance_Committee_Mtg._Minutes.txt; raw/high/fin-11-12-26-minutes.txt
-4. As of November 2026, Oyster River's school board had not decided how to fund the turf and track: on November 4 members supported exploring a bond and asked for more financial information, and warned that bonding both the athletic field and a possible high school geothermal heating project could stack bond payments in the same years.
-   - citation: ORCSD School Board, Regular Meeting Minutes, November 4, 2026 (Finance Committee report)
-   - source: https://www.orcsd.org/school-board/files/documents/2026-2027%20SB%20Meetings/11%2004%2026%20Regular%20Meeting/11%2004%2026%20Regular%20Meeting%20Minutes.pdf
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+4. Oyster River's school board decided in December 2026 to ask voters on March 9, 2027 for a $1,745,000 bond to replace the high school turf field and track and resurface the tennis courts, repaid over five years with estimated total payments of $1,951,844 including $206,844 in interest; it needs a 3/5 vote, and the draft warrant has no article for the geothermal heating project once discussed.
+   - citation: ORCSD School Board, Regular Meeting Minutes, December 2, 2026 (draft); ORCSD School Board, Regular Meeting Minutes, December 16, 2026 (draft); ORCSD, draft 2027 School Warrant, in the School Board packet for January 6, 2027
+   - source: https://www.orcsd.org/school-board/files/documents/2026-2027%20SB%20Meetings/12%2016%2026%20Regular%20Meeting/12%2016%2026%20Regular%20Meeting%20Minutes.pdf
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Oyster River Coop
-   - note: Minutes: "Finance discussed exploring a bond to finance the proposed athletic field project rather than including the entire expense in the operating budget ... It was noted that including the athletic fields in the initial budget presentation significantly increased the percentage ... Members supported exploring this option and requested that additional financial information and scenarios be developed before deciding." "pursuing both the athletic field and geothermal projects simultaneously could combine bond payments and create a significant financial burden in the same budget period." The ORMS home page's event list shows a "Bond & Budget Hearing - January 13, 2027" (raw/high/orms-home.txt). The FY28 budget and bond questions are agent 4's area. Raw copy: raw/high/minutes/11_04_26_Regular_Meeting_Minutes.txt
+   - note: December 2: "authorize the Business Administrator to work with bond counsel to prepare the athletic project bond warrant language" ... "Motion passed 5-0." December 16: "Total debt service was estimated at $1,951,844, including $206,844 in interest." Draft warrant: "(3/5 ballot vote required)". That no geothermal article appears is from reading draft Articles 3 to 13. Raw: raw/update-2026-12/orcsd-minutes-2026-12-02.txt; raw/update-2026-12/orcsd-minutes-2026-12-16.txt; raw/update-2026-12/orcsd-2027-draft-warrant-calendar.txt
 5. Oyster River's facilities director told the finance committee in October 2026 that vendors are ready to start a design-build arrangement, and the committee discussed whether, if voters approve funding in March 2027, there would be time to start the turf and track project that summer.
    - citation: ORCSD Finance Committee, Meeting Minutes, October 20, 2026
    - source: https://www.orcsd.org/school-board/files/documents/2026-2027%20SB%20Meetings/2026-2027%20Finance%20Committee/10%2020%2026%20Finance%20Committee/10%2020%2026%20Finance%20Comm.%20Minutes.pdf

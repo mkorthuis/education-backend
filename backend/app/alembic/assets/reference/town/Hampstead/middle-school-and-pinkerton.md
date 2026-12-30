@@ -392,13 +392,13 @@ This file covers Hampstead Middle School (HMS, grades 5–8) and Hampstead's sid
 - question_type: local_practice
 - description: Devices students use, screen time, technology rules, and phone and personal device policies
 
-1. Every Hampstead Middle School student has a school Chromebook under the district's 1:1 program, and the 2027-28 technology budget request includes 106 Chromebooks for HMS's incoming 5th graders ($42,005.68) and replacement of the 26 computers in the HMS computer lab ($24,036.22) with new monitors ($3,379.74).
-   - citation: Hampstead School District Annual Report 2025, Technology (PDF p. 9); Technology Budget detail, October 23, 2026
+1. Every Hampstead Middle School student has a school Chromebook under the district's 1:1 program, and the 2027-28 request included 106 Chromebooks for incoming 5th graders ($42,005.68); replacing the 26 computers in the HMS computer lab ($24,036.22) was cut from the revised budget on November 24, 2026 and would be delayed.
+   - citation: Hampstead School District Annual Report 2025, Technology (PDF p. 9); Technology Budget detail, October 23, 2026; Hampstead 2027-2028 Revised Budget Presentation, November 24, 2026
    - source: https://drive.google.com/file/d/1IIRy0Q9WCiZVY6Vy-ofve4l8Mk_sRpqP/view
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Hampstead
-   - note: Annual report: "the Department successfully maintained its 1:1 device program, ensuring that every student at Hampstead Central School and Hampstead Middle School had access to a Chromebook and reliable wireless connectivity across campus." Budget: "HMS Chromebooks for 5th Grade 106x 396.28 $42,005.68"; "HMS Lab new Monitor 129.99 x 26 $3,379.74"; "HMS Lab Replacement 26 x 924.47 ... $24,036.22". Presentation (p. 30): "Primary Budget Drivers • Middle School Computer Lab Replacement". No iPads appear in the budget or reports read. Requests for March 2027. Phone rules are agent 1's area. Raw: raw/middle/budget-2027-28/technology-budget-2026-10-23.txt; raw/middle/annual-reports/hsd-2025-annual-report.txt
+   - note: Annual report: "the Department successfully maintained its 1:1 device program, ensuring that every student at Hampstead Central School and Hampstead Middle School had access to a Chromebook and reliable wireless connectivity across campus." Budget: "HMS Chromebooks for 5th Grade 106x 396.28 $42,005.68"; "HMS Lab new Monitor 129.99 x 26 $3,379.74"; "HMS Lab Replacement 26 x 924.47 ... $24,036.22". Presentation (p. 30): "Primary Budget Drivers • Middle School Computer Lab Replacement". No iPads appear in the budget or reports read. Requests for March 2027. Phone rules are agent 1's area. Raw: raw/middle/budget-2027-28/technology-budget-2026-10-23.txt; raw/middle/annual-reports/hsd-2025-annual-report.txt Checked December 30, 2026: "This would delay the replacement of the middle school computer lab" (https://drive.google.com/file/d/1ZCknhgf6ZhjBYMmpw6UHnKkBjVjxSGbZ/view?usp=sharing). Raw: raw/update-2026-12/district-budget-presentation-2026-11-24.txt
 
 ## town-family-help: Local Scholarships for Hampstead Graduates
 

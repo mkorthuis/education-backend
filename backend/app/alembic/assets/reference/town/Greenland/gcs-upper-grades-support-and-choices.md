@@ -146,6 +146,13 @@ This file covers Greenland Central School (GCS, kindergarten to grade 8) from gr
    - review_by: 2027-11-21
    - place: district Greenland
    - note: **Derived** by counting the people listed under each role title on the page. The 88 include 8 SAU 50 central office staff (superintendent, assistant superintendent, business administrator, directors and others), leaving 80 school-based staff. Role titles are the page's own. NH DOE's staff counts are in the site's data. Raw: raw/middle/gcs-staff.html; raw/middle/gcs-staff-role-counts-2026-11-21.csv
+14. On December 14, 2026 the Greenland School Board accepted, 3–0, the retirement of Greenland Central School's middle school science teacher and said the position will be posted and refilled.
+   - citation: Greenland School Board, draft minutes, December 14, 2026 (Personnel)
+   - source: https://drive.google.com/file/d/1vQkO_PPjc3bOsDnV06uLRPLzoDFSGBA-/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Greenland
+   - note: Read by text recognition: "the board begrudgingly accepted the retirement of Mr. Richard Bzdafka, Greenland's long-serving middle school science teacher." "the position will be posted and refilled." The minutes give no retirement date. Raw: raw/update-2026-12/gsb-minutes-2026-12-14-draft-ocr.txt
 
 ## greenland_central_staff_roles_2026_27: Greenland Central School Staff by Role, From the School's Staff Page, November 2026 (derived)
 

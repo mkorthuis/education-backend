@@ -161,13 +161,13 @@ Part of the Mason research (town/Mason). Gathered December 5, 2026.
    - review_by: 2027-12-05
    - place: district Mason
    - note: Text: "Adequacy Aid - $474,000.00."; "HB 1300 - signed into law -"; "the question of whether Mason will have a tax cap on the November ballot. Unfortunately the calculations are not well understood and will actually be an added burden."; "although Mason School District's increase of last years' budget was minimal, it would not have been allowed and would have been approximately $160,000.00 over what the cap would be if approved by town voters." In November 2026 Mason voted 412 to 330 (55.5% yes, unofficial), short of the 60% needed, so no cap applies (site data: district_question_two; rules in library budget-hb-1300-school-tax-cap and budget-question-2-2026-results). The site's adequacy aid data show FY2027 adequacy grant $474,407. Minutes approved October 19, 2026. Raw: raw/money/minutes-2026-09-21.txt
-3. Mason's tax rate for 2025 is $25.05 per $1,000 of assessed value, of which the local school share is $12.89, on town valuation of $221,212,295, according to the DRA tax rate breakdown the district prints in its annual report.
-   - citation: NH DRA, Tax Rate Breakdown, Mason, tax year 2025 (11/19/2025), printed in the Mason School District Annual Report for the year ending June 30, 2025, p. 36
-   - source: https://4.files.edl.io/5200/04/08/26/035253-bc7775b9-b9b5-4952-b6db-04cd12b723bf.pdf
-   - as_of: 2026-12-05
-   - review_by: 2027-12-05
+3. Mason's 2026 tax rate is $15.83 per $1,000 of assessed value, with the local school share $8.45, after a revaluation raised taxable value to $376,019,390; the 2025 rate was $25.05, of which $12.89 was local school, on a valuation of $221,212,295.
+   - citation: Monadnock Ledger-Transcript, December 23, 2026; DRA tax rate breakdown in the district's annual report
+   - source: https://ledgertranscript.com/2026/12/23/mason-tax-rate-drops/
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Mason
-   - note: Transcribed from image: "Municipal tax effort $2,007,040 on valuation $221,212,295, rate $9.07"; "Local Education $2,850,919 on $221,212,295, $12.89; State Education $341,707 on $215,975,995, $1.58; Total $5,533,095, $25.05". These match the site's tax rate data (library: don't restate). The valuation is the divisor used for the **derived** effect in fact 4. Raw: raw/money/annual-report-fy2025.txt
+   - note: "total tax rate at $15.83 per $1,000"; "The local education rate is $8.45, down from last year’s $12.89." The 2025 valuation is from the district annual report: https://4.files.edl.io/cbf7/08/21/26/162547-f9bb22b3-a120-4b6f-a964-0c84dbb9dae3.pdf; the article gives a 2025 value without utilities. Raw: raw/update-2026-12/lt-mason-rate.txt
 4. If Mason's $80,000 withdrawal from the tuition reserve lowers the amount to be taxed dollar for dollar, it equals about $0.36 per $1,000 of assessed value (derived from the town's 2025 valuation of $221,212,295), but the district has not published its tax effect, and the 2026-27 budget form shows no transfer from capital reserves.
    - citation: Mason School District, Public Budget Hearing minutes, January 12, 2026; 2026 MS-26 (line 5251); NH DRA Tax Rate Breakdown, Mason, 2025
    - source: https://media.edlio.net/ae14b3c3/1f7ea193/5de071cd/b9ccf1398aba4dbc918f07b025d81796?_=011226_MSB_Minutes.pdf
@@ -224,13 +224,13 @@ Part of the Mason research (town/Mason). Gathered December 5, 2026.
    - review_by: 2027-12-05
    - place: district Mason
    - note: **Derived**: $1,426,104 ÷ $4,224,351 = 33.8%; $1,292,402 ÷ $3,936,023 = 32.8%; $1,030,540 ÷ $3,604,219 = 28.6%; ($1,426,104 + $189,077) ÷ $4,224,351 = 38.2%. The transportation line is for all Mason bus service and isn't split by school. Property tax pays the budget net of state aid and other revenue (district-tax-and-state-aid 1), and the district doesn't split the tax bill by line, so this is a share of the budget, not of the tax bill. Raw: raw/money/budget-2026-27-posted.txt
-7. Milford asked in September 2026 to start negotiating a new tuition agreement with Mason, and Mason's superintendent said she would "get more concrete thoughts and numbers from Wilton so Mason can negotiate in good faith with Milford"; Milford's board goal is a new agreement with predictability about enrollment and tuition rates "reflective of actual costs per pupil".
-   - citation: Mason School District, Regular Scheduled Meeting minutes, September 21, 2026, New Business (Milford contract timeline); Milford School Board minutes, September 8, 2026, goal 4
-   - source: https://drive.google.com/file/d/1s7HeNabzVjpdLygBSgXxilqBbzWkVTDU/view
-   - as_of: 2026-12-05
-   - review_by: 2027-12-05
+7. Milford asked in September 2026 to start negotiating a new tuition agreement with Mason, and by November 16 Mason's administrators had met Milford's superintendent, discussing a shorter term, replacing the 4% yearly increase with one closer to the cost of living and dropping the required share of students who attend Milford; the Milford superintendent also said Milford is discussing moving 5th grade to its middle school to save money, which would affect Mason students.
+   - citation: Mason School District minutes, November 16, 2026 (approved December 14); September 21, 2026 minutes
+   - source: https://drive.google.com/file/d/1A_9qABqR4YeMTuBnbSuXaBa6O9KKTC2y/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Mason
-   - note: Mason text: "Milford contract timeline - Milford would like to start contract negotiations. Superintendent Kivela will get more concrete thoughts and numbers from Wilton so Mason can negotiate in good faith with Milford." Milford goal: "Successfully negotiate a new tuition agreement with the Mason School District (SAU89) for students in grades 6-12, with the goal of having predictability for the number of students who will be enrolled in the Milford School District and setting tuition rates reflective of actual costs per pupil over the term of the contract." (Milford's file: district-tuition-contracts 5). No term, rate or length of a new agreement was found. Raw: raw/money/minutes-2026-09-21.txt
+   - note: "remove 4% annual increase with something closer to cost of"; "Milford is discussing moving 5th grade to"; "this would directly impact Mason students" Raw: raw/update-2026-12/mason-minutes-2026-11-16.txt
 8. At its October 19, 2026 meeting Mason's School Board heard that the superintendent had met Wilton-Lyndeborough representatives, who said Wilton can take any number of Mason students with no minimum and a tuition rate around $15,000 with no increase for several years, and that her meeting with Milford had been cancelled and rescheduled for the 27th; the board's November 16 agenda lists a Milford contract update as unfinished business.
    - citation: Mason School District, Regular Scheduled Meeting minutes, October 19, 2026 (Milford / Wilton update); School Board agenda, November 16, 2026
    - source: https://www.sau89.nh.gov/apps/pages/index.jsp?uREC_ID=4462512&type=d&pREC_ID=2731826
@@ -413,13 +413,13 @@ Part of the Mason research (town/Mason). Gathered December 5, 2026.
    - review_by: 2027-12-05
    - place: sau 89
    - note: Ledger: "Doing so meant it was no longer partnered with Greenville and New Ipswich in the Mascenic district, or SAU 63 in Wilton and Lyndeborough, which used to share superintendent services with Mascenic." Wilton's file: the Wilton-Lyndeborough Cooperative is the only district in SAU 63 and its central office budget is $1,250,531 for 2026-27 (money-and-governance.md, district-budget-and-cost 11 and the summary); New Ipswich's file: Mascenic is the only district in SAU 87 (money-and-governance.md, district-sau-governance 1). What Mason would pay depends on the SAU's budget and a cost split (library budget-sau-budget-vote 1: half by average membership, half by equalized valuation), and state law offers a $200-per-pupil merger grant for two years to SAUs that merge under one superintendent by July 1, 2030 (library gov-sau-forming-and-withdrawing 6). Starting with the 2027 vote, a one-district SAU's budget goes on its own warrant article (library budget-sau-budget-vote 2–3; Milford's file district-sau-governance 1). Raw: raw/money/ledger-2024-02-26-withdrawal.txt
-4. On October 19, 2026 Mason's School Board voted 5-0 to move its December regular meeting from December 21 to December 14 and add an SAU budget hearing that night, a hearing the motion tied to HB1300 passing, and its November 16 agenda lists "HB 564 - SAU Budget" as new business and the December 14 meeting and SAU budget hearing at 6:30 p.m.
-   - citation: Mason School District, Regular Scheduled Meeting minutes, October 19, 2026 (New Business); School Board agenda, November 16, 2026
-   - source: https://www.sau89.nh.gov/apps/pages/index.jsp?uREC_ID=4462512&type=d&pREC_ID=2731826
-   - as_of: 2026-12-05
-   - review_by: 2027-03-05
+4. Mason's School Board set its first separate SAU budget hearing for December 14, 2026 at 6:30 p.m., before its regular meeting, which it had moved from December 21, and the agenda for that night also listed the draft 2027-28 district budget and warrant articles; minutes of the hearing were not posted by December 30.
+   - citation: Mason School District agenda, December 14, 2026; minutes, November 16, 2026
+   - source: https://drive.google.com/file/d/1N-eInwOv6GQ6JcBAzIV_LO96NkEcIk3X/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Mason
-   - note: Minutes (transcribed from the page image): "Motion by Logan Woods to approve changing the regular scheduled board meeting to December 14 from December 21 and adding a SAU budget hearing on the same date December 14 if HB1300 passes"; "Set date for a SAU budget hearing if HB1300 passes." Agenda: "HB 564 - SAU Budget". HB1300 was the tax cap question; HB 564 is the law that makes every SAU show its budget as a separate article (Lyndeborough `money-and-governance.md` district-budget-and-cost 6 explains it for Wilton-Lyndeborough). The minutes do not give Mason's SAU budget amount, and the November 16 minutes that would show what the board decided are not posted. Read in Chrome on December 5, 2026. Raw: raw/browser/sau89-board-minutes-2026-10-19.txt; raw/browser/sau89-board-agenda-2026-11-16.txt
+   - note: "Monday, December 14th, 2026 @ 6:30 p.m."; "SAU Budget"; "Draft 2027-2028 District Budget" Raw: raw/update-2026-12/mason-agenda-2026-12-14.txt, raw/update-2026-12/mason-minutes-2026-11-16.txt
 
 ## district-board-and-public-input: School Board Meetings and Public Input
 
@@ -434,13 +434,13 @@ Part of the Mason research (town/Mason). Gathered December 5, 2026.
    - review_by: 2027-12-05
    - place: district Mason
    - note: Page: "Effective 3/17/2026"; "James Judge (Chairman)" "Term expires: 2027"; "Colin Robinson (Vice Chairman)" "Term expires: 2028"; "Courtney Landry (Member)" "Term expires: 2028"; "Jason Iannuzzo (Member)" "Term expires: 2029"; "Logan Woods (Member)" "Term expires: 2029". The page also lists each member's email address (not saved here). The September 21, 2026 minutes list "Chairperson Mike Judge", "Vice Chairperson: Colin Robinson". Before March 2026, Robinson was chair and Leak vice chair (annual report). Board members are elected by Mason voters for three-year terms. Raw: raw/money/board-members.txt (addresses and emails removed); raw/money/ledger-2026-03-11.txt; raw/money/minutes-2026-09-21.txt
-2. The Mason School Board meets Mondays at 6:30 p.m. in the Mason Elementary multi-purpose room, with these dates left on the posted 2026-27 schedule: December 21, 2026; a public budget hearing on January 11, 2027; the deliberative session on Saturday, February 6, 2027; February 15; an organizational meeting on March 15; April 19; May 17; and June 21, with agendas and minutes posted on the SAU 89 School Board page.
-   - citation: Mason School District, SAU 89 School Board "Schedule, Agenda, & Minutes (Current Year)" page; Policy BEA, Regular Board Meetings; School Board minutes, September 21, 2026
-   - source: https://www.sau89.nh.gov/apps/pages/index.jsp?uREC_ID=4462512&type=d&pREC_ID=2731826
-   - as_of: 2026-12-05
-   - review_by: 2027-12-05
+2. The Mason School Board meets Mondays at 6:30 p.m. in the Mason Elementary multi-purpose room; its December 2026 meeting moved to December 14, and the dates ahead are a public budget hearing on January 11, 2027, the deliberative session on Saturday, February 6, February 15, an organizational meeting on March 15, April 19, May 17 and June 21.
+   - citation: Mason School District agenda, December 14, 2026; SAU 89 School Board page
+   - source: https://drive.google.com/file/d/1N-eInwOv6GQ6JcBAzIV_LO96NkEcIk3X/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Mason
-   - note: Page: "All meetings are on Mondays and begin at 6:30 pm unless noted otherwise."; dates: "August 24th, 2026 ... December 21st, 2026 January 11th, 2027 - Public Hearing February 6th, 2027 - Deliberative Session February 15th, 2027 March 15th, 2027 - Organizational Meeting April 19th, 2027 May 17th, 2027 June 21st, 2027". Minutes: meetings "at 1830h at Mason Elementary School Multi-purpose Room"; February 6, 2027 is a Saturday (the 2026 session was at 9:00 a.m.; the 2027 start time wasn't posted). Policy BEA says meetings are the third Monday unless the board decides otherwise and are open to the public. The Public Notices page says "Coming soon!". Raw: raw/money/meetings-current.txt; raw/money/policy-BEA.txt; raw/money/minutes-2026-09-21.txt
+   - note: "Next Public Meeting/School Board Meeting January 11th, 2027". Schedule: https://www.sau89.nh.gov/apps/pages/index.jsp?uREC_ID=4462512&type=d&pREC_ID=2731826 Raw: raw/update-2026-12/mason-agenda-2026-12-14.txt
 3. Under Mason's policy BEDH the board hears public comment for at most 30 minutes at the start of each regular meeting, three minutes per speaker, only on items on the current agenda (or matters discussed under New Business at the last meeting), and a request to put a matter on an agenda goes to the superintendent at least 14 days before the next meeting, which is how a family could raise bus routes.
    - citation: Mason School District, Policy BEDH, Public Comment and Participation at Board Meetings (revised September 19, 2022)
    - source: https://4.files.edl.io/8b54/03/02/26/172719-ed6ce204-674e-4f37-9854-485ebe8d4614.pdf

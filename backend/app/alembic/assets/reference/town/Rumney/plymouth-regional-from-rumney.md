@@ -242,12 +242,12 @@ Questions answered wholly by earlier files: 3 (P11.2, P19.2, P20.1).
 - question_type: help
 - description: Where New Hampshire students and families can get free help with the FAFSA and find scholarships for college, trade school and training programs, including automotive and trades awards (added from the Greenville research)
 
-1. The New Hampshire Charitable Foundation's two-year (associate degree) awards range from $100 to $3,500 depending on financial need, give preference to students entering high-demand professions including clinical health care, and take applications through December 11, 2026, while its four-year awards range from $250 to $7,500 with an April 10, 2026 deadline for students under 24 enrolling in a four-year program, and the page names no nursing-specific scholarship.
-   - citation: New Hampshire Charitable Foundation, Apply for a scholarship page
+1. The New Hampshire Charitable Foundation's two-year (associate degree) awards range from $100 to $3,500 depending on financial need, give preference to past recipients and students entering high-demand professions including clinical health care, and take applications through December 10, 2027, while its four-year awards range from $250 to $7,500 with an April 16, 2027 deadline for students under 24, and the page names no nursing-specific scholarship.
+   - citation: New Hampshire Charitable Foundation, "Apply for a scholarship"
    - source: https://www.nhcf.org/how-can-we-help-you/apply-for-a-scholarship/
-   - as_of: 2026-12-05
-   - review_by: 2027-12-05
-   - note: Text: "Preference is given to students who have previously received funding and successfully completed prior educational work or for students entering high-demand professions, including but not limited to science, technology, engineering and mathematics (STEM) fields: computer science, advanced manufacturing, clinical health care, engineering, engineering technology, graphic design (CAD), etc."; "Awards will range from $100 to $3,500 depending on financial need."; "Each year, approximately $3 million is disbursed with each award ranging from $250 to $7,500."; "Friday, April 10, 2026, at 5:00 pm ET". Two-year applicants "should also apply for scholarship aid through the Community College System's award portal." The dates are for the 2026 cycle; next year's weren't posted. The Foundation's Medallion Fund for certificates covers "licensed nursing assistant" courses (Greenville's financial-aid-and-scholarships-nh 2). The page lists no Grafton County or Plymouth-area fund. PRHS's counseling page links the Foundation's list "nhcf-scholarships-available-2026-2027.pdf", which wasn't retrievable. Raw: raw/high/nhcf-apply-for-a-scholarship.txt; raw/high/prhs-guidance-scholarships.txt
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - note: Page: "Two-year or associate degree program Deadline: Open enrollment through Friday, December 10, 2027"; "Awards will range from $100 to $3,500"; "Friday, April 16, 2027, at 5:00 pm ET"; "each award ranging from $250 to $7,500". Raw: raw/update-2026-12/nhcf-apply-for-a-scholarship.txt
 
 ## rumney_prhs_morning_bus_ride_minutes_2026_27: Morning Ride Minutes on the Rumney Buses to Plymouth Regional High, 2026-27
 

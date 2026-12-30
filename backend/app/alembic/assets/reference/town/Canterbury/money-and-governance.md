@@ -153,13 +153,13 @@ Part of the Canterbury research (town/Canterbury). Gathered November 29, 2026.
    - review_by: 2027-11-29
    - place: district Shaker Regional
    - note: **Derived**: 15.69 − 15.06 = 0.63. Slide 13 text: "Proposed Budget 11.08 12.28 14.28 15.06 ... % Increase 10.83% 5.45% ... Default Budget 11.08 12.82 14.28 15.69 ... % Increase 15.70% 9.86%" (columns: Belmont current and estimated, Canterbury current and estimated). These are the district's estimates on 2025 values; the proposal was later raised $115,000 by amendments, and the final rate is set by the NH Department of Revenue Administration (see district-tax-and-state-aid facts). Raw: raw/money/public-hearing-ppt-2026.pdf/.txt
-13. For 2027-28 the board's first look on October 13, 2026 put the default budget at $30,245,466, and on November 10 the business administrator estimated that with Question 2's tax cap in effect the district would need to cut $728,812 from the default budget or $1,144,613 from the proposed budget, with the board still choosing where; the proposed 2027-28 budget and the default budget were not posted by November 29, 2026.
-   - citation: Shaker Regional School Board, Public Meeting Minutes, October 13, 2026 (final) and November 10, 2026 (draft), Budget Development
-   - source: https://www.sau80.org/common/pages/GetFile.ashx?key=3BRTAnDp
-   - as_of: 2026-11-29
-   - review_by: 2027-11-29
+13. For 2027-28, Shaker Regional's business administrator estimated on November 10, 2026 that the tax cap would require cutting $1,144,613 from the proposed budget; on November 17 the revised proposed budget stood 2.45% above the current one, against 0.89% for the tax-cap budget, and on December 1 the School Board voted further cuts, including the athletic trainer and one school bus.
+   - citation: Shaker Regional School Board minutes, November 10 (draft), November 17 and December 1, 2026 (final)
+   - source: https://www.sau80.org/common/pages/GetFile.ashx?key=TolTAuJ0
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Shaker Regional
-   - note: Text (Oct 13): "Default Budget of $30,245,466". Text (Nov 10, draft): "a potential required cut of $1,144,613 from the Proposed Budget, and a cut of $728,812 from the Default Budget". The same two figures are in town/Belmont/money-and-governance.md, district-budget-and-cost facts 9 and 10; the draft minutes may change when approved. Raw: raw/money/sb-minutes-2026-10-13.pdf/.txt; raw/money/sb-minutes-2026-11-10-draft.pdf/.txt
+   - note: November 10 (https://www.sau80.org/common/pages/GetFile.ashx?key=MUZTAp27): "a potential required cut of $1,144,613 from the Proposed Budget". November 17: "an increase of 2.45%" ... "Tax Levy Cap Budget was at an increase of 0.89%". December 1: "eliminate the Athletic Trainer position"; "to eliminate one First Student bus". Raw: raw/update-2026-12/shaker-board-minutes-2026-11-17.txt; raw/update-2026-12/shaker-board-minutes-2026-12-01.txt
 14. Shaker Regional's special education tuition line, which pays for students placed outside the district, was budgeted at $617,302 for 2024-25 but spent $302,347, and was budgeted at $285,450 for 2025-26 and requested at $281,000 for 2026-27; the district's whole special education function spent $3,326,686 in 2024-25 against $4,488,487 budgeted, largely because positions went unfilled.
    - citation: Shaker Regional School District, 2026-2027 Deliberative Session Book, PDF page 14, function 1210 ("560 Tuition")
    - source: https://www.sau80.org/common/pages/GetFile.ashx?key=7N5LAlgj
@@ -600,13 +600,13 @@ Part of the Canterbury research (town/Canterbury). Gathered November 29, 2026.
    - review_by: 2027-11-29
    - place: district Shaker Regional
    - note: Sheet (house numbers removed): "Canterbury 10 Belmont High School/Belmont Middle School Return/ Canterbury Elementary: 2:03 Check In 2:05 Leave Base ... 2:10 Belmont High School ... 2:30 Belmont Middle School ... 3:10 Canterbury Elementary ... 4:20 Base"; Canterbury 9 ends "3:55 Belmont Elementary School* ... 4:00 Base"; Canterbury 11 "3:12 Canterbury Elementary ... 4:22 Base". Transportation page: "First Student Inc. is our current transportation provider. Their branch office is in Belmont". The sheet is linked from the district's home page; it lists times, not driver counts, and does not say whether routes are combined because drivers are scarce. No district document found describes a bus driver shortage. The sheet lists home stops by house number; those are not repeated here and the saved copy has them removed. Raw: raw/money/canterbury-double-up-routes-2026-27-cleaned.txt
-2. Shaker Regional's bus contract cost more in each of the last two budgets: First Student's contract added $79,337 to the 2026-27 budget, and the first look at 2027-28 shows another $103,299; on November 3, 2026 a board member asked whether eliminating one bus serving Canterbury and one serving Belmont would save much, and on November 10 the superintendent said First Student was reviewing the possibility of dropping one bus run in each town.
-   - citation: Shaker Regional School District, 2026-2027 Deliberative Session Book, PDF pages 6 and 25; Shaker Regional School Board, Public Meeting Minutes, October 13, November 3 and November 10, 2026
-   - source: https://www.sau80.org/common/pages/GetFile.ashx?key=3BRTAnDp
-   - as_of: 2026-11-29
-   - review_by: 2027-11-29
+2. Shaker Regional's First Student contract added $79,337 to the 2026-27 budget and $103,299 in the first look at 2027-28, and on December 1, 2026 the School Board voted 4-2 to eliminate one First Student bus, leaving the superintendent to weigh whether it comes from Canterbury or Belmont.
+   - citation: Shaker Regional School District, 2026-2027 Deliberative Session Book; School Board minutes, October 13 and December 1, 2026
+   - source: https://www.sau80.org/common/pages/GetFile.ashx?key=UIlTAvx0
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Shaker Regional
-   - note: Book: "Transportation, under the contract with First Student, adds $79,337"; transportation function: "TOTAL 2720 FUNCTION 1,338,849 1,211,078.26 1,418,280 1,502,280 84,000". Oct 13: "Increase of $103,299 for Transportation based on the contract with First Student". Nov 3: "asked if there would be much of a savings to eliminate one bus used to service Canterbury students and one bus for Belmont students. Superintendent Tursi stated he was not certain what that savings might be." Nov 10 (draft): "Mr. Tursi stated First Student is reviewing, and he should have that information for the next meeting." No answer was posted by November 29, 2026. Raw: raw/money/sb-minutes-2026-10-13.pdf/.txt; raw/money/sb-minutes-2026-11-03.pdf/.txt; raw/money/sb-minutes-2026-11-10-draft.pdf/.txt; raw/money/deliberative-session-book-2627.txt (PDF pages 6 and 25)
+   - note: December 1: "to eliminate one First Student bus"; "rather request the Superintendent to evaluate what is best for the district." 2026-27 book: "Transportation, under the contract with First Student, adds $79,337". October 13 (https://www.sau80.org/common/pages/GetFile.ashx?key=3BRTAnDp): "Increase of $103,299 for Transportation based on the contract with First Student". Raw: raw/update-2026-12/shaker-board-minutes-2026-12-01.txt; raw/money/
 
 ## shaker_canterbury_cost_share: Canterbury's Share of Shaker Regional's Costs, 2025-26 and 2026-27
 

@@ -247,20 +247,20 @@ Part of the Northumberland research (town/Northumberland). Gathered November 29,
    - review_by: 2027-11-29
    - place: sau 58
    - note: Minutes: "She stressed the SAU is not growing, it is reorganizing." and "the budget as she presented it is set at $830,00.00" (as printed) and "the salary was $80,000, which is part of the budget and then 3% more based on competitive grants brought in." Residents' remarks are summarized in the minutes and are not repeated by name here. Raw: raw/money/sau58-minutes/sau58-joint-board-minutes-2025-11-18.txt
-7. Under the state law that took effect August 18, 2026, SAU 58's 2027-28 budget will go to voters in each of the three districts as a separate warrant article at the March 2027 meetings, with the districts' votes added together; the SAU board's calendar lists its budget hearing for December 10, 2026 at Groveton High School.
-   - citation: SAU 58 website calendar, "SAU #58 School Board Meeting - Budget Hearing - Groveton High School" (December 10, 2026); RSA 194-C:9, IV as summarized in the library's `budget-sau-budget-vote` 2
-   - source: https://www.sau58.org/events
-   - as_of: 2026-11-29
-   - review_by: 2027-08-15
+7. For the March 2027 meetings, SAU 58 set out a 2027-28 budget of $738,000, $131,000 (15.1%) below the year before, as its December 10, 2026 hearing document; with $250,000 of fund balance, $488,000 would be assessed, $301,256 of it to Northumberland, and each district's voters will get it as a separate warrant article with the votes added together.
+   - citation: SAU 58 2027-2028 budget hearing assessment and summary spreadsheets, December 10, 2026; RSA 194-C:9, IV (library budget-sau-budget-vote 2)
+   - source: https://drive.google.com/file/d/1eYL4ceDMKdKYfoYiJed0WMqr5NX7gueQ/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: sau 58
-   - note: The calendar entry reads "SAU #58 School Board Meeting - Budget Hearing - Groveton High School" with the time 5:30 PM on 2026-12-10. The library says that under RSA 194-C:9, IV as amended effective August 18, 2026, the SAU budget goes to voters in each member district as a separate warrant article that cannot be amended, and that if it fails, last year's budget adjusted for continuing contracts takes effect (`budget-sau-budget-vote` 2-3). That the March 2027 warrants will carry the article is inferred from the law; the 2027 warrants were not posted when checked. Raw: raw/money/sau58-docs/sau58-calendar-board-meetings-2025-2027.txt
-8. Counting the three towns' unofficial Question 2 votes together, 71.6% voted yes (822 yes, 326 no), above the 60% needed for the SAU spending cap, which would limit SAU 58's central office budget to 6% of the three districts' total appropriations beginning with the FY2028 budget; the SAU's 2025-26 budget of $822,437 was 6.80% of those districts' $12,090,254 proposed budgets, so it was above 6% on that rough measure (derived).
-   - citation: NH Education Facts database, town_question_two (Northumberland, Stark, Stratford, 2026, unofficial); RSA 32:5-i as summarized in the library's `budget-hb-1300-school-tax-cap` 4, 7, 11; the three Comparative Budget Summaries, 2025-2026
-   - source: https://nhfacts.com
-   - as_of: 2026-11-29
-   - review_by: 2027-08-15
+   - note: Spreadsheet: "TOTAL EXPENSES | 738000"; "MINUS ESTIMATED REVENUES | -250000"; "PROPOSED BUDGET LESS REVENUE | 488000"; "Northumberland | ... | 301255.6751". Percent change derived from the summary row "735296 | 843458 | 869000 | 738000 | -131000 | -0.1507479862". This is the proposal for the hearing; no December 10 minutes were posted on December 30. Raw: raw/update-2026-12/sau58-budget-hearing-assessment-2026-12-10.txt; raw/update-2026-12/sau58-budget-summary-2026-12-10.txt
+8. The three towns' unofficial Question 2 votes together were 71.6% yes (822 to 326), above the 60% needed to cap SAU 58's central office budget at 6% of the districts' appropriations from FY2028; in December 2026 the SAU's director put the proposed 2027-28 budget at the 6% level with its vacant positions as funded.
+   - citation: NH Education Facts database, town_question_two; SAU 58 Joint Board minutes (draft), November 9, 2026
+   - source: https://drive.google.com/file/d/1AEym_Jo00KfE-V7nnHgxS80WVhwxc_51/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: sau 58
-   - note: Votes (unofficial): Northumberland 488 yes, 191 no; Stark 166 and 66; Stratford 168 and 69. Derived: 822 / (822 + 326) = 71.6%. The three districts' proposed 2025-26 grand totals are $7,751,896, $1,472,902 and $2,865,456 (sum $12,090,254); $822,437 / $12,090,254 = 6.80%; 6% would be $725,415. The law's cap covers superintendent and assistant superintendent services, business administration, human resources, finance, payroll, purchasing, district-level IT administration, legal services, public relations and similar central costs and uses figures the Department of Revenue Administration certifies, so this is not a finding that the SAU is over the cap. The SAU has published no cap calculation. Raw: raw/money/site-data/derived-calculations-2026-11-29.txt
+   - note: Draft minutes, November 9: "She clarified that right now with what is funded is right at the 6%." Votes (unofficial): Northumberland 488 yes, 191 no; Stark 166 and 66; Stratford 168 and 69; derived 822 / 1,148 = 71.6%. On a rough measure the 2025-26 SAU budget of $822,437 was 6.80% of the three districts' proposed budgets (derived; not a finding under the law). Raw: raw/update-2026-12/sau58-board-2026-11-09-draft.txt; raw/money/site-data/derived-calculations-2026-11-29.txt
 9. The three school boards each meet monthly on their own evenings (Northumberland usually the second Tuesday at 5:30 p.m. at Groveton High School), and the joint SAU board meets a few times a year, rotating among the three schools: in 2025-26 on October 8 (Stratford), December 9 (Groveton High School, budget hearing), January 22 (Stratford) and April 7 (Stark Village School, organization); the Northumberland board elects its own chair and vice chair each April.
    - citation: SAU 58 website calendar (Events), July 2025 to July 2027; SAU 58 Joint Board minutes, 2025-26
    - source: https://www.sau58.org/events

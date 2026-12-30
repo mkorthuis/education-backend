@@ -325,6 +325,13 @@ Part of the Alstead research (town/Alstead). Gathered November 29, 2026.
    - review_by: 2027-11-29
    - place: district Fall Mountain Regional
    - note: Text: "Any structural change must include consolidation to achieve cost savings."; "The committee acknowledged the process may take up to 18 months and does not need to produce a warrant article for the next March vote." Walpole `money-and-governance.md` district-consolidation-history facts 16–17 cover this; Charlestown's district-consolidation-history fact 13 gives the two-thirds vote any change to the Articles needs. No new Walpole or Langdon withdrawal article for March 2027 was found by November 29, 2026; since October 8, 2026 a withdrawal needs a 3/5 vote only in the withdrawing town (library gov-cooperative-withdrawal fact 3). Raw: raw/money/crc/crc-minutes-2026-10-05.txt
+9. Fall Mountain Regional scheduled two community forums to discuss the Sarah Porter School in Langdon, whose students the administration had proposed moving to Alstead Primary in March 2026: one on December 17, 2026 and one on Thursday, January 7, 2027 at 6:00 p.m. in the Langdon Town Office voting room, 122 NH Route 12A; the district's notice names no proposal or decision.
+   - citation: Fall Mountain Regional School District, News, "Sarah Porter Community Forums Scheduled", December 14, 2026
+   - source: https://www.sau60.org/article/3663425
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Fall Mountain Regional
+   - note: Flyer (image, transcribed): "Please join us to discuss the Sarah Porter School. Thursday, December 17, 2026 Thursday, January 7, 2027 Baker Building/Langdon Town Office Voting Room". No account of the December 17 forum was found by December 30. The March 2026 proposal, which the board tabled, is fact 6; the review committee's views are fact 7. Read in Chrome: the site shows automated requests a bot check. Raw: raw/update-2026-12/fmrsd-sarah-porter-forums-2026-12-14.txt
 
 ## district-facilities-and-capital: School Buildings, Repairs and Capital Funds
 
@@ -500,13 +507,13 @@ Part of the Alstead research (town/Alstead). Gathered November 29, 2026.
    - review_by: 2027-11-29
    - place: district Fall Mountain Regional
    - note: Posting: "This is a stipend position"; "Stipend Salary Position ($1890 for 26-27)"; "Qualifications: High School Diploma Demonstrated aptitude for the work to be performed"; duties include "Adherence to all guidelines and procedures of the FMRSD, NHIAA and the Athletic Program." Other postings: "Stipend Salary Position ($2835 for 26-27)" for JV Girls and JV Boys Basketball. Seven coaching postings were open on November 29, 2026. Vilas's coaches' wages line was $15,120 in the FY27 proposed budget (account 10.1400.112.100). The state's concussion and coverage rules: library `school-sports-rules` (shared topic; Alexandria `newfound-high-and-huot-from-alexandria.md`). Raw: raw/money/jobs/fmrsd-applitrack-postings-2026-11-29.txt; raw/money/budget/fy27-ver2-proposed-budget-VMS.txt
-9. In November 2026 the district had open a Vilas special education paraprofessional posting (FOCUS Program, 32.5 hours a week, 183 days a year, a Para II certificate or the ability to get one, or an associate degree or college courses preferred), evaluated under the support staff union's agreement, which is a route to working in Alstead's schools for someone who does not yet hold a teaching credential.
-   - citation: FMRSD Employment Opportunities, "Inclusionary Paraprofessional 32.5 hrs/wk (FOCUS Program)," JobID 2071
+9. As of December 30, 2026 Fall Mountain's job site listed an open Vilas special education paraprofessional posting (FOCUS Program, 32.5 hours a week, 183 days a year, a Para II certificate or the ability to get one, or an associate degree or college courses preferred), evaluated under the support staff union's agreement, which is a route to working in Alstead's schools for someone who does not yet hold a teaching credential.
+   - citation: SAU 60 online job openings, JobID 2109
    - source: https://www.applitrack.com/sau60/onlineapp/default.aspx
-   - as_of: 2026-11-29
-   - review_by: 2027-11-29
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Fall Mountain Regional
-   - note: Posting (Vilas Middle School, posted 7/28/2026, open until filled): 183 days per year; the qualifications read "Associates Degree or college courses preferred" and "Valid New Hampshire Para II certification or ability to obtain"; "Performance of this job will be evaluated in accordance with provisions of the Agreement between the FMRSD and the Fall Mountain Regional Educational Support Personnel Association." The posting pays no rate. The route from paraeducator to teacher: library educator-licensing-pathways (see Berlin `money-and-governance.md`). Raw: raw/money/jobs/fmrsd-applitrack-postings-2026-11-29.txt
+   - note: Posting: "Inclusionary Paraprofessional 32.5 hrs/wk (FOCUS Program)" and "183 days per year." Raw: raw/update-2026-12/sau60-job-2109.txt
 
 ## substitute-teacher-rules: New Hampshire Rules for Substitute Teachers
 

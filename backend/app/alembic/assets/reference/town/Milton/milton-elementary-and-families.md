@@ -176,6 +176,13 @@ This file covers Milton Elementary School (MES; preschool to grade 5, 8 School S
    - review_by: 2027-11-22
    - place: district Milton
    - note: Transcribed from image (scanned minutes, read by OCR and checked against the page image). Text: "School starts at 8:25 can drop off at 8:10, dismissal 3:05"; "please do not line up to drop off students before 8:10 AM. Afternoon dismissal begins at 3:10 PM—we kindly ask that families do not line up before this time"; "Kindergarten Drop-Off Instructions ... An adult will be present to greet each Kindergarten student and open the car door upon arrival. For safety reasons, students should remain in the vehicle until an adult opens the door. To ensure smooth traffic flow, please do not exit the vehicle and keep the line moving at all times." The flyer also said students not in class by 8:40 were tardy; the 2026-27 handbook uses 8:35 (fact 2). Whether these kindergarten drop-off steps continue in 2026-27 isn't stated. Raw: raw/elementary/minutes/board-minutes-2025-08-27.pdf; raw/elementary/minutes/board-minutes-2025-08-27.ocr.txt
+12. Milton schools were closed December 21, 22 and 23, 2026, days the board added as staff furlough days to save money, and were to reopen on Monday, January 4, 2027.
+   - citation: Milton School District, post by the school board chair and superintendent, December 3, 2026
+   - source: https://www.sau64.org/live-feed
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Milton
+   - note: "school will be closed from the afternoon of December 18th and reopen on Monday, January 4th 2027". Raw: raw/update-2026-12/district-live-feed-2026-12.txt
 
 ## kindergarten-day-length: Kindergarten Day Length by District
 

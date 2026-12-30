@@ -336,7 +336,7 @@ None of the 16 questions was answered wholly by earlier files; P8.3, P14.3 and P
    - review_by: 2027-11-22
    - place: town New Durham
    - note: Recount: "Article II ... New Durham 141 208 ... TOTAL 1525 1534". **Derived:** 1,525 − 141 = 1,384 and 1,534 − 208 = 1,326. This counts outcomes only; it doesn't show how voters would have acted if the district's towns or their turnout had been different. Because the budget failed, the 2025-26 default budget ($852,889 lower) applied; in 2026 the default was $236,502 higher than the proposed budget (Wolfeboro file, district-budget-and-cost 1–3), so a "no" vote then would not have cut spending. At the 2025 deliberative session a New Durham resident moved to cut the budget by about $427,000 and lost (Wolfeboro file, district-board-and-public-input 6). Raw: raw/money/gwrsd/article2-recount-2025.pdf, new-durham-ballot-votes-transcribed.txt
-5. New Durham residents vote on Governor Wentworth's warrant at New Durham School from 7:00 a.m. to 7:00 p.m. on town meeting day, the board's preliminary adoption of the 2027-28 budget is set for December 7, 2026 at 6:00 p.m. at New Durham School, and the deliberative session is January 30, 2027 at the Kingswood Arts Center.
+5. New Durham residents vote on Governor Wentworth's warrant at New Durham School from 7:00 a.m. to 7:00 p.m. on town meeting day, the board's preliminary adoption of the 2027-28 budget was set for December 7, 2026 at 6:00 p.m. at New Durham School, and the deliberative session is January 30, 2027 at the Kingswood Arts Center.
    - citation: GWRSD Warrant 2026 (FY2027), Second Session of Annual Meeting; GWRSD 2026-2027 Meeting Schedule
    - source: https://gwrsd.sau49nh.gov/school-board/meeting-schedule
    - as_of: 2026-11-22

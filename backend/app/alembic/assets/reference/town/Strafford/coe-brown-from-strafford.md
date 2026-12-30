@@ -167,13 +167,13 @@ This file covers high school for Strafford students at Coe-Brown Northwood Acade
    - review_by: 2027-11-22
    - place: district Strafford
    - note: Text: "Per the signed contract with Dail Transportation/STA and the 2026-28 pricing addendum, the district contracts for 7 buses total: 4 run Elementary-only routes, and 3 run combined Elementary-and-CBNA routes"; "2027-28 contract rates (per bus, per day, both AM and PM combined): Elementary only: $448.77 Elementary + CBNA: $539.97 Difference: $91.20/day per bus." The July 9, 2026 Transportation Committee minutes note that "the same buses and drivers cover both the CBNA and Strafford runs," which keeps afternoon timing tight. Raw: raw/high/cbna-transp-options.txt; raw/high/transportation-committee-minutes.txt
-4. Strafford's budget for Coe-Brown busing was $44,820 for 2025-26 (after actual spending of $41,780 in 2024-25), $46,904 for 2026-27 ("3 bus x $86.86 x 180") and $49,250 in the FY28 proposal as of November 17, 2026 ("3 bus x $91.20 x 180").
-   - citation: Strafford School District proposed operating budget FY2026-27, account 01.2721.5519.001 (2025 Annual Town Report); Proposed FY28 Budget snapshot, published November 18, 2026, account 01-000-2721-100-3-5519-1-00
-   - source: https://drive.google.com/file/d/1ic4sXcbpk0a6r6bnYzDqqRmuKdALcjk5/view
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+4. Strafford's budget for Coe-Brown busing was $44,820 for 2025-26, $46,904 for 2026-27 and $49,250 in the FY28 proposal; the administration's December 2026 version that meets the tax cap cuts the FY28 high school transportation line to $0, and its "Middle Ground" version puts back $16,416.
+   - citation: Strafford School District, School Board Budget Binder FY28, printed December 4, 2026
+   - source: https://drive.google.com/file/d/1MC9aL_dtT7WSRX6DwvNQ66Zzx1OFSvGz/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Strafford
-   - note: Town Report line: "01.2721.5519.001 High School - Transportation $42,547 $41,780 $44,820 $2,084 4.7% $46,904 STA (Dail) HS Trans. (3 bus x $86.86 x 180)" (columns FY25 adopted, FY25 actual, FY26 adopted, change, %, FY27 proposed). Snapshot: "High School - Transportation $46,904 $49,250 +$2,346 STA (Dail) HS Trans. (3 bus x $91.20 x 180)." The snapshot calls itself "a working proposal" that may change before the January 27, 2027 hearing. Special education transportation for high school and out-of-district students is a separate line ($296,996 proposed). Raw: raw/high/town-report-2025-cbna-excerpt.txt; raw/high/fy28-budget-snapshot-2026-11-18.txt (lines 785–799)
+   - note: "High School - Transportation $49,250 $0 -$49,250 $16,416" (raw/update-2026-12/fy28-binder-lines-2026-12-04.txt). The 2025-26 and 2026-27 figures are from the November 17 budget snapshot: https://drive.google.com/file/d/1ic4sXcbpk0a6r6bnYzDqqRmuKdALcjk5/view. The board had not voted on either version.
 5. In the week of August 31, 2026 the three Coe-Brown runs averaged about 59 riders a day in the morning (15.75, 19.5 and 23.75) and 48.5 in the afternoon (13.5, 17.5 and 17.5), on buses the board's minutes say hold about 68–72 students, and the Transportation Committee noted that ridership is higher during sports seasons and lower in the afternoon once seasons and clubs are under way.
    - citation: "CBNA Bus Route Consolidation — Summary for Transportation Committee," September 4, 2026, section 2 and Appendix A; Strafford School Board minutes, September 9, 2026; Transportation Committee minutes, July 9, 2026
    - source: https://drive.google.com/file/d/18EqbCIc3MXl4WmVOshj86g_dhvjn8SHY/view
@@ -195,13 +195,13 @@ This file covers high school for Strafford students at Coe-Brown Northwood Acade
    - review_by: 2027-11-22
    - place: district Strafford
    - note: Text: "Under NH RSA 189:6, the district is required to transport K-8 students, but transportation for grades 9-12 is discretionary"; "The district can increase or decrease the number of CBNA-classified buses at any time during the contract term ... two weeks' written notice to the carrier ... There is no penalty"; options: "Reduce PM by 1 bus 3 / 2 Estimate ~$45.60 ~$8,208"; "Reduce to 2 buses, both runs 2 / 2 Confirmed $91.20 $16,416"; "Reduce to 1 bus, both runs 1 / 1 Estimate ~$182.40 ~$32,832"; "Eliminate HS transportation 0 / 0 Estimate ~$273.60 ~$49,248." The sheet says the 50/50 morning/afternoon split is the district's own assumption. Minutes (September 23): "Only two scenarios had confirmed quotes: status quo and reducing to two buses for both runs." Raw: raw/high/cbna-transp-options.txt; raw/high/sb-minutes-2026-27-excerpts.txt
-8. On November 10, 2026, after the town adopted the HB 1300 tax cap, Strafford's board listed "a full school bus - both elementary and high school" and "no athletic transportation" among the reductions in its $1.2 million "what-if" scenario, and planned to present both a cap-compliant budget and an option above the cap at a preliminary budget hearing on December 2, 2026.
-   - citation: Strafford School Board minutes, November 10, 2026 (approved November 18, 2026), item I.A
-   - source: https://drive.google.com/file/d/15bsXgIaGsO39pFYcB-Ak4axHP39p2UXx/view
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+8. The plan to meet the tax cap that Strafford's administration presented on December 2, 2026 ends all high school bus transportation, including to Coe-Brown, and drops athletic transportation; the board had not voted, and members discussed asking voters to go above the cap.
+   - citation: Strafford School Board, draft minutes of the December 2, 2026 budget hearing
+   - source: https://drive.google.com/file/d/1215BwygsnQzIkdafEBc-QY664wDOU1g4/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Strafford
-   - note: Text: "Under the current $1.2 million cut scenario (we refer to as 'what-ifs'), we will reduce or remove: ... a full school bus - both elementary and high school; all padding for additional HS students who may move in; ... most field maintenance and no athletic transportation"; "The approach will include presenting both a cap-compliant scenario and a fiscally responsible option above the cap that protects students." The minutes don't say whether the bus removed would be a Coe-Brown run. The cap itself, the hearing and the other cuts are in the money file (agent 4). Raw: raw/high/sb-minutes-2026-11-10.txt
+   - note: "eliminating one of the district's seven buses and all high school bus transportation" (December 2 draft minutes, raw/update-2026-12/sb-minutes-2026-12-02-excerpt.txt); "No votes were taken." Athletic transportation: "No athletics = No athletic transportation" (raw/update-2026-12/fy28-binder-lines-2026-12-04.txt).
 9. No late, activity or sports bus from Coe-Brown to Strafford appears in Strafford's 2026-27 Coe-Brown routes, its Transportation Committee minutes, its budgets or its board minutes, which describe one morning and one afternoon run per bus (derived from what the sources leave out).
    - citation: Strafford School CBNA Bus Routes (2026-2027); Transportation Committee minutes, August 2024 to September 2026; FY27 and FY28 budgets; Strafford School Board minutes, August–November 2026
    - source: https://drive.google.com/drive/folders/144nwuSinWhA5abFJJWWNjVi7eYPAunJY

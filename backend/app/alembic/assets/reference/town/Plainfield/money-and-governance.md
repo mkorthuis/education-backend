@@ -146,20 +146,20 @@ Part of the Plainfield research (town/Plainfield). Gathered November 22, 2026.
    - review_by: 2027-11-22
    - place: district Plainfield
    - note: Minutes: "The final number of high school students was 72 at $1,354,000 which will provide a $94,000 surplus to be returned to taxpayers." Goal 4: "Continue the practice of returning to the taxpayers an amount equal to any tuition surplus created in the budget." The October 14, 2025 minutes record that the year before "The district had $389,604 to return to taxpayers". Raw: raw/money/psd-board-minutes-2026-05-26.txt; raw/money/psd-budget-goals-2027-28.txt; raw/money/psd-board-minutes-2025-10-14.txt
-12. Plainfield's teacher and support staff contracts (2024-2027) end after 2026-27: the 2023 report gave teachers raises of 5%, 3% and 3% and support staff 12%, 4% and 4%, and talks on new contracts began in fall 2026 with the goal of settling before the March 2027 district meeting.
-   - citation: Plainfield School District Annual Report 2023, Board Report, printed p. 131; Superintendent's November 2026 Board Report
-   - source: https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/2980/Psd/4a9be85c-0fdf-4420-828e-76ca2fbbfb59/2023_Plainfield_Annual_Report.pdf
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+12. Plainfield's teacher and support staff contracts (2024-2027) end after 2026-27, and the superintendent's January 2027 report says both new contracts have been settled and are to be ratified at the January board meeting; the December budget draft lists them as separate warrant articles of $100,000 (teachers) and $33,055 (support staff).
+   - citation: Plainfield/Cornish Board Report, January 2027; FY 2027-2028 Proposed Budget, December 1, 2026; Annual Report 2023
+   - source: https://drive.google.com/file/d/1faxxMACV_X_UXYhXYymJR08H2Ef1akdu/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Plainfield
-   - note: 2023 report: "The district agreed to salary increases of 5%, 3%, and 3% over the next three years." and for the support staff "Next year salaries will increase 12% or about $2 per hour. In the following two years salary increases will be 4% and 4%." The 2025 report says "We are entering the third year of a three year agreement." November 2026: "Plainfield Negotiations teams had their second meeting on October 27th" with another set for November 20 and a goal "to settle well before the district meeting". Raw: raw/money/town-report-2023-school-excerpt.txt; raw/money/town-report-2025-school-section.txt; raw/money/psd-superintendent-report-2026-11.txt
-13. Plainfield's school board adopted budget goals for 2027-28 on September 8, 2026 (a fiscally responsible budget, an open process, staffing matched to enrollment, returning tuition surplus, maintaining the building, supporting the new middle school program, grants, reserves, partnership with Cornish and "minimize budget fluctuations that change tax rates"), and as of November 22, 2026 the board's calendar had its complete expense draft for the district budget on December 8, 2026.
-   - citation: Plainfield School Board Budget Goals 2027-28; School Board minutes, September 8, 2026, item 8A, and November 17, 2026
-   - source: https://drive.google.com/file/d/1juQnNkkkVo4-1PiQdmJeZL0NBnBxQhrS/view
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+   - note: "We settled both the PEA and the PSSA contracts in Plainfield." "We will ratify both contracts at our January Board meeting." Draft: "Article Amount PEA $100,000 PSSA $33,055 COOP $55,000". Voters still decide at the March 2027 meeting. The 2023 report gave the old contracts' raises (raw/money/town-report-2023-school-excerpt.txt). Raw: raw/update-2026-12/plainfield-cornish-superintendent-report-2027-01-excerpt.txt; raw/update-2026-12/psd-fy28-budget-overview-2026-12-01-excerpt.txt
+13. Plainfield's proposed 2027-28 school budget reviewed on December 8, 2026 was $9,177,911, up $315,991 (3.57%), with 162 students projected; the board then directed the administration to cut $150,000, and the superintendent's January 2027 report says it did and the proposed tax rate went down.
+   - citation: Plainfield School Board draft minutes, December 8, 2026; Plainfield/Cornish Board Report, January 2027
+   - source: https://drive.google.com/file/d/1sPOzBWp4RC3m1IzL86nMFsqdh6-Iy6ue/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Plainfield
-   - note: Goal 10: "Strive to annually minimize budget fluctuations that change tax rates by carefully planning for short- and long-term changes." The principal's November 17 report says her functions are "a mostly level funded budget" with more for replacement furniture and curriculum and some savings in professional development and equipment. The Nov. 17 minutes list "Focus will be on the district budget" as the next topic. Dates: see district-board-and-public-input fact 2 (calendar: "December 8 Regular Meeting & Budget Discussion– Complete Expense Draft"). Raw: raw/money/psd-budget-goals-2027-28.txt; raw/money/psd-principal-report-2026-11-17.txt; raw/money/psd-board-minutes-2026-11-17-draft.txt
+   - note: Minutes: "reviewed the $9,177,911 proposed budget which is 3.57% above the FY27 budget in the amount of $315,991." "Projected enrollment for FY28 is 162 students." "A motion to direct administration to reduce expenditures by $150,000 for the FY28 School Board Budget presented this evening." "All board members voted in the affirmative." January report: "As directed, the administration did reduce the budget and the proposed tax rate has gone down." The reduced total was not posted on December 30. The budget hearing is January 26, 2027. The board's budget goals for 2027-28 were adopted September 8 (raw/money/psd-budget-goals-2027-28.txt). Raw: raw/update-2026-12/psd-board-minutes-2026-12-08-draft.txt; raw/update-2026-12/plainfield-cornish-superintendent-report-2027-01-excerpt.txt
 14. Plainfield's budget line for out-of-district special education in grades 9-12 has fallen from $667,557 (2022-23 actual) to $110,000 proposed for 2026-27, and the 2026-27 budget removed $148,000 from it.
    - citation: Plainfield School District Annual Report 2025, Expense Budget, "High School Special Education Tuition," printed p. 147
    - source: https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/2980/Psd/65267f3e-6d2d-4e7f-a3e3-6d30020a20aa/2025AnnualTownReport1384023624022426PM.pdf
@@ -202,13 +202,13 @@ Part of the Plainfield research (town/Plainfield). Gathered November 22, 2026.
    - review_by: 2027-11-22
    - place: district Plainfield
    - note: Text: "Net Local School Budget 7,416,684", "Adequate Education Grant less 727,009", "State Education Taxes less 589,820", "Approved Local School Assessment Equals $6,099,855". Net value for the local rate was $551,542,892 and for the state rate $541,388,092. The site holds the rates; this shows how the dollars were built. Raw: raw/money/town-report-2025-town-pages.txt (page 28)
-2. Plainfield's school board estimated in January 2026 that the 2026 school rates would be $11.86 local (up $0.80) and $1.02 state education (down $0.07), a total school rate of $12.88 per $1,000 against $12.14 in 2025, but the final 2026 rate set by NH DRA in fall 2026 was not found.
-   - citation: Plainfield School District Annual Report 2025, FY27 Estimated Tax Rate - School Board Recommended 1-27-26, printed p. 156
-   - source: https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/2980/Psd/65267f3e-6d2d-4e7f-a3e3-6d30020a20aa/2025AnnualTownReport1384023624022426PM.pdf
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+2. Plainfield's school board estimated in January 2026 that the 2026 school rates would be $11.86 local (up $0.80) and $1.02 state education (down $0.07), a total school rate of $12.88 per $1,000 against $12.14 in 2025, and the district's December 2026 budget draft gives the current local school rate as $11.86.
+   - citation: Plainfield School District Annual Report 2025, FY27 Estimated Tax Rate sheet, printed p. 156; FY 2027-2028 Proposed Budget, December 1, 2026
+   - source: https://drive.google.com/file/d/1EDiX7wGDa1kzSj9U0OKlaW_OWs7M8VLf/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Plainfield
-   - note: Sheet rows "Local Tax Rate 11.15 11.06 11.86 0.80", "State Education Tax Rate 1.10 1.09 1.02 -0.07", "Total School Tax Effort Operating Budget 12.25 12.14 12.88 0.73" (March 2025 estimate, 2025-26 as set, 2026-27 proposed, change), read from the page image (see raw/money/town-report-2025-image-transcriptions.txt); the printed change of 0.73 is the sheet's own figure (12.88 − 12.14 = 0.74, **derived**). The board put the operating-budget effect at "73 cents per $1,000 of valuation" (January 27 minutes). The board report adds that with the operating article and all three trust fund articles "the cumulative effect on the overall tax rate would be $0.98" (the trust funds add $0.18 of that, derived from the report's table: $.09, $.06 and $.03). The May 26, 2026 minutes say the final rate would come from DRA "in mid-October". Raw: raw/money/town-report-2025-school-section.txt (pages 138, 145, 158); raw/money/psd-board-minutes-2026-01-27.txt; raw/money/psd-board-minutes-2026-05-26.txt
+   - note: Sheet rows "Local Tax Rate 11.15 11.06 11.86 0.80", "State Education Tax Rate 1.10 1.09 1.02 -0.07", "Total School Tax Effort Operating Budget 12.25 12.14 12.88 0.73" (read from the page image; raw/money/town-report-2025-image-transcriptions.txt; report at https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/2980/Psd/65267f3e-6d2d-4e7f-a3e3-6d30020a20aa/2025AnnualTownReport1384023624022426PM.pdf). December 1 draft: "Current local school rate" "$11.860". The final state education rate for 2026 was not found. Raw: raw/update-2026-12/psd-fy28-budget-overview-2026-12-01-excerpt.txt
 3. Plainfield's assessed value jumped from $304.4 million in 2022 to $532.4 million in 2023 and its local school rate fell from $15.06 to $9.45 per $1,000, a change the district's rate chart marks as a "Property Revaluation," while the dollars raised for the local school rose from $4.69 million to $5.13 million.
    - citation: Plainfield School District Annual Report 2025, Historical Tax Data 2009-2026, printed p. 157; site data (NH DRA and NH DOE)
    - source: https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/2980/Psd/65267f3e-6d2d-4e7f-a3e3-6d30020a20aa/2025AnnualTownReport1384023624022426PM.pdf
@@ -265,6 +265,13 @@ Part of the Plainfield research (town/Plainfield). Gathered November 22, 2026.
    - review_by: 2027-11-22
    - place: district Plainfield
    - note: Text: "*Kimball Union employs 149 people, 90 live in town (59 on campus, 31 off campus)." "*There are 21 students at PES from families of KUA faculty/staff." The 183 is the district's count at the end of 2024-25; 21 ÷ 183 = 11.5% (**derived**). The report gives the figures for the year it was written (2025-26 school year facts); the school year of the 21 is not stated. Raw: raw/money/town-report-2025-town-pages.txt (page 87); raw/money/town-report-2025-school-section.txt
+11. Plainfield's December 2026 draft of the 2027-28 budget, before a $150,000 cut the board then ordered, estimated the local school tax rate rising from $11.86 to $12.68 per $1,000 (6.9%), about $327 more a year on a $400,000 property, not counting separate warrant articles.
+   - citation: Plainfield School District FY 2027-2028 Proposed Budget, December 1, 2026; School Board draft minutes, December 8, 2026
+   - source: https://drive.google.com/file/d/1EDiX7wGDa1kzSj9U0OKlaW_OWs7M8VLf/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Plainfield
+   - note: Draft: "Current local school rate" $11.860, proposed $12.678, "$0.818", "6.90%". Minutes: "The tax rate is projected at 12.68 which is an increase of .82 or 6.9% and this would be a $327 tax increase on a $400,000 property." The draft lists separate articles for the teachers' and support staff contracts ($100,000 and $33,055) and the cooperative study ($55,000) outside this rate. Raw: raw/update-2026-12/psd-fy28-budget-overview-2026-12-01-excerpt.txt; raw/update-2026-12/psd-board-minutes-2026-12-08-draft.txt
 
 ## district-tuition-contracts: Plainfield's High School Tuition to Lebanon
 
@@ -328,13 +335,13 @@ Part of the Plainfield research (town/Plainfield). Gathered November 22, 2026.
    - review_by: 2027-11-22
    - place: district Plainfield
    - note: Draft minutes: "The cooperative school district would need a new area agreement contract since the pre-existing school district would cease. The contracts in Cornish with multiple school districts for high school choice would also need to be renegotiated". Phase I report: "all pre-existing high school arrangements and any costs associated with those pre-existing arrangements shall be apportioned to the pre-existing districts." Nothing is decided: the first vote is March 2027 (district-consolidation-history fact 7). Raw: raw/money/joint-board-minutes-2026-11-09-draft.txt; raw/money/cooperative-phase-I-report.txt
-9. The 2027-28 AREA tuition rate had not appeared in the Plainfield board documents read as of November 22, 2026; the agreement has Lebanon's board set the rate by October 10 and tell the sending districts by October 15, and Plainfield's board planned its complete expense draft for December 8, 2026.
-   - citation: AREA Agreement, section K.8 (Lebanon file, district-tuition-contracts fact 6); Plainfield School Board calendar 2026-2027
-   - source: https://aptg.co/2c-fvz
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+9. Plainfield's December 1, 2026 draft budget prices 2027-28 Lebanon High School tuition at $20,459 a student for 85 students, $1,739,015, up $172,151 (10.99%) from the 2026-27 voted line; the agreement has Lebanon's board set the rate by October 10 each year.
+   - citation: Plainfield School District FY 2027-2028 Proposed Budget, December 1, 2026; AREA Agreement, section K.8
+   - source: https://drive.google.com/file/d/1EDiX7wGDa1kzSj9U0OKlaW_OWs7M8VLf/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Plainfield
-   - note: Agreement text: "Tuition rate shall be established by the Lebanon School Board by October 10, for the subsequent year and communicated to the sending school districts no later than October 15." The Plainfield calendar: "December 8 Regular Meeting & Budget Discussion– Complete Expense Draft". This is a not-found statement: the November 17, 2026 minutes and the principal's report give no tuition figure. The rate rule: lower of the formula or the prior rate plus a cap (Lebanon file, fact 6). Raw: raw/money/psd-board-calendar-2026-27.txt; raw/money/area-agreement-grantham-lebanon-plainfield-2021.txt; raw/money/psd-board-minutes-2026-11-17-draft.txt
+   - note: Draft: "Tuition Lebanon High School $+172,151 (85@$20,459)" and "Tuition Lebanon High School 1,168,390 1,330,411 1,352,873 1,566,864 1,566,864 1,739,015 172,151 +10.99%". The draft does not itself say $20,459 is Lebanon's adopted AREA rate. Agreement: "Tuition rate shall be established by the Lebanon School Board by October 10" (raw/money/area-agreement-grantham-lebanon-plainfield-2021.txt; https://aptg.co/2c-fvz). Raw: raw/update-2026-12/psd-fy28-budget-overview-2026-12-01-excerpt.txt
 
 ## high-school-tuition-options: High School Options for Districts Without a High School
 
@@ -384,13 +391,13 @@ Part of the Plainfield research (town/Plainfield). Gathered November 22, 2026.
    - review_by: 2027-11-22
    - place: sau 32
    - note: Text: "In FY23, the district increased fte staffing, moved to employing the Superintendent in a full-time capacity (1.0fte), and added a part-time Curriculum, Instruction, and Assessment position. In FY25, the District made the CIA position full-time. In FY27, the District removed the CIA position from the budget." Also: "The FY2026 budget for this function fluctuated due to staffing changes during the school year." The 2026-27 estimated actual is $717,176, $26,911 (3.9%) over the voted budget because two vacant positions were filled. See table plainfield_sau_office_budget. Raw: raw/money/psd-sau-budget-report-2026-11-16.txt
-5. Plainfield's draft 2027-28 SAU budget is $723,219, up $32,954 (4.77%) from 2026-27's $690,265 and $74,476 (9.3%) below 2025-26 actual spending, with salaries and benefits 86.8% of it, and by state law it will be a separate warrant article with a public hearing on December 8, 2026; the Plainfield board approved it on November 17, 2026 "as presented and amended with the superintendent agreement."
-   - citation: SAU Office Proposed 27-28 Budget (draft), 11/16/26; Plainfield School Board draft minutes, November 17, 2026, item 6C; Superintendent Communication After 11-3-2026 Vote
-   - source: https://drive.google.com/file/d/1-Ggldpke-rUSBDfeGCey76oPRW9O0Qin/view
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+5. On December 8, 2026 the Plainfield School Board approved a 2027-28 SAU budget of $715,909, up $25,644 (3.72%) from 2026-27's $690,265 and $81,786 (10.25%) below 2025-26 actual spending, with salaries and benefits about 87% of it; by state law voters decide it in a separate warrant article.
+   - citation: Plainfield School Board draft minutes, December 8, 2026; SAU Budget Report, December 3, 2026
+   - source: https://drive.google.com/file/d/1Ue70opJGcPkiOjgcXujZBIPmny69oPgz/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: sau 32
-   - note: Text: "FY2028 proposed budget: $723,219, an increase of $32,954 (4.77%) from the FY2027 voted budget of $690,265." Minutes: "state law now mandates that the SAU budget be on a separate Warrant Article that would require a public hearing and Board approval by the end of December." and "A motion was made by Berman and seconded by Rybek Houde to approve the Plainfield School SAU budget for FY28 as presented and amended with the superintendent agreement." The hearing dates (Plainfield December 8, Cornish December 14, 2026) are from the superintendent's November 9 letter. Rule: library budget-sau-budget-vote fact 2. Raw: raw/money/psd-sau-budget-report-2026-11-16.txt; raw/money/psd-board-minutes-2026-11-17-draft.txt; raw/money/cornish-news-superintendent-after-2026-11-03-vote.txt
+   - note: Minutes: "approve the Plainfield School SAU budget for FY28 in the amount of $715,909 as presented. The motion was approved." Report: "FY2028 proposed budget: $715,909, an increase of $25,644 (3.72%) from the FY2027 voted budget of $690,265." "Salaries and benefits total $620,741 in the FY2028 proposal, accounting for 86.7% of the total." A November 16 draft had been $723,219 (https://drive.google.com/file/d/1-Ggldpke-rUSBDfeGCey76oPRW9O0Qin/view). Raw: raw/update-2026-12/psd-board-minutes-2026-12-08-draft.txt; raw/update-2026-12/psd-sau-budget-report-2026-12-03-excerpt.txt
 6. On November 9, 2026 the joint Plainfield and Cornish school boards approved removing "interim" from Dr. David Baker's title and extending his contract one year, and on November 17 the Plainfield board chair explained the extension is "at the same salary and benefits," so it carries no raise; the boards' letter adds an option for a third year by mutual agreement.
    - citation: Plainfield and Cornish Joint School Board draft minutes, November 9, 2026, item 4E; Plainfield School Board draft minutes, November 17, 2026, item 6C; Superintendent Announcement - Dr. Baker (November 16, 2026)
    - source: https://drive.google.com/file/d/1jJQbP-t0JwrEmv7fMegPPpCKbMJbcqRW/view
@@ -800,9 +807,9 @@ Part of the Plainfield research (town/Plainfield). Gathered November 22, 2026.
 - unit: dollars
 - period: fiscal years 2021 to 2028 (July 1 to June 30); year: 2028
 - source: Plainfield School District, SAU Office Proposed 27-28 Budget (draft), Projected SAU Budget 11/16/26 — https://drive.google.com/file/d/1-Ggldpke-rUSBDfeGCey76oPRW9O0Qin/view
-- as_of: 2026-11-22
+- as_of: 2026-12-30
 - raw: raw/money/psd-sau-budget-report-2026-11-16.txt
-- note: Value = total SAU office expenditure (actual for 2021-2026), the voted budget for 2027 ($690,265; estimated actual $717,176) and the proposed budget for 2028 (a draft of November 16, 2026, before the superintendent's raise was removed; the board approved it "as amended"). Plainfield and Cornish share the SAU positions (see table plainfield_sau_cost_shares_fy28_draft). See district-sau-governance facts 4-5.
+- note: Value = total SAU office expenditure (actual for 2021-2026), the voted budget for 2027 ($690,265; estimated actual $717,176) and the 2028 budget the board approved on December 8, 2026 (raw/update-2026-12/psd-board-minutes-2026-12-08-draft.txt). Plainfield and Cornish share the SAU positions (see table plainfield_sau_cost_shares_fy28_draft). See district-sau-governance facts 4-5.
 - place: sau 32
 
 | Place | District id | Year | Value | Basis | Note |
@@ -814,7 +821,7 @@ Part of the Plainfield research (town/Plainfield). Gathered November 22, 2026.
 | SAU 32 | 32 | 2025 | 739284 | Actual | Curriculum director full time |
 | SAU 32 | 32 | 2026 | 797695 | Actual | Staffing changes during the year |
 | SAU 32 | 32 | 2027 | 690265 | Voted | Curriculum director position removed; estimated actual 717176 |
-| SAU 32 | 32 | 2028 | 723219 | Proposed (draft) | +4.77% over the 2027 voted budget |
+| SAU 32 | 32 | 2028 | 715909 | Board-approved | Approved December 8, 2026; voters decide in March 2027 |
 
 ## plainfield_sau_cost_shares_fy28_draft: Plainfield and Cornish Shares of the Shared SAU Positions, Draft 2027-28
 

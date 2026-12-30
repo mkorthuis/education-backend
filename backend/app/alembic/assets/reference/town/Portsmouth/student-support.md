@@ -231,13 +231,13 @@ Questions answered wholly by earlier files: none. The state rules behind P4.2, P
    - review_by: 2027-11-16
    - place: district Portsmouth
    - note: Memo text: "The Board has said it wants a deep understanding of how special education dollars are used, including questions about out-of-district placements ... members of the public have commented that too much about individual students has found its way into public discussion ... A count is replaced with a symbol when a group has fewer than five students ... Small counts, such as out-of-district placements, are reported as a range". It is an administrative procedure, not board policy, reviewed yearly; the full text was not published. Raw: raw/support/board-2026-10-27-sped-reporting-privacy-memo.txt; raw/support/board-2026-10-27-agenda.txt
-27. In an October 23, 2026 update to the school board, Portsmouth's superintendent wrote that the district expects savings in special education but that some will be offset by health insurance costs, after SchoolCare's preliminary 2027-28 rates projected an average 16.7% medical increase.
-   - citation: Superintendent of Schools, "Superintendent's Update to the School Board," October 23, 2026, item 1
-   - source: https://drive.google.com/file/d/1fI5oC4tXHPaCbYFU1kmtJFcc_XC-SzPL/view
-   - as_of: 2026-11-16
-   - review_by: 2027-11-16
+27. Portsmouth's superintendent wrote in October 2026 that the district expects savings in special education but that some would be offset by health insurance costs; SchoolCare's actual 2027-28 medical increase, announced November 13, was 24.0%, above the 16.7% average first projected.
+   - citation: Superintendent's Update to the School Board, October 23, 2026; FY28 School Care Rates memo, December 1, 2026
+   - source: https://drive.google.com/file/d/1wUG7yPvH82V-a1TwXoZ7o6ZShCp_7s6d/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Portsmouth
-   - note: Memo text: "I raise this now because of the special education update on this agenda. We believe we will realize savings in special education, and some of those savings will be offset by these health insurance costs." and "The projected average increase is 16.7 percent for medical". The health insurance detail belongs to the money file. Raw: raw/support/board-2026-10-27-superintendent-update-memo.txt
+   - note: "We believe we will realize savings in special education, and some of those savings will be offset by these health insurance costs." "actual renewal rate increase at 24.0%". Raw: raw/support/board-2026-10-27-superintendent-update-memo.txt; raw/update-2026-12/schoolcare-rates-memo-2026-12-01.txt
 28. Portsmouth's special education procedures plan says children with disabilities are educated with children without disabilities to the maximum extent appropriate, separate classes or schools are used only when regular classes with supports can't work, and the district makes sure students with disabilities take part with non-disabled peers as much as possible in non-academic activities such as recess, lunch and specials like art and music.
    - citation: Portsmouth School Department, Special Education Procedures Plan (June 2021), "Facilities, Personnel & Services" and placement sections
    - source: https://drive.google.com/file/d/1nEBZ731Kc9uWLxJe5Fk3UFhuDTN7ijD8/view

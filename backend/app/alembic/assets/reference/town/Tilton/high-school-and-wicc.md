@@ -224,13 +224,13 @@ No assigned question was answered wholly by earlier files.
    - review_by: 2027-11-21
    - place: district Winnisquam Regional
    - note: Guide: "To earn credit for a course, students must achieve a 2.0 or higher in each competency as well as in their overall course grade"; "When an assignment is submitted after the due date, the highest grade that can be earned will be a 2"; "Advanced Placement, Honors courses are given an additional GPA weight of 1.09"; the grade-scale table gives a weighted column "for AP, Honors, and Early College courses" (for example A+ 4.0 = 4.36). Profile: "Since the 2018–2019 school year, WRHS has used a competency-based grading system"; "AP and Honors courses are given an additional weight of 1.09." How colleges read such transcripts: `competency-transcripts-and-college-admissions` 1–3 in `Amherst/souhegan-high-school.md`. Raw: raw/high/wrhs/wrhs-comprehensive-guide-2026-27.txt; raw/high/wrhs/wrhs-school-profile-2025-26.txt
-4. Winnisquam Regional High School's 2026-27 Program of Studies lists honors courses in English, math, science, social studies and Spanish, six Early College courses and two AP courses, both in English and offered in alternate years (AP Language in 2026-27, AP Literature in 2027-28); its highest math course is Calculus Honors, a grade 12 course "roughly equivalent to a first semester college calculus course," and no AP math or AP science course is listed; see table winnisquam_wrhs_advanced_courses_2026_27.
-   - citation: WRHS 2026-27 Comprehensive Guide, Program of Studies course descriptions and "Advanced Placement"; WRHS School Profile 2025-26
-   - source: https://docs.google.com/document/d/12xvoZtiHhy3d-mrZM-fvdUNWytInyQjzxKunSAEziBs/edit
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+4. Winnisquam Regional High School's 2026-27 Program of Studies lists honors courses in English, math, science, social studies and Spanish, six Early College courses and two AP English courses, but on December 14, 2026 the School Board approved 2027-28 updates that drop AP Language and AP Literature, which the district said had not run in at least five years; its highest math course in 2026-27 is Calculus Honors, and no AP math or science course is listed; see table winnisquam_wrhs_advanced_courses_2026_27.
+   - citation: Winnisquam school board packet, "Proposed Updates to the WRHS Program of Studies," and board minutes, December 14, 2026 (draft); WRHS 2026-27 Comprehensive Guide
+   - source: https://drive.google.com/file/d/1tUl1FenbDEPc7tbFBOnef-5d3l05Plo7
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Winnisquam Regional
-   - note: Guide: "AP courses ... are valued at 2 credits each, culminating in a year-end AP exam. A fee, determined by the College Board, applies for each test taken. Scholarships may be available for eligible students"; "Course offerings are based on student interest and not all AP courses will be offered every year." Profile 2025-26: "Students can take Honors and AP courses (upon availability)"; "AP Offerings: AP Chemistry (22-23), AP Biology (23-24)." In the federal Civil Rights Data Collection for 2023-24, WRHS reported 1 AP course, 13 AP students and 41 dual enrollment students (Laconia table laconia_crdc_ap_dual_enrollment_2023_24). Exam fees and the state's AP fee help: `ap-and-ib-exam-fees-and-deadlines` in `Bedford/high-school-and-pathways.md`. Raw: raw/high/wrhs/wrhs-comprehensive-guide-2026-27.txt; raw/high/wrhs/wrhs-school-profile-2025-26.txt
+   - note: Packet: "AP Literature (2.0 credits) and AP Language (2.0 credits) will no longer be offered. Neither course has run in at least five years". Minutes: "to approve the updates to the Program of Studies. Vote: Affirmative 9-0". The 2026-27 course list is from the guide (https://docs.google.com/document/d/12xvoZtiHhy3d-mrZM-fvdUNWytInyQjzxKunSAEziBs/edit). Raw: raw/update-2026-12/wrhs-program-of-studies-updates-2027-28.txt; raw/update-2026-12/wrsd-board-minutes-2026-12-14-draft.txt; raw/high/wrhs/wrhs-comprehensive-guide-2026-27.txt
 5. Winnisquam Regional's policy IHCD (revised March 16, 2026) says any student capable of advanced or AP coursework should be allowed to take it, that when such courses aren't offered in the district counselors are to help the student find another way (college courses, another public or private school, online courses or ELOs), and that the district is not responsible for tuition, fees or other costs of those courses.
    - citation: WRSD Policy IHCD, Advanced Course Work/Advanced Placement Courses and STEM Dual and Concurrent Enrollment Program, section A (revised and approved March 16, 2026)
    - source: https://drive.google.com/file/d/1PtNFIgbqSzN7VSy1oPm15jXIljAXZBRe/view
@@ -322,6 +322,13 @@ No assigned question was answered wholly by earlier files.
    - review_by: 2027-11-21
    - place: district Winnisquam Regional
    - note: HiSET: "provides students an opportunity to earn their HiSET during school hours at Laconia High School"; "Students must be 16 in order to take the TABE"; "Students must be in possession of a valid NH State ID"; "Transportation to Laconia Adult Education Program at Laconia High School during WRHS school hours"; "Daily (Monday - Thursday) attendance in the HiSET program is mandatory ... Excessive absences beyond 10 days may result in removal"; "Students in the HiSET program do not receive a WRHS diploma or participate in the WRHS graduation." Adult education: "Credits earned in the approved adult diploma program will be applied toward earning the standard WRHS diploma. *Any fees associated with this program will be the responsibility of the student/family." Laconia Adult Education is 10.7 road miles from WRHS (table winnisquam_wrhs_drive_times). State HiSET and adult diploma rules: `adult-diploma-and-equivalency-rules` 1–6 in `Manchester/mst-and-pathways.md`. Raw: raw/high/wrhs/wrhs-comprehensive-guide-2026-27.txt
+18. On December 14, 2026 the Winnisquam School Board was told that the New Hampshire Department of Education had approved a post-graduate program at Winnisquam Regional High School and that the school would move forward with it.
+   - citation: Winnisquam Regional School Board, Minutes of December 14, 2026 (draft), item 5.0
+   - source: https://drive.google.com/file/d/1RhnNe2sNAcHcPIyYbu5oVH-SkJu7Olpt
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Winnisquam Regional
+   - note: Text: "the high school post-graduate program has been approved by NHED, and the High School will move forward with the program." The minutes do not describe who it serves. Raw: raw/update-2026-12/wrsd-board-minutes-2026-12-14-draft.txt
 
 ## winnisquam_wrhs_advanced_courses_2026_27: Honors, Early College and AP Courses at Winnisquam Regional High School, 2026-27
 
@@ -344,7 +351,7 @@ No assigned question was answered wholly by earlier files.
 | English | Short Story Honors | Honors, EC | 1 | 11–12 | |
 | English | Tolkien and the Ring of Power Honors | Honors, EC | 1 | 11–12 | |
 | English | AP Language and Composition | AP | 2 | 11–12 | Offered 2026-27 |
-| English | AP Literature and Composition | AP | 2 | 11–12 | Offered 2027-28 |
+| English | AP Literature and Composition | AP | 2 | 11–12 | Dropped for 2027-28 (board vote December 14, 2026) |
 | Math | Geometry Honors | Honors | 1 | | |
 | Math | Algebra 2 Honors | Honors | 1 | | |
 | Math | Statistics Honors | Honors | 1 | 11–12 | |

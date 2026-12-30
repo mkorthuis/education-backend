@@ -200,6 +200,13 @@ Covers Paul School in Sanbornville (the Wakefield School District, SAU 101) for 
    - review_by: 2027-11-22
    - place: district Wakefield
    - note: "The Office of Student Services ensures all students who have disabilities, from age 2.5 to 22, who reside in Wakefield, NH, and who need Special Education Specially Designed Instruction and/or Related Services (Speech, Occupational Therapy, Physical Therapy, Counseling) are evaluated and identified." For the state's preschool special education rules see facts-rules-and-rights.md early-supports-to-preschool-special-ed. Raw: raw/elementary/wakefield-annual-report-2025-26-excerpt.txt (PDF page 19)
+9. Wakefield's school board discussed eliminating the district's preschool program for 2027-28 as part of meeting the tax cap on December 3, 2026; no final budget had been adopted as of December 30, and voters act on the budget in March 2027.
+   - citation: Wakefield School Board, public minutes of December 3, 2026
+   - source: https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5761/Sau101/ccc074cc-f734-4042-91d6-beb7ab920896/WSB-Public-Minutes-12.3.26.pdf?disposition=inline
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Wakefield
+   - note: "concerned with the elimination of the preschool program for next year"; "what the savings add up to for the elimination of preschool". Raw: raw/update-2026-12/sb-minutes-2026-12-03.txt
 
 ## district-transportation: Paul School Buses, Ride Times, Delays and Who to Call
 

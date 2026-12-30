@@ -345,6 +345,20 @@ Part of the Manchester research (town/Manchester). Gathered November 15, 2026.
    - review_by: 2027-11-15
    - place: district Manchester
    - note: Transcribed from image (OCR). Text: "For the 2025-2026 school year, wages shall be increased 3.0%. C. For the 2026-2027 school year, wages shall be increased 3.0%. D. Effective July 1, 2024, the Entry Level hourly rates for the job classifications shall be as follows: 1. Para Educator 1 $17.00/hr ... 2. Para Educator II $17.50/hr ... 3. Behavioral Support Technician $18.50/hr"; "a maximum amount of $825.00 (eight hundred twenty-five dollars) in the fiscal year"; "The total budgeted amount for Tuition Reimbursement shall be twenty thousand dollars ($20,000.00)."; "Para-Educators who avail themselves of the tuition reimbursement benefits above and who leave the District within two (2) years shall be responsible to reimburse the District". **Derived:** $17.00 × 1.03 × 1.03 = $18.04 and $17.50 × 1.0609 = $18.57, matching the district's 2026-27 postings (facts 35–37). Posted on the district's HR Master Agreements page (read in Chrome). Raw: raw/money/msd-afscme-paras-agreement-2024-2027.pdf (.ocr.txt)
+41. Going into the FY2028 budget, Manchester's finance director told the school board on November 23, 2026 that state aid tied to free and reduced-price lunch signups was expected to fall by $2.6 million, leaving an estimated $400,000 shortfall against the $3.7 million of growth allowed without another tax cap override, and possibly about $7.3 million more if the state's cap on targeted aid stays in place; expendable trust reserves had fallen from about $31.3 million in FY2023 to $10.7 million.
+   - citation: Manchester Ink Link, "Manchester schools face shrinking revenues, depleted reserves heading into FY28 budget" (November 28, 2026)
+   - source: https://manchester.inklink.news/manchester-schools-face-shrinking-revenues-depleted-reserves-heading-into-fy28-budget/
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Manchester
+   - note: News report; no district document was read. "an expected $2.6 million reduction in adequacy-related state aid", "start the process with a $400,000 shortfall given the expected $3.7 million allowable budget growth", "an estimated $7.3 million reduction coming from legislation targeted at capping targeted state aid", "from approximately $31.3 million in Fiscal Year 2023 to $10.7 million now". Raw: raw/update-2026-12/inklink-2026-11-28-fy28.txt
+42. On December 14, 2026 Manchester's school board approved a compromise with its custodial contractor, Aramark, that returns 54 full-time custodial workers from 37.5-hour to 40-hour weeks starting in January 2027, paid for by dropping $85,000 of building supply money (other than copy paper) due in April; administrators said it still falls short of what the district needs.
+   - citation: Manchester Ink Link, "Manchester schools shift $85K from supplies to restore custodial hours, but concerns remain" (December 20, 2026)
+   - source: https://manchester.inklink.news/manchester-schools-sacrifice-supply-funding-to-restore-custodial-workers-hours/
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Manchester
+   - note: News report. "sacrificing $85,000 in school supply funding", "restore 54 full-time Aramark employees back up to 40-hour workweeks from their current 37.5-hour workweeks", "the full BOSC approving the recommendation by consent on Dec. 14. The increased work hours will begin in January", "administrators acknowledge that compromise still falls short". Raw: raw/update-2026-12/inklink-2026-12-20-custodial.txt
 
 ## district-tax-and-state-aid: School Taxes and State Aid
 
@@ -436,20 +450,20 @@ Part of the Manchester research (town/Manchester). Gathered November 15, 2026.
    - review_by: 2027-11-15
    - place: town Manchester
    - note: June 2: "the question is overriding Section 6.15 (c) of the City Charter for the sole purpose of utilizing approximately $13,469,772 of the anticipated $185.5 million revenues available, with a new increase in assessed values of $5.6 billion ... Aldermen Bonilla, Trisciani, O'Neil, Burkush, Barry, Kaw-uh, Goonan, Dexter, and Fajardo voted yea. Aldermen Kantor, Terrio, Sapienza, Vincent, and Thomas voted nay. The motion failed." June 9: "moved to override Section 6.15 (c) ... utilizing approximately $11,980,772, 11% of the anticipated $108.5 million in revenues available with the new increase in assessed values of $5.6 billion ... [11 yea] ... Aldermen Terrio, Sapienza, and Kantor voted nay. The motion carried." Figures as printed. Raw: raw/money/bma-2026-06-02-minutes.pdf/.txt; raw/money/bma-2026-06-09-special-minutes.pdf/.txt
-13. When Manchester's aldermen adopted the FY2027 budget, the city's finance director gave estimated tax increases near 7% (6.96% or 6.51% depending on the budget compared), while an alderman noted the real rate would not be known until the state sets it in October or November after the revaluation; on November 15, 2026 the city assessor's page still showed the 2025 rate ($20.24 per $1,000) and said the 2026 ratio was not yet set.
-   - citation: BMA Special Meeting minutes, June 9, 2026, pp. 15–16; City of Manchester Assessors, "Tax Rates" page
-   - source: https://www.manchesternh.gov/Departments/Assessors/Tax-Rates
-   - as_of: 2026-11-15
-   - review_by: 2027-11-15
+13. Manchester's 2026 property tax rate is $14.36 per $1,000 of assessed value ($7.21 city, $5.17 local education, $0.99 state education, $0.99 county), set after a citywide revaluation that raised taxable property about 54% to $20.69 billion, so a lower rate than 2025's $20.24 can still mean a higher bill; bills were due December 31, 2026.
+   - citation: Manchester Ink Link, "Lowest tax rate in Manchester history still might increase tax bills" (November 20, 2026) and "Manchester's taxable property value jumps 54%" (December 21, 2026); City of Manchester Assessors, "Tax Rates" page (2025 rate)
+   - source: https://manchester.inklink.news/lowest-tax-rate-in-manchester-history-still-might-increase-tax-bills/
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: town Manchester
-   - note: Minutes: "S. Wickens: If we were to follow the mayor's budget, without the change in any value, the increase would be 6.96%. If we use the $58 million that was used in the Sapienza-Kantor budget, it would be 6.51%"; "we're not going to have a percentage until the county sets their budget and the DRA comes in ... which won't be until the October or November time frame. With the revaluation, this percentage could go down." Assessor page: "The ratio for 2025 is 64.8%, the 2026 ratio has not been established yet by the Department of Revenue. The 2025 tax rate is $20.24". NHPR (June 11, 2026) reported the estimate as "a little less than 7%, or $400 a year" on the average home (raw/money/nhpr-2026-06-11-manchester-budget-override.txt). The 2025 rates are in the site's tax data. Raw: raw/money/bma-2026-06-09-special-minutes.txt; raw/money/city-assessor-tax-rates.html/.txt
-14. Because Question 2 drew 59.9% "yes" in Manchester by the unofficial count, short of the 60% required, neither the new state school tax cap nor the 6% SAU central office cap under RSA 32:5-i applies to Manchester's FY2028 budget, and the question returns to Manchester's ballot in November 2028 (**derived**); the city charter cap in Section 6.15 applies either way.
-   - citation: RSA 32:5-i, I, VI and XII (2026, 324:1); library topics budget-hb-1300-school-tax-cap (facts 2, 4, 9, 11) and budget-question-2-2026-results (fact 3); City Charter Section 6.15
-   - source: https://gc.nh.gov/bill_status/legacy/bs2016/billText.aspx?sy=2026&id=2080&txtFormat=html
-   - as_of: 2026-11-15
-   - review_by: 2027-08-15
+   - note: News reports; the city's own page with the 2026 rate was not read. Story of November 20: "the 2026 municipal property tax rate has been set at $14.36 per $1,000 of assessed valuation", "tax bills expected to be mailed before Dec. 1 and payment due by Dec. 31", "$7.21 going toward city government, $5.17 going to local education funding, $0.99 going to state education funding". Story of December 21: "Manchester's taxable property increased approximately 54 percent to $20.69 billion". The 2025 rate is from the assessor page read November 15, 2026. Raw: raw/update-2026-12/inklink-2026-11-20-tax-rate.txt; raw/update-2026-12/inklink-2026-12-21-revaluation.txt; raw/money/city-assessor-tax-rates.txt
+14. Question 2 failed in Manchester after a November 20, 2026 recount counted 20,906 yes and 14,004 no votes, 59.89% yes (derived) and 40 votes short of the 60% needed, so neither the new state school tax cap nor the 6% SAU central office cap under RSA 32:5-i applies to Manchester's FY2028 budget; the city charter's own tax cap in Section 6.15 applies either way.
+   - citation: Manchester Ink Link, "Recount upholds Question 2 defeat in Manchester" (November 21, 2026); RSA 32:5-i; City Charter Section 6.15
+   - source: https://manchester.inklink.news/recount-upholds-question-2-defeat-in-manchester/
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Manchester
-   - note: Derived by applying the statute (as summarized in the library) to Manchester's unofficial result (WMUR: 20,827 yes, 13,919 no; the same totals for SAU 37). If certified results differed, this would change. The city posts scanned ward return forms for November 3, 2026 (Election Results page), which were not transcribed. Had a cap passed, RSA 32:5-i, X(b) has a city district without an annual meeting override it by its charter's supermajority (library fact 9).
+   - note: News report of the recount: "Following the recount, a certified number of 20,906 ballots were counted supporting Question 2 and a total of 14,004 were counted opposing it", "just 40 votes short of the 60 percent threshold". 59.89% is derived from those counts (the story also prints 59.85% once). Effect of the cap from RSA 32:5-i (https://gc.nh.gov/bill_status/legacy/bs2016/billText.aspx?sy=2026&id=2080&txtFormat=html). Raw: raw/update-2026-12/inklink-2026-11-21-recount.txt
 15. In a single-district SAU such as Manchester (SAU 37), the school board itself adopts the SAU budget before January 1, and the 2026 law putting the SAU budget to voters as a separate article applies only to districts with an annual meeting, which Manchester does not hold (**derived**).
    - citation: RSA 194-C:9, I and IV (as amended by 2026, 153:4, eff. Aug. 18, 2026); library district-practices.md, budget-form-and-vote-dates fact 79 (Manchester has no voter budget vote)
    - source: https://gc.nh.gov/rsa/html/XV/194-C/194-C-9.htm
@@ -660,6 +674,13 @@ Part of the Manchester research (town/Manchester). Gathered November 15, 2026.
    - review_by: 2027-11-15
    - place: district Manchester
    - note: Text: "Why are larger schools being built if enrollment is down? • The schools are modernized for class sizes and educational programming, meeting the needs of 21st century learning environments and beyond." Raw: raw/money/msd-fy27-joint-meeting-bosc-bma-2026-03-25.txt
+12. As of the December 8, 2026 meeting of Manchester's school building committee, the second phase of the facilities plan still had no approval to borrow money for it; the committee chair said the school board should start planning it now, and the temporary classrooms at Hillside were set to move to Jewett Street Elementary and Southside's to Bakersville Elementary, with no plan yet for those at McDonough, Parkside or McLaughlin.
+   - citation: Manchester Ink Link, "Future of modular classrooms prompts renewed discussion of Phase Two of Manchester school facilities plan" (December 11, 2026)
+   - source: https://manchester.inklink.news/future-of-modular-classrooms-prompts-renewed-discussion-of-phase-two-of-manchester-school-facilities-plan/
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Manchester
+   - note: News report. "Modulars at Hillside Middle School are set to move to Jewett Street Elementary School, while Southside’s two sets of modulars are set to head to Bakersville Elementary School", "there are currently no plans for the modulars at McDonough Elementary School, Parkside Middle School or McLaughlin Middle School", "the stalled second phase of the facilities plan, which has not been approved for bonding". Raw: raw/update-2026-12/inklink-2026-12-11-modulars.txt
 
 ## money-conval-case: The ConVal School Funding Case (2025)
 

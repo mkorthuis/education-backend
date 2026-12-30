@@ -148,20 +148,20 @@ Main gaps: the FY28 budget does not exist yet (the first draft goes to the board
    - review_by: 2027-12-05
    - place: district Unity
    - note: June 8 text: "If the School Board authorizes withdrawals of $125,000 from the Special Education and $216,000 from the High School Tuition reserve funds, the deficit will be reduced from the beginning of the fiscal year of $(603,516) to $(108,379)." and "Rocco made a motion to approve taking the recommended amount of money from the Special Ed Fund and the High School Tuition fund leaving $1.00". The same minutes also say Matt "recommended the School Board authorize the district to withdraw $120,000 from the Special Ed", so the special education amount is $120,000 or $125,000; the Valley News gives $125,000. See table unity_trust_fund_balances_2025_11. Raw: raw/money/usb-packet-2026-07-08-with-2026-06-08-minutes.txt; raw/money/vnews-2026-03-16-unity-voters-deficit-plan.txt
-15. The district's draft FY28 budget plan (for July 1, 2027 to June 30, 2028) lists special education and tuition as separate cost drivers to analyze in November, calls for a risk and contingency analysis because 'individual placements can materially affect a small district budget', and has no FY28 figures yet.
-   - citation: Unity School District / SAU 109, FY28 Budget Development Plan (draft), Unity School Board agenda packet for October 14, 2026, PDF pp. 13-19
-   - source: https://drive.google.com/file/d/1K9kweEBY-7w894MX9Tnw7CMMyp2_WfR_/view
-   - as_of: 2026-12-05
-   - review_by: 2027-12-05
+15. Unity's first FY28 budget draft (December 9, 2026) shows special education services at $709,695.44, up 22.73% from $578,280.66, and estimates that the two state-made out-of-district placements the district must plan for, with transportation, are pushing costs up.
+   - citation: Unity School Board agenda and packet, December 9, 2026, FY28 Budget Development & Review
+   - source: https://drive.google.com/file/d/1sY2yZkNtnMKCpvH2n4PzKPohoELkkMfJ/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Unity
-   - note: Text: "Because individual placements can materially affect a small district budget, include a risk/contingency analysis." and "Update contractual transportation costs, anticipated route or service changes, and tuition expenditures/revenues using the best available enrollment assumptions." The five-column comparison table is marked "To be completed". Raw: raw/money/usb-agenda-2026-10-14-excerpt.txt
-16. As of December 5, 2026 no FY28 budget figures have been published: the plan calls for the superintendent and business administrator to present a preliminary budget (Budget Draft #1) to the school board on December 17, 2026, with budget workshops on January 7, 14 and 21, 2027.
-   - citation: Unity School District / SAU 109, FY28 Budget Development Plan (draft), section 2, FY28 Budget Development Calendar
-   - source: https://drive.google.com/file/d/1K9kweEBY-7w894MX9Tnw7CMMyp2_WfR_/view
-   - as_of: 2026-12-05
-   - review_by: 2027-12-05
+   - note: "Function FY27 budget FY28 proposed Regular instruction $ 1,885,576.14 $ 1,905,484.08 Special education Services $ 578,280.66 $ 709,695.44" and "The District must plan to fund two additional out of District placements (made by the state)"; "Transportation costs have been deeply impacted by the additional requirement of an out of District placement made by the state requiring daily transportation". The earlier draft plan asked for a risk analysis because "individual placements can materially affect a small district budget" (raw/money/usb-agenda-2026-10-14-excerpt.txt). Raw: raw/update-2026-12/usb-packet-2026-12-09-excerpt.txt
+16. The first draft of Unity's 2027-28 (FY28) school budget, in the school board's December 9, 2026 packet, is $4,447,427.32, up $320,930.57 (7.7%) from $4,126,496.75, driven by high school tuition (up $82,820), two more out-of-district special education placements and transportation; board workshops are set for January 7, 14 and 21, 2027 and the public budget hearing for February 10.
+   - citation: Unity School Board agenda and packet, December 9, 2026, FY28 Budget Development & Review
+   - source: https://drive.google.com/file/d/1sY2yZkNtnMKCpvH2n4PzKPohoELkkMfJ/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Unity
-   - note: Text: "December 17 Present preliminary budget to School Board Superintendent / Business Administrator Budget Draft #1" and "January 7, 2027 Detailed School Board budget workshop". The calendar text is a draft and the PDF extraction scrambles its columns; the dates are read from the lines as extracted. The Board's November 23, 2026 post says "The Unity School Board is beginning work on the Fiscal Year 2028 budget." Raw: raw/money/usb-agenda-2026-10-14-excerpt.txt; raw/money/sau109-news-2026-11-23-tuition-input.txt
+   - note: "Budget Total $ 4,126,496.75 $4,447,427.32" "$ 320,930.57/ 7.7%"; "High School Tuition will increase by $82,820 based on changes in tuition rates." "Special Education costs will increase by $138,950 driven by two additional out of district students at $112,000." The draft is not final and voters decide at the March 2027 meeting. Raw: raw/update-2026-12/usb-packet-2026-12-09-excerpt.txt
 
 ## district-tax-and-state-aid: School Taxes and State Aid
 
@@ -260,6 +260,13 @@ Main gaps: the FY28 budget does not exist yet (the first draft goes to the board
    - review_by: 2027-12-05
    - place: district Unity
    - note: Transcribed from image: "There is an important education-related question on the ballot in Nov. proposing that the education budgets be capped to 6% increase in any given year." Library fact 5: a district's maximum levy is the prior year's property tax levy, not counting bonded capital costs, times (1 + inflation + net new taxable property growth); fact 7: SAU central office budgets are limited to 6% of the total appropriations of the SAU's school districts. Draft minutes, not yet approved. Raw: raw/money/usb-minutes-2026-10-14-draft-transcribed-from-image.txt
+14. Unity's December 9, 2026 budget draft estimates that $3,300,618.42 of the proposed 2027-28 school budget would come from local taxes, about $1.15 more per $1,000 of assessed value, or $345 on a $300,000 property, and says the new tax cap's inflation allowance is 3.60% ($134,208.55) before growth from new construction, which is not yet known.
+   - citation: Unity School Board agenda and packet, December 9, 2026, FY28 Budget Development & Review
+   - source: https://drive.google.com/file/d/1sY2yZkNtnMKCpvH2n4PzKPohoELkkMfJ/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Unity
+   - note: "Estimated local requirement $ 3,011,727,67" (FY27) and "$ 3,300,618.42" (FY28); "Tax rate impact / $1,000 (ESTIMATE) Impact on representative property ($300,000) (ESTIMATE)" "$ 1.15 $ 345.00"; "Tax Cap growth allowed for inflation 3.60%" "Net New Taxable Property Growth TBD" "Tax Cap Total increase $134,208.55". The slide shows the cap base as $3,728,015.24. These are draft estimates. Raw: raw/update-2026-12/usb-packet-2026-12-09-excerpt.txt
 
 ## district-sau-governance: Sharing an SAU: Seats, Votes and Costs
 
@@ -330,20 +337,20 @@ Main gaps: the FY28 budget does not exist yet (the first draft goes to the board
 - question_type: governance_money
 - description: School board elections and meetings, how residents and tuition towns can give input, and remote or recorded meetings
 
-1. The Unity School Board meets in person at Unity Elementary School at 5:30 p.m. on the second Wednesday of each month (December 9, 2026 and January 13, 2027 are next) with a policy meeting on the fourth Wednesday (December 16 and January 26), and posts agendas, minutes and policies through Google Drive links on its page at sau109.org.
-   - citation: Unity School District / SAU 109, School Board page (Participate; Meeting Schedule)
+1. The Unity School Board meets in person at Unity Elementary School at 5:30 p.m. on the second Wednesday of each month (January 13 and February 10, 2027 are next) with a policy meeting on the fourth Wednesday (January 26 and February 23, 2027), and posts agendas, minutes and policies through Google Drive links on its page at sau109.org.
+   - citation: Unity School District, School Board page (fetched December 30, 2026)
    - source: https://sau109.org/455290_2
-   - as_of: 2026-12-05
-   - review_by: 2027-12-05
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Unity
-   - note: Text: "Regular meeting the second Wednesday of the month at 5:30 p.m." and "Policy Meeting the fourth Wednesday of the Month at 5:30 p.m." and "In Person: Meetings are held at the Unity Elementary School". The page links "Go to School Board Agendas", "Go to School Board Minutes" and "Go to Policies". Raw: raw/money/unity-school-board-page.txt
-2. The December 9, 2026 meeting is a regular board meeting that, according to the board's November 23 post, will include a discussion of a possible cap on what the district pays toward high school tuition and public comment ('No decision has been made'); the proposed policy is to be in the agenda packet in advance, and as of December 5, 2026 no December 9 agenda was in the board's public agenda folder.
-   - citation: Unity School Board, 'Unity School Board Invites Community Input on High School Tuition' (November 23, 2026); board agenda folder listing read December 5, 2026
-   - source: https://www.sau109.org/405151_2?articleID=86613
-   - as_of: 2026-12-05
-   - review_by: 2027-12-05
+   - note: "Regular meeting the second Wednesday of the month at 5:30 p.m." and "Policy Meeting the fourth Wednesday of the Month at 5:30 p.m."; dates listed include "January 13, 2027", "February 10, 2027", "January 26, 2027", "February 23, 2027". Raw: raw/update-2026-12/unity-school-board-page-2026-12-30.txt
+2. Unity's school board put a possible cap on what the district pays toward high school tuition on its December 9, 2026 agenda, listing policy JFAB for second reading as an action item, after a November 23 post said 'No decision has been made'; no result of that meeting was posted by December 30, 2026.
+   - citation: Unity School Board agenda and packet, December 9, 2026; district post, November 23, 2026
+   - source: https://drive.google.com/file/d/1sY2yZkNtnMKCpvH2n4PzKPohoELkkMfJ/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Unity
-   - note: Text: "The Board will discuss the proposal at its meeting on December 9, 2026, at Unity Elementary School beginning at 5:30 p.m.." and "No decision has been made, and community input is an important part of the Board's consideration." and "The proposed policy will be available for review in advance of the meeting as part of the Board's agenda packet." The folder listing ends with "11.18.26 Policy Packet.pdf". Raw: raw/money/sau109-news-2026-11-23-tuition-input.txt; raw/money/usb-agendas-drive-folder-listing-2026-12-05.txt
+   - note: Agenda: "Policy JFAB Second Read (High School Tuition Cap)" under "Action Items". November 23 post: "No decision has been made" (raw/money/sau109-news-2026-11-23-tuition-input.txt; https://www.sau109.org/405151_2?articleID=86613). No December 9 minutes were in the minutes folder on December 30 (raw/update-2026-12/usb-drive-folders-2026-12-30.txt). Raw: raw/update-2026-12/usb-packet-2026-12-09-excerpt.txt
 3. The cap on high school tuition reached the public in stages: a policy committee background sheet dated October 21, 2026 (in the packet for the October 28 policy meeting) said the proposed policy JFAB 'now reflects language capping the rate of tuition', the November 9 board agenda listed policy JFAB for review and action, and the board's November 23 post announced the December 9 discussion, so by the document dates the cap language was public 49, 30 and 16 days before December 9 (derived; posting dates are not shown), while a December 2 notice, 7 days ahead, announced a separate hearing on the SAU budget the same night.
    - citation: Unity School Board policy committee packet for October 28, 2026 (JFAB background sheet); agenda packet for November 9, 2026 (JFAB status review, PDF p. 96); SAU 109 posts of November 23 and December 2, 2026
    - source: https://drive.google.com/file/d/143Dxar-x3ARhJ6iUcQSOebG2HRcOvrnu/view

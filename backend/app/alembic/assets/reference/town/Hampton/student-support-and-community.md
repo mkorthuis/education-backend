@@ -378,13 +378,13 @@ This file covers special education and student support in the Hampton School Dis
    - review_by: 2027-11-16
    - place: district Hampton
    - note: Locations: "Centre School (2) ... Hampton Academy (7) ... Marston School (2)". Categories: "Athletics/Activities (1) ... Student Support Services (3) ... Support Staff (6) ... Tutors (1)". A one-day snapshot; no source gives openings over time. Raw: raw/support/sau90-jobs.txt (full list, from https://www.applitrack.com/sau90/onlineapp/jobpostings/Output.asp?all=1).
-2. Marston School's two openings on November 16, 2026 were a registered behavior technician (posted October 15, 2026, start "ASAP") and a special education paraprofessional "to provide direct services to a student" (posted September 22, 2026, closing November 18, 2026).
-   - citation: Hampton School District, Frontline Recruitment job listings, JobIDs 421 and 442
+2. On December 30, 2026 Marston School had three openings listed: a registered behavior technician (posted October 15, 2026) and two special education paraprofessionals "to provide direct services to a student" (posted September 22 and December 11, 2026), each open until filled.
+   - citation: SAU 90 job openings (AppliTrack)
    - source: https://www.applitrack.com/sau90/onlineapp/default.aspx?all=1
-   - as_of: 2026-11-16
-   - review_by: 2027-11-16
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Hampton
-   - note: Text: "Hampton School District (SAU 90) has an opening for a Registered Behavior Technician for the 2026-2027 school year at Marston School (grade 3-5)." and "has an opening for a Special Education Paraprofessional to provide direct services to a student at Marston School grades 3-5." Raw: raw/support/sau90-jobs.txt.
+   - note: Listing: "has an opening for a Special Education Paraprofessional to provide direct services to a student at Marston School". Raw: raw/update-2026-12/sau90-openings-2026-12-30.txt
 3. Hampton Academy's openings on November 16, 2026 included three special education paraprofessional positions (posted December 20, 2025, May 27, 2026 and October 15, 2026), a registered behavior technician, a full-time school psychologist and a Title I math tutor; Centre School's were an applied behavior analysis (ABA) technician and a part-time food service worker.
    - citation: Hampton School District, Frontline Recruitment job listings, JobIDs 225, 434, 445, 397, 333, 440, 426 and 446
    - source: https://www.applitrack.com/sau90/onlineapp/default.aspx?all=1

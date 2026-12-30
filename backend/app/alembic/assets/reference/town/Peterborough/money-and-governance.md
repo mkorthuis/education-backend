@@ -119,13 +119,13 @@ Part of the Peterborough research (town/Peterborough). Gathered November 22, 202
    - review_by: 2027-11-22
    - place: town Peterborough
    - note: Text: "In December, the SB voted to use $271,000 of the Fund Balance, traditionally used to offset the municipal portion of the tax rate, in this case adjusting for an error in the database conversion using Vision Governmental Solutions software while generating the MS-1 report, setting the rate at $22.35 with $75,000 in overlay." The DRA breakdown shows "Fund Balance to Reduce Taxes ($271,000)". Raw: raw/money/town/selectboard-2025.txt
-8. As of November 22, 2026, the Town of Peterborough listed its 2026 tax rate and equalization ratio as "Yet to be Determined"; Peterborough mails two bills a year, typically in June and November, the first an estimate based on half of the prior year's taxes.
-   - citation: Town of Peterborough, Assessing page; Tax Billing and Collection page
+8. Peterborough's 2026 tax rate is $21.60 per $1,000 of assessed value (town $8.86, local school $10.64, state education $1.06, county $1.04), down from $22.35 in 2025; the town mails two bills a year, typically in June and November, the first an estimate based on half of the prior year's taxes.
+   - citation: Town of Peterborough, Assessing page
    - source: https://www.peterboroughnh.gov/departments/assessing/index.php
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: town Peterborough
-   - note: Text: "The 2026 tax rate is Yet to be Determined per $1,000 of assessed value"; "The tax bills are mailed twice a year, typically in June and November. The first bill is an estimate that is based on fifty (50) percent of the prior year's taxes." The 2025 rate was approved December 8, 2025 (DRA). ConVal's article notes that ConVal and Peterborough both start their fiscal year July 1. Raw: raw/money/town/assessing.txt; raw/money/town/tax-billing-and-collection.txt
+   - note: "The 2026 tax rate is $21.60 per $1,000 of assessed value"; "The local school portion of the tax rate is $10.64". Billing months are from the same page, read in November 2026. Raw: raw/update-2026-12/peterborough-assessing.txt
 9. ConVal's October 2026 figures for the 2026-27 tax year put the total cost apportioned to the nine towns at $55,411,187 (up 0.66%) and their combined local assessments, after state aid and the state education tax are credited, at $43,506,838 (up 2.10%), while Antrim's local school tax was projected to rise 14.76%; the report did not give Peterborough's figure.
    - citation: ConVal School Board Communications Committee, "Report on RSA 32:5-i (HB 1300)," October 2026, Section 10 (citing ConVal's "2026 Town Apportionment Review Before Tax Rate Setting," October 8, 2026)
    - source: https://drive.google.com/file/d/18KSGq-HxNNAm7hsBF1mEDM0QqwHSi8Ia/view
@@ -252,27 +252,27 @@ Part of the Peterborough research (town/Peterborough). Gathered November 22, 202
    - review_by: 2027-11-22
    - place: district Contoocook Valley
    - note: Text: "Mike Hoyt reported that there is a State law that stipulates that School Boards have to have an odd number of members. Therefore, this board will go from 13 members to 12 with Francestown's withdrawal. Decisions will need to be made on further movement. Selectmen will be asked for input on how to achieve either moving down to 11 or up to 13 or adding an additional 'at large' representative from all of the towns. The Articles of Agreement would have to be voted and changed to accommodate the change. Population and also enrollment were looked at to consider change." The statute was not checked. Raw: raw/money/minutes/sb-2026-11-03.txt, sb-2026-11-17-agenda.txt
-9. Since July 2026 SAU 1 has had a separate SAU board serving both ConVal and the new Francestown Independent School District, on which each district's votes can be weighted by resident pupils (one vote per 16) at the request of either board's members; ConVal's members asked for weighted voting, and Francestown's plan says that leaves it about 8% of the vote.
-   - citation: ConVal School Board, "Withdrawal Procedures & SAU Board Governance," June 2026; SAU 1 Board minutes, November 5, 2026; Francestown Independent School District SAU Planning Committee Report, October 13, 2026, Section I.D
-   - source: https://drive.google.com/file/d/1yIDlWkLGETlZct28RHoDsk5ib4zQrCuU/view
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+9. SAU 1 ran as a two-district unit with its own SAU board for ConVal and the new Francestown Independent School District during 2026, and after Francestown voted on December 12, 2026 to leave, it went back to serving only ConVal.
+   - citation: Monadnock Ledger-Transcript, December 16 and 24, 2026
+   - source: https://ledgertranscript.com/2026/12/16/francestown-votes-leave-sau1/
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: sau 1
-   - note: Summary: "each district is entitled to one vote for each sixteen pupils residing in that district ... weighted voting is used only upon the demand of a majority of the members of any constituent school board present and voting". SAU minutes: "Mike Hoyt said that the ConVal reps put in for weighted voting. ConVal confirmed weighted voting." FISD plan: "The new dual-district SAU 1 Board began meeting in July 2026 ... FISD has only 8% of the vote on the SAU 1 Board." Raw: raw/money/withdrawal/withdrawal-procedures-sau-governance-2026-06.txt; raw/money/minutes/sau-2026-11-05.txt; raw/money/withdrawal/fisd-sau-withdrawal-plan-2026-10.txt
-10. The Francestown Independent School District filed a plan in October 2026 to leave SAU 1 and form its own single-district SAU, giving a figure of $192,260 a year (called savings in the plan's sentence; see the note) and expecting costs for the remaining eight ConVal towns to rise "on a per-town basis"; the ConVal board voted unanimously on November 3, 2026 to take no position, and Francestown's vote was tentatively set for December 12.
-   - citation: FISD SAU Planning Committee Report, October 13, 2026, Section I.B; ConVal School Board minutes, October 20 and November 3, 2026; SAU 1 Board minutes, November 5, 2026
-   - source: https://drive.google.com/file/d/1lpsek-RSWUr1sfIOnk11IOTBSjMpwxz6/view
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+   - note: "SAU 1 is now once again a single-district administrative unit, serving only the ConVal School District."; "operated as a two-district organization" (year-in-review wording, December 25); news reports are the source. Raw: raw/update-2026-12/lt-francestown-sau-vote.txt, raw/update-2026-12/lt-sau-budgets.txt, raw/update-2026-12/lt-year-review.txt
+10. Francestown voters approved leaving SAU 1 on December 12, 2026, 112 to 3; the plan Francestown filed in October gave a figure of $192,260 a year (called savings in the plan's sentence; see the note) and expected costs for the remaining eight ConVal towns to rise "on a per-town basis", while the news reported that staying in would have cost SAU 1 nearly $200,000 a year, and the ConVal board had voted on November 3 to take no position.
+   - citation: FISD SAU plan; FISD draft special meeting minutes, December 12, 2026; Monadnock Ledger-Transcript, December 16, 2026
+   - source: https://drive.google.com/file/d/1nMoj0uaLvjrHEDP_b2l80Fcdmq3173J5/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: sau 1
-   - note: Plan: "Administrative SAU cost savings are likely and are estimated at $192,260 ... The most recent (8/20/26) estimate from the SAU 1 Business Administrator put Francestown's annual contribution to SAU 1 at $273,458 ... the cost impact to the remaining eight ConVal towns would likely increase on a per-town basis due to apportionment changes". **Reading to check (added November 29, 2026 from `../Hancock/money-and-governance.md`):** the plan's sentence calls $192,260 the savings, but Hancock's file reads it as the cost of Francestown's own SAU office, about $80,000 less than its $273,458 SAU 1 contribution (273,458 less 192,260 is 81,198; **derived**); the plan's wording is ambiguous, so quote it rather than relying on either reading. November 3 minutes: "There will be an official vote to take no position. Unanimous." SAU minutes: "The preliminary date for Francestown to vote is December 12th"; State Board review November 12. Raw: raw/money/withdrawal/fisd-sau-withdrawal-plan-2026-10.txt; raw/money/minutes/sb-2026-11-03.txt, sb-2026-10-20.txt, sau-2026-11-05.txt
-11. ConVal's SAU 1 board was preparing two SAU budget warrant articles for March 2027, one for Francestown staying in the SAU and one for it leaving, and set an SAU budget public hearing for December 17, 2026.
-   - citation: SAU 1 Board minutes, November 5, 2026, items 5–6
-   - source: https://drive.google.com/file/d/1NzaVxKnDbSFDxyWy9eGILYd74KL_4aW6/view
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+   - note: "115 votes were cast, 112 votes were Yes, 3 votes were no, the article passed." (draft minutes) Ledger: "it would’ve cost the SAU nearly $200,000 extra per year". Plan and November 3 vote: https://drive.google.com/file/d/1lpsek-RSWUr1sfIOnk11IOTBSjMpwxz6/view Raw: raw/update-2026-12/fisd-special-meeting-2026-12-12.txt, raw/update-2026-12/lt-francestown-sau-vote.txt
+11. With Francestown gone, ConVal's SAU needs only one SAU budget article for March 2027: the board finalized a proposed $1,045,299 for 2027-28 at its December 2026 public hearing, up 4.41% from $1,001,171.
+   - citation: SAU 1 Proposed Budget 2027-2028; Monadnock Ledger-Transcript, December 24, 2026
+   - source: https://drive.google.com/file/d/1ZV5pZmEJsX6graXm4rBfQ238BBMryl3c/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: sau 1
-   - note: Text: "Two warrant articles; one if Francestown stays with the SAU and one if they leave."; "December 17th - SAU Board Meeting at 6:00 with a 6:30 p.m. for a Public Hearing on SAU Budget was suggested." Options shown: "All In", "No Tech/Facilities" and a "Minimal" budget. Raw: raw/money/minutes/sau-2026-11-05.txt
+   - note: "TOTAL SAU BUDGET 1,045,299 1,001,171 44,128 4.41%"; "finalized a proposed budget of $1, 045, 299 for SAU 1" Raw: raw/update-2026-12/sau1-proposed-2027-28.txt, raw/update-2026-12/lt-sau-budgets.txt
 
 ## district-consolidation-history: Consolidation and Cooperative District Studies
 
@@ -406,13 +406,13 @@ Part of the Peterborough research (town/Peterborough). Gathered November 22, 202
    - review_by: 2027-11-22
    - place: district Contoocook Valley
    - note: Text: "Financial incentives for SAU's to consolidate were proposed at a per pupil rate. The Majority Report included a recommendation that if SAU's do not consolidate by a specific date that State Aid would be withheld. More study is needed ... A recommendation to put a moratorium on SAU withdrawals was in the minority report." A board member's summary; the commission's report itself was not retrieved. Raw: raw/money/minutes/sb-2026-11-03.txt
-19. In fall 2026 ConVal's Facilities Committee began drafting a community survey on the future of its two middle schools (Great Brook in Antrim and South Meadow in Peterborough), with cost estimates from an architect for three options: keeping the buildings "safe, warm and dry," renovating both, or building one new consolidated middle school; the board chair said the district had to decide whether to expand or consolidate.
-   - citation: ConVal Facilities Committee minutes, October 27, November 3 and November 12, 2026; Budget & Property Committee minutes, October 6, 2026
-   - source: https://drive.google.com/file/d/1mGfNb1lpi0OyjhzTQ2MB_77g3-MGJmmZ/view
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+19. ConVal's board approved an article and survey on December 15, 2026 asking residents about the future of its two middle schools, Great Brook in Antrim and South Meadow in Peterborough, citing about $16.5 million of repairs and maintenance over ten years, listing options from keeping both to one new building or K-8 schools, and saying no option has been chosen and no decision timeline set.
+   - citation: ConVal Invites Community Discussion on the Future of Middle School Education and Facilities (article and survey approved December 15, 2026)
+   - source: https://drive.google.com/file/d/1ygYidDJj0G9GfzXnj4mY01Rgk_A30-Ds/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Contoocook Valley
-   - note: October 27: "We have cost information for maintaining safe, warm, and dry; renovating the middle schools; and building a brand new school ... The main focus is that we have two buildings that need significant renovations."; "Mike Hoyt said that we have to decide whether to expand or consolidate the schools."; "Dan Harper asked if K-8 is a possibility. Ann Forrest said that anything is on the table." November 3: a fourth option for public suggestions was proposed; members noted the figures don't include staffing or operating savings. November 12: working document "ConVal Invites Community Discussion on the Future of Middle School Education and Facilities"; "There is a lot of concern about our property taxes." The cost figures were not public on November 22, 2026. Raw: raw/money/minutes/fac-2026-10-27.txt, fac-2026-11-03.txt, fac-2026-11-12.txt, bp-2026-10-06.txt
+   - note: "approved by the School Board at their meeting on"; "approximately $16.5 million in anticipated repairs and"; "nor has any decision been made to" Raw: raw/update-2026-12/conval-middle-school-article.txt
 
 ## district-budget-and-cost: School Budget, Costs and Pay
 

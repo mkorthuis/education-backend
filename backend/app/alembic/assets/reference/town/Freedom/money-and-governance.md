@@ -169,6 +169,13 @@ Part of the Freedom research (town/Freedom). Gathered November 13, 2026.
    - review_by: 2027-11-13
    - place: district Freedom
    - note: Text: "Freedom School District shall bear all the cost of any such special program or facility." The 2021-22 options study estimated $70,000 of special education tuition at Kennett ($50,000 KHS, $20,000 KMS) and $54,879.22 of special transportation (additional-data/raw/districts/batch-7/freedom-middle-high-options-comparisons.txt, pp. 27–29). Scanned; transcribed from image. Raw: raw/money/contracts/contract-9-12-freedom-conway.pdf, .ocr.txt; contract-7-8-freedom-conway.pdf, .ocr.txt
+17. On December 14, 2026 Freedom's business administrator told the school board the draft 2027-28 budget was down 3.01% from the year before, with tuition contracts still to change it; the Select Board had asked for a 15% cut, and the school board approved a new two-year Freedom Employee's Association contract 4-0-1.
+   - citation: Freedom School Board minutes (draft), December 14, 2026
+   - source: https://drive.google.com/file/d/1TXqZ7NyoxwKO2eOMp3Dp1uHstC_YykGm/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Freedom
+   - note: Draft minutes: "Budget is down 3.01% year over year ○ Changes will be driven by tuition contracts"; "The Select Board requested a 15% cut in the budget"; "The Board approved the FEA two year contract 4-0-1". The contract still goes to voters as a warrant article ("Add article for CBA"). Raw: raw/update-2026-12/sb-2026-12-14-draft.txt
 
 ## district-tax-and-state-aid: Freedom's School Tax, Comparisons and State Aid
 
@@ -309,13 +316,13 @@ Part of the Freedom research (town/Freedom). Gathered November 13, 2026.
    - review_by: 2027-11-13
    - place: district Conway
    - note: Text: "Mosca noted a change, adding a 25% premium on top of the current expenditure per pupil for the same fiscal year to cover administrative costs. Davison said by making changes to this policy, Conway will not have to continually go to the table regarding some of the tuition contracts." Under open enrollment, non-contracted towns' students "will pay 80% of their DOE-25." Raw copies are in the Conway research: town/Conway/raw/daily/minutes/26-9-September-14-2026-Amended.txt, 26-9-September-28-2026.txt
-12. At its October 19, 2026 meeting the Freedom School Board listed a tuition negotiations timeline with Governor Wentworth Regional, Moultonborough, Fryeburg and Conway; board members said Conway's no-contract rate would be about $66,200 per Freedom student while "Other contract offers are in the $25-26,000 per student range," and the Selectboard cited a Governor Wentworth cost of $26,293.
-   - citation: Freedom School Board Minutes (draft), October 19, 2026, Chairperson's Report, Public Comment and Freedom Select Board items
-   - source: https://drive.google.com/file/d/1WY2dKYkIP6ZSi5N8YwrbRf9pG3pEyuA0/view
-   - as_of: 2026-11-13
-   - review_by: 2027-11-13
+12. By December 14, 2026 the Freedom School Board had offers for grades 7–12 tuition contracts from Conway, Governor Wentworth Regional, Moultonborough Academy and Fryeburg Academy and had not chosen; it set public sessions for January 7 and 9, 2027, with no board action planned at them. In October 2026 members had put Conway's no-contract rate at about $66,200 per Freedom student and said other offers were $25,000 to $26,000.
+   - citation: Freedom School Board minutes (draft), December 14, 2026 and October 19, 2026; special meeting notices for January 7 and 9, 2027
+   - source: https://drive.google.com/file/d/1TXqZ7NyoxwKO2eOMp3Dp1uHstC_YykGm/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Freedom
-   - note: Text: "Tuition Negotiations Timeline - Governor Wentworth Regional, Moultonboro, Fryeburg, Conway"; "Conway passed a tuition policy that if there is not a contract in place, the charge to attend Conway schools is 125% of the sending district cost per student, which is approximately $66,200 per student for the Freedom School District. ○ Other contract offers are in the $25-26,000 per student range"; "Governor Wentworth recent cost of $26,293". The $66,200 is the board's estimate. The board also said "they have been working on this for 7 years" and that "There is a legal expectation not to disclose information during the negotiation process." The 2027-28 working budget carries Kennett tuition as a placeholder ($495,000 middle, $770,000 high) plus $55,000 each for Governor Wentworth middle and high school (packet p. 52). Draft minutes. Raw: raw/money/minutes/fsb-2026-10-19-draft.pdf, .txt; raw/money/packets/fsb-packet-2026-11-09-p52.png
+   - note: December 14 draft minutes: "Four contracts are available"; "Public Hearing Opportunities: Thursday 01-07-2027 5:30 PM + Saturday 01-09-2027 10:00 AM"; "Moultonborough Academy (MA) ... Straight Tuition of $21,500 per student (rate will be set each year) ... Able to accommodate up to 10 students per year". Notice (https://drive.google.com/file/d/1waAcpdJEAqt4JfkN_bd8JUMzqtTKal0I/view): "No Board action will be taken". October 19 minutes (https://drive.google.com/file/d/1WY2dKYkIP6ZSi5N8YwrbRf9pG3pEyuA0/view): "approximately $66,200 per student"; "Other contract offers are in the $25-26,000 per student range". Raw: raw/update-2026-12/sb-2026-12-14-draft.txt; raw/update-2026-12/special-meetings-jan-2027.txt; raw/money/minutes/fsb-2026-10-19-draft.txt
 13. Neither 2003 Conway agreement mentions summer school, credit recovery or dual (college) enrollment; the charge is built from Kennett's General Fund costs as reported on the DOE-25, and in the student discipline section the "costs of any alternative educational programs beyond the standard program offered at the high school shall be borne by the Freedom School District."
    - citation: Conway Tuition Agreement, Grades 9-12 (Freedom), Sections VII and X.A.1
    - source: https://drive.google.com/file/d/1uhhBFeUbQE9oPLnafPj8AtZ4GaKoe4kv/view
@@ -358,13 +365,13 @@ Part of the Freedom research (town/Freedom). Gathered November 13, 2026.
    - review_by: 2027-11-13
    - place: district Freedom
    - note: Text: "It is very important to note that we have not entered into any formal agreements or negotiations with these schools." Distances: Kennett 18.7, Moultonborough 23.8, Kingswood 23.9, Fryeburg 22.2, Inter-Lakes 35.4, Sacopee Valley 9.6 miles. The study is undated; in November 2022 the board chair recommended focusing on "Gov. Wentworth, Kennett, Freyburg, and possibly Sacopee" and called Moultonborough and Inter-Lakes "outliers" (raw/money/minutes/fsb-2022-11-14.txt). The April 2024 hearing said the 31-page report was posted under "Middle / High School Options" on the school website. Raw copy in the library: additional-data/raw/districts/batch-7/freedom-middle-high-options-comparisons.pdf, .txt
-2. As of November 13, 2026 Freedom students had no tuitioned path to Fryeburg Academy: in February 2026 the board said it was "in negotiations with Freyburg Academy for a high school option" and awaiting a proposal, and in September 2026 it said Fryeburg (like Governor Wentworth) offers the "average price per pupil" but "does not offer options for 7th and 8th grade."
-   - citation: Freedom School Board Minutes, February 9, 2026 (public hearing); Freedom School Board Minutes (draft), September 16, 2026 (Freedom Select Board)
-   - source: https://drive.google.com/file/d/1ghgf5l2NjRs-TepzzolJLNVpZz-V86pJ/view
-   - as_of: 2026-11-13
-   - review_by: 2027-11-13
+2. Fryeburg Academy was one of four schools with a tuition offer before the Freedom School Board on December 14, 2026, for high school only: it declined a 7th and 8th grade option, and the board had not chosen a school; before this, Freedom students had no tuitioned path to the academy.
+   - citation: Freedom School Board minutes (draft), December 14, 2026
+   - source: https://drive.google.com/file/d/1TXqZ7NyoxwKO2eOMp3Dp1uHstC_YykGm/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Freedom
-   - note: February text: "School Board is also in negotiations with Freyburg Academy for a high school option"; "Freyburg Academy – Mike is awaiting a proposal from the Academy". September text: "Fryeburg and Governor Wentworth Regional School District (GWRSD) ○ Both offer cost of average price per pupil ○ Fryeburg does not offer options for 7th and 8th grade". In April 2024 the superintendent said "there are challenges with a public / private partnership such as Fryeburg. Distance is also a factor" (fsb-2024-04-08.txt). Families may still enroll and pay privately (town/maine/fryeburg-academy.md). Raw: raw/money/minutes/fsb-2026-02-09.txt, fsb-2026-09-16-draft.txt
+   - note: Draft minutes: "Fryeburg Academy (FA) Straight Tuition per student (rate will be set each year) Able to be School of Record or Tuition"; "Fryeburg declined 7th + 8th grade tuition option"; "Crossing state lines creates some complexity in special education". Raw: raw/update-2026-12/sb-2026-12-14-draft.txt
 3. New Hampshire law lets a district without a high school contract with an academy or high school in another state when distance or transportation makes it necessary, and a State-Board-approved contract school counts as a high school the district maintains (library topic gov-tuition-towns); Jackson signed such an agreement with Fryeburg Academy starting 2027-28 (Jackson file district-tuition-contracts 13–20 in `Jackson/money-and-governance.md`).
    - citation: library topic gov-tuition-towns, fact 3 (RSA 194:22); town/Jackson/money-and-governance.md, district-tuition-contracts 13–20 in `Jackson/money-and-governance.md`
    - source: https://gc.nh.gov/rsa/html/XV/194/194-22.htm

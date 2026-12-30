@@ -142,13 +142,13 @@ Part of the Conway research (town/Conway). Gathered November 13, 2026.
    - review_by: 2027-11-13
    - place: district Conway
    - note: Packet: "The default reduction included a total of 7.6 FTE positions: .6 Performing Arts teacher, 1 Career Tech teacher, 1 Special Education teacher, 1 Science teacher, 2 paraprofessionals, 1 Elementary Classroom teacher, 1 School Safety Secretary." Minutes: "A motion was made by Hodge to consider the proposed budget reductions, seconded by Beckwith 5-2[Davidson, Stearns]-0". The board had already cut $250,000 ($200,000 of it special education) before the vote. Packet URL: https://drive.google.com/file/d/1izkln4SJ-BQ38ATxoTyYIq6GBExmgZsx/view. Raw: raw/money/packets/dp-2026.ocr.txt; raw/money/minutes/csb-2025-04-14.*
-13. Conway's 2025-26 default ($40,986,456) was built from the 2024-25 total approved budget of $41,543,047, less $2,259,429 of special articles, plus $588,613 for the third CEA year, $436,353 for health insurance, $380,015 for special education and $242,631 for the SAU share, less $165,852 for positions eliminated in the proposed budget.
-   - citation: Conway Deliberative Session packet, March 5, 2025, "2025-2026 Default Calculation," p. 22
-   - source: https://drive.google.com/file/d/1x4mQl2I6U_YKGR77aK1mkCkJYtWlcRgF/view
-   - as_of: 2026-11-13
-   - review_by: 2027-11-13
+13. The John H. Fuller building committee had paused in October 2026, and on December 14, 2026 the Conway School Board voted 6-0 to let the YMCA proceed with the first phase of its feasibility study, checking back at each phase, and 5-0-1 to send the request for proposals for affordable housing on two acres to the ad hoc committee.
+   - citation: Conway School Board minutes, December 14, 2026, item 12.b.iv
+   - source: https://drive.google.com/file/d/1FS8BezavsyD9umV8OwmhWvL5XW6X6hXN/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Conway
-   - note: Text: "Plus 3rd Year CEA Negotiated Agreement 588,613 ... Plus Health Insurance 436,353 ... Plus Special Education Increase (excl health/dental/retirement) 380,015 ... Less Eliminated Positions in FY26 Proposed -165,852 ... TOTAL ESTIMATED 2025-2026 DEFAULT BUDGET 40,986,456 / Default budget is less than School Board Proposed Budget by $651,086". Transcribed from image (OCR). Raw: raw/money/packets/dp-2025.pdf, .ocr.txt
+   - note: Minutes: "to allow the YMCA to continue forward, with the Board's support, on Phase 1, and continue to check in with the Board at the completion of each phase. 6-0-0"; "to move forward the RFP to the Ad Hoc Committee, to solicit offers to manage and build the affordable housing on the two acres. 5-0-1". The October 22 pause had followed talk of extending the North-South Road; on December 14 a selectman called that option "pretty much off the table" (special meeting minutes, https://drive.google.com/file/d/1bAlcprR9KoNm_n1tUVaiTEjqJFC9Fa5t/view). Raw: raw/update-2026-12/sb-2026-12-14-john-fuller.txt
 14. The school board, not the voters, decides which lines absorb a default-budget reduction; in April 2025 the superintendent said "the only way to get to a number like that is through personnel," and the board's list also cut maintenance, while administrative positions were cut in later budgets (a Dean of Students in 2026-27).
    - citation: Conway School Board Minutes, April 14, 2025; Conway Deliberative Session packet, March 2, 2026, p. 8
    - source: https://drive.google.com/file/d/1ogmxz0PvV-Zx90zr3k3boolBIvvQCRbB/view
@@ -296,6 +296,13 @@ Part of the Conway research (town/Conway). Gathered November 13, 2026.
    - review_by: 2027-11-13
    - place: district Conway
    - note: Derived from the ACS median gross rent of $1,095 a month (±$141; DP04_0134E, the same as the site database's 2020-2024 value): 1,095 × 12 = 13,140; 13,140 ÷ 46,071 = 28.5%; 20.52 × 6 × 191 = 23,516; 13,140 ÷ 23,516 = 55.9%. The 191 days count paid holidays. The 6-hour day is an assumption for illustration; the CESP agreement sets 30+ hours a week for full-time school-year staff but lets the board set each position's day. ACS median rent includes utilities and covers existing leases, not current asking rents. Raw: raw/money/census/ACSDP5Y2024.DP04-conway.json (copy of the Jackson research pull)
+35. Conway's draft 2027 school warrant sets the deliberative session for Wednesday, March 3, 2027 at 7:00 p.m. and the ballot vote for Tuesday, April 13, 2027, with a budget hearing on February 10, and puts the SAU 9 budget on its own article: $2,906,502, of which $1,996,220 is assigned to Conway.
+   - citation: Draft Conway School District warrant (Conway School Board budget work session packet, December 22, 2026); School Board minutes, December 14, 2026
+   - source: https://drive.google.com/file/d/1WdVavjO6IG7Cdh22DXpxLStFPPUNvr9z/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Conway
+   - note: Draft warrant: "adopt a school administrative unit budget of $2,906,502 for the forthcoming fiscal year in which $1,996,220 is assigned to the school budget of this School District"; "Final voting action on all Articles 1 through 12 shall take place by ballot on Tuesday, April 13, 2027". The draft prints "Thursday, March 3, 2027"; the December 14 minutes give "Wednesday, March 3, 2027 at 7 p.m." and "Budget Hearing - Wednesday, February 10, 2027 at 6 p.m." (https://drive.google.com/file/d/1FS8BezavsyD9umV8OwmhWvL5XW6X6hXN/view). Raw: raw/update-2026-12/warrant-draft-2027.txt
 
 ## district-classrooms-and-staff: Staffing Cuts, Reductions in Force and New-Teacher Support in Conway
 
@@ -492,20 +499,20 @@ Part of the Conway research (town/Conway). Gathered November 13, 2026.
    - review_by: 2027-11-13
    - place: district Conway
    - note: Page viewed (raw/money/annual-reports/ar-fy2025-p33.png): "Conway 394 222 313 929 ... TOTAL 432 297 600 1329". Derived: 313 ÷ 600 = 52.2%. At Kennett Middle School, 222 of 297 were from Conway, with Madison 31, Albany 17, Freedom 13 and Eaton 8. Excludes reported homeschooled students. Madison's own October 2026 count is 38 at KMS (21 in grade 7, 17 in grade 8) and 69 at Kennett (town/Madison/kennett-for-madison.md, school-programs-after-grade-6 2; added November 13, 2026). See table conway_kennett_enrollment_by_town. Raw: raw/money/annual-reports/ar-fy2025.* Added November 13, 2026: Freedom's own October 1, 2026 count is 14 at KMS (8 in grade 7, 6 in grade 8) and 25 at Kennett High (town/Freedom/getting-to-school-and-kennett.md).
-8. Conway has no 2027 contracts yet with Madison, Freedom and Tamworth (SAU 13); in April 2026 the board chair removed Randy Davison from the tuition negotiating committee after letters from sending towns, and in November 2026 board members said SAU 13 had presented a tuition contract with Governor Wentworth (Kingswood) and Madison planned to present Conway's offer to its voters.
-   - citation: Conway School Board Minutes, April 13, 2026 (item 14b) and June 22, 2026; Special Meeting (Budget Review) Minutes (draft), November 5, 2026
-   - source: https://drive.google.com/file/d/1wmAAoTaWde1BbK4VjqOrnspG5VRaT1af/view
-   - as_of: 2026-11-13
-   - review_by: 2027-11-13
+8. As of December 2026 Conway's 2027 tuition contracts with the SAU 13 towns were still open: Madison's board voted 5-0 on December 14 to approve contracts for Kennett Middle and High School, subject to voters' funding; Tamworth's board voted 5-0 on December 15 to put a Governor Wentworth (Kingswood) contract on its March 2027 warrant; and Freedom had not chosen among four offers.
+   - citation: Madison School Board special meeting minutes (draft), December 14, 2026; Tamworth School Board minutes (draft), December 15, 2026; Freedom School Board minutes (draft), December 14, 2026
+   - source: https://drive.google.com/file/d/17IVbDBlBQEKQbs5KJyK0t7NFjtv_HOin/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Conway
-   - note: April text: "He noted the desire to have a contract with all SAU13 towns. He removed Randy Davison from the Tuition Negotiating Committee"; "Davison suggested in a conversation that Madison and Freedom should continue speaking with Kingswood instead of Conway, as Conway would be more expensive." November text: "on Monday night, SAU #13 presented a tuition contract with Governor Wentworth ... Madison plans to present Conway's offer to their community." SAU 9's tuition page lists 2027 contracts only for Albany, Bartlett, Eaton and Jackson. Raw: raw/money/minutes/csb-2026-04-13.*, csb-2026-06-22.*, csb-2026-11-05-special-draft.* Added November 13, 2026: Tamworth's own minutes record its February 15, 2024 vote to give notice ending its contract in 2027, and Conway's 2026-27 charge of $1,549,098 for 76.61 Tamworth students (town/Tamworth/money-and-governance.md); Madison voted not to renew on February 5, 2024 and Freedom on February 12, 2024 (their money files). Freedom already has an agreement with Governor Wentworth approved August 11, 2025, and in October 2026 was still negotiating with Governor Wentworth, Moultonborough, Fryeburg and Conway (town/Freedom/money-and-governance.md, district-tuition-contracts 12 and 15).
-9. Planning the 2027-28 budget in November 2026, board members discussed how to budget tuition revenue without knowing whether SAU 13 students will attend, with one suggesting estimating tuition at 50% of total enrollment, and the board chair said "Conway is taking on more responsibility for tuition with the new formula."
-   - citation: Conway School Board Special Meeting (Budget Review) Minutes (draft), November 5, 2026
-   - source: https://drive.google.com/file/d/1nnBOX0aNn_Toc_nQQllAc-taAjVlwl6T/view
-   - as_of: 2026-11-13
-   - review_by: 2027-11-13
+   - note: Madison draft: "approve the Kennett High School contract subject to appropriations"; Tamworth draft (https://drive.google.com/file/d/1vHwjeuSKUoP01zbX1Xf5SWeoDX9UHmVb/view): "motion by Melanie Streeter to move the Kingswood contract to the warrant". Freedom draft: https://drive.google.com/file/d/1TXqZ7NyoxwKO2eOMp3Dp1uHstC_YykGm/view. In April 2026 the Conway board chair had removed a member from the tuition negotiating committee after letters from sending towns. Raw: raw/update-2026-12/madison-sb-2026-12-14-draft.txt; raw/update-2026-12/tamworth-sb-2026-12-15-draft.txt; town/Freedom/raw/update-2026-12/sb-2026-12-14-draft.txt
+9. Conway's second draft of its 2027-28 budget, reviewed on December 14, 2026, left open how many SAU 13 students will attend; the superintendent had said on December 8 that three scenarios would be prepared (SAU 9 students only, half of SAU 13's and all of SAU 13's), and on December 14 that the administration was discussing possible cuts to stay within the tax cap.
+   - citation: Conway School Board minutes, December 14, 2026, item 10.g; Conway Budget Committee minutes (draft), December 8, 2026
+   - source: https://drive.google.com/file/d/1FS8BezavsyD9umV8OwmhWvL5XW6X6hXN/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Conway
-   - note: Text: "Brittany Hodge feels that we cannot budget assuming that all students will attend. Brittany Hodge suggested that we anticipate tuition revenue at 50% of total enrollment"; "Additionally, Conway is taking on more responsibility for tuition with the new formula." The business administrator said grade 6 costs are kept in a separate unit (Unit 6) for tuition purposes because shared middle school costs are split by student count. Draft minutes. Raw: raw/money/minutes/csb-2026-11-05-special-draft.*
+   - note: December 14 minutes: "Burke said the Board requested multiple versions depending on revenue coming in from tuition contracts or lack thereof"; "the administration is discussing what cuts might need to be made"; "Administration has a list of cuts that would have the least possible impact on programming, if needed." December 8 (draft budget committee minutes): "three scenarios will be presented at the next meeting". In November the board chair said "Conway is taking on more responsibility for tuition with the new formula." (https://drive.google.com/file/d/1nnBOX0aNn_Toc_nQQllAc-taAjVlwl6T/view). Raw: raw/update-2026-12/sb-2026-12-14.txt; raw/money/minutes/csb-2026-11-05-special-draft.txt
 10. When Conway returns unspent year-end money, it lowers Conway's tax rate while tuition is adjusted separately: the business administrator said in October 2025 that fund balance "goes to Conway, but adjustments for tuition agreements are made to sending towns," and the board voted that month to return all of the FY2025 unspent balance ($539,011) to taxpayers.
    - citation: Conway School Board Minutes, October 27, 2025; Conway Deliberative Session packet, March 2, 2026, Executive Summary, p. 6
    - source: https://drive.google.com/file/d/1igOXkZ6Y49Su6Efk6vOoY-P1G1cPd-32/view

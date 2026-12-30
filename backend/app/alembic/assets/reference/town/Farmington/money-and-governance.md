@@ -200,13 +200,13 @@ Part of the Farmington research (town/Farmington). Gathered November 21, 2026.
    - review_by: 2027-11-21
    - place: district Farmington
    - note: The deliberative session amended the oven article to $1.00 (raw/money/district/annual-report-march-2026.transcribed.txt, p. 27). Results: Article 3 239–337, Article 4 264–323, Article 7 437–149, Article 8 381–207, Article 9 153–434 (raw/money/town/election-results-2026-town-school.transcribed.txt). These are the district's estimates, not DRA rates. See table farmington_school_votes_2024_2026.
-4. Farmington's tax rate for a year is usually set at the end of October; the first of the town's two yearly property tax bills, due July 1, is figured at half the previous year's rate, and the second bill, due December 1 (or 30 days after mailing), carries the new rate; as of November 21, 2026 the town's assessing page still showed the 2025 rate of $15.64.
-   - citation: Town of Farmington, "Real Estate Tax Information" (PDF); Town of Farmington Assessing page
-   - source: https://www.farmington.nh.us/DocumentCenter/View/642/Real-Estate-Tax-Information-PDF
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+4. Farmington's tax rate for a year is usually set at the end of October; the first of the town's two yearly property tax bills, due July 1, is figured at half the previous year's rate, and the second bill, due December 1 (or 30 days after mailing), carries the new rate; the 2026 rate, set on October 28, 2026, is $18.66 per $1,000 of assessed value ($9.55 local school, $1.08 state education, $6.10 town and $1.93 county), up from $15.64 in 2025.
+   - citation: NH Department of Revenue Administration, 2026 Completed Public Tax Rates (as of December 28, 2026); Town of Farmington, "Real Estate Tax Information" (PDF); Town of Farmington Assessing page
+   - source: https://www.revenue.nh.gov/sites/g/files/ehbemt736/files/documents/2026-municipal-tax-rates.pdf
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: town Farmington
-   - note: Text: "The tax rate for The Town of Farmington NH is usually set at the end of October"; "The first billing ... is calculated on half of the previous years tax rate times the assessed value"; "The Final Real Estate bill must be paid by December 1st or 30 days after the bills are mailed, which ever comes later." Assessing page: "2025 Tax Rate: $15.64". The DRA's 2025 rate document in the town report is dated "2/4/2026." Raw: raw/money/town/real-estate-tax-information.txt; raw/money/pages/town-assessing.txt
+   - note: State list row: Farmington, 10/28/26, municipal $6.10, county $1.93, state ed. $1.08, local ed. $9.55, total $18.66; the 2025 rates are the site's. Raw: additional-data/raw/town/dra/2026-municipal-tax-rates-2026-12-29.pdf and 2026-municipal-tax-rates-2026-12-28.csv. Earlier: Text: "The tax rate for The Town of Farmington NH is usually set at the end of October"; "The first billing ... is calculated on half of the previous years tax rate times the assessed value"; "The Final Real Estate bill must be paid by December 1st or 30 days after the bills are mailed, which ever comes later." Assessing page: "2025 Tax Rate: $15.64". The DRA's 2025 rate document in the town report is dated "2/4/2026." Raw: raw/money/town/real-estate-tax-information.txt; raw/money/pages/town-assessing.txt
 5. Farmington's 2026 budget form estimated $1,788,624 in non-tax revenue for 2026-27 (federal grants $713,349, special education aid $318,635, food service sales $160,000 and others) and listed $0 for the state education grant, so it showed $20,631,792 to be raised by taxes before state adequacy aid; in March 2026 the finance staff told the board that a past business administrator had recorded all of the town's payment as local appropriation although part is the state education tax.
    - citation: 2026 MS-27, Revenues and Budget Summary (Annual Report March 2026, pp. 14–16); Farmington School Board minutes, March 2, 2026
    - source: https://www.sau61.org/files/documents/March%202026%20Annual%20Report.pdf
@@ -704,6 +704,13 @@ Part of the Farmington research (town/Farmington). Gathered November 21, 2026.
    - review_by: 2027-11-21
    - place: district Farmington
    - note: A board member moved "To request a meeting with the Alton school board to request the use of their SAU services.; Motion died with no second." Text: "Mr. Chagnon mentioned there are a lot of moving parts in the district and the Alton SAU will be submitting a proposal." A 2026 state commission on SAU structure: library gov-sau-oversight-2026. Raw: raw/money/minutes/fsb-2026-07-06.txt
+4. In December 2026 Farmington was one of four districts that had offered to take Milton's students: it proposed grades 7–12, at $17,700 a student for 2027-28, but the Milton School Board chose on December 16 to put a high school agreement with Prospect Mountain on Milton's March 2027 ballot instead.
+   - citation: Milton School District, tuition offers comparison and superintendent's post, December 17, 2026
+   - source: https://www.sau64.org/live-feed
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Farmington
+   - note: Transcribed from image: "2027-2028 | $12,000 | $12,750 (Discounted) | $17,700"; "Grades 7-12 (Phased Jr. High + High)". Post: "sending our grades 9-12 students to Prospect Mountain on the ballot in March". Raw: raw/update-2026-12/milton-tuition-offers-2026-12-17.txt
 
 ## farmington_school_budget_by_function_fy2025_fy2027: Farmington School District Budget by Function, 2024-25 to 2026-27
 

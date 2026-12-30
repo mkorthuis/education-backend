@@ -159,6 +159,13 @@ Part of the Gorham research (town/Gorham). Gathered November 22, 2026.
    - review_by: 2027-11-22
    - place: district Gorham Randolph Shelburne Cooperative
    - note: March: "still waiting on the 2023 audit and advised that the State is aware that they are a year behind... there were issues with NHRS contributions, however changes have been made." May: "The two findings from the auditor were about student activity accounts... and the other was about the tracking of retirees health insurance." April 2026: a state audit of some grants had one finding for going over a $10,000 threshold with two contracts. August: "Backler advised the 2023 audit is now done." Raw: raw/money/grs-board-minutes-2026.txt
+14. The GRS Cooperative's proposed 2027-28 budget (version 4, December 15, 2026) totals $12,156,283 in appropriations, up $210,478 (1.76%), after $200,000 of cuts whose lines are not yet chosen; its proposed local tax levy of $7,899,665 is about $200,497 below the tax cap limit of $8,100,162 before new construction is counted, and the figures may still change.
+   - citation: GRS COOP FY28 Proposed Budget, Version 4, and Proposed Tax Impact, December 15, 2026
+   - source: https://drive.google.com/file/d/1Eqb1Ia7wPbiDsmJMNvTnkIrDv6Q5tEZ3/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Gorham Randolph Shelburne Cooperative
+   - note: Overview: "CUT FROM BUDGET (exact Lines TBD) $200,000"; "Total Appropriation $11,945,805 $12,156,283 $210,478 1.76%". Tax impact (https://drive.google.com/file/d/1YQ00kWhXyOE5tZfDIE7MTUZB9IhU1aLT/view): "Our Max Levy Our Proposed Levy w/o NNTPG Below Levy 7,899,665 $8,100,162 -$200,497"; the cap uses 3.6% inflation and new construction not yet known. Raw: raw/update-2026-12/grs-fy28-budget-overview-v4.txt; raw/update-2026-12/grs-fy28-tax-impact-2026-12-15.txt
 
 ## district-tax-and-state-aid: School Taxes and State Aid
 

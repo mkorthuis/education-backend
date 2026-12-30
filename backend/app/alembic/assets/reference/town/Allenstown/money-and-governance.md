@@ -338,13 +338,13 @@ Part of the Allenstown research (town/Allenstown). Gathered November 21, 2026.
    - review_by: 2027-11-21
    - place: district Allenstown
    - note: Report: "3012 Registered Voters". **Derived:** August Article 2: 128 + 268 = 396 (Article 1: 395); 396 ÷ 3,012 = 13.1%. March Article 3: 305 + 262 = 567; 567 ÷ 3,012 = 18.8%. Votes on an article undercount voters who skipped it, and the checklist count is from the end of 2025, so both are approximate. Statewide turnout by age: Hampton money-and-governance.md voting-in-local-elections fact 3. Raw: raw/money/town-report-2025.txt; raw/money/special-election-2026-08-25-results-ocr.txt; raw/money/school-ballot-results-2026-03-10.txt.
-11. Allenstown's Municipal Budget Committee is scheduled to take up the FY2028 school budget on Saturday, December 12, 2026 at 9:00 a.m. at the new Town Hall, 30 Main Street.
-   - citation: Allenstown School Board agenda, November 9, 2026
-   - source: https://drive.google.com/file/d/1wxYroboSt7gXSO6ya9wDnJbS_5T9mI1F/view
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+11. Allenstown's Municipal Budget Committee has the school budget review on its agenda for Tuesday, January 5, 2027 at 6 p.m. and a public hearing on the 2027-28 school and default budgets on Saturday, January 16, 2027 at 9 a.m., both at the Town Offices, 30 Main Street.
+   - citation: Allenstown Municipal Budget Committee agendas for January 5 and January 16, 2027
+   - source: https://www.allenstownnh.gov/AgendaCenter/ViewFile/Agenda/_01162027-398
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Allenstown
-   - note: Text: "MBC MEETING: SATURDAY, DECEMBER 12, 2026 ~ 9:00 A.M.~NEW TOWN HALL~ 30 MAIN ST". The 2027 hearing and deliberative session dates had not been posted. Raw: raw/money/agenda-2026-11-09.pdf, .txt.
+   - note: "6:00 PM – School Budget Review" (Tuesday, January 5, 2027) and "Public Hearing on 2027 Town, and 2027 Sewer Budgets, 2027/2028 School, Default Budgets" (Saturday, January 16, 2027, 9:00 AM). A November 9 school board agenda had listed a committee meeting for December 12, 2026; no record of it was found on the town site. Raw: raw/update-2026-12/mbc-agenda-2027-01-05.txt; raw/update-2026-12/mbc-agenda-2027-01-16.txt
 
 ## district-facilities-and-capital: School Buildings, Repairs and Capital Funds
 

@@ -241,13 +241,13 @@ Part of the Exeter research (town/Exeter). Gathered November 16, 2026.
    - review_by: 2027-11-16
    - place: sau 16
    - note: Text: "Supt. Andriski said that he and a consultant are looking into a possible alternative plan for health care coverage for SUA16 employees ... Currently, according to health care plans made to SAU16 employees, there is expected to be an increase cost of about 8.8% for the coming year." Raw: raw/money/bac-minutes-2026-10-15.pdf/.txt
-4. The cooperative's first draft FY2028 budget, printed November 9, 2026 for the Budget Advisory Committee, proposes a $78,413,134 Article 1 ($75,185,584 operating budget, $300,000 adult education grants, $1,677,550 other grants, $1,250,000 food service), against $75,094,159 shown for FY2027 in the same table.
-   - citation: ERCSD Proposed FY28 Budget, "ERCSD All" draft, BAC meeting of November 12, 2026, p. 1
-   - source: https://drive.google.com/file/d/1TXT2NcD_nNAt0tpeVkHsbNGJqx2VPqoy/view
-   - as_of: 2026-11-16
-   - review_by: 2027-11-16
+4. The cooperative's first draft FY2028 budget, printed November 9, 2026, proposed a $78,413,134 Article 1 ($75,185,584 operating budget, $300,000 adult education grants, $1,677,550 other grants, $1,250,000 food service), against $75,094,159 shown for FY2027; at a December 1 workshop the tax-funded part of the draft had a total impact given as 4.45% with no vote yet, and the public hearing is set for January 14, 2027.
+   - citation: Exeter Region Cooperative draft FY28 budget (November 2026); board minutes, December 1, 2026; hearing notice
+   - source: https://drive.google.com/file/d/1FDkEobn2yp4zINdkmXnD_VymsIWWbQl3/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Exeter Region Cooperative
-   - note: Transcribed from image: "Operating Budget (Fund 10) $ 75,185,584 $ 71,766,609 ... Total Appropriation (Article 1) $ 78,413,134 $ 75,094,159". The draft's FY2027 column differs from the $76,453,074 on the March 2026 ballot; the draft does not explain the difference. The board's budget workshop is December 1, 2026; the public hearing and deliberative session follow in January and February 2027. Raw: raw/money/bac-ercsd-fy28-draft-p1.pdf/.ocr.txt
+   - note: December 1 minutes: "The part that impacts" "taxation is the first line, Fund 10. The total impact is 4.45%." "No vote has been taken at this time". Raw: raw/update-2026-12/coop-budget-workshop-2026-12-01.txt; raw/update-2026-12/coop-hearing-notice-2027-01-14.txt Earlier note: Transcribed from image: "Operating Budget (Fund 10) $ 75,185,584 $ 71,766,609 ... Total Appropriation (Article 1) $ 78,413,134 $ 75,094,159". The draft's FY2027 column differs from the $76,453,074 on the March 2026 ballot; the draft does not explain the difference. The board's budget workshop is December 1, 2026; the public hearing and deliberative session follow in January and February 2027. Raw: raw/money/bac-ercsd-fy28-draft-p1.pdf/.ocr.txt
 5. At the cooperative's November 5, 2026 Budget Advisory Committee meeting, Exeter High's principal gave the school's 2026 enrollment as 1,267, a special education administrator said students with IEPs rose from 13.5% (2020-21) to 21% (2026-27), one of 12 science positions was eliminated, four unused classrooms serve as study halls, and the superintendent said a feasibility study is looking at using space more efficiently.
    - citation: ERCSD Budget Advisory Committee, minutes of November 5, 2026 (dated 11/09/26)
    - source: https://drive.google.com/file/d/19Sw9Ea8GCVt7AlQ_Dv6qJn82QDDQAjO5/view
@@ -332,6 +332,13 @@ Part of the Exeter research (town/Exeter). Gathered November 16, 2026.
    - review_by: 2027-11-16
    - place: district Exeter
    - note: Minutes: "Mr. O'Day asked about special education, where $6.5M is budgeted, $5M is encumbered, and $700,000 spent. Does that leave $800,000 unencumbered? Ms. Larson said yes ... Ms. DeNitto said yes, she tries to build that in." Warrant: "up to $75,000 to be placed in the Special Education Expendable Trust Fund ... No additional amount to be raised from taxation." The cooperative's special education trust held $579,081 (handout p. 32). State aid rules and trends: library money-special-education-costs-trends, money-hb-1563-special-ed-aid-formula. Raw: raw/money/esd-minutes-2026-10-13-draft.txt; raw/money/esd-warrant-2026.ocr.txt; raw/money/town-2026-esd-results.ocr.txt
+17. On December 8, 2026 the Exeter School Board voted 4-0 to move forward its proposed FY2028 budget and to put a $100,000 capital reserve article on the warrant; the draft reflected five retirements, with four of the positions to be filled, and the budget's public hearing is set for January 12, 2027 at 6 p.m. at Lincoln Street Elementary School.
+   - citation: Exeter School Board draft minutes, December 8, 2026; hearing notice
+   - source: https://drive.google.com/file/d/1JhLHDda-Ub6V3LwIqfJmUqaXQcbaxi8H/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Exeter
+   - note: Draft minutes: "changes to the draft budget from" and "move forward the FY28 proposed budget". "establish a warrant article to reserve $100,000 for the". The minutes give no budget total. Raw: raw/update-2026-12/exeter-board-2026-12-08.txt; raw/update-2026-12/exeter-hearing-notice-2027-01-12.txt
 
 ## district-board-and-public-input: School Board Meetings and Public Input
 
@@ -374,13 +381,13 @@ Part of the Exeter research (town/Exeter). Gathered November 16, 2026.
    - review_by: 2027-11-16
    - place: district Exeter Region Cooperative
    - note: Minutes: "the responsibilities of the committee members are to vote in favor of the proposed school budget or not to vote in favor of the budget. The committee's role is not to amend the budget ... the budget goes to a schedule public hearing ... Then the budget goes to a deliberative session where amendments may be made". Notice: "6:00 PM Michael Morgan Center for Professional Development 30 Linden Street, Door D". The page lists FY2028 meetings on 10.15.26, 10.22.26, 10.29.26, 11.5.26 and 11.12.26 with presentations, draft budgets and minutes. The 2026 warrant elected BAC members for Brentwood, Exeter, Kensington and East Kingston. Raw: raw/money/bac-minutes-2026-10-15.txt; raw/money/bac-posting-fy28.pdf/.txt; raw/money/sau16-ercsd-budget-advisory-committee.html/.txt
-6. SAU 16's December 1, 2026 meetings at Exeter High School are a 5 PM public hearing on the SAU budget with a joint board discussion, followed at 6 PM by the cooperative board's budget workshop with its Budget Advisory Committee.
-   - citation: ERCSD agenda, November 17, 2026, item 11; ERCSD Budget Workshop notice for December 1, 2026; ESD agenda, November 10, 2026, item 7.1.5
-   - source: https://drive.google.com/file/d/1K9nsmQGZoCK0ctR7xsQkpK_BteS60o63/view
-   - as_of: 2026-11-16
-   - review_by: 2027-11-16
+6. At its December 1, 2026 public hearing and meeting, SAU 16's Joint Board voted 29-1 to adopt a proposed FY2028 SAU budget of $3,510,463 ($3,502,688 if voters reject it), which goes to each district's voters in March 2027 as its own warrant article.
+   - citation: SAU 16 Joint Board draft minutes and FY28 budget presentation, December 1, 2026
+   - source: https://drive.google.com/file/d/1ILWCPcrEk6Qoy9QOcM7JZPuPdTDovlmf/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: sau 16
-   - note: Agenda: "Next Meeting- December 1, 2026 5:00pm Public Hearing on SAU Budget and Joint Board Discussion on Budget with Budget workshop with BAC to begin at 6:00pm". The SAU budget vote rules are in the library's budget-sau-budget-vote. Raw: raw/money/ercsd-agenda-2026-11-17.pdf/.txt; raw/money/esd-agenda-2026-11-10.txt
+   - note: Draft minutes: "the SAU Budget will now be a separate warrant article on each District’s ballot in March." "Motion carried 29-1-0." The budget amounts are from the presentation (transcribed from image). Raw: raw/update-2026-12/sau16-joint-board-2026-12-01.txt; raw/update-2026-12/sau16-fy28-budget-presentation.txt Earlier note: Agenda: "Next Meeting- December 1, 2026 5:00pm Public Hearing on SAU Budget and Joint Board Discussion on Budget with Budget workshop with BAC to begin at 6:00pm". The SAU budget vote rules are in the library's budget-sau-budget-vote. Raw: raw/money/ercsd-agenda-2026-11-17.pdf/.txt; raw/money/esd-agenda-2026-11-10.txt
 7. SAU 16's "Disclosures, Budgets & Elections" page posts each district's budget and warrant documents, budget archives back to 2018-19 and annual financial reports, and gives the 2027 school district candidate filing period as January 20 to January 29, 2027.
    - citation: SAU 16, Disclosures, Budgets & Elections
    - source: https://www.sau16.org/en-US/pages/76930aaf-7b26-469f-a26c-c03323e11fb6

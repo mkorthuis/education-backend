@@ -232,7 +232,7 @@ Answered wholly by earlier files or the site's data: none of the 16 questions.
    - review_by: 2027-11-16
    - place: district Bedford
    - note: Text: "New staff requests included: RBS Intensive Needs Teacher ($109,083 - already in budget); MEM .2FTE Librarian ($75,692 - currently not using); RBS Para ($62,963); and RAL .5 FTE Clerk ($21,689). ... The majority thought was to push off the librarian request another year, as well as the clerk and para requests". Raw copy: raw/money/minutes/bsb-12.01.25-Budget-Session-Minutes.txt
-25. For the FY2028 budget, the Bedford School Board's direction is to "maintain a flat budget"; the budget hearing is January 12, 2027, with an added hearing on the SAU budget on December 14, 2026, and the district has no union negotiations this year.
+25. For the FY2028 budget, the Bedford School Board's direction is to "maintain a flat budget"; the budget hearing is January 12, 2027, an added hearing on the SAU budget was set for December 14, 2026, and the district has no union negotiations this year.
    - citation: Bedford School District, Executive Summary of the FY28 Preliminary Budget (November 2, 2026)
    - source: https://docs.google.com/document/d/13AcuUjkj97_7Fjj9E55oOmAjoF8TfQXoWyzKW8gWQAs
    - as_of: 2026-11-16

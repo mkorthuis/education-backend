@@ -549,13 +549,13 @@ This file covers student support and school choice for Jaffrey's students in the
    - review_by: 2027-11-21
    - place: town Jaffrey
    - note: Text: "Lionheart Classical Academy ('LCA') is an open enrollment, tuition-free public charter school ... Admission to the school shall be open to any student who resides in the State of New Hampshire"; home page: "Serving students in K-9"; FAQ: "Lionheart Classical Academy is a licensee of the Hillsdale College's K-12 Program Guide." The site's school table lists the school (29246, opened 2022) and a high school record (29299, opened 2026-09-08). Distance and time are **derived**: OSRM route from 18 School Street, Jaffrey to 10 Sharon Road, Peterborough, coordinates from OpenStreetMap Nominatim (queried as nhfacts-research). A Jaffrey-Rindge bus is not required for a charter school outside the district (library school-transportation-rules 4; charter-schools 5). Raw: raw/support/lionheart-enrollment.txt; raw/support/lionheart-home.txt; raw/support/lionheart-faq.txt; raw/support/osrm-jgs-to-lionheart.json
-2. Lionheart Classical Academy fills seats by a blind lottery when applications exceed space, after priorities for staff members' children (up to 15 places) and siblings of current students; for 2026-27, registration closed March 8, 2026, a parent had to attend an information session, the public lottery was held March 14, 2026, later registrations go on a waitlist, and registration for the 2027-28 lottery begins in December 2026.
-   - citation: Lionheart Classical Academy, Enrollment page and home page
+2. Lionheart Classical Academy fills seats by a blind lottery when applications exceed space, after priorities that include staff members' children and siblings of current students; registration for the 2027-28 lottery is open, forms are due March 7, 2027 at 11:59 p.m., the public lottery is March 13, 2027, and a parent must attend an information session.
+   - citation: Lionheart Classical Academy, Enrollment page
    - source: https://lionheartclassical.org/parents/enrollment/
-   - as_of: 2026-11-21
-   - review_by: 2027-03-31
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: town Jaffrey
-   - note: Text: "Should applicants exceed the number of spaces available, a blind lottery will be held"; "Staff member's children (up to 15 spots) Siblings of currently enrolled students"; "Complete Registration Form – by March 8th, 2026 at 11:59pm"; "The lottery will be held publicly on March 14th, 2026"; home page: "Registration for the 2027-2028 Enrollment Lottery will begin in December." Kindergartners must turn 5 by September 30. Peterborough residents would get absolute preference under RSA 194-B (library charter-schools 2); the page does not mention it. Review after the 2027-28 lottery. Raw: raw/support/lionheart-enrollment.txt; raw/support/lionheart-home.txt
+   - note: "Registration for the 2027-2028 enrollment lottery is now open!"; "by March 7, 2027 at 11:59pm"; "The lottery will be held publicly on March 13, 2027." The priority order is on the same page. Raw: raw/update-2026-12/lionheart-enrollment.txt
 3. The Virtual Learning Academy Charter School (VLACS), New Hampshire's online public charter school, is free to New Hampshire residents in grades K–12, enrolls students year-round, and starts every student part-time (one or more courses alongside their regular school) before any full-time application; Keene's charter schools (Gathering Waters, K–12; MC2, grades 8–12; Granite Valley Prep, 9–12) are about 22–23 miles and 33–34 minutes by car from Jaffrey Grade School.
    - citation: VLACS, "Enroll" page; OSRM driving routes
    - source: https://vlacs.org/academics/enroll/

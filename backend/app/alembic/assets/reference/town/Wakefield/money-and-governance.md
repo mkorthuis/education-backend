@@ -221,13 +221,13 @@ One question (P16.2) was answered wholly by earlier files and the site's data.
    - review_by: 2027-11-22
    - place: district Wakefield
    - note: Text: "Mrs. Magoon said that the budget does not include High School Tuition or Health Insurance costs"; "Mrs. Magoon said she would like summer school next year to be a title 1 summer school and Title 1 will fund it ... to zero out function 1430. (Vote 5-0)"; "to reduce the principal postage line to $2,000 ... to reduce the printing line to zero"; "to approve a 3.5% raise for year round staff. (Vote 4-1)"; "Dental Insurance has increased 1.9%. Teacher retirement is now 18.26%, down from 19.33%. Other employee retirement is 11.52% down from 12.75%." The presentation itself is on sau101.org, which refused automated requests. Raw: raw/money/minutes/WSB-Public-Minutes-10.20.26.txt
-13. On November 5, 2026 Wakefield's board cut the 2027-28 food service budget from $300,000 to $235,000 because revenue and enrollment were down, and set a public hearing for December 15, 2026; the budget committee, not the school board, writes the default budget.
-   - citation: Wakefield School Board public minutes, November 5, 2026 (Budget)
+13. On November 5, 2026 Wakefield's board cut the 2027-28 food service budget from $300,000 to $235,000 because revenue and enrollment were down; the public hearing on the central office budget was set for December 15, 2026, and the budget committee, not the school board, writes the default budget.
+   - citation: Wakefield School Board minutes of November 5, 2026; public hearing notice for December 15, 2026
    - source: https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5761/Sau101/b379f897-157d-40de-9916-38c20ca0b653/WSB-Public-Minutes-11.5.26.pdf?disposition=inline
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Wakefield
-   - note: Text: "Mrs. Lambert said with revenue and enrollment down we reduced food service from $300,000 to $235,000"; "The Default school budget will be written by the Budget Committee for their approval. The Public Hearing will be done by the Board not the Budget Committee ... The Board decided on December 15th for the Public Hearing." The budget committee's November 12, 2026 meeting wasn't posted where it could be read. Raw: raw/money/minutes/WSB-Public-Minutes-11.5.26.txt
+   - note: "To discuss the Central Office Administrative Proposed FY28 Budget" (hearing notice, raw/update-2026-12/public-hearing-notice-2026-12-15.txt). The food service cut and default budget point are from the November 5 minutes.
 14. The Wakefield School District's own HB 1300 slides warned that a tax cap limits all local school taxes, not only the SAU office, and that "it is possible - and perhaps likely in many communities - that a tax cap could result in staff reductions, larger class sizes, and program cuts," and that districts with caps are limited in what they can offer unions without an override.
    - citation: Wakefield School District, "HB 1300 Tax Cap on the Ballot and HB 564 SAU Budgets on the Warrant" (slides posted on the SAU/School Board documents page, fall 2026), slides 13 and 19
    - source: https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5761/Sau101/d4f2997f-2aca-43f0-86d4-334a2f003898/Wakefield-School-District-%288%29.pdf?disposition=inline
@@ -326,6 +326,20 @@ One question (P16.2) was answered wholly by earlier files and the site's data.
    - review_by: 2027-11-22
    - place: district Wakefield
    - note: Transcribed from image: "10/1/2004 ... 552"; "10/1/2019 ... 475"; "10/1/2024 ... 408 ... 193"; "10/1/2025 ... 382 ... 182"; "9/30/2026 ... 358 ... 179"; footnote "10/1/2019 total in annual report is incorrect." These totals leave out preschool. The site's data has each school's enrollment by grade. Raw: raw/money/library/pkt-10.20.26-Enrollment-Data.txt; raw/money/library/transcribed-pages.txt
+28. Wakefield's 2027-28 budget work to meet the tax cap has on the table ending the district's preschool program and cutting the library media assistant and LNA (licensed nursing assistant) positions, which the business manager put at about $370,000 in savings on December 3, 2026; a resident asked the board at that meeting to keep them.
+   - citation: Wakefield School Board, public minutes of December 3, 2026
+   - source: https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5761/Sau101/ccc074cc-f734-4042-91d6-beb7ab920896/WSB-Public-Minutes-12.3.26.pdf?disposition=inline
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Wakefield
+   - note: "concerned with the elimination of the preschool program for next year"; "what the savings add up to for the elimination of preschool and the LNA and Media Assistant positions. Mrs. Lambert said about $370.000." The budget was not final. Raw: raw/update-2026-12/sb-minutes-2026-12-03.txt
+29. The Wakefield superintendent's fifth draft of the 2027-28 school budget, dated December 15, 2026, proposes an operating budget of $14,100,147, $6,788 (0.05%) less than 2026-27, with a general fund of $13,565,147 (up 0.43%) and no salary for the nurse support or library support positions; the central office budget is separate.
+   - citation: SAU 101, FY28 Superintendent Proposed Budget V5 (December 15, 2026)
+   - source: https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5761/Sau101/87fa7e86-c792-4cd7-b3dd-dc7d6c99fda9/FY-28-Superintendent-Propsed-Budget-V5.pdf?disposition=inline
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Wakefield
+   - note: "OPERATING BUDGET GRAND TOTAL $11,077,228.04 $13,069,341.77 $14,106,935.00 $14,100,147.00 -$6,788.00 -0.05%"; "LIBRARY SUPPORT SALARIES $13,148.63 $12,669.71 $14,515.00 $0.00". Raw: raw/update-2026-12/fy28-superintendent-proposed-v5-lines.txt
 
 
 ## district-tuition-contracts: Wakefield's AREA Agreement With Rochester: Tuition Terms and What Wakefield Pays
@@ -511,6 +525,13 @@ One question (P16.2) was answered wholly by earlier files and the site's data.
    - review_by: 2027-11-22
    - place: district Wakefield
    - note: Version 3: "GRAND TOTAL $657,715.21) $775,448) $746,123) $733,326) -$12,797.00 -1.72%"; "Tax levy $11,095,272 x 1.041 = $11,550,178. plus $535,000(grants & food service)= $12,085,178.00 x 6% = $725,111.00 Centralized Office Budget can't exceed $725,111.00." Versions 1–2: "6% of last years appropriations = $904,684"; version 2 totals $766,991, so the superintendent's November 5 remark of "$138,000 under" matches 904,684 − 766,991 = 137,693 (**derived**). **Derived:** 733,326 − 725,111 = 8,215. The fallback adjusted budget (R1, November 5) totals $736,572. In 2027-28 the student services director moves to the special education budget and the technology director into the central office; the superintendent's salary line is $144,616. Which limit the state will apply wasn't settled in the sources. Raw: raw/money/library/FY28-Central-Office-Administrative-Proposed-Budget-V3.txt, -V1.txt, -V2.txt, FY28-Central-Office-Administrative-adjusted-budget-R1.txt
+9. SAU 101's fifth draft of the 2027-28 central office budget, dated December 15, 2026, totals $770,658, up $24,535 (3.29%) from $746,123.
+   - citation: SAU 101, Proposed FY28 Central Office Administrative Budget V5 (December 15, 2026)
+   - source: https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5761/Sau101/b41917f7-3dc0-4a47-b05c-de3e4464c573/FY28-Central-Office-Administrative-Budget-V5.pdf?disposition=inline
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Wakefield
+   - note: "GRAND TOTAL $657,715.21 $775,448 $746,123 $770,658 $24,535.00 3.29%". The board's public hearing on the central office budget was set for December 15 (notice); no result was found posted on December 30. Raw: raw/update-2026-12/fy28-central-office-v5-lines.txt
 
 
 ## district-facilities-and-capital: Paul School's Trust Funds, Repairs and Capital Planning
@@ -625,13 +646,13 @@ One question (P16.2) was answered wholly by earlier files and the site's data.
    - review_by: 2027-11-22
    - place: district Wakefield
    - note: June 16: "We currently pay roughly $40,000 for that program ... This is not a budget line item. It is a grant item." July 7: "Mrs. Magoon said she wouldn't go over $50,000 for the full time position. Mr. Ouellette said he was concerned with all the new positions being added with only 400 students. Mrs. Magoon said we have eliminated some positions ... this new position is to support teachers. We want to keep our current teachers ... (Vote 3-0-1)." Raw: raw/money/minutes/WSB-Public-Minutes-6.16.26.txt, -7.7.26.txt
-6. As of Wakefield's November 5, 2026 board meeting, no hiring freeze or staff cut had been announced for 2027-28; the budget did not yet include union contract costs, and the paraprofessionals' contract ends June 30, 2027.
-   - citation: Wakefield School Board public minutes, November 5, 2026; paraprofessionals' Master Agreement, Article XVIII
-   - source: https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5761/Sau101/b379f897-157d-40de-9916-38c20ca0b653/WSB-Public-Minutes-11.5.26.pdf?disposition=inline
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+6. Wakefield's superintendent told the board on November 17, 2026 that there were large cuts to make, about two million dollars, that cutting a classroom teacher could put classes at their maximum, and that the board would decide any layoffs; by December 3 the elimination of the preschool, library media assistant and LNA positions was under discussion.
+   - citation: Wakefield School Board minutes of November 17 and December 3, 2026
+   - source: https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5761/Sau101/d2f64476-d06e-4ca2-9289-2aa272148371/WSB-Public-Minutes-11.17.26.pdf?disposition=inline
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Wakefield
-   - note: November 5: "We have no tuition, health insurance, warrant articles and CBA in the budget yet." Searched the 35 sets of minutes (July 2025 to November 5, 2026) for "freeze," "layoff," "reduction" and "cut"; none concerned staff for 2027-28. The board adopted the NHSBA's reduction-in-force policy GCQA on February 17, 2026 (5-0); its text wasn't read. Contract terms: district-budget-and-cost 16. Raw: raw/money/minutes/WSB-Public-Minutes-11.5.26.txt, -2.17.26.txt
+   - note: "They will do their best to cut the two million dollars to have the least impact on students."; "She said we have some large cuts to make" (raw/update-2026-12/sb-minutes-2026-11-17.txt); preschool discussion in raw/update-2026-12/sb-minutes-2026-12-03.txt.
 7. The Wakefield School Board's November 17, 2026 agenda listed the paraprofessionals' contract ("Paraprofessional CBA") under new business, and the district's 2027-28 budget calendar sets a last day for the SAU and the paraprofessionals' union to settle contract cost items for the March 2027 ballot.
    - citation: Wakefield School Board agenda, November 17, 2026 (New Business c); Wakefield School District Budget Calendar FY 2027-28, page 2
    - source: https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5761/Sau101/0af7d62e-6139-4db9-8e16-9a7ee968a76f/Agenda-V.2.pdf
@@ -717,13 +738,13 @@ One question (P16.2) was answered wholly by earlier files and the site's data.
    - review_by: 2027-11-22
    - place: district Wakefield
    - note: December 16: "to approve the FY27 Operating Budget at $14,553,058. (Vote 3-2)." April 7: "to approve the teacher nominations for the 2026/2027 school year. (Vote 3-2)." May 5: student services director "(Vote 3-2)"; interim principal "(Vote 3-2)." On March 23, 2026 the board paused all renewals until April 15 after a nonpublic session. The minutes don't give reasons for the no votes. Teachers are nominated by the superintendent and elected by the board (library gov-school-boards-and-superintendents 3). The board also split 4-1 on ratifying the 2025–2028 teachers' contract in January 2025 (district-budget-and-cost 25). Raw: raw/money/minutes/WSB-Public-Minutes-12.16.25.txt, -4.7.26.txt, -5.5.26.txt, -3.23.26.txt
-5. Wakefield's next school budget steps were a budget committee meeting on November 12, 2026 and a school board public hearing on December 15, 2026; the district votes by official ballot (SB2), with a deliberative session in late January or early February and voting in March.
-   - citation: Wakefield School Board public minutes, October 6 and November 5, 2026
-   - source: https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5761/Sau101/b379f897-157d-40de-9916-38c20ca0b653/WSB-Public-Minutes-11.5.26.pdf?disposition=inline
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+5. Wakefield's school board scheduled its central office budget hearing for December 15, 2026 and met with the budget committee on December 16; the district votes by official ballot (SB2), with a deliberative session in late January or early February and voting in March.
+   - citation: Wakefield School Board meeting notices for December 2026; minutes of November 5, 2026
+   - source: https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5761/Sau101/f43e70df-a9b4-4879-a42a-3bd5a088ca7c/Public-Hearing-12.15.26.pdf?disposition=inline
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Wakefield
-   - note: October 6: "Budget Committee Meeting 11-12-26"; November 5: "The Board decided on December 15th for the Public Hearing." The 2026 deliberative session and vote dates are in the library (district-practices budget-form fact 137). The 2027 dates weren't posted where they could be read. How SB2 works: library budget-official-ballot-sb2 and budget-deliberative-session. Raw: raw/money/minutes/WSB-Public-Minutes-10.6.26.txt, -11.5.26.txt
+   - note: "The Wakefield School Board will hold a Public Hearing" on December 15 (raw/update-2026-12/public-hearing-notice-2026-12-15.txt); the district's posted notices include "WSB and Town Budget Committee 12.16.26". The SB2 schedule is from the November 5 minutes: https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5761/Sau101/b379f897-157d-40de-9916-38c20ca0b653/WSB-Public-Minutes-11.5.26.pdf?disposition=inline
 6. Since June 2026 a Wakefield selectman has served as the select board's liaison to the school board and may join its discussions; he also sits on the town budget committee, which reviews the school budget, and the capital improvement committee.
    - citation: Wakefield School Board public minutes, June 2, 2026 (Public Comment) and August 4, 2026
    - source: https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5761/Sau101/71dad0e4-64b9-46c5-83fc-0118573825d6/WSB-Public-Minutes-6.2.26.pdf?disposition=inline
@@ -745,13 +766,13 @@ One question (P16.2) was answered wholly by earlier files and the site's data.
    - review_by: 2027-11-22
    - place: district Wakefield
    - note: Ballot heading: "2026 Annual School Election March 10, 2026 Wakefield, NH." Article 12 asked whether to limit open enrollment into Paul School to 5% and out of Wakefield to 0%. Voting is tied to domicile, not property (Hampton file voting-in-local-elections 1); research on how much property tax reaches rents is in the Concord file (research-property-tax-and-rents 1–4). Raw: raw/money/sau101/2026-sample-ballot.txt
-9. Wakefield's November 17, 2026 school board meeting began with "Meet the Board Candidates" for the open seat, kept public comment to "items on the agenda," and set the next meeting for December 1, 2026.
-   - citation: Wakefield School Board agenda, November 17, 2026
-   - source: https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5761/Sau101/0af7d62e-6139-4db9-8e16-9a7ee968a76f/Agenda-V.2.pdf
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+9. Wakefield's school board interviewed a candidate at its November 17, 2026 meeting and voted 3-0 to seat her on the vacant board seat until March, and moved its December 1 meeting to December 3.
+   - citation: Wakefield School Board minutes of November 17, 2026
+   - source: https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5761/Sau101/d2f64476-d06e-4ca2-9289-2aa272148371/WSB-Public-Minutes-11.17.26.pdf?disposition=inline
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Wakefield
-   - note: Text: "3. PRESENTATIONS, PUBLIC HEARINGS Meet the Board Candidates"; "5. PUBLIC COMMENTS: Public's opportunity to speak to items on the agenda"; "Upcoming: The next Wakefield School Board meeting will be held December 1, 2026." Minutes of November 17 weren't posted yet. Raw: raw/money/library/pkt-11.17.26-Agenda.txt
+   - note: "seat Elyse Shappert on the Board until March. (Vote 3-0)"; "change the December 1st Board meeting to December 3rd". Raw: raw/update-2026-12/sb-minutes-2026-11-17-board-seat.txt
 
 
 ## wakefield_budget_lines_fy2025_2027: Wakefield School District Budget Lines, 2024-25 Actual to 2026-27 Proposed

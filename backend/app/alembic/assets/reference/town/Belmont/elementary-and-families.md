@@ -160,13 +160,13 @@ Questions answered wholly by earlier files: 0 of 16. The library supplied the pr
    - review_by: 2027-11-21
    - place: district Shaker Regional
    - note: Text: "C. Distance Education During Inclement Weather. If inclement weather makes it unsafe to safely transport students to or from in-person instruction, the Superintendent/designee is authorized to designate that day as a remote instruction or 'distance learning'." "Distance education will only count toward required instructional days/time when conducted in accordance with N.H. Dept. of Education Rule Ed 306.22." The state rules: library remote-learning-and-snow-day-rules. Raw: raw/elementary/srsd-policy-manual-2026-11.txt
-9. During the fall 2026 workshops on the 2027-28 budget, a School Board member asked what the district would save by eliminating one bus run in Belmont and one in Canterbury; at the November 10, 2026 meeting the Superintendent said First Student was reviewing it, and no decision appears in the minutes through that date.
-   - citation: Shaker Regional School Board minutes, November 3, 2026 and November 10, 2026 (draft)
-   - source: https://www.sau80.org/common/pages/GetFile.ashx?key=MUZTAp27
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+9. On December 1, 2026 the Shaker Regional School Board voted 4-2 in its 2027-28 budget work to eliminate one First Student bus, leaving the superintendent to decide whether it comes from Belmont or Canterbury; the superintendent had said cutting two buses would save $145,200.
+   - citation: Shaker Regional School Board minutes, December 1, 2026 (final)
+   - source: https://www.sau80.org/common/pages/GetFile.ashx?key=UIlTAvx0
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Shaker Regional
-   - note: November 3: "Sean asked if there would be much of a savings to eliminate one bus used to service Canterbury students and one bus for Belmont students. Superintendent Tursi stated he was not certain what that savings might be." November 10 (DRAFT minutes): "Sean Embree asked for an answer on a question he asked at a prior meeting regarding the possible elimination of one bus run in each community. Mr. Tursi stated First Student is reviewing, and he should have that information for the next meeting." The November 17 budget workshop minutes were not yet posted. Raw: raw/elementary/minutes/min-2026-11-03.txt; raw/elementary/minutes/min-2026-11-10-draft.txt
+   - note: Text: "If the board cut two buses, it would save $145,200."; "The consensus was to not specify which town to remove the bus from, but rather request the Superintendent to evaluate what is best for the district."; "to eliminate one First Student bus. Mike Schofield, Sean Embree, Jeff Roberts, and Mark Ekberg voted in favor; Alice Todd and Katelynn Fehn voted against." The budget still goes to a hearing and the March 2027 vote. Raw: raw/update-2026-12/shaker-board-minutes-2026-12-01.txt
 
 ## district-meals: School Meals at Belmont Elementary: Prices and the Yearly Application
 
@@ -412,13 +412,13 @@ Questions answered wholly by earlier files: 0 of 16. The library supplied the pr
    - review_by: 2027-11-21
    - place: district Shaker Regional
    - note: September 22: "BES - Principal Hill ... mentioned his current staff openings and long-term leaves and explained how he is covering for those openings." November 3: "The BES/CES/BMS Enrichment Teacher is currently acting as a BES Grade 4 Teacher to cover for a long-term leave."; "Currently, the Music teacher and Librarian position are shared between BES and CES."; "Superintendent Tursi added there is a bubble class at BES in Grade 2 with 72 students to keep in mind when estimating future enrollment numbers." The About Us page lists five grade 2 teachers (fact 1). Raw: raw/elementary/minutes/min-2026-09-22.txt; raw/elementary/minutes/min-2026-11-03.txt
-5. In the fall 2026 workshops on the 2027-28 budget, which a voter-adopted tax cap may constrain, Belmont Elementary's and Canterbury Elementary's principals spoke for keeping the general classroom assistant positions, a Budget Advisory Committee member suggested removing one more Belmont Elementary classroom teacher and compared the number of counselor positions with the legal minimums, and the Athletic Director said the proposed athletics reductions would end all sports at the two elementary schools; on November 10 the Business Administrator estimated a possible required cut of $1,144,613 from the proposed budget, and no decisions appear in the minutes through that date.
-   - citation: Shaker Regional School Board minutes, November 3, 2026 and November 10, 2026 (draft)
-   - source: https://www.sau80.org/common/pages/GetFile.ashx?key=MUZTAp27
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+5. In Shaker Regional's 2027-28 budget work under the tax cap, the School Board voted on November 17, 2026 to cut two Belmont Elementary teacher positions and on December 1 voted to restore one of them; on November 17 Belmont Elementary's principal said he did not support cutting positions in the primary grades and that losing two would make it difficult.
+   - citation: Shaker Regional School Board minutes, November 17 and December 1, 2026 (final)
+   - source: https://www.sau80.org/common/pages/GetFile.ashx?key=UIlTAvx0
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Shaker Regional
-   - note: November 3: "Principal Chubb and Principal Hill provided additional information to support the General Classroom Assistants positions."; "Jennifer Taylor suggested removing one additional classroom teacher at BES."; Athletic Director: "it would eliminate all sports offered at CES and BES, all BMS B team programs, the elimination of 5th & 6th grade sports programs, and JV sports at BHS". November 10 (DRAFT; Jennifer Taylor is listed under "Budget Advisory Committee"): "Jennifer Taylor mentioned the current number of school counselor positions and the number required by law for the elementary level and upper levels, according to student enrollment."; "it would equate to a potential required cut of $1,144,613 from the Proposed Budget, and a cut of $728,812 from the Default Budget." The deliberative session is set for February 4, 2027 and the ballot vote for March 9, 2027 (library district-practices.md budget-vote facts, Shaker 124). Tax cap and budget details belong to agent 4 (money-and-governance.md). Raw: raw/elementary/minutes/min-2026-11-03.txt; raw/elementary/minutes/min-2026-11-10-draft.txt
+   - note: November 17: "to eliminate two Belmont Elementary School teacher positions. Katelynn Fehn and Alice Todd were opposed. The motion carries."; "Principal Hill stated he does not support eliminating positions at the primary grades." December 1: "to reinstate one of the BES Teacher positions eliminated at a previous meeting. The motion passed by unanimous vote." Raw: raw/update-2026-12/shaker-board-minutes-2026-11-17.txt; raw/update-2026-12/shaker-board-minutes-2026-12-01.txt
 6. Belmont Elementary's home page describes the school as having 400 students from preschool through grade 4, while the principal's 2025 annual report gives an approximate 2025-26 enrollment of 325 and the school's 2023 Title I plan about 336.
    - citation: Belmont Elementary School home page; BES Annual Report of the Principal – 2025; BES Title I Schoolwide Plan (revised June 2023), p. 2
    - source: https://bes.sau80.org/

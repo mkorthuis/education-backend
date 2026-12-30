@@ -586,13 +586,13 @@ Questions answered wholly by earlier files or the site's data: none (P3.2 leans 
    - review_by: 2027-12-05
    - place: district Contoocook Valley
    - note: Reports: the FES row in each gives students, teachers and ratio per class (district-classrooms-and-staff 2). The reports are Google Drive files linked from board meeting pages, not a table on a school page. The annual report's school pages are summarized in the Antrim and Hancock files. Raw: raw/elementary/conval/conval-enrollment-2026-11-01-fes-rows.txt
-3. The Francestown Independent School District (FISD) website (francestownisd.org) has pages for the school board (meetings on "the 1st and 3rd Wednesdays of each month at 7:00pm in the FES Library" and a folder of agendas and minutes) and for the SAU withdrawal, with links to the plan, the warrant article and the State Board of Education's final order, and announces a special school district meeting on Saturday, December 12, 2026 at 10:00 a.m. at FES.
-   - citation: FISD website: home, School Board and SAU Withdrawal pages
-   - source: https://www.francestownisd.org/sau-withdrawal
-   - as_of: 2026-12-05
-   - review_by: 2027-12-05
+3. The Francestown Independent School District website (francestownisd.org) has a school board page (meetings on "the 1st and 3rd Wednesdays of each month at 7:00pm in the FES Library") with a public folder of agendas, minutes, tuition agreements and the SAU plan; the district's separate SAU withdrawal page no longer loaded on December 30, 2026, after voters approved the withdrawal on December 12.
+   - citation: francestownisd.org; FISD draft special meeting minutes, December 12, 2026
+   - source: https://www.francestownisd.org/school-board
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: town Francestown
-   - note: Page: "Saturday, December 12, 2026 10:00am Francestown Elementary School 325 2nd NH Turnpike South"; "At this special meeting, residents will vote on the SAU Withdrawal and Organizational Plan"; School Board page: "The FISD school board meets on the 1st and 3rd Wednesdays of each month at 7:00pm in the FES Library." The vote is a week after this file's date. Its result and the money in the plan are covered in Francestown's money-and-fisd-finances.md. The main session should re-check the FISD site after December 12. Raw: raw/elementary/fisd/fisd-site-sau-withdrawal-2026-12-05.txt; raw/elementary/fisd/fisd-site-school-board-2026-12-05.txt; raw/elementary/fisd/fisd-site-home-2026-12-05.txt
+   - note: "the article passed". https://www.francestownisd.org/sau-withdrawal answered 404 on December 30; the folder is linked from https://www.francestownisd.org/school-board. Raw: raw/update-2026-12/fisd-special-meeting-2026-12-12.txt
 4. The Francestown Independent School District (FISD) plan of October 13, 2026 says the educational impact of the change is "no anticipated reduction in educational programs or services," with FES's program for preschool through grade 5 to "remain intact (with pre-K and grade 5 being added to FES)," special education obligations remaining with FISD, and grades 6 to 12 educated by tuition to ConVal and/or one or two neighboring districts under agreements still being negotiated.
    - citation: FISD SAU Planning Committee Report (October 13, 2026), Executive Summary, "C. Educational Impact"
    - source: https://drive.google.com/file/d/1wJRHtsfTY0u1HSd2kOZR-py7zqgZLlg7/view

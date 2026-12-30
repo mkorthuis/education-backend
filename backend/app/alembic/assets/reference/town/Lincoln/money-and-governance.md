@@ -268,13 +268,13 @@ Part of the Lincoln research (town/Lincoln), agent 3 of 5. Gathered December 5, 
    - place: town Lincoln
    - note: **Derived:** 21,229,237 ÷ 2,340,041 = 9.1; 21,229,237 ÷ 5,327,079 = 4.0. The median is across the 237 towns with an FY2027 row. The adequacy calculation is the state's estimate (FY2027 is an estimate). Raw: raw/money/site-db-queries-2026-12-05.txt (T8b)
 
-10. Lincoln's local school tax rose 19.3% in 2025, from $3,265,072 to $3,895,054, and its local school rate from $2.48 to $2.84 per $1,000, while its assessed valuation rose 4.0% (derived); no source retrieved projects Lincoln's future school tax rate, and its 2026 rate had not been set as of December 5, 2026.
-   - citation: NH DRA and NH DOE school taxes, 2024 and 2025, as loaded in the site's database (town_school_tax); Town of Lincoln 2025 Annual Report, pp. 180-181
-   - source: https://www.lincolnnh.gov/DocumentCenter/View/3305/2025-Annual-Report
-   - as_of: 2026-12-05
-   - review_by: 2027-12-05
+10. Lincoln's local school tax rose 19.3% in 2025, from $3,265,072 to $3,895,054, and its local school rate from $2.48 to $2.84 per $1,000, while its assessed valuation rose 4.0% (derived); no source retrieved projects Lincoln's future school tax rate, and its 2026 rate was not on the state's list of completed rates as of December 28, 2026.
+   - citation: NH Department of Revenue Administration, 2026 Completed Public Tax Rates (as of December 28, 2026); NH DRA and NH DOE school taxes, 2024 and 2025, as loaded in the site's database (town_school_tax); Town of Lincoln 2025 Annual Report, pp. 180-181
+   - source: https://www.revenue.nh.gov/sites/g/files/ehbemt736/files/documents/2026-municipal-tax-rates.pdf
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: town Lincoln
-   - note: **Derived:** 3,895,054 ÷ 3,265,072 = 1.193; 2.84 ÷ 2.48 = 1.145; assessed valuation with utilities $1,372,204,624 against $1,318,957,724 = +4.0%; the total rate went from $11.68 to $12.66 (+8.4%). Lincoln's share of the district's net cooperative appropriation rose 11.4% ($5,523,685 to $6,151,119) while its state education tax stayed near $2.26 million. The sheet shows "Prior Year" valuation $1,318,957,724. The sources say a revaluation tends to lower the rate (see the next fact) but give no forecast. Raw: raw/money/site-db-queries-2026-12-05.txt (T1); raw/money/town-reports/lincoln-2025-annual-report-excerpts.txt (page 181)
+   - note: Lincoln has no row on the state's list of completed 2026 rates. Raw: additional-data/raw/town/dra/2026-municipal-tax-rates-2026-12-29.pdf. Earlier: **Derived:** 3,895,054 ÷ 3,265,072 = 1.193; 2.84 ÷ 2.48 = 1.145; assessed valuation with utilities $1,372,204,624 against $1,318,957,724 = +4.0%; the total rate went from $11.68 to $12.66 (+8.4%). Lincoln's share of the district's net cooperative appropriation rose 11.4% ($5,523,685 to $6,151,119) while its state education tax stayed near $2.26 million. The sheet shows "Prior Year" valuation $1,318,957,724. The sources say a revaluation tends to lower the rate (see the next fact) but give no forecast. Raw: raw/money/site-db-queries-2026-12-05.txt (T1); raw/money/town-reports/lincoln-2025-annual-report-excerpts.txt (page 181)
 
 11. On November 25, 2026 the Town of Lincoln announced that its assessors were completing a 2026 revaluation update because its last town-wide revaluation was in 2021, said that when total assessed value rises the tax rate generally falls, asked residents not to use the 2025 rate to estimate 2026 taxes, and said the 2026 rate will be set by the DRA after the town, school district and county budgets are set.
    - citation: Town of Lincoln, Office of the Selectboard, 'Lincoln 2026 Property Tax Revaluation' (November 25, 2026)

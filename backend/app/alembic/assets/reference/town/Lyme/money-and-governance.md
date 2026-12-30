@@ -215,13 +215,13 @@ Part of the Lyme research (town/Lyme). Gathered November 29, 2026.
    - review_by: 2027-11-29
    - place: district Lyme
    - note: Text: "The district no longer qualifies for Title 1 Federal Funds. This creates a revenue hole of approximately $21,000 that must be absorbed." and "Unlike previous years, we anticipate $0 in unassigned fund balance to offset the FY27 tax rate due to FY26 pressures." The December estimate of the state funds change ($10,000) differs from the January revenue sheet (fact 4). Raw: raw/money/lyme-initial-fy27-proposal-2025-12-18.txt
-6. Lyme's 2026 full statistical revaluation, done by Avitar Associates for assessments as of April 1, 2026, raised the town's preliminary total assessed value by 73% (a first notice said 59% by mistake), the Town says the tax rate "will drop proportionally", and as of November 25, 2026 no 2026 tax rate had been set and tax bills had not been issued.
-   - citation: Town of Lyme news posts "2026 Revaluation Data" (October 2, 2026), "Preliminary Assessment Message" (October 6, 2026) and "Final assessments and information" (November 25, 2026)
-   - source: https://www.lymenh.gov/news/preliminary-assessment-message
-   - as_of: 2026-11-29
-   - review_by: 2027-11-29
+6. Lyme's 2026 full revaluation raised the town's total property value from $462 million in 2025 to $766 million, and tax bills went out in mid-December 2026 with a total rate of $17.86 per $1,000, down from $28.19 in 2025, though many owners, especially of homes with views, owe far more than the year before.
+   - citation: Valley News, "Lyme tax bills go out after weeks of frustration over 'view value'," December 16, 2026
+   - source: https://vnews.com/2026/12/16/lyme-tax-bills-go-out-after-weeks-of-frustration-over-view-value/
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Lyme
-   - note: Text: "The total of the Town has increased an approximate 59% and the tax rate will drop proportionally barring any significant changes in spending voted in at the Town & School District annual meetings." (October 2); "The actual increase in the preliminary revaluation is 73%." (October 6); "Tax bills have not been issued yet." (November 25). The town warns that multiplying a new assessment by the current rate "will produce an inaccurate tax amount". The Avitar report's page 66 shows total taxable value of $736,895,718, which is 76.8% above the 2025 valuation of $416,844,800 (**derived**; different tables, so not the same measure as the 73%). Raw: raw/money/lyme-news-2026-revaluation-data.txt; raw/money/lyme-news-preliminary-assessment-message.txt; raw/money/lyme-news-final-assessments-and-information.txt; raw/money/lyme-2026-revaluation-uspap-excerpt.txt
+   - note: News is the only source read for the rate. "Tax bills went out mid-December with a property tax rate of $17.86 per $1,000 in assessed value, down from $28.19 last year. For many in Lyme, property taxes will still be far higher than what they paid last year." "The assessment grew Lyme’s total property values from $462 million in 2025 to $766 million in 2026". The school part of the 2026 rate was not found. Earlier town posts gave a preliminary 73% rise (raw/money/lyme-news-preliminary-assessment-message.txt; https://www.lymenh.gov/news/preliminary-assessment-message). Raw: raw/update-2026-12/vnews-2026-12-16-lyme-tax-bills.txt
 7. Before the 2026 revaluation, the state's sales-ratio studies had Lyme's median assessment at 64.8% of sale prices in 2023, 64.0% in 2024 and 58.6% in 2025, which is one reason a comparison of Lyme's 2025 rate with a town that revalued more recently is not a like-for-like comparison.
    - citation: Avitar Associates, 2026 Revaluation (USPAP) report for the Town of Lyme, pp. 47 and 56-57 (DRA equalization ratio study results)
    - source: https://www.lymenh.gov/uploads/0-lyme-2026-final-uspap-report.pdf

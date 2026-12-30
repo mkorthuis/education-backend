@@ -627,13 +627,13 @@ Answered wholly by earlier files: none. P9.3 and P20.2 lean on Milford's, Nashua
    - review_by: 2027-11-21
    - place: district Souhegan Cooperative
    - note: Text: "[The board chair] reviewed what we call 'At Risk Items' or items that we may not be able to support if we have a Default Budget. These items include: Supporting the fulltime Business Teacher ...; adding a Classroom Assistant to oversee the non-credit bearing Saber Flex classes; providing the math tutor in the Learning Commons ...; ensuring that we can pay the tuition for the CTE programs ...; support the computer lab with older equipment". The FY25 budget passed in March 2024. Raw: raw/high/minutes/scsb-fy25-public-hearing-minutes-2024-01-16.txt
-3. Souhegan's FY28 Draft 2 budget presentation (November 2026) proposes $960,309 for athletics, up from $891,569 in FY27, citing needs for uniforms and replacement equipment, and lists $205,736 of proposed spending "at risk" if voters adopt the default budget instead, including $109,092 in athletics.
-   - citation: Souhegan Cooperative School District, FY28 Draft 2 Budget Presentation, "Budget by SAFC Category" and "Proposed Budget Items at Risk"
-   - source: https://drive.google.com/file/d/1F61pUj_9jORMgXRtN2b5vND89Ud9nb4-/view
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+3. Souhegan's third FY28 draft budget (December 2026) proposes $960,309 for athletics, up from $891,569 in FY27, and lists $210,208 of proposed spending "at risk" if voters adopt the default budget instead, including $109,092 in athletics.
+   - citation: Souhegan Cooperative School District, FY28 Draft 3 Budget Presentation, "Budget by SAFC Category" and "Proposed Budget Items at Risk"; Draft 2 Presentation
+   - source: https://drive.google.com/file/d/159BuUjxrn3oY2KVfOcP4XxLHf7swvcWQ/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Souhegan Cooperative
-   - note: Text: "Proposed Athletics $891,569 $960,309"; "Athletics need are for uniforms, and replacement equipment"; "Proposed Budget Items at Risk FY28 Default Calculation $21,197,210 % Athletics $109,092 0.5% Facilities $53,070 ... Total $205,736 1.0%". Draft 1 (October 2026) had listed $31,780 of athletics at risk. A draft; the vote is March 9, 2027. The presentations don't say whether a default budget would change user fees. Raw: raw/high/budget/fy28-draft2.pdf (.txt); raw/high/budget/fy28-draft1.txt
+   - note: Draft 3: "Athletics $891,569 $960,309" (category table, FY27 then FY28), "Athletics $109,092 0.5%", "Total $210,208 1.0%". A draft; the vote is March 9, 2027. The presentations don't say whether a default budget would change user fees. Draft 2 had cited needs for uniforms and replacement equipment (raw/high/budget/fy28-draft2.pdf .txt). Raw: raw/update-2026-12/scsd-fy28-draft3-presentation.txt
 
 ## district-facilities-and-capital: Souhegan's Science Lab Project and Building Plans
 

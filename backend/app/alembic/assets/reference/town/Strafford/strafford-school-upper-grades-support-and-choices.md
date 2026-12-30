@@ -210,13 +210,13 @@ Questions answered wholly by earlier files: 0 of 12. P9.2 rests mainly on the li
    - review_by: 2027-11-22
    - place: district Strafford
    - note: Text: "Under the current $1.2 million cut scenario (we refer to as "what-ifs"), we will reduce or remove: a teacher in 2nd and 3rd grade; a MS paraprofessional; all co-curricular programs including athletics, drama, Girls on the Run and more; the student support center; the tech education program; a special education teacher/case manager; a special ed paraprofessional; regular ed summer school; all tutoring; ..." No source says whether the Title I–funded tutor and Spartan Camp (paid from federal grants, facts 7–8) are part of "all tutoring" and "regular ed summer school." The full budget picture is in money-and-governance.md. Raw copy: raw/middle/board-packet-2026-11-18-excerpt.txt
-13. The district's flyer for the special budget hearing on Wednesday, December 2, 2026 at 6:00 p.m. in the Strafford School cafeteria lists "Eliminating regular ed summer school" and "Loss of all tutoring" among items being looked at, and says "FIRST DRAFT ONLY, NOTHING DECIDED."
-   - citation: Strafford School District, "Special Budget Hearing" flyer (posted by order of the Strafford School Board)
-   - source: https://drive.google.com/file/d/1YfnrX8-oqPDsjGuXcEXcbK8sYte7pNmH/view
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+13. At Strafford's December 2, 2026 budget hearing, the administration's plan to meet the tax cap included ending regular education summer programs and removing tutors, items the district's earlier flyer had listed as "Eliminating regular ed summer school" and "Loss of all tutoring"; the board had not voted on the plan.
+   - citation: Strafford School Board, draft minutes of the December 2, 2026 budget hearing; district flyer for the hearing
+   - source: https://drive.google.com/file/d/1215BwygsnQzIkdafEBc-QY664wDOU1g4/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Strafford
-   - note: Text: "This is one early scenario built to show what closing the gap could look like. The School Board has not reviewed or approved any of it. Nothing here is final, and it will change before a budget is adopted." The board's schedule sets the annual budget hearing for January 27, 2027 and the annual district meeting for March 6, 2027. Raw copy: raw/middle/special-budget-hearing-flyer-2026-12-02.txt
+   - note: "removing tutors; eliminating reg ed summer programs" (raw/update-2026-12/sb-minutes-2026-12-02-excerpt.txt); flyer: "FIRST DRAFT ONLY, NOTHING DECIDED" (https://drive.google.com/file/d/1YfnrX8-oqPDsjGuXcEXcbK8sYte7pNmH/view).
 14. Strafford School's principal presented its Academic Support Center to the board on August 12, 2026, covering its staffing, referral process, services and the previous year's student outcome data; the minutes describe it as "a vital resource for students requiring additional academic assistance" but don't record the figures.
    - citation: Strafford School Board minutes, August 12, 2026, Principal's Report, "Academic Support Center"
    - source: https://docs.google.com/document/d/1NfgUu8nNpxL3dqeRrFuOgq1E7ZQfWwg18S73PnZQjSw/edit
@@ -273,13 +273,13 @@ Questions answered wholly by earlier files: 0 of 12. P9.2 rests mainly on the li
    - review_by: 2027-11-22
    - place: district Strafford
    - note: Text: "Services that can't be provided in-house under an IEP have to be contracted out, typically at a significantly increased cost to taxpayers." The same draft "what-if" list includes "a special education teacher/case manager; a special ed paraprofessional" (district-curriculum-and-assessment 12). No caseload numbers were given. Raw copy: raw/middle/board-packet-2026-11-18-excerpt.txt
-6. The flyer for Strafford's December 2, 2026 special budget hearing lists "Up to 6 teaching positions and several paraprofessionals, across regular ed, special ed, and counseling" among items being looked at, while the superintendent's November 7, 2026 memo says special education spending is "regulated by student need" under federal and state law, so the reduction target falls on K–8 regular education.
-   - citation: Strafford School District, "Special Budget Hearing" flyer; Robert Seaward, "HB 1300 + Tax Cap Update and Impact," November 7, 2026 (November 10, 2026 board packet)
-   - source: https://drive.google.com/file/d/1YfnrX8-oqPDsjGuXcEXcbK8sYte7pNmH/view
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+6. The plan to meet the tax cap shown at Strafford's December 2, 2026 hearing would reduce two special education paraprofessionals, cut counseling to one full-time position and eliminate four regular education teaching positions; the superintendent's November 7 memo had said special education spending is "regulated by student need" under federal and state law.
+   - citation: Strafford School Board, draft minutes of the December 2, 2026 budget hearing
+   - source: https://drive.google.com/file/d/1215BwygsnQzIkdafEBc-QY664wDOU1g4/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Strafford
-   - note: Memo text: "special education expenditures are regulated by student need as identified through the Individuals with Disabilities Education Act and related state and federal mandates. These constraints mean that the entire $1.2 million reduction target must be achieved within K-8 regular education programming and operations". Memo: https://drive.google.com/file/d/1LD99_tJp1WpW70K8N6qfTNWmPDhFPghm/view. The two documents are stated side by side here; neither says how the special education positions on the draft list fit the memo. Raw copies: raw/middle/special-budget-hearing-flyer-2026-12-02.txt; raw/middle/hb1300-tax-cap-update-2026-11-07.txt
+   - note: "reduced two special ed paras"; "reduce counseling to one FTE" (raw/update-2026-12/sb-minutes-2026-12-02-excerpt.txt). The memo quote is from the earlier source: https://drive.google.com/file/d/1YfnrX8-oqPDsjGuXcEXcbK8sYte7pNmH/view
 7. Strafford's summer 2026 Extended School Year (ESY) program for students whose IEPs call for it had a coordinator, four teachers, six paraprofessionals and the school nurse, with personnel costs of up to $15,475 from the district's special education ESY lines; the FY28 proposal budgets $45,059 for ESY, including contracted OT, PT, speech and vision services per IEP.
    - citation: Melissa McKeon, "ESY Program - 6.10.26 Meeting" memo (June 4, 2026); Proposed FY28 Budget snapshot, line 1290
    - source: https://drive.google.com/file/d/1ZGOZC7Qo06zQn0T6BpaTrY5L4dmpvapt/view
@@ -392,13 +392,13 @@ Questions answered wholly by earlier files: 0 of 12. P9.2 rests mainly on the li
    - review_by: 2027-11-22
    - place: district Strafford
    - note: Guidebook: "K-8 Second Step Curriculum | Individual Counselor Sessions, Small Group Sessions, Second Step Curriculum | Individual Counselor Sessions, Small Group Sessions, HUG program". FY28: "Software - Counseling $3,200 Second Step Curriculum"; "Contracted Services - Counseling $1,000 Haven: Prevention of Violence and Harassment." The guidebook doesn't describe the HUG program. Raw copies: raw/middle/mtss-guidebook-2026-27.txt; raw/middle/fy28-budget-planning-snapshot-2026-11-18.txt
-7. Strafford School's staff also include a "Student Support Professional," a school psychologist and a BCBA, and the November 10, 2026 draft reduction list includes "the student support center"; the December 2 hearing flyer says positions "across regular ed, special ed, and counseling" are being looked at.
-   - citation: Strafford School staff directory; Strafford School Board minutes, November 10, 2026 (unapproved), p. 33; "Special Budget Hearing" flyer
-   - source: https://www.strafford.k12.nh.us/information/staff-directory
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+7. Strafford School's staff also include a "Student Support Professional," a school psychologist and a BCBA; the November 10, 2026 draft reduction list included "the student support center," and the December 2 plan to meet the tax cap would leave one full-time counseling position.
+   - citation: Strafford School staff directory; School Board draft minutes of December 2, 2026
+   - source: https://drive.google.com/file/d/1215BwygsnQzIkdafEBc-QY664wDOU1g4/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Strafford
-   - note: Directory: "Student Support Professional | Student Services". Neither the minutes nor the flyer names a counselor position. Raw copies: raw/middle/strafford-school-staff-directory-2026-11-22.csv; raw/middle/board-packet-2026-11-18-excerpt.txt; raw/middle/special-budget-hearing-flyer-2026-12-02.txt
+   - note: "reduce counseling to one FTE" (raw/update-2026-12/sb-minutes-2026-12-02-excerpt.txt). Staff titles are from https://www.strafford.k12.nh.us/information/staff-directory and the November 10 list from the board minutes of that date.
 8. On October 28, 2026, Strafford School's principal proposed two extra summer workdays (about $5,500) for school counselors, interventionists, the nurse and the librarian, and a part-time (two days a week) college and career readiness position to help middle schoolers plan for high school; the minutes say these proposals were not in the proposed FY28 budget.
    - citation: Strafford School Board minutes, October 28, 2026 (unapproved), "Principal's Budget Proposals," November 18, 2026 board packet, pp. 24–25
    - source: https://drive.google.com/file/d/1QBCdLqe_2FGPVemad-OzmlFCN6K7KCzK/view
@@ -476,13 +476,13 @@ Questions answered wholly by earlier files: 0 of 12. P9.2 rests mainly on the li
    - review_by: 2027-11-22
    - place: district Strafford
    - note: Stipend row: "Assistant to AD $1,700.00". October 14 minutes: "D. Athletic Committee • Met with the Strafford Recreation to collaborate." Raw copies: raw/middle/board-packet-2026-11-18-excerpt.txt; raw/middle/board-minutes-2026-09-09.txt
-8. The Strafford School Board's draft "what-if" reductions of November 10, 2026 include "all co-curricular programs including athletics, drama, Girls on the Run and more," "most field maintenance and no athletic transportation"; the superintendent's stated position is that "academics have to be protected first, with extracurriculars coming second," and the flyer for the December 2 hearing says nothing is decided.
-   - citation: Strafford School Board minutes, November 10, 2026 (unapproved), pp. 32–33; "Special Budget Hearing" flyer
-   - source: https://drive.google.com/file/d/1QBCdLqe_2FGPVemad-OzmlFCN6K7KCzK/view
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+8. The plan to meet the tax cap that Strafford's administration presented on December 2, 2026 cuts the athletics and co-curricular budget lines to zero; the superintendent said activities could continue on a pay-to-play or user-fee basis, the "Middle Ground" version above the cap keeps them, and the board had not voted.
+   - citation: Strafford School Board, draft minutes of the December 2, 2026 budget hearing; Budget Binder of December 4, 2026
+   - source: https://drive.google.com/file/d/1215BwygsnQzIkdafEBc-QY664wDOU1g4/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Strafford
-   - note: Flyer text: "Suspending athletics and co-curricular programs" under "FIRST DRAFT ONLY, NOTHING DECIDED." Minutes: "Mr. Seaward's position is that academics have to be protected first, with extracurriculars coming second." Raw copies: raw/middle/board-packet-2026-11-18-excerpt.txt; raw/middle/special-budget-hearing-flyer-2026-12-02.txt
+   - note: "reduced co- curricular and athletic lines to zero"; "Transportation and athletics could continue on a pay- to- play or user- fee basis." (raw/update-2026-12/sb-minutes-2026-12-02-excerpt.txt); "1420 Athletics $27,902 $0 -$27,902 $27,902" (raw/update-2026-12/fy28-binder-lines-2026-12-04.txt).
 9. Strafford's sixth graders spend a week at an environmental camp (Nature's Classroom; May 4–7, 2027 proposed, about $500 per student), and the principal proposed a fifth- and sixth-grade dance to raise money toward the cost.
    - citation: Strafford School District, Student Handbook Grades 6–8, 2026–2027, "Environmental Camp," p. 23; Principal's Report, November 18, 2026 board packet, p. 122
    - source: https://drive.google.com/file/d/1QBCdLqe_2FGPVemad-OzmlFCN6K7KCzK/view

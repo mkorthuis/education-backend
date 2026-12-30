@@ -63,13 +63,13 @@ Part of the Greenfield research (town/Greenfield). Gathered December 5, 2026.
 - question_type: governance_money
 - description: What drives a town's school taxes, beyond the site's tax rate and adequacy aid data: how a district's budget, its state aid and the tax rate fit together locally, its own projected rates, revaluations and their reasons, and village precinct rates
 
-1. Greenfield's Selectboard voted 3 to 0 on November 11, 2026 to use $50,000 of fund balance to lower the town's 2026 total tax rate from $21.98 to $21.83 per $1,000 of assessed value, which is $0.83 (3.95%, derived) above the 2025 rate of $21.00; the 2026 school part of the rate was not found.
-   - citation: Town of Greenfield, Selectboard Minutes, November 11, 2026 (Tax Rate Decision); Greenfield Tax Collector page
-   - source: https://www.greenfield-nh.gov/AgendaCenter/ViewFile/Minutes/_11112026-193
-   - as_of: 2026-12-05
-   - review_by: 2027-12-05
+1. Greenfield's Selectboard voted 3 to 0 on November 11, 2026 to use $50,000 of fund balance to lower the town's 2026 total tax rate from $21.98 to $21.83 per $1,000 of assessed value, which is $0.83 (3.95%, derived) above the 2025 rate of $21.00; the local school part is $10.96 (2025: $11.01), state education $1.02, town $8.83 and county $1.02.
+   - citation: NH Department of Revenue Administration, 2026 Completed Public Tax Rates (as of December 28, 2026); Town of Greenfield, Selectboard Minutes, November 11, 2026 (Tax Rate Decision); Greenfield Tax Collector page
+   - source: https://www.revenue.nh.gov/sites/g/files/ehbemt736/files/documents/2026-municipal-tax-rates.pdf
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: town Greenfield
-   - note: Text: "the Board voted to use $50,000 in fund balance to reduce the tax rate from 21.98 to $21.83 per 1000; the motion passed 3-0." The minutes do not split the rate into town, county and school parts, and the state (NH DRA) sets the final rate, which was not checked (DRA's rate pages refuse automated requests). On December 5, 2026 the town's Tax Collector and Assessing pages still said "2025 tax rate is $21.00 per 1,000". **Derived:** 21.83 - 21.00 = 0.83; 0.83 / 21.00 = 3.95%. The 2025 rates by part are in the site's data. The Selectboard's October 28, 2026 agenda listed "Preliminary Tax Rate" among its items. Raw: raw/money/town/selectboard-2026-11-11-tax-rate-excerpt.txt; raw/money/town/selectboard-2026-10-28-agenda-excerpt.txt; raw/money/town/tax-collector.txt
+   - note: State list row: Greenfield, 11/13/26, municipal $8.83, county $1.02, state ed. $1.02, local ed. $10.96, total $21.83; the 2025 rates are the site's. Raw: additional-data/raw/town/dra/2026-municipal-tax-rates-2026-12-29.pdf and 2026-municipal-tax-rates-2026-12-28.csv. Earlier: Text: "the Board voted to use $50,000 in fund balance to reduce the tax rate from 21.98 to $21.83 per 1000; the motion passed 3-0." The minutes do not split the rate into town, county and school parts, and the state (NH DRA) sets the final rate, which was not checked (DRA's rate pages refuse automated requests). On December 5, 2026 the town's Tax Collector and Assessing pages still said "2025 tax rate is $21.00 per 1,000". **Derived:** 21.83 - 21.00 = 0.83; 0.83 / 21.00 = 3.95%. The 2025 rates by part are in the site's data. The Selectboard's October 28, 2026 agenda listed "Preliminary Tax Rate" among its items. Raw: raw/money/town/selectboard-2026-11-11-tax-rate-excerpt.txt; raw/money/town/selectboard-2026-10-28-agenda-excerpt.txt; raw/money/town/tax-collector.txt
 2. Greenfield's town-wide revaluation for tax year 2024 raised its assessed value with utilities from $177,313,813 to $318,331,225 (79.5%, derived) and cut its total tax rate from $33.90 to $22.25, yet the local education tax it raised for ConVal rose 16.4% that year, from $3,300,708 to $3,840,485, and then fell 5.4% in 2025 to $3,633,667 (derived), so the school rate fell while the school dollars first rose.
    - citation: NH DRA tax rates as loaded in the site's town_property_tax data; ConVal School Board, "2024 Property Taxes - ConVal School District," December 2024, District Tax Assessments table; Greenfield revaluation start-up guide (Avitar Associates), 2024
    - source: https://drive.google.com/file/d/1HJR0GkIuz-puuicc5rFsX4lmOSQ0vC6P/view
@@ -139,13 +139,13 @@ Part of the Greenfield research (town/Greenfield). Gathered December 5, 2026.
 - question_type: governance_money
 - description: A district's budget and its trend, what drives increases, what its cost per pupil covers, salary schedules and contracts, and where to find budget documents
 
-1. ConVal's draft 2027-28 operating budget shown to its board on December 1, 2026 is $59,761,670 with the SAU budget included, $969,164 (1.60%) below the $60,730,833 approved for 2026-27, but the sheet still carries Francestown in its 2026-27 comparison column, tuition rises $431,780 (34.26%) to $1,691,943 and heating fuel rises 33.03%, and the board planned to vote on the proposed budget on December 15.
-   - citation: ConVal 2027-2028 Proposed Budget by Object Code, December 1, 2026; ConVal School Board agenda, December 1, 2026; Greenfield Spirit, December 2026-January 2027, page 3
-   - source: https://drive.google.com/file/d/1zm71S8ButqOw_T5yoT3yMtgOzYuy4lkt/view
-   - as_of: 2026-12-05
-   - review_by: 2027-12-05
+1. ConVal's proposed 2027-28 operating budget posted for the January 5, 2027 hearing is $58,546,444, without the SAU budget, against $59,729,662 approved for 2026-27 (down 1.98%), with tuition up $431,780 (34.26%) to $1,691,943 and heating fuel up 33.03%.
+   - citation: ConVal proposed 2027-28 operating, default and SAU budgets and revenue estimate posted for the January 5, 2027 public hearing
+   - source: https://drive.google.com/file/d/1dxduAXgyUxTyx7CYoDaaXkxNOOt8adch/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Contoocook Valley
-   - note: Transcribed from image: "2027-2028 PROPOSED BUDGET BY OBJECT CODE INCLUDES SAU BUDGET (Francestown in 26-27 Approved Budget)"; "TOTAL OPERATIONAL BUDGET 59,761,670 60,730,833 (969,164) -1.60%"; "561 Tuition 1,691,943 1,260,163 431,780 34.26%"; "624 Heating Fuel 593,136 445,876 147,260 33.03%". With the SAU budget removed the same sheet shows $58,716,371, 1.70% below $59,729,662. The gross budget adds $2,370,000 of federal and food service money ($62,131,670). The sheet does not say how much of the fall is Francestown Elementary leaving in July 2027, so the 1.60% is not a like-for-like change. The agenda lists "Proposed FY'28 Budget Discussion" as old business on December 1 and the newsletter says "On December 15, the Board is scheduled to vote on the proposed budget". See table conval_fy28_draft_budget_2026_12_01. Raw: raw/money/board/budget-fy28-key-figures-transcribed.txt; raw/money/board/budget-fy28-summary-and-default-2026-12-01.pdf; raw/money/img/fy28-budget-sheet-p2.png; raw/money/minutes/sb-2026-12-01-agenda.txt; raw/money/town/greenfield-spirit-2026-12-page3-conval-update.txt
+   - note: "TOTAL OPERATIONAL BUDGET 58,546,444 59,729,662 (1,183,219) -1.98%"; "561 Tuition 1,691,943 1,260,163 431,780 34.26%"; "624 Heating Fuel 593,136 445,876 147,260 33.03%" Raw: raw/update-2026-12/conval-proposed-operating-2027-28.txt, raw/update-2026-12/conval-default-2027-28.txt, raw/update-2026-12/conval-revenue-2027-28.txt
 2. ConVal's default budget calculation for 2027-28, the amount that takes effect if voters reject the proposed budget, was $59,780,168 on November 24, 2026, which is within $4,482 (0.01%) of the $59,784,650 proposed on that date, and in September the board's Budget and Property Committee had discussed preparing two budgets, one as usual and one with a potential cap.
    - citation: ConVal 2027-2028 Default Calculation, November 24, 2026 (page 6 of the December 1, 2026 budget sheets); ConVal Budget & Property Committee minutes, September 15, 2026
    - source: https://drive.google.com/file/d/1zm71S8ButqOw_T5yoT3yMtgOzYuy4lkt/view
@@ -153,13 +153,13 @@ Part of the Greenfield research (town/Greenfield). Gathered December 5, 2026.
    - review_by: 2027-12-05
    - place: district Contoocook Valley
    - note: Transcribed from image: "TOTAL OPERATIONAL BUDGET $60,730,834 $59,784,650 $59,780,168 (4,482) -0.01%". Committee minutes: "Discussion took place about preparing two budgets; one as usual and the other with a potential budget cap included." Question 2's cap did not pass (library budget-question-2-2026-results; Peterborough's district-tax-and-state-aid fact 16), and the sheets shown on December 1 give one proposed budget and the default budget. The default-budget rule is in the library (budget-default-budget). Raw: raw/money/board/budget-fy28-key-figures-transcribed.txt; raw/money/img/fy28-budget-sheet-p6.png; raw/money/minutes/bp-2026-09-15.txt
-3. At its November 17, 2026 meeting the ConVal board heard that its Budget and Property Committee recommends moving three capital projects totaling $908,000 out of the 2027-28 operating budget and paying for them from trust funds, funding the trust funds again at $925,000, and using any surplus to offset taxes, with the budget vote at the December 15 meeting.
-   - citation: ConVal School Board minutes, November 17, 2026, item 8a (Proposed FY'28 Budget Discussion)
-   - source: https://drive.google.com/file/d/15g5qTbaZ-3C_Yt84qYftfd6DVsEIJ9p-/view
-   - as_of: 2026-12-05
-   - review_by: 2027-12-05
+3. To hold down town assessments for 2027-28, the ConVal board voted unanimously on December 1, 2026 to use $3 million of estimated retained fund balance to reduce taxes, $400,000 from the special education trust and $250,000 from the health trust; the revenue estimate dated December 14 lists $3,800,000 of fund balance to reduce taxes and $650,000 from trust funds.
+   - citation: ConVal School Board minutes, December 1, 2026; revenue estimate, December 14, 2026
+   - source: https://drive.google.com/file/d/17JDOdEkNc_2-mY5JXn-B5_q3bp3MLJm4/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Contoocook Valley
-   - note: Text: "Neal Cass reported that the Budget & Property has recommended moving the three capital projects totaling $908K from the operating budget and paying out of trust funds."; "funding the trust funds at the same amount of $925K."; "Any surplus could be used to offset taxes."; "Special Education tuition is up over $400K this year."; "Last year, over $3M was given back to offset taxes."; "with a vote at the second meeting on the 15th." Moving a project to a trust fund changes which account pays, not the total cost; the trust funds were built from earlier year-end surpluses (Peterborough's district-facilities-and-capital facts 2 and 3). Raw: raw/money/minutes/sb-2026-11-17-excerpt.txt
+   - note: "Jim Kingston moved to use $3M of estimated retained fund balance to reduce taxes."; "Unreserved Fund Balance to Reduce Taxes 3,800,000"; "From Trust Funds 650,000" Raw: raw/update-2026-12/conval-minutes-2026-12-01.txt, raw/update-2026-12/conval-revenue-2027-28.txt
 4. At the November 17, 2026 meeting ConVal board members suggested raising preschool tuition, which is budgeted to bring in $150,000, and asked about bus route optimization, which the district's bus company and one other company are studying, and the board voted to review preschool tuition for the 2027-28 school year rather than in time for this budget, with two members opposed.
    - citation: ConVal School Board minutes, November 17, 2026, item 8a
    - source: https://drive.google.com/file/d/15g5qTbaZ-3C_Yt84qYftfd6DVsEIJ9p-/view
@@ -237,13 +237,13 @@ Part of the Greenfield research (town/Greenfield). Gathered December 5, 2026.
    - review_by: 2027-08-15
    - place: town Greenfield
    - note: This fact only applies the library's rules to Greenfield; they are not rewritten here (Hancock's district-consolidation-history fact 5 does the same for Hancock). The library says cooperative districts must follow the same school-closure process and may not use their articles of agreement to get around it; whether the votes of a cooperative's towns are counted together or town by town was not found. Raw: none (statute summary in additional-data/facts-terms-and-how-schools-work.md)
-6. The records read for this research, from ConVal's December 2023 vote through its December 1, 2026 agenda, show no new proposal to close Greenfield Elementary, and the board's Facilities Committee said on November 17, 2026 that its community survey on top facilities priorities, which began as a review of the two middle schools, should be ready for the board's December 1 meeting.
-   - citation: ConVal School Board minutes, November 17, 2026, item 5e; Facilities Committee minutes, October 27, 2026; School Board agenda, December 1, 2026
-   - source: https://drive.google.com/file/d/15g5qTbaZ-3C_Yt84qYftfd6DVsEIJ9p-/view
-   - as_of: 2026-12-05
-   - review_by: 2027-12-05
+6. The records read show no new proposal to close Greenfield Elementary; on December 15, 2026 ConVal's board approved a community survey on the future of the two middle schools that also asks whether to explore K-8 schools or reorganizing grades among existing district schools, and says no decision has been made.
+   - citation: ConVal Invites Community Discussion on the Future of Middle School Education and Facilities (article and survey approved December 15, 2026); ConVal records, December 2023 to December 2026
+   - source: https://drive.google.com/file/d/1ygYidDJj0G9GfzXnj4mY01Rgk_A30-Ds/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Contoocook Valley
-   - note: Text: "It should be ready at the December 1st School Board meeting. The survey is intended to get feedback from the community on thoughts of top priorities on facilities." Facilities Committee, October 27: "Dan Harper asked if K-8 is a possibility." and "Ann Forrest said that anything is on the table." The survey was not on the December 1 agenda or in its materials folder, and which buildings it names is not known; Hancock's district-consolidation-history fact 7 and Peterborough's fact 19 describe the review. The absence of a proposal is a finding from the minutes and agendas read (board, committees, SAU board, 2023 to December 2026), not a promise about the future. Raw: raw/money/minutes/sb-2026-11-17-excerpt.txt; raw/money/minutes/fac-2026-10-27.txt; raw/money/minutes/sb-2026-12-01-agenda.txt
+   - note: "approved by the School Board at their meeting on"; "approximately $16.5 million in anticipated repairs and"; "nor has any decision been made to"; "Reorganizing grade levels among existing district schools". The absence of a closing proposal is a finding from the records read, not a promise. Raw: raw/update-2026-12/conval-middle-school-article.txt
 7. ConVal's study of Francestown leaving estimated that Greenfield's school tax would rise $161,184 (3.93%), from $4,099,397 to $4,260,581, if Francestown sends its grades 6 to 12 students to ConVal on tuition, or $354,413 (8.65%) if none come, and that Greenfield's share of ConVal's costs would rise from 8.90% to 9.71%.
    - citation: Francestown Withdrawal Study Committee Final Report, October 2025, Section 6, Figures 6 to 8
    - source: https://drive.google.com/file/d/17N0XIHe0DSC72__sN8D8k4DEWxqzfnEJ/view
@@ -251,13 +251,13 @@ Part of the Greenfield research (town/Greenfield). Gathered December 5, 2026.
    - review_by: 2027-12-05
    - place: town Greenfield
    - note: Report rows: "Greenfield $ 4,099,397 $ 4,260,581 $ 161,184 3.93%" (with tuition), "Greenfield $ 4,099,397 $ 4,453,809 $ 354,413 8.65%" (none), and the share table "Greenfield 201.17 10.92% $ 329,484,428 8.50% 9.71%" (pupil share, value share and combined share without Francestown) against "Greenfield 201.17 10.11% $ 329,484,428 7.69% 8.90%" now. The model was run on 2025-26 figures by ConVal's business administrator; the dollar base counts the local assessment plus the state education tax. Peterborough's table conval_francestown_withdrawal_impact has every town. Greenfield's voters opposed Francestown's withdrawal (33% yes in 2025, 31% in 2026). Raw: raw/money/withdrawal/francestown-withdrawal-study-final-report-2025-10.txt
-8. As of November 17, 2026 the State Board had approved Francestown's plan to leave SAU 1, Francestown planned a December 12 meeting on it, the tuition agreement between ConVal and the new Francestown district was still under negotiation, and ConVal's draft 2027-28 revenue sheet counted $1,200,000 of Francestown tuition, with the sale of Francestown Elementary and its contents expected in July 2027.
-   - citation: ConVal School Board minutes, November 17, 2026, items 5c, 5h and 8a; ConVal 2027-2028 revenue sheet, November 23, 2026 (Rev 1)
-   - source: https://drive.google.com/file/d/15g5qTbaZ-3C_Yt84qYftfd6DVsEIJ9p-/view
-   - as_of: 2026-12-05
-   - review_by: 2027-12-05
+8. Francestown voters approved leaving SAU 1 on December 12, 2026, ahead of its own school district starting July 1, 2027; the ConVal tuition agreement was up for board votes in December with no result posted by December 30, ConVal's revenue estimate dated December 14 counts $1,850,000 of Francestown tuition for 2027-28, and the sale of Francestown Elementary is set for July 2027.
+   - citation: FISD draft special meeting minutes, December 12, 2026; ConVal revenue estimate, December 14, 2026; ConVal agenda, December 15, 2026
+   - source: https://drive.google.com/file/d/1nMoj0uaLvjrHEDP_b2l80Fcdmq3173J5/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Contoocook Valley
-   - note: Text: "Francestown's plan to withdraw from SAU #1 was approved by the State Board. They plan a special meeting on December 12th to withdraw from SAU 1."; "The tuition agreement is still under negotiation."; "Considerations include potential Francestown tuition revenue, the revenue of the sale of FES and contents that would come in July 2027."; a member asked "what will the impact be on CVHS if 77 FES students do not attend?" and the answer was "It is actually less than 77 students, 77 is the total." The December 12 result was not available on December 5, 2026; Francestown's own files (`money-and-fisd-finances.md`, `high-school-tuition-from-francestown.md`) own the plan, the price and the tuition terms. Raw: raw/money/minutes/sb-2026-11-17-excerpt.txt; raw/money/board/budget-fy28-key-figures-transcribed.txt
+   - note: "the article passed"; "Francestown Tuition $ 1,850,000"; "Middle and High School Tuition Agreement between Francestown Independent". The sale date is in the ConVal December 1 minutes: https://drive.google.com/file/d/17JDOdEkNc_2-mY5JXn-B5_q3bp3MLJm4/view Raw: raw/update-2026-12/fisd-special-meeting-2026-12-12.txt, raw/update-2026-12/conval-revenue-2027-28.txt, raw/update-2026-12/conval-agenda-2026-12-15.txt, raw/update-2026-12/conval-minutes-2026-12-01.txt
 9. ConVal's October 1 enrollment fell from 3,110 in 2005-06 to 2,434 in 2011-12, 2,145 in 2019-20 and 1,856 in 2026-27, a 40.3% drop since 2005-06 (derived), and on December 1, 2026 its elementary schools enrolled 715 children from preschool to grade 4, 83 of them at Greenfield Elementary.
    - citation: ConVal, "2026-2027 Enrollment - December 1, 2026," Historical Enrollment (October 1)
    - source: https://drive.google.com/file/d/18IpW6VXxRzdCv97vmkcpWJfEZM2ZWkTu/view
@@ -328,13 +328,13 @@ Part of the Greenfield research (town/Greenfield). Gathered December 5, 2026.
 - question_type: governance_money
 - description: School board elections and meetings, how residents and tuition towns can give input, and remote or recorded meetings
 
-1. ConVal's 2027-28 budget calendar, as Greenfield's board member gave it in December 2026, is a board vote on the proposed budget on December 15, 2026, a public budget hearing on January 5, 2027 at the SAU office in Peterborough, the deliberative session on Tuesday, February 2 at ConVal High School and the ballot vote in March, with the SAU budget voted as its own article, and the SAU board holds its own budget hearing on December 17, 2026.
-   - citation: The Greenfield Spirit, December 2026-January 2027, page 3 ("Budget Season at ConVal"); ConVal School Board minutes, November 17, 2026, item 7a
-   - source: https://www.greenfield-nh.gov/DocumentCenter/View/2654/Dec-Jan--2026-2027-Spirit-
-   - as_of: 2026-12-05
-   - review_by: 2027-12-05
+1. ConVal's remaining 2027-28 budget dates are a public hearing on the proposed budget on January 5, 2027 at the SAU office in Peterborough, the deliberative session on Tuesday, February 2 at ConVal High School and the ballot vote in March, with the SAU budget voted as its own article after its own December 2026 hearing.
+   - citation: ConVal January 2027 calendar; Monadnock Ledger-Transcript, December 24, 2026
+   - source: https://drive.google.com/file/d/1wKlSfJYOJ6T-tc-USf8ywU2Ks9A8APo6/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Contoocook Valley
-   - note: Newsletter: "Under a new state law, the School Administrative Unit (SAU) budget will be presented as a separate warrant article for voter approval in March."; "The public budget hearing will take place January 5, 2027, at the SAU office in Peterborough", followed by the deliberative session on Tuesday, February 2, at ConVal High School; the column adds that board meetings are open to the public and can be watched online. Minutes: "A SAU #1 Board meeting and public hearing was scheduled on December 17th beginning at 6:00 p.m." The board's contact for Greenfield residents is chamilton@conval.edu (newsletter contact list). The library's budget-sau-budget-vote covers the new SAU article rule. Raw: raw/money/town/greenfield-spirit-2026-12-page3-conval-update.txt; raw/money/minutes/sb-2026-11-17-excerpt.txt
+   - note: "Public Hearing on"; "District Budget @"; "ConVal’s deliberative session is scheduled for Feb. 2."; "SAU budgets must now be separate warrant articles" Raw: raw/update-2026-12/conval-calendar-january-2027.txt, raw/update-2026-12/lt-sau-budgets.txt
 2. On ConVal's ballot day in March 2026, Greenfield's polling place was Greenfield Elementary School from 10 a.m. to 7 p.m., and Greenfield's voters cast 266 ballots on the budget (41% yes), 8.5% of the 3,139 cast district-wide (derived), and voted 82 to 181 (31% yes) against Francestown's withdrawal.
    - citation: ConVal 2025 Annual Report, Warrant (page 3); ConVal School District Vote Results, March 10, 2026, Articles 2 and 8
    - source: https://drive.google.com/file/d/1VeT-IOjgAGAo64DFZq1ZU1-ZiFnr244k/view

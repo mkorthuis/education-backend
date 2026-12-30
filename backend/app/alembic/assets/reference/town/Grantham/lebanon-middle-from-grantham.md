@@ -334,13 +334,13 @@ Questions answered wholly by earlier files: 1 (P13.3, from Lebanon's `middle-sup
    - review_by: 2027-11-22
    - place: district Grantham
    - note: LMS text: "The school day runs from 7:30 a.m. until 2:30 p.m." GVS text: "Logistics: Our school day runs from 8:30 am to 3:15 pm." **Derived:** 8:30 − 7:30 = 60 minutes; 3:15 − 2:30 = 45 minutes. GVS bus riders arrive "around 8:30 AM"; car riders may arrive at 8:10 for morning recess. The LMS bell schedule (lunch periods) wasn't readable (see Lebanon's Not retrieved). Raw: raw/middle/lms-handbook-2026-27.txt; raw/middle/gvs-family-handbook-2026-27.pdf (.txt)
-2. In October 2026 the Lebanon School District began a study of possible changes to the start and end times of Lebanon Middle and High School, which both begin at 7:30 a.m., and told Grantham and Plainfield families that "no decisions have been made"; a feedback form stayed open through October 25, 2026, and Lebanon said its staggered bus system means elementary and secondary schools cannot open at the same time.
-   - citation: GVS Family Newsletter, October 16, 2026, Grantham superintendent's note and Lebanon's "New School Start/End Time Committee" message; AREA Meeting Minutes, May 20, 2025
-   - source: https://app.smore.com/n/j1zq0
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+2. A Lebanon committee is studying moving Lebanon Middle and High School's start from 7:30 a.m. to 8:10 a.m., with the elementary schools moving from 8:00 to 7:30; it is to recommend at the end of the 2026-27 school year after December surveys, the Valley News reported that fall 2028 is the earliest a change could take effect, and Lebanon is working with Grantham, Plainfield and Cornish.
+   - citation: Valley News, "Lebanon schools explore later high school, middle school start times," November 24, 2026; Lebanon School District newsletter, October 2026
+   - source: https://vnews.com/2026/11/24/lebanon-schools-evaluating-start-times/
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Lebanon
-   - note: Text: "We are collaborating to study the start and end times for Lebanon Middle and High School ... It is important to know that no decisions have been made at this time."; "Because our district relies on a staggered bus transportation system, our elementary schools and secondary schools cannot open simultaneously."; "Currently, Lebanon Middle School and High School begin at 7:30 am. The national average for high schools is 8:00 am, and fewer than 10% of high schools begin at or before 7:30."; "This study will consider possible impacts to our GVS community." The AREA minutes of May 20, 2025 note the working group's "many variables ... including transportation and impact on sending districts." Lebanon's board minutes of September 23 and October 14, 2026 say the task force restarted and has met with students. What research says about teen sleep and start times: Nashua getting-to-school-and-zones.md research-school-start-times 1–2. Raw: raw/middle/grantham-newsletter-excerpts.txt; raw/middle/area-minutes-2025-05-20-excerpt.txt
+   - note: Valley News: "push the high school and middle school start times from 7:30 a.m. to 8:10 a.m."; "present a recommendation to the Lebanon School Board at the end of the academic year"; "The earliest a change could go into effect is fall 2028". No decision has been made; the October notice told families "no decisions have been made" (https://app.smore.com/n/j1zq0). Raw: raw/update-2026-12/vnews-2026-11-24-lebanon-start-times.txt
 3. Grantham Village School and Lebanon Middle School keep separate calendars: on Tuesday, January 20, 2026 GVS had a teacher-work day while Lebanon Middle School students had school, and Lebanon Middle School's 2026-27 school year began on Wednesday, August 26, 2026.
    - citation: GVS Family Newsletter, January 16, 2026; Lebanon Middle School, "The LMS Express," May 23, 2026
    - source: https://app.smore.com/n/1nfbp

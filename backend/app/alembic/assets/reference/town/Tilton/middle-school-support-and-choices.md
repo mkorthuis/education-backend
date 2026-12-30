@@ -411,13 +411,13 @@ This file covers Winnisquam Regional Middle School (WRMS, grades 5–8, 76 Winte
    - review_by: 2027-11-21
    - place: district Winnisquam Regional
    - note: August: "We have had some new families move into the district recently with students who have intensive needs. Because of this, we are looking at an unbudgeted increase in expenses. Right now, we estimate needing about $360,000 more than what is actually budgeted for this year." November (draft): "Tim Koumrian confirmed that out-of-district placements are a primary factor, alongside new families whose children require intensive, high-cost support. One family's cost, for example, is approximately $350,000." Budget effects are agent 4's area. Raw: raw/middle/board/minutes-2026-08-17.txt; raw/middle/board/minutes-2026-11-16-draft.txt
-5. The Winnisquam district's paraprofessionals' contract was being renegotiated in fall 2026: the board received the AFSCME union's letter of intent in October, and in November the superintendent said talks were "nearing completion," with terms to be presented in December; Southwick asked in the 2027-28 budget for three more kindergarten paraprofessionals at $42,000 each.
-   - citation: Winnisquam Regional school board minutes, October 19, 2026 (item 7.10) and November 16, 2026 (draft)
-   - source: https://drive.google.com/file/d/1wBDYEggheEfI5owb1ur74LlihZfn2GB5/view
-   - as_of: 2026-11-21
-   - review_by: 2027-11-21
+5. The Winnisquam School Board voted 9-0 on December 14, 2026 to approve changes to the paraprofessionals' contract, which had been renegotiated that fall; Southwick had asked in the 2027-28 budget for three more kindergarten paraprofessionals at $42,000 each.
+   - citation: Winnisquam Regional School Board, Minutes of December 14, 2026 (draft), item 7.5; Minutes of November 16, 2026 (draft)
+   - source: https://drive.google.com/file/d/1RhnNe2sNAcHcPIyYbu5oVH-SkJu7Olpt
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Winnisquam Regional
-   - note: October: "A letter of intent was received by AFSCME to negotiate a successor agreement for paraprofessionals." November (draft): "Negotiations for the paraprofessionals agreement have gone well and are nearing completion. Dr. Bartlett will compile a table outlining the proposed terms and financial impact to present at the December board meeting"; "Southwick School requested three additional kindergarten paraprofessionals ($42,000 each) to support growing student needs." No para vacancy or 1:1 coverage figures were found. Raw: raw/middle/board/minutes-2026-10-19.txt; raw/middle/board/minutes-2026-11-16-draft.txt
+   - note: December 14: "to approve the proposed changes for the Paraprofessional Contract. Vote: Affirmative 9-0". November (https://drive.google.com/file/d/1wBDYEggheEfI5owb1ur74LlihZfn2GB5): "Southwick School requested three additional kindergarten paraprofessionals ($42,000 each)". The terms are not in the minutes. Raw: raw/update-2026-12/wrsd-board-minutes-2026-12-14-draft.txt
 6. The Winnisquam district's October 1, 2026 special education count was 292 students: 94 at WRMS (91 a year earlier), 53 at Southwick, 37 at Sanbornton Central, 67 at WRHS, 18 in preschool, 7 placed out of district and 14 at charter schools; the director noted the figures don't show how disability and service levels affect daily work.
    - citation: Director of Student Services, Student Services School Board Report, October 2026 (in the October 19, 2026 board packet)
    - source: https://drive.google.com/file/d/1kXRyMBCnxtCkpCBtZC1PSCgxq_ChCqt5/view

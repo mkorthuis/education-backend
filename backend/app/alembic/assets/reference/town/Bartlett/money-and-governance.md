@@ -154,13 +154,13 @@ Part of the Bartlett research (town/Bartlett). Gathered November 13, 2026.
    - review_by: 2027-11-13
    - place: district Bartlett
    - note: Text: "Scott Grant asked if any funds have ever been expended from this? Ms. Kelemen answered no. Ms. Forbes asked how much is currently in the Special Ed fund. The current balance is estimated at $242,273." Budget committee text as quoted. The fund's purpose is to absorb an unbudgeted placement without a mid-year tax change; how a district may spend it is set by RSA 35 (fund under RSA 35:1-c rules). Raw: raw/money/meetings/am-2026.*; raw/money/committees/budc-2025-01-02.*; raw/money/rsa/rsa-35-1-c.*
-16. Bartlett's teachers work under a collective bargaining agreement with the Bartlett Education Association (BEA) running July 1, 2024 to June 30, 2027; it adds $2,000 to the base salary in each of the three years, moves staff up one step a year, caps any one person's raise at $5,000 a year, and gives off-step staff $2,750 (2024-25) or $2,000.
-   - citation: BEA Agreement 2024–2027 (with sidebars), Articles 28 and 35
-   - source: https://files.smartsites.parentsquare.com/10271/bea_agreement_with_insurance_sidebar_2026-27.pdf
-   - as_of: 2026-11-13
-   - review_by: 2027-11-13
+16. Bartlett's teachers work under an agreement with the Bartlett Education Association (BEA) running July 1, 2024 to June 30, 2027, which adds $2,000 to base salary each year, moves staff up one step a year and caps any one person's raise at $5,000; on December 1, 2026 the school board ratified a new three-year BEA contract 5-0, with flat-dollar salary increases, whose cost goes to voters as a separate warrant article in March 2027.
+   - citation: Bartlett School Board minutes (draft), December 1, 2026; BEA Agreement 2024–2027, Articles 28 and 35
+   - source: https://drive.google.com/file/d/1H8KrIUhwOSI-wOhRl_FPaEO2k08UI3GC/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Bartlett
-   - note: Text: "attached salary schedules shall be in place effective July 1, 2024 through June 30, 2027. For the 2024-2025 school year, $2000 shall be added to the base salary ... No staff member will receive more than a $5,000 increase in any given year." Voters approved the cost items on March 5, 2024 (Article 2: $104,881, $103,169, $95,404). Posted on SAU 9's "Negotiated Agreements & Personnel Policies" page. Scanned; transcribed from image (OCR). Raw: raw/money/sau9/bea-agreement-2026-27.pdf, .ocr.txt; raw/money/warrants/w-2024.*
+   - note: Draft minutes: "Motion to ratify the BEA contract made by Jay Calabro, seconded by Andrew Light, 5-0-0"; "This contract reflects a flat dollar amount increase year over year." Budget committee, December 1: "The BEA contract will be a separate warrant as it is a negotiation year." 2024–2027 text (https://files.smartsites.parentsquare.com/10271/bea_agreement_with_insurance_sidebar_2026-27.pdf): "$2000 shall be added to the base salary ... No staff member will receive more than a $5,000 increase in any given year." Raw: raw/update-2026-12/sb-2026-12-01-bea.txt; raw/update-2026-12/budget-committee-2026-12-01.txt; raw/money/sau9/bea-agreement-2026-27.ocr.txt
 17. Bartlett's 2026-27 teacher salary schedule runs from $45,800 (bachelor's, step 1) to $63,300 (bachelor's, step 15) and up to $67,800 (PhD or master's plus 60 credits, step 15), with $1,250 between steps.
    - citation: BEA Agreement 2024–2027, Appendix A, "Bartlett School District Salary Schedule 2026-27"
    - source: https://files.smartsites.parentsquare.com/10271/bea_agreement_with_insurance_sidebar_2026-27.pdf
@@ -203,13 +203,13 @@ Part of the Bartlett research (town/Bartlett). Gathered November 13, 2026.
    - review_by: 2027-11-13
    - place: district Bartlett
    - note: Contents text: "2026-27 Summary of Proposed Increases/Decreases 7 / 2026-27 Proposed Budget by Function / 2026-27 Proposed Budget by Object / 2026-27 Proposed Budget 10 ... Special Education Expenses/Revenue 32 / Capital Reserve Information 34 / Josiah Bartlett Elementary School Teaching Staff (2025-26) 35 ... SAU #9 2026-27 Budget & Bartlett Enrollment 37". A FY2024-25 staff salary list was "made available as printout after annual reports were published" (p. 38). Folder: https://drive.google.com/drive/folders/1m1QKQixlhtNJwwHs6hUi81LzJJm8Rldq. Reports are scanned images. Raw: raw/money/annual-reports/ar-2026.*; raw/money/drive/folder-1m1QKQixlhtNJwwHs6hUi81LzJJm8Rldq.html
-23. What Bartlett calls its "Budget Committee" is a committee of two school board members (Heather Forbes and Andrew Light for 2026-27) that reviews the draft budget with SAU staff; no RSA 32 municipal budget committee for the school district appears in the warrants or minutes read, and the budget goes to a public hearing (February 3, 2026) and then the annual district meeting.
-   - citation: Bartlett School Board Committee Assignments 2026-27 (updated September 3, 2026); Bartlett Budget Committee minutes 2024–2026; Bartlett School Board Minutes, February 3, 2026
-   - source: https://drive.google.com/file/d/1UgDTMah4tNZo15hDhPDTDfMfgoBcD34G/view
-   - as_of: 2026-11-13
-   - review_by: 2027-11-13
+23. What Bartlett calls its "Budget Committee" is a committee of two school board members (in December 2026 Scott Fields and Andrew Light, after Heather Forbes left the board) that reviews the draft budget with SAU staff; no RSA 32 municipal budget committee for the school district appears in the warrants or minutes read, and the 2027-28 budget goes to a public hearing on February 2, 2027 and then the annual meeting on March 2.
+   - citation: Bartlett Budget Committee minutes, December 1 and 7, 2026; Bartlett School Board minutes (draft), December 1, 2026
+   - source: https://drive.google.com/file/d/1Er2RBnt7g61cBB4OuSBunZvpFNy2qDmA/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Bartlett
-   - note: Assignments text: "Budget Heather Forbes Andrew Light". Minutes headings read "A meeting of the Bartlett School Board's Budget Committee". Its minutes and agendas are in the "Committees - Bartlett" folder (https://drive.google.com/drive/folders/1sZl52ORAbsw96dJghVc2Q8vEM1hP80gT). The library topic budget-committees explains RSA 32 committees. The November 10, 2026 agenda lists "Review Draft of 2027-28 Proposed Budget (Backup to Follow)". Raw: raw/money/committees/committee-assignments-2026-27.*, budc-*.*; raw/money/minutes/bsb-2026-02-03.*
+   - note: Committee minutes head: "(Scott Fields, Andrew Light)". Board draft minutes (https://drive.google.com/file/d/1H8KrIUhwOSI-wOhRl_FPaEO2k08UI3GC/view): "She will not be able to continue on the Board and is submitting her resignation effective Friday, December 4th"; "Budget Hearing - Tuesday, February 2, 2027 at 6 p.m."; "Bartlett School District Annual Meeting - Tuesday, March 2, 2027 at 6:30 p.m." Raw: raw/update-2026-12/budget-committee-2026-12-01.txt; raw/update-2026-12/sb-2026-12-01-draft.txt
 24. Bartlett's purchasing policy DJ requires purchases and contracts of $20,000 or more to be based, "when feasible," on at least three competitive bids, with an explanation when bidding is not used, and requires board approval for any single purchase above $10,000 that is not bid.
    - citation: Bartlett School Board Policy DJ, Purchasing (revised May 4, 2021)
    - source: https://drive.google.com/file/d/1vb6RhqWiMjGkTnQ8QYCgh70rYvZFj-N4/view
@@ -224,6 +224,13 @@ Part of the Bartlett research (town/Bartlett). Gathered November 13, 2026.
    - review_by: 2027-11-13
    - place: district Bartlett
    - note: Text: "Heather Forbes said there is a 100,000 expenditure that was not authorized by the school board. Aimee Frechette said there are other larger expenditures that don't get individually approved, such as software licenses, and that approval, so to speak, happens when the board approves the budget." B21 was described as a multi-year contract across SAU 9 districts, earlier paid by grants. Raw: raw/money/committees/budc-2026-01-22-draft.*; raw/money/minutes/bsb-2024-12-03.*, bsb-2025-01-07.*
+26. In the second draft of Bartlett's 2027-28 budget on December 28, 2026, the business administrator put Bartlett's share of the proposed SAU 9 budget at $597,563, $19,493 more than in 2026-27, and said it is now kept out of the school budget because the SAU budget goes to voters as its own article; tuition is lower under the new Kennett contract, which charges per student rather than partly on property value.
+   - citation: Bartlett Budget Committee draft minutes, December 28, 2026; minutes, December 1, 2026
+   - source: https://drive.google.com/file/d/1mKSkQNkoOmVheBNp6m8-ZiCA4waU2B4A/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Bartlett
+   - note: December 28 draft: "Mike Wade said the Bartlett portion of the proposed FY28 SAU #9 budget is $597,563. The FY27 SAU #9 budget apportionment is $578K for an increase of $19,493." December 1 (https://drive.google.com/file/d/1Er2RBnt7g61cBB4OuSBunZvpFNy2qDmA/view): "Tuition has decreased because it is now based on per student costs, not equalized value, per the new contract." Raw: raw/update-2026-12/budget-committee-2026-12-28-draft.txt; raw/update-2026-12/budget-committee-2026-12-01.txt
 
 ## district-tax-and-state-aid: Bartlett's School Taxes, Kennett's Share and State Aid
 
@@ -539,13 +546,13 @@ Part of the Bartlett research (town/Bartlett). Gathered November 13, 2026.
    - review_by: 2027-11-13
    - place: district Bartlett
    - note: Plan text: "FY 26 Budget •Air Handling Units: Replace big AHU South Wing ... FY 28 Budget ... Playground: Upgrade and replace elementary/middle Playground equipment. estimated cost $ 90,000 ... FY 29 Budget - Heating Conversion: Remove underground oil tank and oil boilers." 2025 text: "Window Replacement- most of the windows throughout the building need replacement, as they are original to the addition to the building in 1990." A cafeteria air handler cost $241,738 in 2024, and Siemens estimated a south wing rooftop unit at $585,000 (September 2024; maintenance said "this is not an emergency"). Raw: raw/money/committees/fac-2023-08-16.*, fac-2025-07-10.*, fac-2024-03-21.*, fac-2024-09-10.*
-11. Planned or pending JBES projects as of October 2026 include replacing the rubber roof over the office (quotes of about $25,000 from Rodd Roofing and about $50,000 from Garland, with the committee considering a March 2027 warrant article), a possible gym floor warrant article, paving, a $50,000 playground project, ADA doors and security cameras.
-   - citation: Bartlett Facilities Committee Minutes, August 18, 2026; September 24, 2026; October 30, 2026 (draft)
-   - source: https://drive.google.com/file/d/1p9DC2OLL35KJulPTLitfF4ApkdRHZVrP/view
-   - as_of: 2026-11-13
-   - review_by: 2027-11-13
+11. Bartlett's draft 2027 warrant, as its budget committee worked on it in December 2026, put off a repair of the JBES gym floor for another year, added $150,000 to the building maintenance trust and held $250,000 as a placeholder for a playground article; earlier in 2026 planned projects included replacing the rubber roof over the office (quotes of about $25,000 and $50,000), paving, ADA doors and security cameras.
+   - citation: Bartlett Budget Committee minutes, December 7, 2026; draft minutes, December 28, 2026
+   - source: https://drive.google.com/file/d/1eRwoSgtdTymrnIGWB-7h1K_HvF_VXHYW/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Bartlett
-   - note: Text: "Mike Wade stated that the Garland quote was approximately $50,000 and the quote from Rodd Roofing was approximately $25,000 with a 20-30 year warranty"; "the committee agreed to ask Garland to complete the infrared scan without the additional maintenance and they could consider recommending putting the full roof replacement in a warrant article out to the voters in March"; "Replacement of Flooring - Warrant Article Need". August: Rodd quote "$24,260 with an additional $5,210 for a 30-year warranty". Draft minutes. Raw: raw/money/committees/fac-2026-08-18.*, fac-2026-09-24.*, fac-2026-10-30-draft.*
+   - note: December 7 minutes: "The committee agrees to add $150,000 to the maintenance trust"; "agreed to place $250,000 on the draft warrant as a placeholder for now"; "the committee agreed that this project could be put off for a year". December 28 draft (https://drive.google.com/file/d/1mKSkQNkoOmVheBNp6m8-ZiCA4waU2B4A/view): "The gym floor is on hold for one more year." Draft figures; the annual meeting is March 2, 2027. The October projects list: https://drive.google.com/file/d/1p9DC2OLL35KJulPTLitfF4ApkdRHZVrP/view. Raw: raw/update-2026-12/budget-committee-2026-12-07.txt; raw/update-2026-12/budget-committee-2026-12-28-draft.txt
 12. Bartlett re-created a Maintenance Expendable Trust Fund under RSA 198:20-c in March 2024 ($50,000; balance $50,987 on June 30, 2025), added $30,000 in 2025 and up to $30,000 in 2026, and created a $50,000 Playground and Outdoor Activities Trust Fund in 2026; a board member said the maintenance fund is used "to cover emergencies and prevent large fluctuations in the budget."
    - citation: Bartlett Warrants 2024 (Article 4), 2025 (Article 2), 2026 (Articles 3–4); Annual Meeting Minutes, March 3, 2026; 2026 Annual Report, Capital Reserve Information
    - source: https://drive.google.com/file/d/1No71zES4OQTgoroXEXlzvT3OB2xBqb71/view

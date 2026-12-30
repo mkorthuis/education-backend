@@ -198,13 +198,13 @@ Part of the New London research (town/New London). Gathered November 22, 2026.
    - review_by: 2027-11-22
    - place: district Kearsarge Regional
    - note: Text: "The estimator's report came back with a total of $77M. The Facilities Committee noted that $35M of that is considered critical needs. The Facilities Committee is not moving forward with the previously proposed addition to Bradford. Some soft costs can be removed, which would the total to $59,767,115 ... 1. A bond of $35,385,210 to take care of the priorities ... Over the course of 30 years, the debt service for this option would be about $3.5M added to the budget ... 2. A bond of the full amount just shy of $59,767,115 ... roughly $6-7M ... 3. A special meeting to override the tax cap." Kearsarge voters rejected the Question 2 tax cap in November 2026 (49.1% yes, site data), so no cap applies. On October 22 the business administrator said the bond rate "is currently around 4.5%, which is higher than it was for the middle-school bond" (raw 22_october_2026_meeting_minutes_approved.txt). Raw: raw/money/board/8_october_2026_meeting_minutes_approved.txt
-4. On November 5, 2026, by the unapproved minutes, the Kearsarge board voted 8-0-1 to move forward a warrant article for a $34,838,930 bond, after one member noted the article includes Sutton; members said they feared a larger bond would not pass, and the board's final vote on the warrant articles was due at its November 19 meeting.
-   - citation: Kearsarge Regional School Board, minutes of November 5, 2026 (unapproved), item VII.F "Warrant Discussion-General Fund SAU and Bond Appropriation"
-   - source: https://www.kearsarge.org/sites/g/files/vyhlif731/f/pages/5_november_2026_meeting_minutes_unapproved.pdf
-   - as_of: 2026-11-22
-   - review_by: 2027-11-22
+4. On November 19, 2026 the Kearsarge board voted 8-0 to move forward a $34,838,930 critical needs bond for the March 2027 ballot, about $5.1 million of it planned for the New London elementary school, and the district estimates it would add about $58 to the 2027-28 school tax on a $500,000 New London home and $217 in 2028-29.
+   - citation: Kearsarge Regional School District, "Article 1: The Critical Needs Bond", deliberative session slides for January 9, 2027
+   - source: https://facilitiesdatacenter.pplx.app/docs/article-1-the-critical-needs-bond.pdf
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Kearsarge Regional
-   - note: Text: "A vote has to happen by the November 19th meeting, but today's discussion was preliminary in nature ... Mr. MacKenna made a motion to move forward article 1 with a $34,838,930 bond ... Ms. Schultz did note that Article 1 does include Sutton ... Ms. Schultz does fear that neither bond will pass ... Mr. MacKenna noted that his motion is for the amount of the bond, not necessarily for the language ... The motion carried 8-0-1." These minutes were unapproved; the November 19 minutes and the final 2027 warrant weren't posted when checked. A school bond needs a 3/5 ballot vote and a public hearing 15 to 60 days before the vote (library facts-terms-and-how-schools-work.md budget-school-bonds 1, 3). Raw: raw/money/board/5_november_2026_meeting_minutes_unapproved.txt
+   - note: "November 19, 2026: The board voted 8 to 0"; "New London Elementary $5.1 million"; table row for New London: $0.12, $58, $0.43, $217. The November 5 minutes recorded an 8-0-1 vote to move the article forward: https://www.kearsarge.org/sites/g/files/vyhlif731/f/pages/5_november_2026_meeting_minutes_unapproved.pdf. Raw: raw/update-2026-12/krsd-article-1-critical-needs-bond.txt (OCR of slides)
 5. Bond payments are part of the budget the seven towns split by the 60/40 formula, so at New London's 2026-27 share of 27.76%, New London would carry about $971,000 of each $3.5 million a year of new debt service (**derived**); the share changes each year with students and property values.
    - citation: Kearsarge Regional School District, 59th Annual Report, 2026 MS-27 and Estimated Tax Computation 2026-2027; Kearsarge Regional School Board minutes of October 8, 2026
    - source: https://www.kearsarge.org/sites/g/files/vyhlif731/f/pages/kearsarge_2026_full_report.pdf
@@ -240,6 +240,13 @@ Part of the New London research (town/New London). Gathered November 22, 2026.
    - review_by: 2027-11-22
    - place: district Kearsarge Regional
    - note: Text: "GZA NH DES PFAS Continued Remediation Work at MS / This is not budgeted because at the time of the budget last year NHDES had not provided correspondence to the District. This is part of an ongoing groundwater management plan that has happened for the past five years. The total amount is $97,000 ... a transfer of $97,000 into middle school maintenance from a few health lines"; "The Siemens contract renewal cost $40,000 more than in years past"; "Some roofs have gotten significantly worse since the last study." The saved copy is redacted (residents' house numbers in bus stop appeals removed); the original PDF was not kept. Raw: raw/money/board/24_september_2026_meeting_minutes_approved.txt
+10. On December 29, 2026 the Kearsarge board created Facilities Committee C, seven residents (one per town) who would review the projects, costs and schedules if voters pass the critical needs bond; applications are due January 20, 2027.
+   - citation: Kearsarge Regional School District, Facilities Decision Center (updated December 30, 2026)
+   - source: https://facilitiesdatacenter.pplx.app/
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Kearsarge Regional
+   - note: "Applications are due January 20, 2027. Facilities Committee A will select candidates on January 21 for School Board appointment." The committee cannot award contracts or approve spending. Raw: raw/update-2026-12/krsd-facilities-center-2026-12-30.txt
 
 ## district-budget-and-cost: Kearsarge's Budget, What Drives It, and Staff Pay
 
@@ -324,6 +331,13 @@ Part of the New London research (town/New London). Gathered November 22, 2026.
     - review_by: 2027-11-22
     - place: district Kearsarge Regional
     - note: Report: "Question 2: KREA Collective Bargaining Agreement YES 2253, NO 808." September 24: "the District is likewise facing a budgeting confluence of the transportation contract and new employee contract needing to be renewed at the same time." September 17: "Negotiations are coming up in the next year and the facilities discussion will have a major impact on these contracts." November 5: "Increases include insurance and legal costs, to account for upcoming CBA agreements." The KREA contract's terms and end date weren't retrieved (the district's contracts page blocks automated requests); its teacher salary schedule is in the site's data. Raw: raw/money/district/kearsarge_2026_full_report.txt; raw/money/board/17_september_2026_meeting_minutes_approved.txt; raw/money/board/24_september_2026_meeting_minutes_approved.txt; raw/money/board/5_november_2026_meeting_minutes_unapproved.txt
+12. Kearsarge's deliberative session slides say the district-wide school tax for next year could rise between 7.4% and 12.4% with the whole budget and trust fund articles, depending on fund balance and those articles, and in the highest case by 14.02% in Bradford, 13.19% in New London, 12.84% in Sutton, 12.59% in Warner and 12.46% in Wilmot; these are estimates before the January 9 and March votes.
+   - citation: Kearsarge Regional School District, "Article 1: The Critical Needs Bond", deliberative session slides for January 9, 2027
+   - source: https://facilitiesdatacenter.pplx.app/docs/article-1-the-critical-needs-bond.pdf
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
+   - place: district Kearsarge Regional
+   - note: "The districtwide scenarios run from +7.4 percent to +12.4 percent, depending on fund balance and the trust articles."; "Those percentages bundle the whole school budget and trust articles, not the bond alone." Newbury's and Springfield's highest figures are not given. Raw: raw/update-2026-12/krsd-article-1-critical-needs-bond.txt (OCR of slides)
 
 ## kearsarge_budget_by_school_2026_27: Kearsarge School Budgets and Budget per Student, 2026-27
 

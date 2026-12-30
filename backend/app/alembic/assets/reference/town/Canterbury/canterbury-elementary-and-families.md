@@ -174,13 +174,13 @@ Questions answered wholly by earlier files: 0 of 16. Belmont's files (district-w
    - review_by: 2027-11-29
    - place: district Shaker Regional
    - note: Text: "Elementary schools with only one class for each grade will be given special consideration. The goal is to have a minimum of one classroom teacher for each grade level." and "Kindergarten: The goal is to maintain a range of 12-15 students per class." (raw/elementary/srsd-policy-excerpts-2026-11.txt). State rule: classes in kindergarten to grade 2 may have no more than 25 students per educator and grades 3-5 no more than 30 (library school-staffing-and-class-size 4).
-6. On November 3, 2026 the Shaker Regional superintendent told the school board that if the Canterbury Elementary grade 5 teacher position were eliminated for 2027-28, all Canterbury fifth graders would attend Belmont Middle School, and on November 10 that with no grade 5 at CES the fourth graders would go to Belmont Middle for fifth grade, freeing a classroom for the larger class coming up; the November 10 draft minutes record no decision, and CES's grade 5 teacher uses a self-contained model, one teacher for all subjects.
-   - citation: Shaker Regional School Board minutes, November 3, 2026 and November 10, 2026 (draft)
-   - source: https://www.sau80.org/school_board/school_board_agendas_and_minutes
-   - as_of: 2026-11-29
-   - review_by: 2027-11-29
+6. Whether to keep Canterbury Elementary's grade 5 teacher in 2027-28 was still open on December 1, 2026: the superintendent listed moving grade 5 to Belmont Middle School among ways to make room for a second grade 2 classroom, along with others such as a modular or multi-grade classroom; the board chair opposed the move, one board member suggested it, and the minutes record no vote on it.
+   - citation: Shaker Regional School Board minutes, November 17 and December 1, 2026 (final)
+   - source: https://www.sau80.org/common/pages/GetFile.ashx?key=UIlTAvx0
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Shaker Regional
-   - note: November 3: "Superintendent Tursi stated if the CES grade 5 teacher position was eliminated for next school year, it would mean all Canterbury students would attend Belmont Middle School for 5th grade." and "Sean Embree asked why the 5th grade teacher at CES operates under a self-contained/elementary model (one teacher covers all content areas)." November 10 (draft): "Superintendent Tursi stated if there was no Grade 5 at CES, all 4th graders would go to BMS for 5th grade. This would free up a classroom at CES which would provide space to accommodate the larger class coming up" (raw/elementary/board-minutes-excerpts-2025-2026.txt). A tax cap passed in November 2026 (Belmont money-and-governance.md district-budget-and-cost 10); the closing and consolidation question is in the money and governance file.
+   - note: November 17: "Alice Todd expressed her disagreement with eliminating the Grade 5 Teacher position at CES." December 1: "move 5th graders to BMS"; "use a modular classroom"; "use a multi-grade classroom format"; "Jeff provided his ideas on space options and suggested CES 5th grade students all attend BMS". Several residents spoke for keeping grade 5 at CES. Raw: raw/update-2026-12/shaker-board-minutes-2026-11-17.txt; raw/update-2026-12/shaker-board-minutes-2026-12-01.txt
 
 ## district-attendance-zones-and-transfers: Registering for Kindergarten at Canterbury Elementary
 
@@ -524,13 +524,13 @@ Questions answered wholly by earlier files: 0 of 16. Belmont's files (district-w
    - review_by: 2027-11-29
    - place: district Shaker Regional
    - note: Handbook: "Basketball and volleyball are currently offered at CES for students in grades 3 through 5." October newsletter: "We were also excited to purchase a shirt for every CES student participating in Running Club, Volleyball, and Basketball!" (raw/elementary/ces-handbook-2026-27.txt; ces-newsletter-2026-10.txt). No fee for CES sports was found in the handbook or newsletters (the district's participation fee policy JJD is in Belmont middle-school-and-choices.md district-fees 1).
-2. At the November 3, 2026 school board meeting the district's athletic director said the proposed athletics reductions in the 2027-28 budget would eliminate all sports offered at Canterbury and Belmont Elementary, along with Belmont Middle's B teams, 5th and 6th grade sports and JV sports at Belmont High; the draft minutes of November 10 record no decision.
-   - citation: Shaker Regional School Board minutes, November 3, 2026
-   - source: https://www.sau80.org/school_board/school_board_agendas_and_minutes
-   - as_of: 2026-11-29
-   - review_by: 2027-11-29
+2. Shaker Regional's athletic director said on November 3, 2026 that the athletics cuts then listed for 2027-28 would end all sports at Canterbury and Belmont Elementary; the board's November 17 minutes record that athletics cuts did not come up, and its December 1 cuts included the athletic trainer but no vote to end elementary sports.
+   - citation: Shaker Regional School Board minutes, November 3, November 17 and December 1, 2026
+   - source: https://www.sau80.org/common/pages/GetFile.ashx?key=UIlTAvx0
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Shaker Regional
-   - note: Text: "He stated it would eliminate all sports offered at CES and BES, all BMS B team programs, the elimination of 5th & 6th grade sports programs, and JV sports at BHS, as examples." (raw/elementary/board-minutes-excerpts-2025-2026.txt). Same item in Belmont elementary-and-families.md district-classrooms-and-staff 5. A tax cap passed on November 3, 2026, and the proposed cuts were lists, not decisions.
+   - note: November 3 (https://www.sau80.org/school_board/school_board_agendas_and_minutes): "it would eliminate all sports offered at CES and BES". November 17 public comment record: cuts to athletics "did not come up during the meeting tonight". December 1: "eliminate the Athletic Trainer position". The budget can still change before the March 2027 vote. Raw: raw/elementary/board-minutes-excerpts-2025-2026.txt; raw/update-2026-12/shaker-board-minutes-2026-12-01.txt
 3. Canterbury Elementary sends every student outside for recess whenever the weather permits; its 2026-27 winter guidelines require a coat, a hat or hood and gloves or mittens at 21 to 39 degrees, leave the decision to the wind chill at 20 degrees and below, and require snow pants and boots to play in the snow (children without them stay on the pavement).
    - citation: CES 2026-27 Winter Recess Guidelines (attached to the CES November and December 2026 newsletters); CES 2026-27 Student Handbook, Recess (p. 20)
    - source: https://secure.smore.com/app/attachments/download/6af21a2b28b4acaf4dd49418

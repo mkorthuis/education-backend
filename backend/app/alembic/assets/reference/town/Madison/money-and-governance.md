@@ -265,13 +265,13 @@ Part of the Madison research (town/Madison). Gathered November 13, 2026.
    - review_by: 2027-11-13
    - place: district Madison
    - note: Text: "ESTIMATED TAX IMPACT PROPOSED OVER DEFAULT $7,371,084 $7,309,098 $61,986 $0.052"; "$500,000.00 $26.15". Raw: raw/money/district/madison-ar-2026.txt
-30. The draft 2027 warrant (November 2, 2026 board packet) sets the deliberative session for Monday, February 1, 2027 at 7:00 p.m. and the ballot vote for Tuesday, March 9, 2027, with the operating budget and default budget amounts not yet filled in.
-   - citation: Madison School District, "School Warrant Articles 2027" (draft), November 2, 2026 board packet, pp. 52–54
-   - source: https://drive.google.com/file/d/1S3i9eZFdhY96rYezX9LrUwZHfyRIBHiz/view
-   - as_of: 2026-11-13
-   - review_by: 2027-11-13
+30. Madison's school board moved a $7,299,353 operating budget for 2027-28 to a public hearing on January 4, 2027; the draft warrant sets the deliberative session for Monday, February 1, 2027 at 7:00 p.m. and the ballot vote for Tuesday, March 9, 2027.
+   - citation: Madison School Board minutes (draft), December 7, 2026; agenda, January 4, 2027
+   - source: https://drive.google.com/file/d/1niIh3NjQOwkBCk7BVuplGTpnRcTn7tCq/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Madison
-   - note: Text: "The first session ... shall be held on Monday, February 1, 2027 at 7:00 PM"; "Tuesday, the 9th day of March 2027"; "totaling $X,XXX,XXX". Draft only. Raw: raw/money/packets/msb-pk-2026-11-02.txt
+   - note: Draft minutes: "motioned to move the $7,299,353.00 2027-2028 school budget forward to the Public Hearing"; "Public Hearing: Monday, 1-4-2027 @ 6:30 P.M."; "held on Monday, February 1, 2027 at 7:00 PM"; "Tuesday, the 9th day of March 2027". The draft article text read at the meeting showed $7,321,505. Raw: raw/update-2026-12/sb-2026-12-07-draft.txt
 31. Madison voters kept the official ballot (SB2) system in March 2025: an article to rescind SB2, which Madison adopted on March 9, 2002, got 252 yes to 321 no, short of the three-fifths needed.
    - citation: Madison 2025 ballot results, Article 9 (Annual Report p. 14)
    - source: https://drive.google.com/file/d/1E5cBiDRGgIpK2cmOMRYvmznA25VifTjN/view
@@ -342,13 +342,13 @@ Part of the Madison research (town/Madison). Gathered November 13, 2026.
    - review_by: 2027-11-13
    - place: town Madison
    - note: Page text: "District of Eidelweiss is subject to an additional tax that covers services voted by the legal voters of the District at their annual February meeting." Raw: raw/money/town/tax-rate-history-2025.ocr.txt, property-tax-information.txt
-3. DRA had not set Madison's 2026 tax rate as of October 30, 2026; Madison does not appear on DRA's list of completed 2026 rates.
-   - citation: NH DRA, "Completed Public Tax Rates (As of October 30, 2026)"
+3. Madison's 2026 tax rate, set on December 9, 2026, is $8.78 per $1,000 of assessed value ($4.35 local school, $1.03 state education, $2.62 town and $0.78 county), down from $8.98 in 2025, when the local school part was $4.89; the second 2026 bills are due January 14, 2027.
+   - citation: NH Department of Revenue Administration, 2026 Completed Public Tax Rates (as of December 28, 2026); Town of Madison website home page, December 30, 2026; NH DRA 2026 municipal tax rates list (October 30, 2026)
    - source: https://www.revenue.nh.gov/sites/g/files/ehbemt736/files/documents/2026-municipal-tax-rates.pdf
-   - as_of: 2026-11-13
-   - review_by: 2027-11-13
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: town Madison
-   - note: Library copy additional-data/raw/town/dra/2026-municipal-tax-rates.pdf (2 pages, OCR searched for Madison, Freedom, Tamworth, Ossipee; none listed).
+   - note: State list row: Madison, 12/09/26, municipal $2.62, county $0.78, state ed. $1.03, local ed. $4.35, total $8.78; the 2025 rates are the site's. Raw: additional-data/raw/town/dra/2026-municipal-tax-rates-2026-12-29.pdf and 2026-municipal-tax-rates-2026-12-28.csv. Earlier: Page: "The 2026 Second Issue tax bills have been mailed with a due date of January 14, 2027." The earlier statement came from https://www.revenue.nh.gov/sites/g/files/ehbemt736/files/documents/2026-municipal-tax-rates.pdf. Raw: raw/update-2026-12/town-home-2026-12-30.txt
 4. Madison's 2025 revaluation roughly doubled its tax base: assessed value with utilities rose from $611,867,353 (2024) to $1,185,340,000 (2025), the equalization ratio went from 51.8% to 100.7%, and the local school rate fell from $8.73 to $4.89.
    - citation: NH DRA tax rates 2024–2025; Town of Madison, Assessing page and Tax Rate History
    - source: https://www.madison-nh.org/departments/assessing/
@@ -475,13 +475,13 @@ Part of the Madison research (town/Madison). Gathered November 13, 2026.
    - review_by: 2027-11-13
    - place: district Madison
    - note: Text: "Tamworth and Madison each have a one hour block scheduled with the Conway negotiation team on 08-19-2025"; "negotiations are ongoing and remain in non-public session ... while current negotiations focus on high school, he agrees the middle school element needs to be addressed"; October non-public: "High school tuition negotiations were discussed." Madison's board has a two-member "Tuition Options" committee (members page). Raw: raw/money/minutes/jt-2025-08-18.*, msb-2026-05-04.*; raw/money/packets/msb-pk-2026-11-02.txt
-10. As of November 13, 2026 no new Madison–Conway contract had been posted or voted; Conway board members said in November 2026 that SAU 13 had presented a tuition contract with the Governor Wentworth Regional School District (Kingswood) and that Madison planned to present Conway's offer to its community.
-   - citation: Conway file district-tuition-contracts fact 8 (Conway School Board special meeting minutes, draft, November 5, 2026); Madison draft 2027 warrant (November 2, 2026 packet)
-   - source: https://drive.google.com/file/d/1nnBOX0aNn_Toc_nQQllAc-taAjVlwl6T/view
-   - as_of: 2026-11-13
-   - review_by: 2027-11-13
+10. On December 14, 2026 the Madison School Board voted 5-0 to approve a five-year tuition contract with Conway for grades 7–8 at Kennett Middle School and, in a second 5-0 vote, a contract for Kennett High School, both subject to voters appropriating the money.
+   - citation: Madison School Board special meeting minutes (draft), December 14, 2026
+   - source: https://drive.google.com/file/d/17IVbDBlBQEKQbs5KJyK0t7NFjtv_HOin/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Madison
-   - note: Conway minutes text: "on Monday night, SAU #13 presented a tuition contract with Governor Wentworth ... Madison plans to present Conway's offer to their community." Madison's draft 2027 warrant has no tuition contract article yet; Madison's November 2, 2026 minutes were not posted. The SAU 9 tuition page lists 2027 contracts only for Albany, Bartlett, Eaton and Jackson. Raw: town/Conway/raw/money/minutes/csb-2026-11-05-special-draft.*; raw/money/packets/msb-pk-2026-11-02.txt
+   - note: Draft minutes: "Cheri Stackpole motioned to approve Kennett Middle School contract subject to appropriations"; "The motion passed unanimously 5-0-0"; "approve the Kennett High School contract subject to appropriations"; "regarding the 5-year tuition contract for 7th and 8th-grade students". The board discussed a separate warrant article for the multi-year funding, which voters must approve. Governor Wentworth and Moultonborough had also made offers. Raw: raw/update-2026-12/sb-2026-12-14-draft.txt
 11. Conway's 2027–2032 contracts with other sending towns drop property value from the formula, base charges on Conway's DOE-25 costs and attendance, and cap the yearly inflation factor (CPI plus 2.5%) at 8%, which gives a reference for what a renewed Madison contract could look like.
    - citation: Conway file district-tuition-contracts fact 5; Bartlett file district-tuition-contracts fact 6
    - source: https://drive.google.com/file/d/1VJ2HlQZZYMXnHHPuZ455HJuzTVO5DOW5/view
@@ -573,20 +573,20 @@ Part of the Madison research (town/Madison). Gathered November 13, 2026.
    - review_by: 2027-11-13
    - place: sau 13
    - note: Results text: "STATUTORY QUESTION REQUIRED BY HB 1300 ... Shall the Town of MADISON limit property tax growth for MADISON SCHOOL DISTRICT (SAU #13) ... 849 YES O 552 NO C 60.59 %". Site rows (is_official false): Freedom 641/320, Madison 849/552, Tamworth 781/585. Derived: 2,271 ÷ 3,728 = 60.92%. Results are certified to DRA through the SAU board secretary (library budget-hb-1300-school-tax-cap fact 4); a cap applies from the FY2028 budget (fact 11). Raw: raw/money/town/results-2026-11-03.*; raw/money/state-data/db-q2-cpp.txt
-11. In October 2026 Madison's business administrator told the board that under the tax cap "funds may need to be reallocated from the elementary budget to absorb Middle and High School tuition cost increases."
-   - citation: Madison School Board Minutes, October 5, 2026 (Business Administrator's Report)
-   - source: https://drive.google.com/file/d/1WyF6kj-vpCHSJ7hlH0ki2gbDXfM_8kxf/view
-   - as_of: 2026-11-13
-   - review_by: 2027-11-13
+11. At a November 24, 2026 meeting on the tax cap, the Madison School Board said the 2027-28 budget could rise no more than 3.2%, requiring roughly $1.2 million in cuts, after its business administrator had told the board in October that "funds may need to be reallocated from the elementary budget to absorb Middle and High School tuition cost increases."
+   - citation: Madison School Board minutes (draft), November 24, 2026 and October 5, 2026
+   - source: https://drive.google.com/file/d/1EY7uwWpUA7OGbF_dC3SLi51xPUnBCxa0/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Madison
-   - note: Text quoted. SAU 13 posted a "Tax Cap Information" page with four videos (sau13.org/home/tax-cap-information). Raw: raw/money/minutes/msb-2026-10-05.*; raw/money/sau13/home_tax-cap-information.txt
-12. SAU 13's October 2026 working budget for 2027-28 raises the superintendent's salary to $150,000, calculates a wage pool "based on 3.5% COLA" for other SAU staff, raises health insurance 22% with an 85/15 cost share, and estimates Madison's share at $500,773 (35.94%).
-   - citation: SAU 13 Joint Board packet, October 26, 2026, "Change Highlights SAU Working Budget v1 to v2" and draft apportionment, pp. 7–8
-   - source: https://drive.google.com/file/d/1OVnVA8ajq9gO3Y9yUwBuwyAcAfXeMkq9/view
-   - as_of: 2026-11-13
-   - review_by: 2027-11-13
+   - note: November 24 draft minutes: "the new budget increase cannot exceed 3.2%, requiring roughly $1.2 million in cuts." October quote from the board's October 2026 record. Raw: raw/update-2026-12/sb-2026-11-24-draft.txt; raw/money/packets/msb-pk-2026-11-02.txt
+12. The draft 2027 Madison warrant puts SAU 13's 2027-28 budget at $1,519,537, with $518,762 assigned to Madison; if the voters of the SAU districts together reject it, an adjusted budget of $1,320,673, with $474,633 for Madison, takes effect.
+   - citation: Madison School Board minutes (draft), December 7, 2026, draft warrant Article 3
+   - source: https://drive.google.com/file/d/1niIh3NjQOwkBCk7BVuplGTpnRcTn7tCq/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: sau 13
-   - note: Page viewed (raw/money/images/jt1026-p8.png): "Increased Superintendent salary to $150,000"; "Calculated Wage Pool based on 3.5% COLA - All Wages Except Superintendent"; "Changed Health Insurance cost share to 85/15"; "Madison $ 1,180,098,300 108.11 36.68% 35.20% 35.94% $ 500,773"; total "$ 1,393,408" after a $76,076 fund balance return. Draft; the public hearing is November 23, 2026. Transcribed from image (OCR checked against the page). Raw: raw/money/packets/jt-pk-2026-10-26.*
+   - note: Draft minutes: "adopt a school administrative unit budget of $1,519,537 for the 2027-2028 school year in which $518,762 is assigned to the school budget of this district?"; "This year\u2019s adjusted budget of $1,320,673 with $474,633 assigned". The October working budget had put Madison's share at $500,773 (35.94%). Raw: raw/update-2026-12/sb-2026-12-07-draft.txt; raw/money/packets/msb-pk-2026-11-02.txt
 13. The SAU 13 Joint Board met seven times in 2025-26 (August 18, October 27, November 17 with the budget hearing, March 4, March 23, May 21 and June 22), rotating among Freedom, Madison and Tamworth, and records many votes by name, such as the 11–2 vote approving the 2026-27 SAU budget.
    - citation: SAU 13 Joint Board approved minutes, 2025-26 folder; Minutes of November 17, 2025
    - source: https://www.sau13.org/school-board/sau-joint-board/agendas-packets-minutes
@@ -594,13 +594,13 @@ Part of the Madison research (town/Madison). Gathered November 13, 2026.
    - review_by: 2027-11-13
    - place: sau 13
    - note: Folder files (raw/money/sau13/joint-board-folder-listing-2026-11-13.tsv): "2025-08-18_JOINT SAU BOARD APPROVED MINUTES.pdf" through "2026-06-22_JOINT SAU BOARD APPROVED MINUTES.pdf", seven in all. November text: "The motion passed 11-2-0". Policy BBBH-S calls for an annual meeting between April 1 and June 1 and a budget meeting between October 15 and December 15. Raw: raw/money/minutes/jt-2025-*.*, jt-2026-03-23.*
-14. In November 2025 the Joint Board voted 12–1 to release the SAU preschool to the Madison School District if Madison voters funded it, after Freedom felt it "was overpaying for the program"; Tamworth and Freedom now buy services under contracts with Madison and may opt out by December 1 each year.
-   - citation: SAU 13 Joint Board Minutes, November 17, 2025; Madison School Board special meeting minutes (draft), September 23, 2026
-   - source: https://drive.google.com/file/d/1I5_M0D7gBmXe6DW15kJhGS2xeq8xJDe3/view
-   - as_of: 2026-11-13
-   - review_by: 2027-11-13
+14. In November 2025 the SAU 13 Joint Board voted 12–1 to release the SAU preschool to the Madison School District if Madison voters funded it, after Freedom felt it "was overpaying for the program"; on December 7, 2026 the Madison School Board voted 4-0 to remove the $258,443 article that would have moved the preschool to Madison from its draft 2027 warrant.
+   - citation: SAU 13 Joint Board Minutes, November 17, 2025; Madison School Board minutes (draft), December 7, 2026
+   - source: https://drive.google.com/file/d/1niIh3NjQOwkBCk7BVuplGTpnRcTn7tCq/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: sau 13
-   - note: Text: "the potential program change emerged because the Freedom School District felt it was overpaying for the program"; "Motion by Todd Giles to release the SAU Early Childhood Education / Preschool Program to Madison if Madison passes in their budget ... The motion passed 12-1-0"; "could opt out by December 1 of each year". A motion to cut the preschool from the SAU budget failed 1–12. Preschool details belong to the school agent. Raw: raw/money/minutes/jt-2025-11-17.*
+   - note: Draft minutes, December 7: "Article 4: Shall the Madison School District will vote to raise and appropriate the sum of $258,443 for the purpose of operating the Early Childhood Education (preschool) program"; "Deb Parsons motioned to remove Article 4 ... The motion passed unanimously 4-0-0." 2025 text (https://drive.google.com/file/d/1I5_M0D7gBmXe6DW15kJhGS2xeq8xJDe3/view): "the Freedom School District felt it was overpaying for the program". Raw: raw/update-2026-12/sb-2026-12-07-draft.txt; raw/money/minutes/jt-2025-11-17.txt
 15. Few members of the public attend SAU 13 Joint Board meetings, a member said in March 2026; the board discussed livestreaming or recording them, and in April 2026 Madison's chair asked the local MAD TV channel to film them.
    - citation: SAU 13 Joint Board Minutes, March 23, 2026 (Public Input); Madison School Board Minutes, April 6, 2026
    - source: https://drive.google.com/file/d/18RaGKLMqMmmvHq31gs299sHbprqf3wP4/view
@@ -747,13 +747,13 @@ Part of the Madison research (town/Madison). Gathered November 13, 2026.
    - review_by: 2027-11-13
    - place: district Madison
    - note: April 2024: "It was noted that the board has already taken a position on this and that Madison sixth graders will not be going to Conway." November 2025: "Nan Bartlett suggested our middle school go to Tamworth." Tamworth's K.A. Brett School runs grades K–8. Raw: raw/money/minutes/msb-april-1-2024.*, msb-2025-11-03.*
-5. The draft 2027 Madison warrant includes Article 8, asking voters to direct the board to set up an advisory committee to study the potential closure of Madison Elementary School (enrollment, savings or costs, effects on students and future use of the building) and report before the 2028 annual meeting.
-   - citation: Madison School District, "School Warrant Articles 2027" (draft), Article 8, November 2, 2026 board packet
-   - source: https://drive.google.com/file/d/1S3i9eZFdhY96rYezX9LrUwZHfyRIBHiz/view
-   - as_of: 2026-11-13
-   - review_by: 2027-11-13
+5. The draft 2027 Madison warrant includes an article (Article 11 in the December 2026 draft) asking voters to direct the board to set up an advisory committee to study the potential closure of Madison Elementary School and report before the 2028 annual meeting; on December 7, 2026 the board voted 4-0 to take it, with changes, to the public hearing.
+   - citation: Madison School Board minutes (draft), December 7, 2026
+   - source: https://drive.google.com/file/d/1niIh3NjQOwkBCk7BVuplGTpnRcTn7tCq/view
+   - as_of: 2026-12-30
+   - review_by: 2027-12-30
    - place: district Madison
-   - note: Text: "Shall the School District vote to direct the School Board to establish an advisory study committee to evaluate the potential closure of Madison Elementary School and to present its findings and recommendations to the District prior to the 2028 Annual District Meeting." Draft; the board had not voted to place it on the warrant as of the posted record. Raw: raw/money/packets/msb-pk-2026-11-02.txt (pp. 53–54)
+   - note: Draft minutes: "Article 11: Shall the School District vote to direct the School Board to establish an advisory study committee to evaluate the potential closure of Madison Elementary School"; "Ed Robinson motioned to move forward with discussed changes to the Public Hearing ... The motion passed unanimously 4-0-0." Raw: raw/update-2026-12/sb-2026-12-07-draft.txt
 6. The Advisory Budget Committee wrote in its 2026 report that enrollment was predicted to drop "from 111 to approximately 80," that asked whether analysis of operating a school at that size had begun, "the Superintendents answer was 'No, we have not,'" and suggested sharing paraprofessionals, music, art and library staff across SAU 13 schools.
    - citation: Advisory Budget Committee Report, Madison Annual Report pp. 41–42
    - source: https://drive.google.com/file/d/1E5cBiDRGgIpK2cmOMRYvmznA25VifTjN/view
