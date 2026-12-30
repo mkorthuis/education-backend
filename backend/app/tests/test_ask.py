@@ -929,8 +929,8 @@ class AskTests(unittest.TestCase):
         trend, lines = get_data(self.session, "balance_sheet", "district", 111)["datasets"]
         for row in trend["rows"]:
             self.assertAlmostEqual(row[4] - row[5], row[3], delta=2)  # assets less liabilities is the fund balance
-        self.assertEqual(trend["rows"][-1][:2], ["2024-25", 2800000])
-        self.assertIn(["Unassigned Fund Balance", "Fund balance: Unassigned", 2800000, 3379942], lines["rows"])
+        self.assertEqual(trend["rows"][-1][:2], ["2025-26", 1707302])
+        self.assertIn(["Unassigned Fund Balance", "Fund balance: Unassigned", 1707302, 2800000], lines["rows"])
         self.assertEqual(lines["page"], "/district/111/financials/balance-sheet")
         for level, place_id in (("state", None), ("school", 22510)):
             with self.assertRaises(DataToolError):

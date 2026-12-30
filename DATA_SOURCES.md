@@ -38,7 +38,7 @@ installed Chrome with `headless=False`.
 | 6 | School metrics (`measurement`) | iExplore dashboard download | `YYYY-school-metrics.xlsx` (3 years per workbook) | 2016–2025 | ✅ 2025 loaded (exported by hand from iExplore) |
 | 7 | State targets (`measurement-state-target`) | NH ESSA consolidated state plan, Table 1 (ELA/Math proficiency interim targets), shifted two years by the 2022 COVID-19 addendum | `state_targets.csv` (sources in `state-targets-source/`) | 2019–2027 | ✅ 2025–2027 added; 2027 is the final (long-term goal) year |
 | 8 | Assessment results (`assessment`) | Assessment Data › Disaggregated Data File (Regular Denominator) | `assessments/assessments-YYYY.csv` | 2009–2026 (no 2020) | ✅ 2026 loaded |
-| 9 | DOE-25 annual financial reports (`finance`) | iPlatform › DOE-25 Reports | `finance/YYYY/{district}-doe-25-YYYY.xlsx` | 2010–2025 | ✅ FY2025 loaded (176 districts); Newfound Area FY2024 and Goshen FY2016 added |
+| 9 | DOE-25 annual financial reports (`finance`) | iPlatform › DOE-25 Reports | `finance/YYYY/{district}-doe-25-YYYY.xlsx` | 2010–2026 | ⚠️ FY2026 loaded 2026-12-30 (175 districts, no Claremont or Unity) before NHED listed it: see *DOE-25 FY2026* below. FY2025 has 176 districts; Newfound Area FY2024 and Goshen FY2016 added |
 | 10 | Cost per pupil by district (`cost-per-pupil`) | Financial Reports › Cost Per Pupil By District | `cost-per-pupil/cost-per-pupil-YYYY.csv` | 2010–2025 | ✅ FY2025 loaded; FY2024 replaced with the 2025-12-23 revision |
 | 11 | State average cost per pupil & total expenditures (`state-expenditure`; its enrollment rows are in `state_enrollment_level`) | Financial Reports › State Average Cost Per Pupil and Total Expenditures | `state-expenditure/state-expenditures-YYYY.csv` | 2010–2025 | ✅ FY2025 loaded; FY2024 replaced with the 2025-12-23 revision |
 | 12 | Valuations, property tax assessments & school tax rates (`property-tax`) | Financial Reports › Valuations, Property Tax Assessments, and School Tax Rates | `equalized-value/equalized-value-YYYY.xls(x)`, read through `property-tax/school-tax-by-town.csv` | Tax years 2011–2025 (see *Property tax* below; the 2010 file has no district numbers, so it isn't loaded) | ✅ Loaded 2026-11-15 into `town_school_tax`: 237 towns a year, and the part of each town's local school tax that goes to a cooperative |
@@ -150,6 +150,19 @@ Those files are in the repo, and the load stops if one is missing:
   - A new "In-State Facility" district (838) appears.
   - Most grade spans changed from K-x to P-x.
   - The new school and SAU lists use upper-case addresses.
+- **DOE-25 FY2026.** The forms were saved on 2026-12-30 (migration `8c4a1f7d2b96`) from their direct links,
+  `https://my.doe.nh.gov/iPlatform/DOE25/DownloadRecords?id=<id>&pv=<GUID>`, ids 2635-2849. NHED's DOE-25 Reports page
+  ended at id 2634 (FY2025) that day, so they may still be revised.
+  - Claremont and Unity had no form. Ids 2626, 2627, 2827 and 2850 return a server error, so theirs could be among them.
+  - Pasquaney's first form is loaded. Three towns moved to it from Newfound Area, whose own enrollment falls that year.
+  - The state totals for FY2026 leave out Claremont and Unity (1.0% of FY2025 revenue, 1.2% of spending).
+  - Checked against the state's own payments: all 123 districts reporting special education aid
+    and all 153 reporting an adequacy grant match to the dollar.
+  - To do: once NHED lists FY2026, save the listed forms again, add the missing two, and run
+    `python -m app.etl load finance --year 2026`.
+- **DOE-25 lines limited to some years.** Lines whose number or title changed over time carry a list of years in
+  `generate_finance_config.yaml`. Add the new year to each list that has the year before, or the line is skipped
+  without a warning (adequacy aid is one). `app.tests.test_finance_config` fails until it's done.
 - **DOE-25 district numbers.** When cell B2 is blank or names a different district (16 forms carry a
   typo, e.g. Thornton's 531 as 53), the district in the file name is used, and the case is logged.
 - **DOE-25 coverage.** FY2025 has forms for charter schools and Hill as well. Earlier years have none,

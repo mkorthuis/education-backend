@@ -136,7 +136,7 @@ class SpecialEducationAidApiTests(unittest.TestCase):
         self.assertEqual([d["fiscal_year"] for d in conway], [2021, 2022, 2025, 2026])  # none in FY2023-FY2024
         fy2026 = conway[-1]
         self.assertEqual((fy2026["total_cost"], fy2026["entitlement"], fy2026["aid_paid"], fy2026["reported_aid"]),
-                         (406452.33, 144394.62, 131603.83, None))
+                         (406452.33, 144394.62, 131603.83, 131603.83))
         self.assertEqual([b["cost"] for b in fy2026["bands"]], [225959.06, 180493.27, 0.0])
         self.assertAlmostEqual(sum(b["cost"] for b in fy2026["bands"]), fy2026["total_cost"], places=2)
         self.assertEqual(len(self.get("district", year=2025)), 119)
