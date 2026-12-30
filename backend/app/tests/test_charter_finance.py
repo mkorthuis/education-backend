@@ -5,7 +5,7 @@ from sqlalchemy import text
 from sqlmodel import Session
 
 from app.core.db import engine
-from app.etl import finance
+from app.etl import finance, location
 
 CLAREMONT = 101
 WAITING_YEAR = 2026
@@ -42,6 +42,14 @@ class CharterFinanceTest(unittest.TestCase):
         """)).all())
         self.assertEqual(sorted(forms), list(range(2013, max(forms) + 1)))
         self.assertEqual((forms[2013], forms[2025]), (17, 32))
+
+    def test_closed_charter_schools_are_marked_as_charters(self):
+        """Cocheco (707), which closed in 2022: added before district.kind existed, it was marked as a district"""
+        kind = text("SELECT kind FROM district WHERE id = 707")
+        self.assertEqual(self.conn.execute(kind).scalar(), "charter")
+        self.conn.execute(text("UPDATE district SET kind = 'district' WHERE id = 707"))
+        self.assertEqual(location.set_former_kinds(self.conn), 1)
+        self.assertEqual(self.conn.execute(kind).scalar(), "charter")
 
     def test_statewide_totals_are_school_districts_only(self):
         for name, table in TOTALS.items():

@@ -453,6 +453,25 @@ def apply_contact_corrections(conn: Connection, config: Optional[dict] = None) -
     return applied
 
 
+def set_former_kinds(conn: Connection) -> int:
+    """
+    Give the former districts that former_schools_config.yaml names a kind for that kind. A database
+    whose migrations added them before the one that added district.kind has them all as 'district',
+    closed charter schools' boards too.
+    """
+    if not has_column(conn, "district", "kind"):
+        return 0
+    changed = 0
+    for district_id, district in load_config(FORMER_SCHOOLS_CONFIG)["districts"].items():
+        if district.get("kind"):
+            changed += conn.execute(text(
+                "UPDATE district SET kind = :kind WHERE id = :id AND NOT is_public AND kind <> :kind"
+            ), {"id": district_id, "kind": district["kind"]}).rowcount
+    if changed:
+        logger.info(f"district: {changed} former districts given the config's kind")
+    return changed
+
+
 def add_former(conn: Connection) -> dict:
     """
     Add the districts and schools in former_schools_config.yaml that the lists don't have.
@@ -469,6 +488,7 @@ def add_former(conn: Connection) -> dict:
     district_columns, districts = _columns_present(conn, "district", ("id", "name", "is_public", "kind"), districts, "kind")
     schools = [(school_id, s["name"], s["district"]) for school_id, s in former["schools"].items()
                if school_id not in known_schools]
+    set_former_kinds(conn)
     return {
         "district": upsert_rows(conn, "district", district_columns, ("id",), districts),
         "school": upsert_rows(conn, "school", ("id", "name", "district_id_fk"), ("id",), schools),

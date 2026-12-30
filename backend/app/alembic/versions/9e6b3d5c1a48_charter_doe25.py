@@ -8,6 +8,9 @@ Statewide totals stay school districts' only, as they have always been: charter 
 of revenue_state_total and expenditure_state_total (app/etl/finance.py) and, here, of doe_form_adm_state,
 which also keeps to the years those totals have. FY2026 has none until Claremont's form is loaded.
 
+Closed charter schools' boards are marked as charters first: in a database whose migrations added them
+before district.kind existed, production's among them, they were marked as school districts.
+
 Revision ID: 9e6b3d5c1a48
 Revises: 8c4a1f7d2b96
 Create Date: 2026-12-30 20:30:00.000000
@@ -17,7 +20,7 @@ from alembic import op
 from sqlalchemy import text
 import logging
 
-from app.etl import finance
+from app.etl import finance, location
 from app.etl.core import refresh_dependent_views
 
 logger = logging.getLogger('alembic.runtime.migration')
@@ -48,6 +51,7 @@ def create_adm_state_view(source: str):
 
 
 def upgrade():
+    location.set_former_kinds(op.get_bind())
     create_adm_state_view("""
         JOIN district d ON d.id = df.district_id_fk
         WHERE d.kind <> 'charter' AND EXISTS (SELECT 1 FROM revenue_state_total t WHERE t.year = df.year)
