@@ -66,7 +66,7 @@ class HomeValueLoadTests(unittest.TestCase):
             newest = home_value_service.get_towns(session)
             self.assertEqual(len(newest), len({v.town_id for v in newest}))
             self.assertGreaterEqual(len(newest), 233)
-            self.assertEqual(home_value_service.get_state(session)[-1].value, 501325)
+            self.assertEqual([(v.month, v.value) for v in home_value_service.get_state(session)], [(APRIL_2025, 482142), (NEWEST, 501325)])
 
     def test_loading_again_changes_nothing_and_drops_months_no_longer_in_the_file(self):
         with engine.connect() as conn:

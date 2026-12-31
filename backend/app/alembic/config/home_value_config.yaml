@@ -19,8 +19,13 @@ not_towns:
   - Groveton
   - West Chesterfield
 
-# The state's index, read from Zillow's page for New Hampshire. Add a month when the towns' file is fetched again.
+# The state's index, read from Zillow's page for New Hampshire and the St. Louis Fed's copy of the series (NHUCSFRCONDOSMSAMID),
+# which agree to the dollar on November 2026. The property tax page needs two months: the newest, and the April that the
+# state's newest assessment ratios are measured at. Add both when the towns' file is fetched again.
 state_values:
+  - month: 2025-04-30
+    value: 482142
+    source_url: https://fred.stlouisfed.org/data/NHUCSFRCONDOSMSAMID
   - month: 2026-11-30
     value: 501325
     source_url: https://www.zillow.com/home-values/39/nh/
