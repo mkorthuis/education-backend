@@ -12,7 +12,8 @@ from app.schema.finance_schema import (
 logger = logging.getLogger(__name__)
 
 # A DOE-25's revenue by who pays it, from its account numbers: 1100s local taxes, 3000s the state, 4000s federal, the
-# other 1000s tuition, fees and interest. SWEPT is on the state's line 3112, but it's a property tax the town keeps.
+# other 1000s tuition, meals, fees and interest. Of tuition, 1320s and 1330s are from other districts, here and out of
+# state; the rest is from families and others. SWEPT is on the state's line 3112, but it's a property tax the town keeps.
 # The 5000s are borrowing and transfers between funds, which aren't revenue. For 2024-25 the state's totals come out
 # as NHED publishes them: 69.8% property tax, 24.6% state and federal, 5.7% other.
 SWEPT, BUILDING_AID = "3112", "3210"
@@ -23,6 +24,10 @@ SOURCES = f"""
     COALESCE(SUM(v.value) FILTER (WHERE t.account_no = '{BUILDING_AID}'), 0) AS building_aid,
     COALESCE(SUM(v.value) FILTER (WHERE t.account_no ~ '^1' AND t.account_no NOT LIKE '11%'), 0) AS other,
     COALESCE(SUM(v.value) FILTER (WHERE t.account_no LIKE '13%'), 0) AS tuition,
+    COALESCE(SUM(v.value) FILTER (WHERE t.account_no ~ '^13[23]'), 0) AS tuition_from_districts,
+    COALESCE(SUM(v.value) FILTER (WHERE t.account_no = '1600'), 0) AS meal_sales,
+    COALESCE(SUM(v.value) FILTER (WHERE t.account_no = '1500'), 0) AS interest,
+    COALESCE(SUM(v.value) FILTER (WHERE t.account_no = '1920'), 0) AS gifts,
     COALESCE(SUM(v.value), 0) AS total
 """
 REVENUE = """

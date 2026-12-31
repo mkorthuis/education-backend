@@ -68,10 +68,20 @@ class SchoolFundingTests(unittest.TestCase):
             self.assertAlmostEqual(row.property_tax + row.state_federal + row.other, row.total, places=1)
             self.assertLessEqual(row.swept, row.property_tax)
             self.assertLessEqual(row.building_aid, row.state_federal)
-            self.assertLessEqual(row.tuition, row.other)
+            self.assertLessEqual(row.tuition_from_districts, row.tuition)
+            self.assertLessEqual(row.tuition + row.meal_sales + row.interest + row.gifts, row.other + 0.01)
         by_year = {r.year: r for r in rows}
         self.assertEqual(by_year[2026].property_tax, 23735207 + 3567733)
         self.assertEqual((by_year[2016].building_aid, by_year[2026].building_aid), (1060664.1, 0))
+
+    def test_tuition_from_districts_is_told_from_families(self):
+        # Milan's is Dummer's, for its younger students; New Castle's is from families
+        with Session(engine) as session:
+            milan, new_castle = (school_funding_service.get_district_revenue_sources(session, district_id=session.execute(
+                text("SELECT id FROM district WHERE name = :name"), {"name": name}).scalar(), year=2026)[0] for name in ("Milan", "New Castle"))
+        self.assertEqual((milan.tuition, milan.tuition_from_districts), (271125.82, 271125.82))
+        self.assertGreater(new_castle.tuition, 100000)
+        self.assertEqual(new_castle.tuition_from_districts, 0)
 
     def test_the_states_shares_are_nheds_for_2025(self):
         with Session(engine) as session:

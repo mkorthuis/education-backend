@@ -418,7 +418,11 @@ class RevenueSourcesGet(BaseModel):
     state_federal: float  # not counting SWEPT
     building_aid: float  # of state_federal, the state's aid toward school building loans
     other: float  # tuition from other districts, fees, interest, gifts
-    tuition: float  # of other, from other districts and parents
+    tuition: float  # of other, all tuition
+    tuition_from_districts: float  # of tuition, from other districts (New Hampshire's or not) for students they send
+    meal_sales: float  # of other, what students and staff pay for school meals
+    interest: float  # of other
+    gifts: float  # of other, contributions and donations
     total: float
 
 
