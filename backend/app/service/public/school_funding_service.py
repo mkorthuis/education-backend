@@ -6,7 +6,8 @@ from sqlalchemy import text
 from sqlmodel import Session
 
 from app.schema.finance_schema import (
-    DistrictRevenueSourcesGet, FormCostPerPupilGet, StateFormCostPerPupilGet, StateRevenueSourcesGet
+    DistrictRevenueSourcesGet, FormCostPerPupilGet, StateFormCostPerPupilGet, StateRevenueSourcesGet,
+    StateTuitionPaidGet, TuitionPaidGet
 )
 
 logger = logging.getLogger(__name__)
@@ -30,6 +31,14 @@ SOURCES = f"""
     COALESCE(SUM(v.value) FILTER (WHERE t.account_no = '1920'), 0) AS gifts,
     COALESCE(SUM(v.value), 0) AS total
 """
+# Tuition paid by program, and to other states' districts
+TUITION = """
+    COALESCE(SUM(t.amount) FILTER (WHERE t.program = 'regular'), 0) AS regular,
+    COALESCE(SUM(t.amount) FILTER (WHERE t.program = 'special'), 0) AS special,
+    COALESCE(SUM(t.amount) FILTER (WHERE t.program = 'vocational'), 0) AS vocational,
+    COALESCE(SUM(t.amount) FILTER (WHERE t.paid_to = 'out_of_state_district'), 0) AS out_of_state,
+    COALESCE(SUM(t.amount), 0) AS total
+"""
 REVENUE = """
     FROM doe_form f JOIN district d ON d.id = f.district_id_fk
     JOIN revenue v ON v.doe_form_id_fk = f.id
@@ -52,6 +61,33 @@ class SchoolFundingService:
         except Exception as e:
             logger.error(f"Error fetching a district's revenue sources: {e}")
             raise HTTPException(status_code=500, detail="Failed to fetch the district's revenue sources")
+
+    def get_district_tuition_paid(self, session: Session, *, district_id: int, year: Optional[int] = None) -> List[TuitionPaidGet]:
+        """The tuition a district pays, for each year on file or one of them, oldest first; zeros where it pays none"""
+        try:
+            return [TuitionPaidGet(**r) for r in session.execute(text(f"""
+                SELECT f.district_id_fk AS district_id, f.year, {TUITION}
+                FROM doe_form f LEFT JOIN form_tuition_paid t ON t.doe_form_id_fk = f.id
+                WHERE f.district_id_fk = :district_id AND (CAST(:year AS INTEGER) IS NULL OR f.year = :year)
+                  AND f.year IN (SELECT DISTINCT g.year FROM form_tuition_paid p JOIN doe_form g ON g.id = p.doe_form_id_fk)
+                GROUP BY f.district_id_fk, f.year ORDER BY f.year
+            """), {"district_id": district_id, "year": year}).mappings().all()]
+        except Exception as e:
+            logger.error(f"Error fetching a district's tuition paid: {e}")
+            raise HTTPException(status_code=500, detail="Failed to fetch the district's tuition paid")
+
+    def get_state_tuition_paid(self, session: Session, *, year: Optional[int] = None) -> List[StateTuitionPaidGet]:
+        """The tuition all districts pay, for each year on file or one of them, oldest first"""
+        try:
+            return [StateTuitionPaidGet(**r) for r in session.execute(text(f"""
+                SELECT f.year, {TUITION}
+                FROM form_tuition_paid t JOIN doe_form f ON f.id = t.doe_form_id_fk
+                WHERE CAST(:year AS INTEGER) IS NULL OR f.year = :year
+                GROUP BY f.year ORDER BY f.year
+            """), {"year": year}).mappings().all()]
+        except Exception as e:
+            logger.error(f"Error fetching the state's tuition paid: {e}")
+            raise HTTPException(status_code=500, detail="Failed to fetch the state's tuition paid")
 
     def get_state_revenue_sources(self, session: Session, *, year: Optional[int] = None) -> List[StateRevenueSourcesGet]:
         """All school districts' revenue by source each year, of the forms that are in, and the districts whose aren't"""

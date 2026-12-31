@@ -7,7 +7,8 @@ from app.schema.finance_schema import (
     StateCostPerPupilGet, DistrictCostPerPupilGet,
     ExpenditureStateRollupGet, RevenueStateTotalGet, ExpenditureStateTotalGet,
     DOEFormADMStateGet, PrivateSchool990Get, PrivateSchoolTuitionGet,
-    FormCostPerPupilGet, StateFormCostPerPupilGet, DistrictRevenueSourcesGet, StateRevenueSourcesGet
+    FormCostPerPupilGet, StateFormCostPerPupilGet, DistrictRevenueSourcesGet, StateRevenueSourcesGet,
+    StateTuitionPaidGet, TuitionPaidGet
 )
 from app.service.public.finance_service import finance_service
 from app.service.public.school_funding_service import school_funding_service
@@ -146,6 +147,29 @@ def get_district_form_costs(
     year: Optional[int] = Query(None, description="Optional year to filter by")
 ):
     return school_funding_service.get_district_form_costs(session=session, district_id=district_id, year=year)
+
+@router.get("/tuition-paid/state",
+    response_model=List[StateTuitionPaidGet],
+    summary="Get the tuition all districts pay for students at other schools",
+    description="What districts' DOE-25 forms say they paid other districts and schools for their students, by program, from FY2016 on. It's all in their expenditure lines too, under the program's instruction.")
+@cache_response("finance_tuition_paid_state")
+def get_state_tuition_paid(
+    session: SessionDep,
+    year: Optional[int] = Query(None, description="Optional year to filter by")
+):
+    return school_funding_service.get_state_tuition_paid(session=session, year=year)
+
+@router.get("/tuition-paid/district",
+    response_model=List[TuitionPaidGet],
+    summary="Get the tuition a district pays for students at other schools",
+    description="What a district's DOE-25 forms say it paid other districts and schools for its students, by program, from FY2016 on. It's all in the district's expenditure lines too, under the program's instruction.")
+@cache_response("finance_tuition_paid_district")
+def get_district_tuition_paid(
+    session: SessionDep,
+    district_id: int = Query(description="The district's ID"),
+    year: Optional[int] = Query(None, description="Optional year to filter by")
+):
+    return school_funding_service.get_district_tuition_paid(session=session, district_id=district_id, year=year)
 
 @router.get("/revenue-sources/state",
     response_model=List[StateRevenueSourcesGet],

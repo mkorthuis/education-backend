@@ -399,6 +399,21 @@ class FormCostPerPupilGet(BaseModel):
     adm_total: float  # the average daily membership it's divided by: every student in its schools, other towns' too
 
 
+class StateTuitionPaidGet(BaseModel):
+    """What all the districts paid other districts and schools for their students, all of it also in expenditure lines"""
+    year: int
+    regular: float  # by program
+    special: float
+    vocational: float
+    out_of_state: float  # of the total, to districts in other states
+    total: float
+
+
+class TuitionPaidGet(StateTuitionPaidGet):
+    """One district's"""
+    district_id: int
+
+
 class StateFormCostPerPupilGet(BaseModel):
     """The cost per pupil of all the school districts whose forms are in, weighted by their membership"""
     year: int

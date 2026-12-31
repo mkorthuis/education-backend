@@ -10,7 +10,7 @@ from sqlalchemy import text
 from sqlmodel import Session
 
 from app.core.db import engine
-from app.etl import form_cost_per_pupil
+from app.etl import form_cost_per_pupil, form_tuition
 from app.service.public.school_funding_service import school_funding_service
 
 CONWAY, CLAREMONT = 113, 101
@@ -39,7 +39,47 @@ class FormCostPerPupilParseTests(unittest.TestCase):
         self.assertIsNone(form_cost_per_pupil.parse(self.ROWS[:1]))
 
 
+class FormTuitionParseTests(unittest.TestCase):
+    def test_lines_with_tuition_are_read_by_program_and_school(self):
+        blank = (None,) * 4
+        rows = [
+            ("Regular Program Tuition to LEAs within NH", *blank, 0, 1020387.0, 1432221.0, 2452608.0),
+            ("Special Program Tuition to Private and Other Schools", *blank, 212731.09, 48227.05, 243149.82, 504107.96),
+            ("Vocational Program Tuition to Private & Other Schools", *blank, None, None, 5.0, 5.0),
+            ("Vocational Program Tuition to Public Academies/JMA *", *blank, None, None, None, None),
+            ("TUITION", *blank, 1, 1, 1, 3)]
+        self.assertEqual(form_tuition.parse(rows), [
+            ("regular", "nh_district", 2452608.0), ("special", "private_or_other", 504107.96), ("vocational", "private_or_other", 5.0)])
+
+    def test_a_line_that_doesnt_add_up_or_isnt_known_stops_the_load(self):
+        with self.assertRaisesRegex(ValueError, "add up"):
+            form_tuition.parse([("Regular Program Tuition to LEAs within NH", None, None, None, None, 1, 1, 1, 30)])
+        with self.assertRaisesRegex(ValueError, "PAID_TO"):
+            form_tuition.parse([("Regular Program Tuition to the Moon", None, None, None, None, 1, 1, 1, 3)])
+
+
 class SchoolFundingTests(unittest.TestCase):
+    def test_tuition_paid_is_a_districts_by_program(self):
+        with Session(engine) as session:
+            paid = {name: school_funding_service.get_district_tuition_paid(session, district_id=i, year=2026)[0]
+                    for name, i in {"Conway": CONWAY, "Chatham": 91, "Madison": 333, "Holderness": 257}.items()}
+            years = [t.year for t in school_funding_service.get_district_tuition_paid(session, district_id=CONWAY)]
+        self.assertEqual(years, list(range(2016, 2027)))
+        self.assertEqual((paid["Conway"].regular, round(paid["Conway"].special)), (0, 504108))
+        # Chatham has no school, and its students go to Maine
+        self.assertEqual((round(paid["Chatham"].total), paid["Chatham"].out_of_state), (820709, paid["Chatham"].total))
+        self.assertEqual(round(paid["Madison"].regular), 2452608)
+
+    def test_the_states_tuition_is_its_districts_together(self):
+        with Session(engine) as session:
+            [state] = school_funding_service.get_state_tuition_paid(session, year=2025)
+            total = session.execute(text("""
+                SELECT SUM(t.amount) FROM form_tuition_paid t JOIN doe_form f ON f.id = t.doe_form_id_fk WHERE f.year = 2025
+            """)).scalar()
+            years = [t.year for t in school_funding_service.get_state_tuition_paid(session)]
+        self.assertEqual((state.total, state.regular + state.special + state.vocational), (float(total), float(total)))
+        self.assertEqual(years, list(range(2016, 2027)))
+
     def test_conways_form(self):
         with Session(engine) as session:
             [conway] = school_funding_service.get_district_form_costs(session, district_id=CONWAY, year=2026)
