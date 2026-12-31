@@ -20,7 +20,8 @@ from app.core.config import settings
 from app.core.db import engine
 from app.main import app
 from app.model.ask import AskQuestion
-from app.service.internal.ask import ask_service, question_log
+from app.service.internal import owner_notice
+from app.service.internal.ask import ask_service, question_log, quick_check, strong_answer
 from app.service.internal.ask.ask_service import AskFailed, AskLimitReached, AskUnavailable, DatasetRegistry, build_answer
 from app.service.internal.ask.data_tools import DataToolError, get_data
 
@@ -68,14 +69,21 @@ class FakeStream:
 
 class FakeClient:
     """Plays back Claude's responses in order, each after `delay` seconds (its text `pause` seconds a
-    piece), and records each request."""
+    piece), and records each request. `created` are the replies to its calls that aren't streamed (the
+    quick check, and gathering for the stronger model); without any left, the check finds nothing wrong."""
 
-    def __init__(self, responses, delay=0, pause=0):
+    def __init__(self, responses, delay=0, pause=0, created=()):
         self.responses = list(responses)
+        self.created = list(created)
+        self.create_requests = []
         self.delay = delay
         self.pause = pause
         self.requests = []
-        self.messages = SimpleNamespace(stream=self._stream)
+        self.messages = SimpleNamespace(stream=self._stream, create=self._create)
+
+    def _create(self, **kwargs):
+        self.create_requests.append(kwargs)
+        return self.created.pop(0) if self.created else final({"fixes": []})
 
     def _stream(self, **kwargs):
         self.requests.append(kwargs)
@@ -91,6 +99,8 @@ class AskTests(unittest.TestCase):
             mock.patch.object(ask_service, "_redis", return_value=None),
             mock.patch.object(ask_service.settings, "ANTHROPIC_API_KEY", "test-key"),
             mock.patch.object(ask_service.settings, "ASK_DAILY_LIMIT", 2),
+            # Take More Time answers with the usual model unless a test says otherwise
+            mock.patch.object(ask_service.settings, "ASK_STRONG_DAILY_LIMIT", 0),
         ]
         for patch in self.patches:
             patch.start()
@@ -121,24 +131,148 @@ class AskTests(unittest.TestCase):
         with mock.patch.object(ask_service, "_client", client):
             return self.answer(question), client
 
-    def test_deep_think_uses_high_effort_a_longer_limit_and_its_own_saved_answers(self):
-        payload = {"status": "answered", "answer": ["87.5% graduated."]}
-        question = "How many students graduate in New Hampshire?"
-        # Medium by default
-        _, client = self.run_with([final(payload)], question)
-        self.assertEqual(client.requests[0]["output_config"]["effort"], "medium")
-        # Take More Time: high effort, more time, and not the usual answer from the cache
-        deep_client = FakeClient([final(payload)])
-        with mock.patch.object(ask_service, "_client", deep_client):
-            earlier, saved = ask_service.prepare_question(question, None, deep=True)
+    def deep_answer(self, client, question, place=None):
+        with mock.patch.object(ask_service, "_client", client):
+            earlier, saved = ask_service.prepare_question(question, None, deep=True, place=place)
             self.assertIsNone(saved)
-            answer = ask_service.answer_afresh(self.session, question, earlier, deep=True)
-        self.assertEqual(deep_client.requests[0]["output_config"]["effort"], "high")
-        self.assertGreater(deep_client.requests[0]["timeout"], ask_service.TIME_LIMIT)
-        self.assertFalse(answer["cached"])
-        # Each kind is saved for its own next asker
-        self.assertTrue(ask_service.prepare_question(question, None, deep=True)[1]["cached"])
-        self.assertTrue(ask_service.prepare_question(question, None)[1]["cached"])
+            written = []
+            return ask_service.answer_afresh(self.session, question, earlier, deep=True, on_text=written.append, place=place), written
+
+    def test_take_more_time_has_a_stronger_model_write_the_answer_and_its_own_saved_answers(self):
+        question, concord = "How many students does Concord have?", {"kind": "district", "id": 111, "name": "Concord", "page": "/district/111"}
+        ready = reply("tool_use", tool_use("g1", "ready_to_answer", {}))
+        client = FakeClient([plain("Concord has 3,900 students.")], created=[ready])
+        with mock.patch.object(ask_service.settings, "ASK_STRONG_DAILY_LIMIT", 5):
+            answer, written = self.deep_answer(client, question, concord)
+        self.assertEqual(answer["answer"], ["Concord has 3,900 students."])
+        self.assertEqual(written[-1], ["Concord has 3,900 students."])
+        # The usual model looks things up; the stronger one only writes, from what fits the question
+        self.assertEqual(client.create_requests[0]["model"], ask_service.settings.ASK_MODEL)
+        self.assertEqual(client.requests[0]["model"], ask_service.settings.ASK_STRONG_MODEL)
+        self.assertEqual([tool["name"] for tool in client.requests[0]["tools"]], ["search_facts"])
+        self.assertIn("<material>", client.requests[0]["messages"][0]["content"])
+        # Saved for the next to ask it that way, not for the usual way
+        self.assertTrue(ask_service.prepare_question(question, None, deep=True, place=concord)[1]["cached"])
+        self.assertIsNone(ask_service.prepare_question(question, None, place=concord)[1])
+
+    def test_take_more_time_stops_at_its_limit_and_the_owner_hears_once(self):
+        api = TestClient(app)
+        left = lambda: api.get(f"{settings.API_V1_STR}/ask/options").json()["more_time"]
+        with mock.patch.object(ask_service.settings, "ASK_STRONG_DAILY_LIMIT", 2), mock.patch.object(ask_service.owner_notice, "send_soon") as notice:
+            self.assertTrue(left())
+            self.assertTrue(ask_service.take_strong_slot())
+            self.assertTrue(left())
+            notice.assert_not_called()
+            # The last one is given, the switch goes and the owner hears
+            self.assertTrue(ask_service.take_strong_slot())
+            self.assertFalse(left())
+            notice.assert_called_once()
+            self.assertIn("today's limit of 2", notice.call_args.args[0])
+            # One asked while the last one went gets the usual answer, saved as a usual one
+            client = FakeClient([plain("Bedford has 4,000 students.")])
+            answer, _ = self.deep_answer(client, "How many students does Bedford have?")
+            self.assertEqual({request["model"] for request in client.requests}, {ask_service.settings.ASK_MODEL})
+            self.assertNotIn("usual", answer)
+            self.assertTrue(ask_service.prepare_question("How many students does Bedford have?", None)[1]["cached"])
+            notice.assert_called_once()
+        # Turned off altogether, or with no key, it's never offered
+        self.assertFalse(left())
+        with mock.patch.object(ask_service.settings, "ASK_STRONG_DAILY_LIMIT", 2), mock.patch.object(ask_service.settings, "ANTHROPIC_API_KEY", ""):
+            self.assertFalse(ask_service.more_time_left())
+
+    def test_the_usual_model_answers_when_the_stronger_one_cant(self):
+        ready = reply("tool_use", tool_use("g1", "ready_to_answer", {}))
+        client = FakeClient([reply("max_tokens"), plain("87.5% graduated.")], created=[ready])
+        with mock.patch.object(ask_service.settings, "ASK_STRONG_DAILY_LIMIT", 5):
+            answer, _ = self.deep_answer(client, "How many students graduate?")
+        self.assertEqual(answer["answer"], ["87.5% graduated."])
+
+    def test_the_stronger_model_is_never_used_when_it_cant_be_counted(self):
+        broken = SimpleNamespace(incr=mock.Mock(side_effect=RuntimeError("Redis is down")), get=mock.Mock(side_effect=RuntimeError("Redis is down")))
+        with mock.patch.object(ask_service, "_redis", return_value=broken), mock.patch.object(ask_service.settings, "ASK_STRONG_DAILY_LIMIT", 25):
+            self.assertFalse(ask_service.take_strong_slot())
+            self.assertFalse(ask_service.more_time_left())
+            # The usual answers go on
+            ask_service.take_daily_slot()
+
+    def test_the_owners_notice_is_emailed_or_else_logged(self):
+        mail = {"NOTICE_SMTP_HOST": "smtp.example.com", "NOTICE_SMTP_USER": "site@example.com", "NOTICE_SMTP_PASSWORD": "test", "NOTICE_TO": "owner@example.com"}
+        with mock.patch.multiple(owner_notice.settings, **mail), mock.patch.object(owner_notice.smtplib, "SMTP") as smtp, self.assertLogs(owner_notice.logger):
+            self.assertTrue(owner_notice.send("The limit", "All used."))
+            server = smtp.return_value.__enter__.return_value
+            # Never signs in before the connection is encrypted
+            self.assertEqual([call[0] for call in server.method_calls], ["starttls", "login", "send_message"])
+            message = server.send_message.call_args.args[0]
+            self.assertEqual((message["To"], message["Subject"]), ("owner@example.com", "NH Education Facts: The limit"))
+            smtp.side_effect = OSError("no route")
+            self.assertFalse(owner_notice.send("The limit", "All used."))
+        with mock.patch.multiple(owner_notice.settings, **{**mail, "NOTICE_SMTP_PASSWORD": ""}), mock.patch.object(owner_notice.smtplib, "SMTP") as smtp, \
+                self.assertLogs(owner_notice.logger, "WARNING") as log:
+            self.assertFalse(owner_notice.send("The limit", "All used."))
+            smtp.assert_not_called()
+            self.assertIn("The limit", log.output[0])
+
+    def test_a_long_datasets_material_keeps_the_top_of_a_ranking_and_the_latest_years(self):
+        ranking = {"id": "d1", "columns": ["District", "Cost"], "rows": [[f"Town {n}", 900 - n] for n in range(170)]}
+        years = {"id": "d2", "columns": ["Year", "Students"], "rows": [[f"{y}-{(y + 1) % 100:02}", y] for y in range(1980, 2026)]}
+        lines = [json.loads(line) for line in strong_answer.material("Which spends the most?", [json.dumps({"datasets": [ranking, years]})]).split("\n")]
+        self.assertEqual(lines[0]["rows"][0][0], "Town 0")
+        self.assertEqual(lines[1]["rows"][-1][0], "2025-26")
+        self.assertEqual({len(line["rows"]) for line in lines}, {strong_answer.MAX_ROWS})
+
+    def test_a_ranking_covers_the_state_unless_it_asks_about_the_pages_district(self):
+        hudson, asked = {"kind": "district", "id": 267, "name": "Hudson"}, {"measure": "graduation_rate", "district_id": 267}
+        given = lambda question: strong_answer._ranking_input("rank_schools", asked, question, hudson)["district_id"]
+        self.assertIsNone(given("Which high schools have the highest graduation rates?"))
+        self.assertEqual(given("Which of our schools has the best reading scores?"), 267)
+        self.assertEqual(given("Which Hudson school has the best reading scores?"), 267)
+
+    def test_the_writers_instructions_leave_out_only_what_it_cant_use(self):
+        # Each rule left out is one line of the instructions, so rewording one doesn't quietly bring it back
+        rules = ask_service.FULL_PROMPT.split("\n")
+        for start in [*strong_answer.TOOL_RULES, *strong_answer.TOPIC_RULES]:
+            self.assertEqual(sum(rule.startswith(start) for rule in rules), 1, start)
+        self.assertIn(strong_answer.LOOKUP_RULE, ask_service.FULL_PROMPT)
+        self.assertNotIn("- Property tax:", strong_answer.writer_prompt("How many students are there?"))
+        self.assertIn("- Property tax:", strong_answer.writer_prompt("What is the school tax rate?"))
+        self.assertIn(ask_service.FULL_LENGTH, ask_service.FULL_PROMPT)
+
+    def test_a_quick_check_corrects_the_draft_and_never_loses_it(self):
+        concord = {"kind": "district", "id": 111, "name": "Concord", "page": "/district/111"}
+        fix = final({"fixes": [{"find": "It fell to 4,100.", "replace": "It rose to 4,100."}, {"find": "Not in the draft.", "replace": "New."}]})
+        client = FakeClient([plain("Concord had 3,900 students. It fell to 4,100.")], created=[fix])
+        with mock.patch.object(ask_service, "_client", client):
+            answer = self.answer("How many students does Concord have?", place=concord)
+        self.assertEqual(answer["answer"], ["Concord had 3,900 students. It rose to 4,100."])
+        self.assertIn("It fell to 4,100.", client.create_requests[0]["messages"][0]["content"])
+        # One that fails leaves the draft as it was
+        client = FakeClient([plain("Concord spends $24,351.")], created=[reply("end_turn")])
+        with mock.patch.object(ask_service, "_client", client), self.assertLogs(quick_check.logger, "WARNING"):
+            self.assertEqual(self.answer("What does Concord spend?", place=concord)["answer"], ["Concord spends $24,351."])
+        # Nor can fixes empty an answer, or put a link in it
+        self.assertEqual(quick_check.corrected(["One."], [{"find": "One.", "replace": ""}]), ["One."])
+        self.assertEqual(quick_check.corrected(["One."], [{"find": "One.", "replace": "See https://example.com"}]), ["One."])
+
+    def test_a_pages_question_comes_with_the_facts_that_match_it_from_every_topic(self):
+        # Mascenic's 2026 enrollment study is filed under closing schools, not enrollment or buildings
+        mascenic = {"kind": "district", "id": 342, "name": "Mascenic Regional", "page": "/district/342"}
+        client = FakeClient([plain("It projects slow growth.")])
+        with mock.patch.object(ask_service, "_client", client):
+            self.answer("What did the 2026 enrollment study project for the next ten years?", place=mascenic)
+        message = client.requests[0]["messages"][0]["content"]
+        self.assertIn("Barker", message)
+        self.assertIn(f"<today>{ask_service.datetime.now(ask_service.NH_TIME):%B %-d, %Y}</today>", message)
+        # Its enrollment comes too, and the research's own marks and links don't
+        self.assertIn('"page": "/district/342/enrollment"', message)
+        self.assertNotIn("(derived)", message)
+        self.assertNotIn("_source", message)
+
+    def test_lists_and_long_answers_are_kept_whole(self):
+        registry = DatasetRegistry()
+        paragraphs = ["The study has four options:\n- Keep both schools\n- Add town uses", "3. Combine them in one", "4. Build new", "It is due in January.", "The board votes in March."]
+        built = build_answer({"status": "answered", "answer": paragraphs}, registry)["answer"]
+        self.assertEqual(built[:3], ["The study has four options:", "Keep both schools", "Add town uses"])
+        self.assertEqual(built[-1], "The board votes in March.")
 
     def test_only_the_main_tools_are_strict(self):
         # The API compiles strict tools into one grammar and refuses it past a size limit, which no test
@@ -484,8 +618,9 @@ class AskTests(unittest.TestCase):
         client = FakeClient([final({"status": "answered", "answer": ["Concord High graduated 90%."], "references": links})])
         with mock.patch.object(ask_service, "_client", client):
             answer = self.answer("What's the graduation rate?", place=high)
-        self.assertEqual(client.requests[0]["messages"][0]["content"],
-                         f"<asked_from_page>{json.dumps(high)}</asked_from_page>\n<question>What's the graduation rate?</question>")
+        message = client.requests[0]["messages"][0]["content"]
+        today = f"<today>{ask_service.datetime.now(ask_service.NH_TIME):%B %-d, %Y}</today>\n"
+        self.assertTrue(message.startswith(today + f"<asked_from_page>{json.dumps(high)}</asked_from_page>\n<question>What's the graduation rate?</question>"), message[:900])
         self.assertEqual(answer["references"], links)
         # Saved for that page: the same words on another page, or on none, are asked afresh
         self.assertTrue(self.answer("what's the graduation rate", place=high)["cached"])
@@ -500,8 +635,9 @@ class AskTests(unittest.TestCase):
                 self.answer("What about science?", [{"question": "How did students do in math?", "answer": ["40%."]}], concord)
         message = client.requests[0]["messages"][0]["content"]
         shown = DatasetRegistry().add_places([concord])[0]
-        self.assertTrue(message.startswith(f"<asked_from_page>{json.dumps(shown)}</asked_from_page>\n<earlier_questions>"), message)
-        self.assertTrue(message.endswith("<new_question>What about science?</new_question>"))
+        self.assertTrue(message.startswith(f"{today}<asked_from_page>{json.dumps(shown)}</asked_from_page>\n<earlier_questions>"), message[:900])
+        # What was found for it comes last
+        self.assertIn("<new_question>What about science?</new_question>\n<found>\n", message)
         # The arrangements' links stay with the server
         self.assertNotIn("_source", message)
         self.assertIn("_source", concord["takes_students_from"][0])

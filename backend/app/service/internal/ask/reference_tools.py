@@ -14,9 +14,12 @@ of a few words, then by how close the place is to the district asked about.
 Claude sees each fact's id, statement, citation, date and place, not its link; the server keeps the
 links and shows those of the facts the answer cites, so an answer can only link to a stored source.
 """
+import math
+import re
+from collections import Counter
 from datetime import date
 from functools import lru_cache
-from typing import Dict, List, Optional, Tuple
+from typing import Collection, Dict, List, Optional, Tuple
 from urllib.parse import urlparse
 
 from sqlalchemy import text
@@ -32,6 +35,8 @@ MAX_FACTS = 25  # per topic
 MAX_TABLES = 3  # per topic
 MAX_TABLE_ROWS = 40
 MAX_QUERY = 200
+MAX_SEARCH = 600  # characters of a search across topics
+MAX_CLOSEST = 15  # facts from a district's other topics that look_up_reference adds
 FACT_PREFIX = "r"
 TABLE_PREFIX = "rt"
 MAX_LABEL = 160
@@ -139,11 +144,86 @@ PLACE_FILTER = """(
     OR f.sau_id_fk = ANY(CAST(:saus AS INTEGER[])) OR f.outside_school_id_fk = ANY(CAST(:outside AS INTEGER[])))"""
 
 
-def look_up_reference(session: Session, topics: List[str], district_id: Optional[int] = None, query: Optional[str] = None) -> dict:
+def statement_text(statement: str) -> str:
+    """A fact's statement without the research's own "(derived)" marks, which answers would copy."""
+    statement = re.sub(r"\s*(?:\*\*)?\(derived\)(?:\*\*)?", "", statement, flags=re.IGNORECASE)
+    return re.sub(r"[,;]\s*derived\)", ")", statement, flags=re.IGNORECASE)
+
+
+def fact_source(fact, title: str) -> Optional[dict]:
+    """The outside page a fact came from, for the links under an answer; none for this site's own."""
+    if site(fact.source_url) == OWN_SITE:
+        return None
+    return {"label": _label(fact.citation, title), "url": fact.source_url, "site": site(fact.source_url),
+            "as_of": fact.as_of.isoformat() if fact.as_of else None}
+
+
+# What the searches across topics read of each fact, with the words it shares with the search
+_SEARCH_COLUMNS = f"""f.id, t.slug, f.statement, f.citation, f.source_url, f.as_of, f.as_of_text, f.district_id_fk, f.town_id_fk,
+    f.sau_id_fk, f.outside_school_id_fk, {PLACE_NAME} AS place_name,
+    ARRAY(SELECT word FROM unnest(tsvector_to_array(f.search)) word WHERE word = ANY(CAST(:words AS TEXT[]))) AS shared"""
+
+
+def _search_words(session: Session, words: str) -> List[str]:
+    """The words of a search as the facts' index has them: lower case, stemmed, without "the" or "of"."""
+    found = session.execute(text("SELECT tsvector_to_array(to_tsvector('english', :q))"), {"q": words[:MAX_SEARCH]}).scalar()
+    return list(found or [])
+
+
+def closest_facts(session: Session, district_id: int, words: str, limit: int, skip: Collection[int] = ()) -> List[dict]:
+    """The facts that best match some words, from every local topic at once, for a district and the places
+    related to it. A topic's name is a guess at where a fact was filed: an enrollment study can sit under
+    closing schools. A fact needn't have every word; rarer words count for more, and so do the
+    district's own facts."""
+    district = session.get(District, district_id)
+    wanted = _search_words(session, words) if district else []
+    if not wanted:
+        return []
+    places = related_places(session, district)
+    params = {"words": wanted, "today": date.today()}
+    for kind, key in (("district", "districts"), ("town", "towns"), ("sau", "saus"), ("outside", "outside")):
+        params[key] = [ident for (k, ident) in places if k == kind]
+    rows = session.execute(text(f"""
+        SELECT {_SEARCH_COLUMNS} FROM reference_fact f JOIN reference_topic t ON t.id = f.reference_topic_id_fk {PLACE_JOINS}
+        WHERE t.kind = 'local' AND f.review_by >= :today AND num_nonnulls(f.district_id_fk, f.town_id_fk, f.sau_id_fk, f.outside_school_id_fk) > 0
+          AND {PLACE_FILTER}"""), params).all()
+    nearness = {OWN: 1.25, OWN_SAU: 1.15, SENDS: 0.8, SENDS_SAU: 0.8}
+    return _best(rows, limit, skip, lambda fact: nearness.get(places.get(_place_of(fact), ELSEWHERE), 1.0))
+
+
+def search_facts(session: Session, words: str, limit: int, skip: Collection[int] = ()) -> List[dict]:
+    """The facts that best match some words, from every topic and place."""
+    wanted = _search_words(session, words)
+    if not wanted:
+        return []
+    rows = session.execute(text(f"""
+        SELECT {_SEARCH_COLUMNS} FROM reference_fact f JOIN reference_topic t ON t.id = f.reference_topic_id_fk {PLACE_JOINS}
+        WHERE f.search @@ CAST(replace(CAST(plainto_tsquery('english', :q) AS TEXT), '&', '|') AS TSQUERY) AND f.review_by >= :today"""),
+        {"q": words[:MAX_SEARCH], "words": wanted, "today": date.today()}).all()
+    return _best(rows, limit, skip, lambda fact: 1.0)
+
+
+def _best(rows, limit: int, skip: Collection[int], weight) -> List[dict]:
+    """The best-matching rows as Claude reads them, each with its "_source"."""
+    shared_by = Counter(word for row in rows for word in row.shared)
+    count = len(rows)
+
+    def score(row) -> float:
+        # Long facts share more words just by being long
+        return sum(math.log(1 + count / shared_by[word]) for word in row.shared) * weight(row) / (1 + len(row.statement) / 3000)
+
+    ranked = sorted((row for row in rows if row.shared and row.id not in skip), key=lambda row: (-score(row), row.id))
+    return [{"id": f"{FACT_PREFIX}{row.id}", "place": row.place_name, "statement": statement_text(row.statement),
+             "citation": row.citation, "as_of": row.as_of_text, "_source": fact_source(row, row.slug)} for row in ranked[:limit]]
+
+
+def look_up_reference(session: Session, topics: List[str], district_id: Optional[int] = None, query: Optional[str] = None,
+                      question: Optional[str] = None) -> dict:
     """The facts of up to four topics that are within their review date, ranked and capped, with their
     linked tables. A local topic gives the facts about no place and those about the district asked
     about and its related places (only those about no place, without a district); other topics give
-    all their facts, the related places' first. Returns what Claude reads, and under "_sources" each
+    all their facts, the related places' first. With the visitor's question, a district's best-matching
+    facts from the topics not asked for come first, as "closest_matches". Returns what Claude reads, and under "_sources" each
     fact's and table's link, which isn't sent to Claude."""
     if not isinstance(topics, list) or not all(isinstance(slug, str) for slug in topics):
         raise DataToolError("topics must be a list of topic names.")
@@ -206,14 +286,14 @@ def look_up_reference(session: Session, topics: List[str], district_id: Optional
         current.sort(key=lambda item: item[:4])
         for *_, fact, place in current[:MAX_FACTS]:
             fact_id = f"{FACT_PREFIX}{fact.id}"
-            item = {"id": fact_id, "statement": fact.statement, "citation": fact.citation, "as_of": fact.as_of_text,
+            item = {"id": fact_id, "statement": statement_text(fact.statement), "citation": fact.citation, "as_of": fact.as_of_text,
                     "site": site(fact.source_url)}
             if place:
                 item["place"] = fact.place_name
             entry["facts"].append(item)
-            if site(fact.source_url) != OWN_SITE:
-                sources[fact_id] = {"label": _label(fact.citation, topic.title), "url": fact.source_url, "site": site(fact.source_url),
-                                    "as_of": fact.as_of.isoformat() if fact.as_of else None}
+            source = fact_source(fact, topic.title)
+            if source:
+                sources[fact_id] = source
         if len(current) > MAX_FACTS:
             entry["more_facts"] = (f"{len(current) - MAX_FACTS} more facts on this topic; call again with a query of a few words "
                                    f"to rank them by what the question asks")
@@ -239,6 +319,16 @@ def look_up_reference(session: Session, topics: List[str], district_id: Optional
         elif topic.kind == "local" and not any(_place_of(fact) for *_, fact, _place in current):
             entry["note"] = f"The library has nothing on this for {district.name}; say so and suggest asking the district."
         result["topics"].append(entry)
+    if district and question:
+        given = {int(fact["id"][len(FACT_PREFIX):]) for entry in result["topics"] for fact in entry["facts"]}
+        closest = closest_facts(session, district_id, f"{question} {query or ''}", MAX_CLOSEST, given)
+        for fact in closest:
+            source = fact.pop("_source")
+            if source:
+                sources[fact["id"]] = source
+        if closest:
+            result["topics"].insert(0, {"topic": "closest_matches", "kind": "local", "facts": closest,
+                                        "title": "The facts from this district's other topics that best match the question"})
     result["_sources"] = sources
     return result
 

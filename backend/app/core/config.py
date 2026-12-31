@@ -82,15 +82,29 @@ class Settings(BaseSettings):
     # API key the endpoint says the feature isn't available.
     ANTHROPIC_API_KEY: str = ""
     ASK_MODEL: str = "claude-haiku-5-5"
-    # Medium answers in about half the time of high with answers of the same quality (the Ask speed
-    # benchmark); a visitor can turn on Take More Time for high
-    ASK_EFFORT: str = "medium"
-    ASK_DEEP_EFFORT: str = "high"
+    # The usual answer: what it needs is gathered first (gather), so low thinks enough, and a quick check
+    # (quick_check) corrects what's wrong. Most of the wait is thinking: medium took twice as long to start
+    ASK_EFFORT: str = "low"
+    ASK_CHECK_EFFORT: str = "low"
+    # Take More Time: a stronger model writes the answer (strong_answer), at about 7 cents each against
+    # half a cent, for this many new answers a day across the site; then the site hides the switch until
+    # midnight and the owner gets a notice. 0 hides it altogether
+    ASK_STRONG_MODEL: str = "claude-sonnet-5-6"
+    ASK_STRONG_EFFORT: str = "low"
+    ASK_STRONG_DAILY_LIMIT: int = 25
     # Questions answered per day across the whole site (cached repeats don't count). Unset, there's no
     # limit (questions are still counted); a number throttles the site to that many; 0 turns asking off
     ASK_DAILY_LIMIT: Optional[int] = None
     ASK_MAX_QUESTION_LENGTH: int = 500
     # How long an answer is reused for the same question; data reloads clear it sooner
     ASK_CACHE_TTL: int = 86400
+
+    # Email to the site's owner (owner_notice), such as when Take More Time reaches its limit. Without a
+    # server, user and password it goes to the log instead
+    NOTICE_TO: str = "webmaster@nhfacts.com"
+    NOTICE_SMTP_HOST: str = ""
+    NOTICE_SMTP_PORT: int = 587
+    NOTICE_SMTP_USER: str = ""
+    NOTICE_SMTP_PASSWORD: str = ""
 
 settings = Settings() 

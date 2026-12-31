@@ -96,6 +96,12 @@ class AskResponse(BaseModel):
     share_id: Optional[str] = None
 
 
+class AskOptions(BaseModel):
+    """What Ask offers right now"""
+    # Take More Time's stronger model has a set number of answers a day
+    more_time: bool
+
+
 class AskConversationTurn(BaseModel):
     """A saved turn of a shared conversation: the question, how and where it was asked, when, and its answer"""
     share_id: str

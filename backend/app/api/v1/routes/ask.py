@@ -10,8 +10,8 @@ from starlette.concurrency import run_in_threadpool
 
 from app.core.config import settings
 from app.core.db import engine
-from app.schema.ask_schema import AskConversation, AskRequest, AskResponse
-from app.service.internal.ask.ask_service import MAX_EARLIER, AskFailed, AskLimitReached, AskUnavailable, answer_afresh, prepare_question
+from app.schema.ask_schema import AskConversation, AskOptions, AskRequest, AskResponse
+from app.service.internal.ask.ask_service import MAX_EARLIER, AskFailed, AskLimitReached, AskUnavailable, answer_afresh, more_time_left, prepare_question
 from app.service.internal.ask.conversation import earlier_turns, save_turn, shared_conversation
 from app.service.internal.ask.data_tools import DataToolError, page_place
 from app.service.internal.ask.question_log import record_outcome, record_question
@@ -130,6 +130,16 @@ def ask(request: AskRequest):
         stream_answer(question, earlier, request.deep, request.stream, question_id, place, shareable, parent),
         media_type="application/x-ndjson" if request.stream else "application/json",
     )
+
+
+@router.get(
+    "/options",
+    response_model=AskOptions,
+    summary="What Ask offers right now",
+    description="Whether Take More Time has any of today's answers left. The site hides its switch when it hasn't.",
+)
+def options():
+    return AskOptions(more_time=more_time_left())
 
 
 @router.get(
