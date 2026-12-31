@@ -7,7 +7,7 @@ from sqlmodel import Session
 
 from app.schema.finance_schema import (
     DistrictRevenueSourcesGet, FormCostPerPupilGet, StateFormCostPerPupilGet, StateRevenueSourcesGet,
-    StateTuitionPaidGet, TuitionPaidGet
+    SpendingNoteGet, StateTuitionPaidGet, TuitionPaidGet
 )
 
 logger = logging.getLogger(__name__)
@@ -88,6 +88,20 @@ class SchoolFundingService:
         except Exception as e:
             logger.error(f"Error fetching the state's tuition paid: {e}")
             raise HTTPException(status_code=500, detail="Failed to fetch the state's tuition paid")
+
+    def get_spending_notes(self, session: Session, *, district_id: Optional[int] = None, year: Optional[int] = None) -> List[SpendingNoteGet]:
+        """The notes about a district's spending, or every district's, by district and year"""
+        try:
+            return [SpendingNoteGet(**r) for r in session.execute(text("""
+                SELECT n.district_id_fk AS district_id, d.name AS district_name, n.kind, n.year, n.text, n.source, n.date_checked
+                FROM district_spending_note n JOIN district d ON d.id = n.district_id_fk
+                WHERE (CAST(:district_id AS INTEGER) IS NULL OR n.district_id_fk = :district_id)
+                  AND (CAST(:year AS INTEGER) IS NULL OR n.year = :year)
+                ORDER BY d.name, n.year, n.id
+            """), {"district_id": district_id, "year": year}).mappings().all()]
+        except Exception as e:
+            logger.error(f"Error fetching spending notes: {e}")
+            raise HTTPException(status_code=500, detail="Failed to fetch spending notes")
 
     def get_state_revenue_sources(self, session: Session, *, year: Optional[int] = None) -> List[StateRevenueSourcesGet]:
         """All school districts' revenue by source each year, of the forms that are in, and the districts whose aren't"""

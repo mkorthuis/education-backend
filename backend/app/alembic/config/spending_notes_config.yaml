@@ -1,0 +1,13 @@
+# Notes about districts' spending that their DOE-25 reports can't give (app/etl/spending_notes.py), for the property tax
+# page. Every one is in this file, a row each, to read and edit in one place:
+#
+# - district_id, district: the site's, which must agree
+# - kind: "note", a sentence shown under what school taxes pay for; or "tuition", where the students a district pays
+#   tuition for go, which completes "What Bartlett pays for its students at ..."
+# - year: the fiscal year of the report it's about (2026 is 2025-26). A note is shown with that report only. Where
+#   tuition goes is shown with that report and later ones, until a row for a later year replaces it.
+# - text; source, the document or its link, which the API gives too; evidence, the working behind it, which stays in the file
+#   (some counts are of very few students); and the date it was checked
+#
+# Notes the page can write from the numbers alone (staff benefits on their own line, a lot put into savings) aren't here.
+file: "../assets/spending-notes/spending-notes.csv"

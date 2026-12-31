@@ -414,6 +414,17 @@ class TuitionPaidGet(StateTuitionPaidGet):
     district_id: int
 
 
+class SpendingNoteGet(BaseModel):
+    """What a district's DOE-25 can't say about its spending"""
+    district_id: int
+    district_name: str
+    kind: str  # note: a sentence to show with the year's report; tuition: where the students it pays tuition for go
+    year: int  # the fiscal year of the report it's about
+    text: str
+    source: str
+    date_checked: date
+
+
 class StateFormCostPerPupilGet(BaseModel):
     """The cost per pupil of all the school districts whose forms are in, weighted by their membership"""
     year: int

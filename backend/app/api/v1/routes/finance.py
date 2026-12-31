@@ -8,7 +8,7 @@ from app.schema.finance_schema import (
     ExpenditureStateRollupGet, RevenueStateTotalGet, ExpenditureStateTotalGet,
     DOEFormADMStateGet, PrivateSchool990Get, PrivateSchoolTuitionGet,
     FormCostPerPupilGet, StateFormCostPerPupilGet, DistrictRevenueSourcesGet, StateRevenueSourcesGet,
-    StateTuitionPaidGet, TuitionPaidGet
+    SpendingNoteGet, StateTuitionPaidGet, TuitionPaidGet
 )
 from app.service.public.finance_service import finance_service
 from app.service.public.school_funding_service import school_funding_service
@@ -147,6 +147,18 @@ def get_district_form_costs(
     year: Optional[int] = Query(None, description="Optional year to filter by")
 ):
     return school_funding_service.get_district_form_costs(session=session, district_id=district_id, year=year)
+
+@router.get("/spending-notes",
+    response_model=List[SpendingNoteGet],
+    summary="Get notes about districts' spending",
+    description="What a district's DOE-25 form can't say about its spending, written by hand with its source: a sentence to show with a year's report (kind note), or where the students it pays tuition for go (kind tuition).")
+@cache_response("finance_spending_notes")
+def get_spending_notes(
+    session: SessionDep,
+    district_id: Optional[int] = Query(None, description="Optional district ID to filter by"),
+    year: Optional[int] = Query(None, description="Optional year to filter by")
+):
+    return school_funding_service.get_spending_notes(session=session, district_id=district_id, year=year)
 
 @router.get("/tuition-paid/state",
     response_model=List[StateTuitionPaidGet],

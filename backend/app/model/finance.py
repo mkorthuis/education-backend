@@ -263,6 +263,18 @@ class FormTuitionPaid(BaseMixin, table=True):
     amount: float
 
 
+class DistrictSpendingNote(BaseMixin, table=True):
+    """What a district's DOE-25 can't say about its spending, written by hand with its source"""
+    __tablename__ = "district_spending_note"
+
+    district_id_fk: int = Field(foreign_key="district.id")
+    kind: str = Field(max_length=10)  # note: a sentence; tuition: where the students it pays tuition for go
+    year: int  # the fiscal year of the report it's about
+    text: str
+    source: str
+    date_checked: date
+
+
 class PrivateOrg(BaseMixin, table=True):
     """An organization that files, or needn't file, a private school's Form 990: the school itself or its operator"""
     __tablename__ = "private_org"
