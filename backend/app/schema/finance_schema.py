@@ -386,3 +386,47 @@ class PrivateSchoolTuitionGet(BaseModel):
     with_aid: Optional[str] = None
     note: Optional[str] = None
     rates: List[PrivateSchoolTuitionRateGet]
+
+
+class FormCostPerPupilGet(BaseModel):
+    """Cost per pupil as the district's own DOE-25 works it out, before the state publishes the year's"""
+    district_id: int
+    year: int
+    elementary: Optional[float] = None
+    middle: Optional[float] = None
+    high: Optional[float] = None
+    total: float
+    adm_total: float  # the average daily membership it's divided by: every student in its schools, other towns' too
+
+
+class StateFormCostPerPupilGet(BaseModel):
+    """The cost per pupil of all the school districts whose forms are in, weighted by their membership"""
+    year: int
+    elementary: Optional[float] = None
+    middle: Optional[float] = None
+    high: Optional[float] = None
+    total: float
+    districts: int
+    districts_missing: List[str]  # with a figure from the state the year before, and no form's this year
+
+
+class RevenueSourcesGet(BaseModel):
+    """Where a year's school money came from, all funds, in dollars. Borrowing and transfers aren't revenue."""
+    year: int
+    property_tax: float  # local school taxes and SWEPT
+    swept: float  # of property_tax, the statewide education property tax, which the town keeps
+    state_federal: float  # not counting SWEPT
+    building_aid: float  # of state_federal, the state's aid toward school building loans
+    other: float  # tuition from other districts, fees, interest, gifts
+    tuition: float  # of other, from other districts and parents
+    total: float
+
+
+class DistrictRevenueSourcesGet(RevenueSourcesGet):
+    district_id: int
+
+
+class StateRevenueSourcesGet(RevenueSourcesGet):
+    """All school districts' together, charter schools' not among them"""
+    districts: int
+    districts_missing: List[str]  # with a report the year before and none this year

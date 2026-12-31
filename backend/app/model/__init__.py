@@ -53,3 +53,4 @@ from .special_education_aid import (
 from .property_tax import (
     TownPropertyTax, TownSchoolTax, TownSchoolTaxCoopShare
 )
+from .home_value import TownHomeValue, StateHomeValue

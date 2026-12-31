@@ -1,6 +1,6 @@
 from fastapi import APIRouter
 
-from app.api.v1.routes import util, location, measurement, enrollment, finance, assessment, education_freedom_account, safety, staff, class_size, outcome, cache, ask, naep, census_finance, reference, question_two, child_care, acs, adequacy_aid, special_education_aid, property_tax, state_share
+from app.api.v1.routes import util, location, measurement, enrollment, finance, assessment, education_freedom_account, safety, staff, class_size, outcome, cache, ask, naep, census_finance, reference, question_two, child_care, acs, adequacy_aid, special_education_aid, property_tax, state_share, home_value
 
 api_router = APIRouter()
 api_router.include_router(acs.router, prefix="/acs", tags=["Census ACS"])
@@ -17,6 +17,7 @@ api_router.include_router(adequacy_aid.router, prefix="/finance/adequacy-aid", t
 api_router.include_router(special_education_aid.router, prefix="/finance/special-education-aid", tags=["Finance"])
 api_router.include_router(property_tax.router, prefix="/finance/property-tax", tags=["Finance"])
 api_router.include_router(state_share.router, prefix="/finance/state-share", tags=["Finance"])
+api_router.include_router(home_value.router, prefix="/finance/home-value", tags=["Finance"])
 api_router.include_router(location.router, prefix="/location", tags=["Location"])
 api_router.include_router(measurement.router, prefix="/measurement", tags=["Measurement"])
 api_router.include_router(naep.router, prefix="/naep", tags=["NAEP"])

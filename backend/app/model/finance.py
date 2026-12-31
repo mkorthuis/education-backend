@@ -238,6 +238,21 @@ class DistrictCostPerPupil(BaseMixin, table=True):
     district: "District" = Relationship(back_populates="cost_per_pupil")
 
 
+class FormCostPerPupil(BaseMixin, table=True):
+    """Cost per pupil and average daily membership from the end of a district's DOE-25, for years the state hasn't published"""
+    __tablename__ = "form_cost_per_pupil"
+
+    doe_form_id_fk: int = Field(foreign_key="doe_form.id")
+    elementary: Optional[float] = None
+    middle: Optional[float] = None
+    high: Optional[float] = None
+    total: float
+    adm_elementary: Optional[float] = None
+    adm_middle: Optional[float] = None
+    adm_high: Optional[float] = None
+    adm_total: float
+
+
 class PrivateOrg(BaseMixin, table=True):
     """An organization that files, or needn't file, a private school's Form 990: the school itself or its operator"""
     __tablename__ = "private_org"
