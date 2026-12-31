@@ -106,10 +106,11 @@ def check(config: dict, dra: List[dict], doe: List[dict], swept: Optional[Dict[T
         if repeated:
             problems.append(f"{name} has towns more than once in a year: {repeated[:5]}")
 
-    # DRA: final years only, and its four rates add up to its total
+    # DRA: final years, or the config's partial ones, and its four rates add up to its total
+    partial = config.get("dra_partial_years") or {}
     for r in dra:
-        if r["status"] != "final":
-            problems.append(f"DRA {r['town']} {r['tax_year']}: status {r['status']!r}; load only final years")
+        if r["status"] != partial.get(r["tax_year"], "final"):
+            problems.append(f"DRA {r['town']} {r['tax_year']}: status {r['status']!r}; list a year that isn't final in dra_partial_years")
     dra_years = {r["tax_year"] for r in dra}
     differs = {(d["town_id"], d["tax_year"]) for d in config.get("dra_total_differs") or [] if d["tax_year"] in dra_years}
     found = set()

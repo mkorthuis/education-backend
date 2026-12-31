@@ -17,8 +17,7 @@
 # assets/equalized-value. DATA_SOURCES.md says where each was first downloaded (DRA's older files are Wayback
 # Machine copies, since DRA's site no longer has them); the load stops if a file a row cites is missing.
 #
-# The load keeps the years below (the CSVs' 2026 rows are the towns set by October 30, 2026; load 2026 once DRA's
-# final file is in), checks the figures and stops on a difference: DRA's components against its total rate, the DOE's
+# The load keeps the years below, checks the figures and stops on a difference: DRA's components against its total rate, the DOE's
 # rates and school tax dollars against DRA's, and the DOE's state education tax against the SWEPT in the adequacy aid
 # tables (a town's tax year 2025 state education tax is its FY2026 SWEPT). Each known difference is listed below.
 directory: "../assets/property-tax"
@@ -26,7 +25,12 @@ dra_file: dra-tax-rates.csv
 doe_file: school-tax-by-town.csv
 doe_report_directory: "../assets/equalized-value"
 
-dra_years: { start: 2014, end: 2025 }
+dra_years: { start: 2014, end: 2026 }
+# Years loaded before DRA's final file, and the status their rows carry. 2026 is the 231 towns set by December 28, 2026
+# (not Chesterfield, Greenville, Lincoln, Northumberland, Richmond or Seabrook), with no equalization ratio, full value
+# rate or school tax dollars yet. Once DRA posts the final file (January), replace the rows and take the year out.
+dra_partial_years:
+  2026: "partial year: towns whose 2026 rate was set as of December 28, 2026"
 doe_years: { start: 2011, end: 2025 }
 
 # DRA rows whose four components don't add up to the total rate, by town id and tax year

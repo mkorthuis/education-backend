@@ -8,7 +8,7 @@ Strategy type 6 ("How schools are run and paid for"), the numbers part. Gathered
 
 | File (in `raw/town/`) | What it is | Years | Rows | Towns |
 |---|---|---|---|---|
-| `dra-tax-rates.csv` | NH Department of Revenue Administration (DRA) tax rates per $1,000 by town: municipal, county, local education, state education and total. Also the equalization ratio, the full value tax rate, DRA's school tax dollars (2018–2025), and a **derived** school share of the total rate | Tax years 2014–2025 (final), plus 36 towns already set for 2026 | 2,879 | 237 |
+| `dra-tax-rates.csv` | NH Department of Revenue Administration (DRA) tax rates per $1,000 by town: municipal, county, local education, state education and total. Also the equalization ratio, the full value tax rate, DRA's school tax dollars (2018–2025), and a **derived** school share of the total rate | Tax years 2014–2025 (final), plus the 231 towns set for 2026 by December 28, 2026 | 3,074 | 237 |
 | `school-tax-by-town.csv` | NH DOE "Valuations, Property Tax Assessments and Tax Rates of School Districts": one row per town per year, with local education tax dollars, state education tax dollars, valuations, and assessed and equalized rates. Each row is cross-checked against DRA | Tax years 2010–2025 | 3,792 | 237 |
 | `adequacy-aid.csv` | NH DOE adequacy aid calculation by municipality. One row per town, fiscal year and component, with each component as the DOE gives it (resident pupils, base and differentiated aid, statewide education tax, extraordinary need, fiscal capacity disparity aid, hold harmless and stabilization, total grant) | FY2020–FY2027 | 46,335 | 237, plus a "State Total" row |
 | `sources.csv` | Every raw file in `raw/town/dra/` and `raw/town/doe/`, with source URL, how it was retrieved (live site or Wayback snapshot), as-of date and checksum | — | 82 files | — |
@@ -24,7 +24,7 @@ The rows dropped are:
 With this rule, the kept rows (245 a year) add up **exactly** to the report's TOTALS row in all 16 years (2010–2025), for all seven dollar and valuation columns. Adding every row instead overstates the total by about 30%, which explains the earlier mismatch. For 2014–2025 the per-town rates match DRA in all but 12 of 2,843 town-years. Local and state school tax dollars match DRA's tax-rate calculation data for every town in 2018–2025. Concord is the one exception, and only because DRA reports all of Concord while DOE splits off Penacook.
 
 **Main gaps**
-- **2025 rates** come from the final xlsx (DRA, January 2026). **2026** is partial: 36 towns had rates set as of October 30, 2026.
+- **2025 rates** come from the final xlsx (DRA, January 2026). **2026** is partial: 231 of the 237 towns had rates set as of December 28, 2026, all but Chesterfield, Greenville, Lincoln, Northumberland, Richmond and Seabrook.
 - **DRA full value tax rate** is missing for 2014–2017. No DRA file for those years was found in the archive or on the live site. The DOE report's equalized rates (computed a little differently) cover those years.
 - **The 2015 DRA final PDF** prints some rows with components in the wrong columns. Seven rows (Concord, Penacook and five others) were fixed from DRA's 2015 xlsx or the DOE report; each fix is noted on the row.
 - **The FY2027 adequacy file** is the October 1, 2026 calculation. DOE says the final calculation comes in April 2027.
@@ -38,7 +38,7 @@ With this rule, the kept rows (245 a year) add up **exactly** to the report's TO
 - unit: dollars per $1,000 of assessed value (rates); dollars (valuations, commitments, tax dollars); percent (equalization ratio, derived school share)
 - period: tax years 2014–2026 (`tax_year` is the property tax year, which is set in the fall; NH DOE's matching school year is the one that starts that fall)
 - source: NH DRA, Municipal and Property Division, "Municipal and Village District Tax Rates and Other Data" (https://www.revenue.nh.gov/about-dra/municipal-and-property-division/municipal-and-property-reports/municipal-and-village) and "Equalization" reports (https://www.revenue.nh.gov/about-dra/municipal-and-property-division/property-bureau/equalization)
-- as_of: 2026-11-08 for 2025–2026 files, the 2025 comparison and the 2016–2025 ratio history, all from the live site. The 2014–2024 files are Wayback snapshots from 2015-11-12 to 2025-06-20; each file's snapshot is in `sources.csv`
+- as_of: 2026-12-29 for the 2026 file; 2026-11-08 for the 2025 files, the 2025 comparison and the 2016–2025 ratio history, all from the live site. The 2014–2024 files are Wayback snapshots from 2015-11-12 to 2025-06-20; each file's snapshot is in `sources.csv`
 - raw: `raw/town/dra/` (41 files)
 - review_by: 2027-11-08
 
@@ -52,7 +52,7 @@ With this rule, the kept rows (245 a year) add up **exactly** to the report's TO
 | 2023 | `2023-municipal-and-village-tax-rates-final.xlsx` | `2023-tax-rate-calculation-data.xlsx` | ten-year history | `2023-comparison-of-full-value-tax-rates-ranking-order.pdf` |
 | 2024 | `2024-municipal-and-village-tax-rates.xlsx` | `2024-tax-rate-calculation-data.xlsx` | ten-year history | `2024-comparison-…pdf` |
 | 2025 | `2025-municipal-and-village-district-tax-rates.xlsx` (Last-Modified 2026-01-26) | `2025-tax-rate-calculation-data.xlsx` | ten-year history (Last-Modified 2026-06-09) | `2025-comparison-of-full-value-tax-rate.pdf` |
-| 2026 (partial) | `2026-municipal-tax-rates.pdf`, "Completed Public Tax Rates (As of October 30, 2026)" | — | — | — |
+| 2026 (partial) | `2026-municipal-tax-rates-2026-12-29.pdf`, "Completed Public Tax Rates", towns set by December 28, 2026 | — | — | — |
 
 **Columns**
 - `town`, `town_id`: from the site's `town` table.
@@ -67,7 +67,7 @@ With this rule, the kept rows (245 a year) add up **exactly** to the report's TO
 - `rate_source_file`, `ratio_source_file`, `full_value_source_file`, `calc_source_file`.
 - `note`.
 
-**Rows:** 2,879. That is 236 towns in 2014, 237 a year in 2015–2025, and 36 in 2026. The four municipal, county, state and local rates add up to the total rate (within 1 cent) on every 2016–2025 row.
+**Rows:** 3,074. That is 236 towns in 2014, 237 a year in 2015–2025, and 231 in 2026. The four municipal, county, state and local rates add up to the total rate (within 1 cent) on every 2016–2026 row.
 
 **Caveats**
 - **Penacook** (town_id 429) is the part of Concord in the Merrimack Valley School District. DRA lists it as its own line with Concord's municipal and county rates, its own school rates, and zero valuation. It has no ratio or full value rate.
@@ -357,6 +357,6 @@ FY2027 (October 1, 2026 calculation) adequacy grants:
 
 - **DRA full value tax rates for 2014–2017.** No file was found in the Wayback CDX listings for `revenue.nh.gov/mun-prop/property/equalization-2016/*` and `-2017/*`, and the live equalization page links only 2020–2025. The 2015 "Tax Rate Comparison" PDF (`dra/tax-rate-comparison-alpha.pdf`) has ratio, equalized valuation and component rates but no single full value rate, so it was not used for that column.
 - **DRA 2016–2017 tax-rate calculation data** (school tax dollars). Not found in the archive. The DOE valuations report covers those dollars.
-- **DRA 2026 rates** for the towns not yet set as of October 30, 2026. Check https://www.revenue.nh.gov/sites/g/files/ehbemt736/files/documents/2026-municipal-tax-rates.pdf again after December.
+- **DRA 2026 rates** for the six towns not yet set as of December 28, 2026 (Chesterfield, Greenville, Lincoln, Northumberland, Richmond and Seabrook), and DRA's final 2026 file, expected in January 2027. Check https://www.revenue.nh.gov/sites/g/files/ehbemt736/files/documents/2026-municipal-tax-rates.pdf again.
 - **The original NH DOE URLs for the repo's equalized-value files**, other than 2019. Only `equalized-values-2019` (and older `valuation07_08`/`valuation08_09`) are linked on the DOE Financial Reports page today.
 - **A town-level EVPP table** from the 2020-21 report: not converted (see item 4 above).

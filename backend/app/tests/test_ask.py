@@ -880,8 +880,10 @@ class AskTests(unittest.TestCase):
         from app.service.internal.ask.data_tools import compare_places, find_places
         rates, taxes, ranks = get_data(self.session, "property_tax", "district", 113)["datasets"]  # Conway
         self.assertEqual(rates["columns"][:6], ["Tax year", "Municipal", "County", "Local school", "State education", "Total"])
-        self.assertEqual(rates["rows"][-1], ["2025", 2.5, 0.81, 7.12, 1.11, 11.54, 71.3, 83.72, 9.61, "2025-12-03"])
-        self.assertEqual([row[0] for row in rates["rows"]], [str(year) for year in range(2014, 2026)])
+        self.assertEqual(rates["rows"][-2], ["2025", 2.5, 0.81, 7.12, 1.11, 11.54, 71.3, 83.72, 9.61, "2025-12-03"])
+        # The newest rates come before that year's equalization ratio, and before the DOE's school taxes: ranks stay on 2025
+        self.assertEqual(rates["rows"][-1], ["2026", 3.52, 0.93, 6.63, 1.15, 12.23, 63.6, None, None, "2026-12-15"])
+        self.assertEqual([row[0] for row in rates["rows"]], [str(year) for year in range(2014, 2027)])
         self.assertEqual((rates["unit"], rates["units"]["Equalization ratio"], rates["source"]["site"]), ("rate", "percent", "revenue.nh.gov"))
         # The DOE's dollars from 2011, and its rates on equalized value
         self.assertEqual(taxes["rows"][0][:3], ["2011", 12094168, 3475856])

@@ -2138,7 +2138,8 @@ PROPERTY_TAX_NOTE = (
 DRA_NOTE = (
     " NH DRA's rates on assessed value: the municipal, county, local school (local education) and state education rates add up "
     "to the total. The school share is the local school and state education rates as a share of the total. The full value rate "
-    "is DRA's total rate on equalized (market) value instead, from tax year 2018. In a few small towns a rate is below zero, "
+    "is DRA's total rate on equalized (market) value instead, from tax year 2018; it and the equalization ratio come out months "
+    "after the newest year's rates. In a few small towns a rate is below zero, "
     "where a surplus was returned to taxpayers; the school share can then be below 0% or over 100%."
 )
 SCHOOL_TAX_NOTE = (
@@ -2187,7 +2188,14 @@ def _to_cooperative(row) -> Optional[float]:
 
 
 def _latest_tax_year(session: Session) -> Optional[int]:
-    return max((y.tax_year for y in property_tax_service.get_years(session) if y.dra_towns), default=None)
+    """The latest with both publishers' figures: DRA's rates come out months before the DOE's school taxes"""
+    return max((y.tax_year for y in property_tax_service.get_years(session) if y.dra_towns and y.doe_towns), default=None)
+
+
+def _tax_towns(session: Session) -> list:
+    """Every town in each tax year with the DOE's figures. A year with only DRA's rates has no equalized rates, and may
+    be missing towns."""
+    return _once(session, "property_tax_towns", lambda: [t for t in property_tax_service.get_towns(session) if t.doe])
 
 
 # The rates a median town is figured on, as (column, value)
@@ -2264,7 +2272,7 @@ def _by_year_and_town(rows: list, value, title: str, unit: str, note: str, media
 def _medians_by_year(session: Session, value) -> dict:
     """{tax year: the median town's value}"""
     by_year = defaultdict(list)
-    for t in _once(session, "property_tax_towns", lambda: property_tax_service.get_towns(session)):
+    for t in _tax_towns(session):
         by_year[t.tax_year].append(t)
     return {year: _median_of(towns, value) for year, towns in by_year.items()}
 
@@ -2278,7 +2286,7 @@ def _property_tax(session: Session, place: dict) -> List[dict]:
     if year is None:
         return []
     if place["level"] == "state":
-        towns = _once(session, "property_tax_towns", lambda: property_tax_service.get_towns(session))
+        towns = _tax_towns(session)
         by_year = defaultdict(list)
         for t in towns:
             by_year[t.tax_year].append(t)
