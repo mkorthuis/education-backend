@@ -58,6 +58,7 @@ from app.etl import (
     teacher_salary,
     teacher_salary_band,
     town_enrollment,
+    village_tax,
 )
 
 DATASETS = {
@@ -103,6 +104,7 @@ DATASETS = {
     "teacher-salary": teacher_salary,
     "teacher-salary-band": teacher_salary_band,
     "town-enrollment": town_enrollment,
+    "village-tax": village_tax,
 }
 
 

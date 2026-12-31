@@ -1,0 +1,21 @@
+# Village district tax rates by town (app/etl/village_tax.py): the fire, water, lighting and other precincts that tax only
+# the property inside them, on top of the town's own rates (property_tax_config.yaml), from NH DRA.
+#
+# assets/property-tax/village-tax-rates.csv has a row for each district in each of its towns, as DRA prints them:
+#
+# - 2025: the "2025 Village Tax Rates" sheet of dra/2025-municipal-and-village-district-tax-rates.xlsx, DRA's final file
+# - 2026: DRA's running list, https://www.revenue.nh.gov/sites/g/files/ehbemt736/files/documents/2026-village-district-tax-rates.pdf,
+#   as of December 28, 2026. DRA's site refuses downloads by a script, so its text was read in a browser. It has no
+#   Chesterfield, Greenville or Seabrook, whose 2026 rates weren't set. Replace the rows once DRA posts the final file.
+#
+# An apportioned rate (DRA's asterisk) is a district's that is in more than one town, or part of one. Many districts
+# have a rate of 0.00: they charge users instead, or raise no tax that year.
+file: "../assets/property-tax/village-tax-rates.csv"
+year_start: 2025
+year_end: 2026
+
+# The site's name for a district, where DRA's has more than its name: Hampton Beach Village has two rates, by DRA's
+# property codes
+names:
+  "Hampton Beach Village (2000)": Hampton Beach Village
+  "Hampton Beach Village - EXEMPT (2000 & 3000)": Hampton Beach Village

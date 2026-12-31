@@ -71,6 +71,12 @@ class PropertyTaxService:
                 LEFT JOIN district c ON c.id = s.cooperative_district_id_fk
                 WHERE {towns.format(t="s.town_id_fk", y="s.tax_year")}
             """), params).mappings().all()}
+            villages = defaultdict(list)
+            for row in session.execute(text(f"""
+                SELECT town_id_fk, tax_year, name, rate FROM town_village_tax_rate
+                WHERE rate > 0 AND {towns.format(t="town_id_fk", y="tax_year")} ORDER BY name, rate
+            """), params).mappings().all():
+                villages[(row["town_id_fk"], row["tax_year"])].append({"name": row["name"], "rate": float(row["rate"])})
             shares = defaultdict(list)
             if doe:
                 for row in session.execute(text("""
@@ -96,6 +102,7 @@ class PropertyTaxService:
                 district_id=r["district_id_fk"], district_name=r["district_name"],
                 school_share_of_total_rate=_number(r["school_share_of_total_rate"]),
                 dra=dra_part(dra.get((r["town_id_fk"], r["tax_year"]))), doe=doe_part(doe.get((r["town_id_fk"], r["tax_year"]))),
+                village_rates=villages[(r["town_id_fk"], r["tax_year"])],
             ) for r in rows]
         except Exception as e:
             logger.error(f"Error fetching town property taxes: {e}")

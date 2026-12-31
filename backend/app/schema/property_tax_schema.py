@@ -60,6 +60,12 @@ class DoeSchoolTaxGet(BaseModel):
     cooperative_shares: List[CoopShareGet]
 
 
+class VillageRateGet(BaseModel):
+    """A village district (a fire, water or other precinct) that taxes only the property inside it"""
+    name: str
+    rate: float  # per $1,000 of assessed value, on top of the town's total rate
+
+
 class TownPropertyTaxGet(BaseModel):
     town_id: int
     town_name: str
@@ -70,3 +76,4 @@ class TownPropertyTaxGet(BaseModel):
     school_share_of_total_rate: Optional[float] = None  # percent: local and state education of the total rate
     dra: Optional[DraTaxRatesGet] = None  # tax years 2014 on
     doe: Optional[DoeSchoolTaxGet] = None  # tax years 2011 on
+    village_rates: List[VillageRateGet] = []  # the town's districts that raise a tax, tax years 2025 on
