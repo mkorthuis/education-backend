@@ -1,7 +1,6 @@
-import logging
-from typing import List, Optional
+from collections import defaultdict
+from typing import Dict, List, Optional
 
-from fastapi import HTTPException
 from sqlalchemy import text
 from sqlmodel import Session
 
@@ -9,8 +8,7 @@ from app.schema.finance_schema import (
     DistrictRevenueSourcesGet, FormCostPerPupilGet, StateFormCostPerPupilGet, StateRevenueSourcesGet,
     SpendingNoteGet, StateTuitionPaidGet, TuitionPaidGet
 )
-
-logger = logging.getLogger(__name__)
+from app.service.dataset_query import fail
 
 # A DOE-25's revenue by who pays it, from its account numbers: 1100s local taxes, 3000s the state, 4000s federal, the
 # other 1000s tuition, meals, fees and interest. Of tuition, 1320s and 1330s are from other districts, here and out of
@@ -47,6 +45,14 @@ REVENUE = """
 """
 
 
+def _names_by_year(session: Session, query: str) -> Dict[int, List[str]]:
+    """The names a query of (year, name) gives for each year; none for a year it doesn't have"""
+    names = defaultdict(list)
+    for year, name in session.execute(text(query)):
+        names[year].append(name)
+    return names
+
+
 class SchoolFundingService:
     """Where school districts' money comes from, and what each student costs, from their DOE-25 forms"""
 
@@ -58,9 +64,8 @@ class SchoolFundingService:
                 AND f.district_id_fk = :district_id AND (CAST(:year AS INTEGER) IS NULL OR f.year = :year)
                 GROUP BY f.district_id_fk, f.year ORDER BY f.year
             """), {"district_id": district_id, "year": year}).mappings().all()]
-        except Exception as e:
-            logger.error(f"Error fetching a district's revenue sources: {e}")
-            raise HTTPException(status_code=500, detail="Failed to fetch the district's revenue sources")
+        except Exception:
+            raise fail("the district's revenue sources")
 
     def get_district_tuition_paid(self, session: Session, *, district_id: int, year: Optional[int] = None) -> List[TuitionPaidGet]:
         """The tuition a district pays, for each year on file or one of them, oldest first; zeros where it pays none"""
@@ -72,9 +77,8 @@ class SchoolFundingService:
                   AND f.year IN (SELECT DISTINCT g.year FROM form_tuition_paid p JOIN doe_form g ON g.id = p.doe_form_id_fk)
                 GROUP BY f.district_id_fk, f.year ORDER BY f.year
             """), {"district_id": district_id, "year": year}).mappings().all()]
-        except Exception as e:
-            logger.error(f"Error fetching a district's tuition paid: {e}")
-            raise HTTPException(status_code=500, detail="Failed to fetch the district's tuition paid")
+        except Exception:
+            raise fail("the district's tuition paid")
 
     def get_state_tuition_paid(self, session: Session, *, year: Optional[int] = None) -> List[StateTuitionPaidGet]:
         """The tuition all districts pay, for each year on file or one of them, oldest first"""
@@ -85,9 +89,8 @@ class SchoolFundingService:
                 WHERE CAST(:year AS INTEGER) IS NULL OR f.year = :year
                 GROUP BY f.year ORDER BY f.year
             """), {"year": year}).mappings().all()]
-        except Exception as e:
-            logger.error(f"Error fetching the state's tuition paid: {e}")
-            raise HTTPException(status_code=500, detail="Failed to fetch the state's tuition paid")
+        except Exception:
+            raise fail("the state's tuition paid")
 
     def get_spending_notes(self, session: Session, *, district_id: Optional[int] = None, year: Optional[int] = None) -> List[SpendingNoteGet]:
         """The notes about a district's spending, or every district's, by district and year"""
@@ -99,9 +102,8 @@ class SchoolFundingService:
                   AND (CAST(:year AS INTEGER) IS NULL OR n.year = :year)
                 ORDER BY d.name, n.year, n.id
             """), {"district_id": district_id, "year": year}).mappings().all()]
-        except Exception as e:
-            logger.error(f"Error fetching spending notes: {e}")
-            raise HTTPException(status_code=500, detail="Failed to fetch spending notes")
+        except Exception:
+            raise fail("spending notes")
 
     def get_state_revenue_sources(self, session: Session, *, year: Optional[int] = None) -> List[StateRevenueSourcesGet]:
         """All school districts' revenue by source each year, of the forms that are in, and the districts whose aren't"""
@@ -111,18 +113,15 @@ class SchoolFundingService:
                 AND d.kind <> 'charter' AND (CAST(:year AS INTEGER) IS NULL OR f.year = :year)
                 GROUP BY f.year ORDER BY f.year
             """), {"year": year}).mappings().all()
-            missing = {}
-            for row in session.execute(text("""
-                    SELECT f.year + 1 AS year, d.name FROM doe_form f JOIN district d ON d.id = f.district_id_fk
-                    WHERE d.kind <> 'charter' AND NOT EXISTS (
-                        SELECT 1 FROM doe_form n WHERE n.district_id_fk = f.district_id_fk AND n.year = f.year + 1)
-                    ORDER BY d.name
-                """)).mappings():
-                missing.setdefault(row["year"], []).append(row["name"])
-            return [StateRevenueSourcesGet(**r, districts_missing=missing.get(r["year"], [])) for r in rows]
-        except Exception as e:
-            logger.error(f"Error fetching the state's revenue sources: {e}")
-            raise HTTPException(status_code=500, detail="Failed to fetch the state's revenue sources")
+            missing = _names_by_year(session, """
+                SELECT f.year + 1 AS year, d.name FROM doe_form f JOIN district d ON d.id = f.district_id_fk
+                WHERE d.kind <> 'charter' AND NOT EXISTS (
+                    SELECT 1 FROM doe_form n WHERE n.district_id_fk = f.district_id_fk AND n.year = f.year + 1)
+                ORDER BY d.name
+            """)
+            return [StateRevenueSourcesGet(**r, districts_missing=missing[r["year"]]) for r in rows]
+        except Exception:
+            raise fail("the state's revenue sources")
 
     def get_district_form_costs(self, session: Session, *, district_id: Optional[int] = None, year: Optional[int] = None) -> List[FormCostPerPupilGet]:
         """Each district's cost per pupil from its own form"""
@@ -134,9 +133,8 @@ class SchoolFundingService:
                   AND (CAST(:year AS INTEGER) IS NULL OR f.year = :year)
                 ORDER BY f.year, f.district_id_fk
             """), {"district_id": district_id, "year": year}).mappings().all()]
-        except Exception as e:
-            logger.error(f"Error fetching forms' cost per pupil: {e}")
-            raise HTTPException(status_code=500, detail="Failed to fetch forms' cost per pupil")
+        except Exception:
+            raise fail("forms' cost per pupil")
 
     def get_state_form_costs(self, session: Session, *, year: Optional[int] = None) -> List[StateFormCostPerPupilGet]:
         """All school districts' cost per pupil together, each counted by its average daily membership. For 2024-25 the
@@ -150,20 +148,17 @@ class SchoolFundingService:
                 WHERE d.kind <> 'charter' AND (CAST(:year AS INTEGER) IS NULL OR f.year = :year)
                 GROUP BY f.year ORDER BY f.year
             """), {"year": year}).mappings().all()
-            missing = {}
-            for row in session.execute(text("""
-                    SELECT y.year, d.name FROM (SELECT DISTINCT f.year FROM form_cost_per_pupil c JOIN doe_form f ON f.id = c.doe_form_id_fk) y
-                    JOIN district_cost_per_pupil p ON p.year = y.year - 1 AND p.total IS NOT NULL
-                    JOIN district d ON d.id = p.district_id_fk AND d.kind <> 'charter'
-                    WHERE NOT EXISTS (SELECT 1 FROM form_cost_per_pupil c JOIN doe_form f ON f.id = c.doe_form_id_fk
-                                      WHERE f.year = y.year AND f.district_id_fk = d.id)
-                    ORDER BY d.name
-                """)).mappings():
-                missing.setdefault(row["year"], []).append(row["name"])
-            return [StateFormCostPerPupilGet(**r, districts_missing=missing.get(r["year"], [])) for r in rows]
-        except Exception as e:
-            logger.error(f"Error fetching the state's cost per pupil from forms: {e}")
-            raise HTTPException(status_code=500, detail="Failed to fetch the state's cost per pupil from forms")
+            missing = _names_by_year(session, """
+                SELECT y.year, d.name FROM (SELECT DISTINCT f.year FROM form_cost_per_pupil c JOIN doe_form f ON f.id = c.doe_form_id_fk) y
+                JOIN district_cost_per_pupil p ON p.year = y.year - 1 AND p.total IS NOT NULL
+                JOIN district d ON d.id = p.district_id_fk AND d.kind <> 'charter'
+                WHERE NOT EXISTS (SELECT 1 FROM form_cost_per_pupil c JOIN doe_form f ON f.id = c.doe_form_id_fk
+                                  WHERE f.year = y.year AND f.district_id_fk = d.id)
+                ORDER BY d.name
+            """)
+            return [StateFormCostPerPupilGet(**r, districts_missing=missing[r["year"]]) for r in rows]
+        except Exception:
+            raise fail("the state's cost per pupil from forms")
 
 
 school_funding_service = SchoolFundingService()

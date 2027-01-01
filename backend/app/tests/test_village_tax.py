@@ -10,7 +10,7 @@ from sqlmodel import Session
 
 from app.core.db import engine
 from app.etl import village_tax
-from app.etl.core import load_config
+from app.etl.core import load_config, lookup_ids
 from app.service.public.property_tax_service import property_tax_service
 
 CONFIG = load_config(village_tax.CONFIG)
@@ -20,7 +20,7 @@ CONWAY, HAMPTON, CONCORD = 113, 225, 111
 class VillageTaxTests(unittest.TestCase):
     def setUp(self):
         with engine.connect() as conn:
-            self.towns = {name: i for i, name in conn.execute(text("SELECT id, name FROM town"))}
+            self.towns = lookup_ids(conn, "town")
 
     def rates(self, town, year):
         with Session(engine) as session:

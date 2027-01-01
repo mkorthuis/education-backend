@@ -7,17 +7,13 @@ cost or the membership. This reads its last line, "Adjusted Cost per Pupil", for
 grades, and the membership it's divided by. The forms are the ones app/etl/finance.py loads, which come first.
 """
 import logging
-import os
-from collections import Counter
 from typing import Iterable, List, Optional
 
-import openpyxl
-from sqlalchemy import text
 from sqlalchemy.engine import Connection
 
 from app.etl import finance
-from app.etl.cache import cached, fingerprint
 from app.etl.core import configured_years, load_config, upsert_rows
+from app.etl.doe25 import parser_fingerprint, read_forms
 
 logger = logging.getLogger("app.etl")
 
@@ -28,8 +24,7 @@ COLUMNS = ("doe_form_id_fk", *LEVELS, *(f"adm_{level}" for level in LEVELS))
 # The block's heading, and its columns F to I: elementary, middle or junior high, high, total
 HEADING, FIRST_LEVEL_COLUMN = "PER PUPIL COST", 5
 
-with open(__file__, "rb") as _source:
-    PARSER_FINGERPRINT = fingerprint(_source.read(), openpyxl.__version__)
+PARSER_FINGERPRINT = parser_fingerprint(__file__)
 
 
 def _numbers(row: tuple) -> List[Optional[float]]:
@@ -56,40 +51,16 @@ def parse(rows: Iterable[tuple]) -> Optional[List[Optional[float]]]:
     return [*(round(c, 2) if c is not None else None for c in cost), *adm[:-1], round(adm[-1] + adjustment, 2)]
 
 
-def read_form(path: str, sheet_name: str) -> Optional[List[Optional[float]]]:
-    """parse() a workbook, cached on disk: reading them is all of this load"""
-    def compute():
-        workbook = openpyxl.load_workbook(path, read_only=True, data_only=True)
-        try:
-            return {"values": parse(workbook[sheet_name].iter_rows(max_col=FIRST_LEVEL_COLUMN + len(LEVELS), values_only=True))}
-        finally:
-            workbook.close()
-    return cached("form_cost_per_pupil", path, PARSER_FINGERPRINT, compute)["values"]
-
-
 def load(conn: Connection, years: Optional[Iterable[int]] = None) -> dict:
     """Load the given years (default: every configured year) of the forms already in doe_form."""
-    settings = load_config(finance.CONFIG)
     years = configured_years(load_config(CONFIG), years)
-    forms = conn.execute(text("""
-        SELECT f.id, f.year, d.name FROM doe_form f JOIN district d ON d.id = f.district_id_fk
-        WHERE f.year = ANY(:years) ORDER BY f.year, d.id
-    """), {"years": years}).all()
-    rows, skipped = [], Counter()
-    for form_id, year, district in forms:
-        path = finance.district_file(settings, district, year)
-        values = read_form(path, settings["file_settings"]["sheet_name"]) if os.path.exists(path) else None
-        if values is None:
-            skipped[f"{district} {year}"] += 1
-        else:
-            rows.append((form_id, *values))
+    forms = list(read_forms(conn, years, TABLE, PARSER_FINGERPRINT, parse, FIRST_LEVEL_COLUMN + len(LEVELS)))
+    rows = [(form_id, *values) for form_id, _, values in forms if values is not None]
     if not rows:
         raise ValueError(f"No cost per pupil in the DOE-25 forms for {years}; load the finance dataset first")
+    skipped = sorted(label for _, label, values in forms if values is None)
     if skipped:
-        logger.warning(f"DOE-25 forms without a cost per pupil: {sorted(skipped)}")
+        logger.warning(f"DOE-25 forms without a cost per pupil: {skipped}")
     counts = {TABLE: upsert_rows(conn, TABLE, COLUMNS, COLUMNS[:1], rows)}
-    counts[TABLE]["deleted"] = conn.execute(text(f"""
-        DELETE FROM {TABLE} t USING doe_form f
-        WHERE f.id = t.doe_form_id_fk AND f.year = ANY(:years) AND NOT t.doe_form_id_fk = ANY(:ids)
-    """), {"years": years, "ids": [r[0] for r in rows]}).rowcount
+    counts[TABLE]["deleted"] = finance.delete_other_rows(conn, TABLE, COLUMNS[:1], rows, [form_id for form_id, _, _ in forms])
     return counts

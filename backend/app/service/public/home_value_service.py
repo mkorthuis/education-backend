@@ -1,13 +1,10 @@
-import logging
 from typing import List, Optional
 
-from fastapi import HTTPException
 from sqlalchemy import text
 from sqlmodel import Session
 
 from app.schema.home_value_schema import StateHomeValueGet, TownHomeValueGet
-
-logger = logging.getLogger(__name__)
+from app.service.dataset_query import fail
 
 
 class HomeValueService:
@@ -16,7 +13,7 @@ class HomeValueService:
         newest month"""
         try:
             newest = "" if town_id is not None or year is not None else \
-                "AND v.month = (SELECT MAX(month) FROM town_home_value n WHERE n.town_id_fk = v.town_id_fk)"
+                "AND (v.town_id_fk, v.month) IN (SELECT town_id_fk, MAX(month) FROM town_home_value GROUP BY town_id_fk)"
             rows = session.execute(text(f"""
                 SELECT v.town_id_fk AS town_id, t.name AS town_name, v.month, v.value
                 FROM town_home_value v JOIN town t ON t.id = v.town_id_fk
@@ -27,18 +24,16 @@ class HomeValueService:
                 ORDER BY t.name, v.month
             """), {"town_id": town_id, "year": year}).mappings().all()
             return [TownHomeValueGet(**r) for r in rows]
-        except Exception as e:
-            logger.error(f"Error fetching town home values: {e}")
-            raise HTTPException(status_code=500, detail="Failed to fetch town home values")
+        except Exception:
+            raise fail("town home values")
 
     def get_state(self, session: Session) -> List[StateHomeValueGet]:
         """The state's home value for each month on file, oldest first"""
         try:
             return [StateHomeValueGet(**r) for r in session.execute(text(
                 "SELECT month, value FROM state_home_value ORDER BY month")).mappings().all()]
-        except Exception as e:
-            logger.error(f"Error fetching state home values: {e}")
-            raise HTTPException(status_code=500, detail="Failed to fetch state home values")
+        except Exception:
+            raise fail("state home values")
 
 
 home_value_service = HomeValueService()

@@ -10,7 +10,6 @@ Zillow revises past months in each new file, so a load of every year also delete
 """
 import csv
 import datetime
-import logging
 import os
 import tempfile
 import urllib.request
@@ -19,9 +18,7 @@ from typing import Dict, Iterable, List, Optional, Tuple
 from sqlalchemy import text
 from sqlalchemy.engine import Connection
 
-from app.etl.core import config_path, load_config, upsert_rows
-
-logger = logging.getLogger("app.etl")
+from app.etl.core import config_path, load_config, lookup_ids, upsert_rows
 
 CONFIG = "home_value_config.yaml"
 TOWN_TABLE, STATE_TABLE = "town_home_value", "state_home_value"
@@ -92,8 +89,7 @@ def load(conn: Connection, years: Optional[Iterable[int]] = None) -> dict:
     """Load every month in the file, or the months of the years given."""
     config = load_config(CONFIG)
     years = sorted(set(years)) if years else None
-    towns = {name: id_ for id_, name in conn.execute(text("SELECT id, name FROM town")).all()}
-    rows = [r for r in read(config, towns) if years is None or r[1].year in years]
+    rows = [r for r in read(config, lookup_ids(conn, "town")) if years is None or r[1].year in years]
     state = [(s["month"], s["value"], s["source_url"]) for s in config["state_values"] if years is None or s["month"].year in years]
     if not rows:
         raise ValueError(f"No home values for {years}")

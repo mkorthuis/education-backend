@@ -5,17 +5,13 @@ town_village_tax_rate: each district's rate per $1,000 of assessed value in a to
 town_property_tax. Only property inside the district pays it. Rates of zero are kept, as DRA lists them.
 """
 import csv
-import logging
 from collections import Counter
 from datetime import date
 from typing import Dict, Iterable, List, Optional, Tuple
 
-from sqlalchemy import text
 from sqlalchemy.engine import Connection
 
-from app.etl.core import config_path, configured_years, load_config, replace_rows
-
-logger = logging.getLogger("app.etl")
+from app.etl.core import config_path, configured_years, load_config, lookup_ids, replace_rows
 
 CONFIG = "village_tax_config.yaml"
 TABLE = "town_village_tax_rate"
@@ -41,6 +37,5 @@ def load(conn: Connection, years: Optional[Iterable[int]] = None) -> dict:
     """Load the given tax years (default: every configured one), in place of what's there for them."""
     config = load_config(CONFIG)
     years = configured_years(config, years)
-    towns = {name: id_ for id_, name in conn.execute(text("SELECT id, name FROM town")).all()}
-    rows = read(config, towns, years)
+    rows = read(config, lookup_ids(conn, "town"), years)
     return {TABLE: replace_rows(conn, TABLE, COLUMNS, rows, "tax_year = ANY(:years)", {"years": years})}

@@ -15,7 +15,7 @@ from sqlmodel import Session
 
 from app.core.db import engine
 from app.etl import home_value
-from app.etl.core import load_config
+from app.etl.core import load_config, lookup_ids
 from app.service.public.home_value_service import home_value_service
 
 CONFIG = load_config(home_value.CONFIG)
@@ -26,7 +26,7 @@ APRIL_2025, NEWEST = datetime.date(2025, 4, 30), datetime.date(2026, 11, 30)
 class HomeValueFileTests(unittest.TestCase):
     def setUp(self):
         with engine.connect() as conn:
-            self.towns = {name: i for i, name in conn.execute(text("SELECT id, name FROM town"))}
+            self.towns = lookup_ids(conn, "town")
 
     def test_new_hampshires_cities_are_kept_in_whole_dollars(self):
         with tempfile.TemporaryDirectory() as folder:

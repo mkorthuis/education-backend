@@ -9,5 +9,7 @@
 # - text; source, the document or its link, which the API gives too; evidence, the working behind it, which stays in the file
 #   (some counts are of very few students); and the date it was checked
 #
-# Notes the page can write from the numbers alone (staff benefits on their own line, a lot put into savings) aren't here.
+# Two notes the page writes itself aren't here: a lot put into savings, from the report's numbers, and staff benefits on
+# their own line, for the districts listed in the frontend's src/features/district/utils/benefitsApart.ts. Check that list
+# too when a new year's reports are loaded.
 file: "../assets/spending-notes/spending-notes.csv"

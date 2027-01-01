@@ -6,18 +6,13 @@ The amounts are also in the form's expenditure lines, under the program's instru
 tuition. The forms are the ones app/etl/finance.py loads, which come first.
 """
 import logging
-import os
 import re
-from collections import Counter
 from typing import Iterable, List, Optional, Tuple
 
-import openpyxl
-from sqlalchemy import text
 from sqlalchemy.engine import Connection
 
-from app.etl import finance
-from app.etl.cache import cached, fingerprint
 from app.etl.core import configured_years, load_config, replace_rows
+from app.etl.doe25 import parser_fingerprint, read_forms
 
 logger = logging.getLogger("app.etl")
 
@@ -33,8 +28,7 @@ PAID_TO = {"LEAs within NH": "nh_district", "LEAs outside NH": "out_of_state_dis
 LEVELS = slice(5, 8)
 TOTAL = 8
 
-with open(__file__, "rb") as _source:
-    PARSER_FINGERPRINT = fingerprint(_source.read(), openpyxl.__version__)
+PARSER_FINGERPRINT = parser_fingerprint(__file__)
 
 
 def _number(row: tuple, column: int) -> float:
@@ -59,38 +53,15 @@ def parse(rows: Iterable[tuple]) -> List[Tuple[str, str, float]]:
     return found
 
 
-def read_form(path: str, sheet_name: str) -> List[Tuple[str, str, float]]:
-    """parse() a workbook, cached on disk: reading them is all of this load"""
-    def compute():
-        workbook = openpyxl.load_workbook(path, read_only=True, data_only=True)
-        try:
-            return {"values": parse(workbook[sheet_name].iter_rows(max_col=TOTAL + 1, values_only=True))}
-        finally:
-            workbook.close()
-    return [tuple(value) for value in cached("form_tuition", path, PARSER_FINGERPRINT, compute)["values"]]
-
-
 def load(conn: Connection, years: Optional[Iterable[int]] = None) -> dict:
     """Load the given years (default: every configured year) of the forms already in doe_form, in place of what's there."""
-    settings = load_config(finance.CONFIG)
     years = configured_years(load_config(CONFIG), years)
-    forms = conn.execute(text("""
-        SELECT f.id, f.year, d.name FROM doe_form f JOIN district d ON d.id = f.district_id_fk
-        WHERE f.year = ANY(:years) ORDER BY f.year, d.id
-    """), {"years": years}).all()
-    rows, missing = [], Counter()
-    for form_id, year, district in forms:
-        path = finance.district_file(settings, district, year)
-        if not os.path.exists(path):
-            missing[f"{district} {year}"] += 1
-            continue
-        try:
-            rows += [(form_id, *line) for line in read_form(path, settings["file_settings"]["sheet_name"])]
-        except ValueError as e:
-            raise ValueError(f"{district} {year}: {e}") from e
+    forms = list(read_forms(conn, years, TABLE, PARSER_FINGERPRINT, parse, TOTAL + 1))
+    rows = [(form_id, *line) for form_id, _, lines in forms for line in lines or []]
     if not rows:
         raise ValueError(f"No tuition in the DOE-25 forms for {years}; load the finance dataset first")
+    missing = sorted(label for _, label, lines in forms if lines is None)
     if missing:
-        logger.warning(f"DOE-25 forms loaded without a file here: {sorted(missing)}")
+        logger.warning(f"DOE-25 forms loaded without a file here: {missing}")
     return {TABLE: replace_rows(conn, TABLE, COLUMNS, rows,
                                 "doe_form_id_fk IN (SELECT id FROM doe_form WHERE year = ANY(:years))", {"years": years})}
