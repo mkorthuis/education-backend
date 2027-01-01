@@ -1,6 +1,0 @@
-# Tuition districts pay for students at other schools, from their DOE-25 forms (app/etl/form_tuition.py): the lines
-# "Regular Program Tuition to LEAs within NH" and the like, on the DOE25 sheet's page 22, a breakdown of what's already
-# counted in the general fund's teaching and special education. The property tax page compares a year with ten before, so
-# the range starts there. Move year_end on when a new year's forms are loaded.
-year_start: 2016
-year_end: 2026

@@ -1,0 +1,9 @@
+# Tuition districts pay for students at other schools, from their DOE-25 forms (app/etl/expenditure_tuition.py): the
+# lines "Regular Program Tuition to LEAs within NH" and the like, on the DOE25 sheet's page 22, a breakdown of what's
+# already in its expenditure lines. The page covers all funds. Most of a district's regular and vocational tuition is in its
+# general fund's purchased services for those programs, but some record part of it under special education: in FY2026,
+# $1.4 million in eight districts (Eaton's to the dollar). The property tax page takes out of teaching only what's there.
+#
+# That page compares a year with ten before, so the range starts there. Move year_end on when a new year's forms are loaded.
+year_start: 2016
+year_end: 2026

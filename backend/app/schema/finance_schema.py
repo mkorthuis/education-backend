@@ -148,6 +148,37 @@ class DOEFormGet(BaseModel):
         from_attributes = True
         populate_by_name = True
 
+class DOEFormCostPerPupilGet(BaseModel):
+    """Cost per pupil as the district's own DOE-25 works it out, before the state publishes the year's"""
+    elementary: Optional[float] = None
+    middle: Optional[float] = None
+    high: Optional[float] = None
+    total: float
+    adm_total: float  # the average daily membership it's divided by: every student in its schools, other towns' too
+
+
+class ExpenditureTuitionGet(BaseModel):
+    """What a district paid one kind of school for its students in one program: part of the program's expenditure lines"""
+    program: str  # regular, special or vocational
+    paid_to: str  # nh_district, out_of_state_district, academy or private_or_other
+    amount: float
+
+
+class RevenueSourcesGet(BaseModel):
+    """Where a year's school money came from, all funds, in dollars. Borrowing and transfers aren't revenue."""
+    property_tax: float  # local school taxes and SWEPT
+    swept: float  # of property_tax, the statewide education property tax, which the town keeps
+    state_federal: float  # not counting SWEPT
+    building_aid: float  # of state_federal, the state's aid toward school building loans
+    other: float  # tuition from other districts, fees, interest, gifts
+    tuition: float  # of other, all tuition
+    tuition_from_districts: float  # of tuition, from other districts (New Hampshire's or not) for students they send
+    meal_sales: float  # of other, what students and staff pay for school meals
+    interest: float  # of other
+    gifts: float  # of other, contributions and donations
+    total: float
+
+
 # Financial Report Schema (combines DOE Form with all related data)
 class FinancialReportGet(BaseModel):
     doe_form: DOEFormGet
@@ -155,6 +186,9 @@ class FinancialReportGet(BaseModel):
     revenues: List[RevenueGet] = []
     expenditures: List[ExpenditureGet] = []
     adm: Optional[DOEFormADMGet] = None
+    revenue_sources: Optional[RevenueSourcesGet] = None  # the revenues by who paid them
+    tuition_paid: Optional[List[ExpenditureTuitionGet]] = None  # of the expenditures: empty if none, null before FY2016
+    cost_per_pupil: Optional[DOEFormCostPerPupilGet] = None  # only for years the state hasn't published (see /per-pupil/district)
 
     class Config:
         from_attributes = True
@@ -388,32 +422,6 @@ class PrivateSchoolTuitionGet(BaseModel):
     rates: List[PrivateSchoolTuitionRateGet]
 
 
-class FormCostPerPupilGet(BaseModel):
-    """Cost per pupil as the district's own DOE-25 works it out, before the state publishes the year's"""
-    district_id: int
-    year: int
-    elementary: Optional[float] = None
-    middle: Optional[float] = None
-    high: Optional[float] = None
-    total: float
-    adm_total: float  # the average daily membership it's divided by: every student in its schools, other towns' too
-
-
-class StateTuitionPaidGet(BaseModel):
-    """What all the districts paid other districts and schools for their students, all of it also in expenditure lines"""
-    year: int
-    regular: float  # by program
-    special: float
-    vocational: float
-    out_of_state: float  # of the total, to districts in other states
-    total: float
-
-
-class TuitionPaidGet(StateTuitionPaidGet):
-    """One district's"""
-    district_id: int
-
-
 class SpendingNoteGet(BaseModel):
     """What a district's DOE-25 can't say about its spending"""
     district_id: int
@@ -425,38 +433,17 @@ class SpendingNoteGet(BaseModel):
     date_checked: date
 
 
-class StateFormCostPerPupilGet(BaseModel):
+class StateCostPerPupilFormsGet(DOEFormCostPerPupilGet):
     """The cost per pupil of all the school districts whose forms are in, weighted by their membership"""
-    year: int
-    elementary: Optional[float] = None
-    middle: Optional[float] = None
-    high: Optional[float] = None
-    total: float
     districts: int
     districts_missing: List[str]  # with a figure from the state the year before, and no form's this year
 
 
-class RevenueSourcesGet(BaseModel):
-    """Where a year's school money came from, all funds, in dollars. Borrowing and transfers aren't revenue."""
+class StateFinancialReportGet(BaseModel):
+    """What all the school districts' DOE-25s for a year say together, of those that are in. Charter schools aren't counted."""
     year: int
-    property_tax: float  # local school taxes and SWEPT
-    swept: float  # of property_tax, the statewide education property tax, which the town keeps
-    state_federal: float  # not counting SWEPT
-    building_aid: float  # of state_federal, the state's aid toward school building loans
-    other: float  # tuition from other districts, fees, interest, gifts
-    tuition: float  # of other, all tuition
-    tuition_from_districts: float  # of tuition, from other districts (New Hampshire's or not) for students they send
-    meal_sales: float  # of other, what students and staff pay for school meals
-    interest: float  # of other
-    gifts: float  # of other, contributions and donations
-    total: float
-
-
-class DistrictRevenueSourcesGet(RevenueSourcesGet):
-    district_id: int
-
-
-class StateRevenueSourcesGet(RevenueSourcesGet):
-    """All school districts' together, charter schools' not among them"""
     districts: int
     districts_missing: List[str]  # with a report the year before and none this year
+    revenue_sources: RevenueSourcesGet
+    tuition_paid: Optional[List[ExpenditureTuitionGet]] = None  # null before FY2016
+    cost_per_pupil: Optional[StateCostPerPupilFormsGet] = None  # only for years the state hasn't published (see /per-pupil/state)

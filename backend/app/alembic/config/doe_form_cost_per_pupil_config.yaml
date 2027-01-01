@@ -1,4 +1,4 @@
-# Cost per pupil from the districts' own DOE-25 forms (app/etl/form_cost_per_pupil.py), for the years the state
+# Cost per pupil from the districts' own DOE-25 forms (app/etl/doe_form_cost_per_pupil.py), for the years the state
 # hasn't published yet. The state's "Cost Per Pupil by District" (generate_cost_per_pupil_config.yaml) comes months
 # after the forms, and is this figure without its cents: read from every form of FY2015 and FY2022 to FY2025, it
 # matched the state's for 791 of 792 districts (Claremont's FY2025 differed by $17).

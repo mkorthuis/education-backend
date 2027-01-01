@@ -17,6 +17,7 @@ from app.model.finance import (
 )
 from app.model.location import Grade
 from app.service.dataset_query import where_school_year
+from app.service.public.school_funding_service import school_funding_service
 from app.schema.finance_schema import (
     DOEFormGet, BalanceSheetGet, RevenueGet, ExpenditureGet,
     FinancialReportGet, AllEntryTypesGet,
@@ -118,6 +119,8 @@ class FinanceService:
             Expenditure.doe_form_id_fk, Expenditure.expenditure_entry_type_id_fk, Expenditure.expenditure_fund_type_id_fk))
         adm_by_form = self._rows_by_form(session, DOEFormADM, form_ids, (DOEFormADM.doe_form_id_fk, DOEFormADM.id))
 
+        details = school_funding_service.report_details(session, form_ids)
+
         results = []
         for doe_form in doe_forms:
             balance_sheets = balance_sheets_by_form.get(doe_form.id, [])
@@ -137,7 +140,8 @@ class FinanceService:
                 doe_form=doe_form_dto,
                 balance_sheets=enhanced_balance_sheets,
                 revenues=enhanced_revenues,
-                expenditures=enhanced_expenditures
+                expenditures=enhanced_expenditures,
+                **details[doe_form.id]
             )
             
             # Add ADM data to the financial report if available

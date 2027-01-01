@@ -34,10 +34,10 @@ def upgrade():
             date_checked DATE NOT NULL,
             date_created TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
             date_updated TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
-            CONSTRAINT fk_district_spending_note_district FOREIGN KEY (district_id_fk) REFERENCES district(id)
+            CONSTRAINT fk_district_spending_note_district FOREIGN KEY (district_id_fk) REFERENCES district(id),
+            CONSTRAINT unique_district_spending_note UNIQUE (district_id_fk, year, kind, text)
         )
     """)
-    op.execute("CREATE INDEX idx_district_spending_note_district ON district_spending_note (district_id_fk, year)")
     op.execute("""
         CREATE TRIGGER trigger_update_district_spending_note_timestamp BEFORE UPDATE ON district_spending_note
         FOR EACH ROW EXECUTE FUNCTION update_date_updated_column()

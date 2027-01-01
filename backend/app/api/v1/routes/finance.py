@@ -7,8 +7,7 @@ from app.schema.finance_schema import (
     StateCostPerPupilGet, DistrictCostPerPupilGet,
     ExpenditureStateRollupGet, RevenueStateTotalGet, ExpenditureStateTotalGet,
     DOEFormADMStateGet, PrivateSchool990Get, PrivateSchoolTuitionGet,
-    FormCostPerPupilGet, StateFormCostPerPupilGet, DistrictRevenueSourcesGet, StateRevenueSourcesGet,
-    SpendingNoteGet, StateTuitionPaidGet, TuitionPaidGet
+    SpendingNoteGet, StateFinancialReportGet
 )
 from app.service.public.finance_service import finance_service
 from app.service.public.school_funding_service import school_funding_service
@@ -19,7 +18,7 @@ router = APIRouter()
 @router.get("/report", 
     response_model=List[FinancialReportGet],
     summary="Get financial report",
-    description="Retrieves a comprehensive financial report for a specific district and year, including DOE form data and all related financial data.",
+    description="Retrieves a comprehensive financial report for a specific district and year, including DOE form data and all related financial data: its lines, its revenue by source, the tuition it paid other districts and schools, and, for years the state hasn't published, its cost per pupil.",
     response_description="Financial report with DOE form and related financial data")
 @cache_response("finance_report")
 def get_financial_report(
@@ -35,6 +34,9 @@ def get_financial_report(
     - Balance sheets
     - Revenues
     - Expenditures
+    - Revenue by source: property tax with SWEPT, state and federal, tuition and other
+    - Tuition paid to other districts and schools, by program and kind of school (FY2016 on), which is part of the expenditures
+    - Cost per pupil as the form works it out, for years the state hasn't published yet
     
     All related data is included with appropriate details.
     """
@@ -43,6 +45,17 @@ def get_financial_report(
         district_id=district_id,
         year=year
     )
+
+@router.get("/report/state",
+    response_model=List[StateFinancialReportGet],
+    summary="Get all districts' financial reports together",
+    description="What all school districts' DOE-25 forms for each fiscal year say together: revenue by source, tuition paid to other districts and schools (FY2016 on) and, for years the state hasn't published, cost per pupil weighted by average daily membership. A year counts the forms that are in, and lists the districts whose aren't. Charter schools aren't counted. The totals of each line are in /state-revenue and /state-expenditure, once every district's form is in.")
+@cache_response("finance_report_state")
+def get_state_financial_reports(
+    session: SessionDep,
+    year: Optional[int] = Query(None, description="Only this fiscal year (2026 is 2025-26)")
+):
+    return school_funding_service.get_state_reports(session=session, year=year)
 
 @router.get("/entry-types",
     response_model=AllEntryTypesGet,
@@ -125,29 +138,6 @@ def get_district_per_pupil_costs(
         year=year
     )
 
-@router.get("/per-pupil/form/state",
-    response_model=List[StateFormCostPerPupilGet],
-    summary="Get state level per pupil costs from districts' forms",
-    description="Every school district's cost per pupil together, weighted by average daily membership, from the DOE-25 forms that are in for years the state hasn't published yet. Lists the districts whose forms aren't.")
-@cache_response("finance_per_pupil_form_state")
-def get_state_form_costs(
-    session: SessionDep,
-    year: Optional[int] = Query(None, description="Optional year to filter by")
-):
-    return school_funding_service.get_state_form_costs(session=session, year=year)
-
-@router.get("/per-pupil/form/district",
-    response_model=List[FormCostPerPupilGet],
-    summary="Get district level per pupil costs from districts' forms",
-    description="The cost per pupil a district's own DOE-25 form works out, for years the state hasn't published yet, with the average daily membership it's divided by. Use /per-pupil/district for the state's figures.")
-@cache_response("finance_per_pupil_form_district")
-def get_district_form_costs(
-    session: SessionDep,
-    district_id: Optional[int] = Query(None, description="Optional district ID to filter by"),
-    year: Optional[int] = Query(None, description="Optional year to filter by")
-):
-    return school_funding_service.get_district_form_costs(session=session, district_id=district_id, year=year)
-
 @router.get("/spending-notes",
     response_model=List[SpendingNoteGet],
     summary="Get notes about districts' spending",
@@ -159,52 +149,6 @@ def get_spending_notes(
     year: Optional[int] = Query(None, description="Optional year to filter by")
 ):
     return school_funding_service.get_spending_notes(session=session, district_id=district_id, year=year)
-
-@router.get("/tuition-paid/state",
-    response_model=List[StateTuitionPaidGet],
-    summary="Get the tuition all districts pay for students at other schools",
-    description="What districts' DOE-25 forms say they paid other districts and schools for their students, by program, from FY2016 on. It's all in their expenditure lines too, under the program's instruction.")
-@cache_response("finance_tuition_paid_state")
-def get_state_tuition_paid(
-    session: SessionDep,
-    year: Optional[int] = Query(None, description="Optional year to filter by")
-):
-    return school_funding_service.get_state_tuition_paid(session=session, year=year)
-
-@router.get("/tuition-paid/district",
-    response_model=List[TuitionPaidGet],
-    summary="Get the tuition a district pays for students at other schools",
-    description="What a district's DOE-25 forms say it paid other districts and schools for its students, by program, from FY2016 on. It's all in the district's expenditure lines too, under the program's instruction.")
-@cache_response("finance_tuition_paid_district")
-def get_district_tuition_paid(
-    session: SessionDep,
-    district_id: int = Query(description="The district's ID"),
-    year: Optional[int] = Query(None, description="Optional year to filter by")
-):
-    return school_funding_service.get_district_tuition_paid(session=session, district_id=district_id, year=year)
-
-@router.get("/revenue-sources/state",
-    response_model=List[StateRevenueSourcesGet],
-    summary="Get where school districts' money comes from, statewide",
-    description="All school districts' revenue by source (property tax with SWEPT, state and federal, tuition and other) from the DOE-25 forms that are in for each year. Lists the districts whose forms aren't. Charter schools aren't counted.")
-@cache_response("finance_revenue_sources_state")
-def get_state_revenue_sources(
-    session: SessionDep,
-    year: Optional[int] = Query(None, description="Optional year to filter by")
-):
-    return school_funding_service.get_state_revenue_sources(session=session, year=year)
-
-@router.get("/revenue-sources/district",
-    response_model=List[DistrictRevenueSourcesGet],
-    summary="Get where a district's money comes from",
-    description="A district's revenue by source each year (property tax with SWEPT, state and federal, tuition and other), from its DOE-25 forms. Borrowing and transfers between funds aren't counted.")
-@cache_response("finance_revenue_sources_district")
-def get_district_revenue_sources(
-    session: SessionDep,
-    district_id: int = Query(..., description="District ID"),
-    year: Optional[int] = Query(None, description="Optional year to filter by")
-):
-    return school_funding_service.get_district_revenue_sources(session=session, district_id=district_id, year=year)
 
 @router.get("/state-expenditure-rollup", 
     response_model=List[ExpenditureStateRollupGet],

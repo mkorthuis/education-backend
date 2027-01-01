@@ -1,10 +1,11 @@
 """
-Cost per pupil from the end of each district's DOE-25 form (see form_cost_per_pupil_config.yaml).
+Cost per pupil from the end of each district's DOE-25 form (see doe_form_cost_per_pupil_config.yaml).
 
 The form's last block works it out: current expenditures, less food service revenue, transportation and tuition,
 equipment and summer school ("supplmt"), over average daily membership, then any adjustment the state makes to the
 cost or the membership. This reads its last line, "Adjusted Cost per Pupil", for elementary, middle, high and all
-grades, and the membership it's divided by. The forms are the ones app/etl/finance.py loads, which come first.
+grades, and the total membership it's divided by; each level's is in doe_form_adm. The forms are the ones
+app/etl/finance.py loads, which come first.
 """
 import logging
 from typing import Iterable, List, Optional
@@ -17,10 +18,10 @@ from app.etl.doe25 import parser_fingerprint, read_forms
 
 logger = logging.getLogger("app.etl")
 
-CONFIG = "form_cost_per_pupil_config.yaml"
-TABLE = "form_cost_per_pupil"
+CONFIG = "doe_form_cost_per_pupil_config.yaml"
+TABLE = "doe_form_cost_per_pupil"
 LEVELS = ("elementary", "middle", "high", "total")
-COLUMNS = ("doe_form_id_fk", *LEVELS, *(f"adm_{level}" for level in LEVELS))
+COLUMNS = ("doe_form_id_fk", *LEVELS, "adm_total")
 # The block's heading, and its columns F to I: elementary, middle or junior high, high, total
 HEADING, FIRST_LEVEL_COLUMN = "PER PUPIL COST", 5
 
@@ -35,7 +36,7 @@ def _numbers(row: tuple) -> List[Optional[float]]:
 
 
 def parse(rows: Iterable[tuple]) -> Optional[List[Optional[float]]]:
-    """The four costs per pupil and the four memberships, from the form's rows; None without a total of each"""
+    """The four costs per pupil and the total membership, from the form's rows; None without a total of each"""
     found, started = {}, False
     for row in rows:
         title = " ".join(str(row[0]).split()).lower() if row and row[0] is not None else ""
@@ -46,9 +47,9 @@ def parse(rows: Iterable[tuple]) -> Optional[List[Optional[float]]]:
     cost, adm = found.get("adjusted cost per pupil"), found.get("ave daily membership")
     if not cost or not adm or cost[-1] is None or adm[-1] is None:
         return None
-    # The state's adjustment to membership is to the total alone
+    # The state's adjustment to membership is to the total alone, so it isn't always doe_form_adm's total
     adjustment = (found.get("adjustment to adm") or [None])[-1] or 0
-    return [*(round(c, 2) if c is not None else None for c in cost), *adm[:-1], round(adm[-1] + adjustment, 2)]
+    return [*(round(c, 2) if c is not None else None for c in cost), round(adm[-1] + adjustment, 2)]
 
 
 def load(conn: Connection, years: Optional[Iterable[int]] = None) -> dict:

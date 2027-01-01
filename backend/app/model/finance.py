@@ -238,24 +238,21 @@ class DistrictCostPerPupil(BaseMixin, table=True):
     district: "District" = Relationship(back_populates="cost_per_pupil")
 
 
-class FormCostPerPupil(BaseMixin, table=True):
-    """Cost per pupil and average daily membership from the end of a district's DOE-25, for years the state hasn't published"""
-    __tablename__ = "form_cost_per_pupil"
+class DOEFormCostPerPupil(BaseMixin, table=True):
+    """Cost per pupil from the end of a district's DOE-25, for years the state hasn't published, and the total membership it's divided by"""
+    __tablename__ = "doe_form_cost_per_pupil"
 
     doe_form_id_fk: int = Field(foreign_key="doe_form.id")
     elementary: Optional[float] = None
     middle: Optional[float] = None
     high: Optional[float] = None
     total: float
-    adm_elementary: Optional[float] = None
-    adm_middle: Optional[float] = None
-    adm_high: Optional[float] = None
-    adm_total: float
+    adm_total: float  # each level's is in doe_form_adm
 
 
-class FormTuitionPaid(BaseMixin, table=True):
+class ExpenditureTuition(BaseMixin, table=True):
     """What a district pays other districts and schools for its students, from its DOE-25: part of its expenditure lines"""
-    __tablename__ = "form_tuition_paid"
+    __tablename__ = "expenditure_tuition"
 
     doe_form_id_fk: int = Field(foreign_key="doe_form.id")
     program: str = Field(max_length=20)  # regular, special or vocational

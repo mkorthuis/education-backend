@@ -1,7 +1,7 @@
 """
-Tuition each district pays to other districts and schools, from its DOE-25 form (see form_tuition_config.yaml).
+Tuition each district pays to other districts and schools, from its DOE-25 form (see expenditure_tuition_config.yaml).
 
-form_tuition_paid: a row for each program (regular, special, vocational) and kind of school paid, where there is any.
+expenditure_tuition: a row for each program (regular, special, vocational) and kind of school paid, where there is any.
 The amounts are also in the form's expenditure lines, under the program's instruction: this says how much of those is
 tuition. The forms are the ones app/etl/finance.py loads, which come first.
 """
@@ -16,8 +16,8 @@ from app.etl.doe25 import parser_fingerprint, read_forms
 
 logger = logging.getLogger("app.etl")
 
-CONFIG = "form_tuition_config.yaml"
-TABLE = "form_tuition_paid"
+CONFIG = "expenditure_tuition_config.yaml"
+TABLE = "expenditure_tuition"
 COLUMNS = ("doe_form_id_fk", "program", "paid_to", "amount")
 LINE = re.compile(r"^(Regular|Special|Vocational) Program Tuition to (.+?) ?\*?$")
 # The form's names for who is paid, however it writes "and". An LEA is a school district; the academies are private schools
