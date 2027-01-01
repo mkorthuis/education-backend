@@ -14,28 +14,33 @@ from app.etl.core import load_config
 
 CONFIG = load_config(property_tax.CONFIG)
 YEARS = range(2011, 2026)
-HAMPTON, AMHERST, CONCORD, PENACOOK, LOUDON = 225, 17, 111, 429, 321
+HAMPTON, AMHERST, CONCORD, PENACOOK, LOUDON, LINCOLN = 225, 17, 111, 429, 321, 303
 SOUHEGAN, WINNACUNNET = 493, 581
-DRA_TOWNS = {2014: 236, **{year: 237 for year in range(2015, 2026)}}
+DRA_TOWNS = {2014: 236, **{year: 237 for year in range(2015, 2026)}, 2026: 231}
 
 
 class PropertyTaxParseTests(unittest.TestCase):
     def setUp(self):
-        self.dra, self.doe = property_tax.read(CONFIG, YEARS)
+        self.dra, self.doe = property_tax.read(CONFIG, [*YEARS, 2026])
 
     def test_both_files_read_and_check_out(self):
-        self.assertEqual((len(self.dra), len(self.doe)), (2843, 3555))
+        self.assertEqual((len(self.dra), len(self.doe)), (3074, 3555))
         self.assertEqual(sum(len(r["coop_shares"]) for r in self.doe), 420)
         notes = property_tax.check(CONFIG, self.dra, self.doe)
         self.assertIn("0.00", notes[(LOUDON, 2020)])
 
     def test_only_the_configured_years_are_read(self):
-        # The CSV's 2026 rows are the towns set by October 30, 2026; they wait for DRA's final file
-        dra, doe = property_tax.read(CONFIG, [2026])
+        dra, doe = property_tax.read(CONFIG, [2027])
         self.assertEqual((dra, doe), ([], []))
-        self.assertEqual({r["tax_year"] for r in self.dra}, set(range(2014, 2026)))
+        self.assertEqual({r["tax_year"] for r in self.dra}, set(range(2014, 2027)))
         with engine.connect() as conn, self.assertRaisesRegex(ValueError, "aren't in"):
-            property_tax.load(conn, [2026])
+            property_tax.load(conn, [2027])
+
+    def test_a_year_that_isnt_final_is_listed(self):
+        self.assertEqual({r["tax_year"] for r in self.dra if r["status"] != "final"}, {2026})
+        config = {**CONFIG, "dra_partial_years": {}}
+        with self.assertRaisesRegex(ValueError, "231 figures don't check.*dra_partial_years"):
+            property_tax.check(config, self.dra, self.doe)
 
     def test_hamptons_cooperative_share(self):
         hampton = next(r for r in self.doe if r["town_id"] == HAMPTON and r["tax_year"] == 2025)
@@ -90,7 +95,7 @@ class PropertyTaxLoadTests(unittest.TestCase):
         self.assertEqual(dict(self.query("SELECT tax_year, count(*) FROM town_property_tax GROUP BY 1")), DRA_TOWNS)
         self.assertEqual(dict(self.query("SELECT tax_year, count(*) FROM town_school_tax GROUP BY 1")), {y: 237 for y in YEARS})
         self.assertEqual(self.query("SELECT count(*) FROM town_school_tax_coop_share")[0][0], 420)
-        self.assertEqual(self.query("SELECT count(*) FROM town_property_tax_summary")[0][0], 237 * len(YEARS))
+        self.assertEqual(self.query("SELECT count(*) FROM town_property_tax_summary")[0][0], 237 * len(YEARS) + DRA_TOWNS[2026])
 
     def test_each_row_has_its_district_and_cooperative(self):
         # A member town's cooperative, from the report's name; a single-town district's row has none
@@ -149,7 +154,8 @@ class PropertyTaxApiTests(unittest.TestCase):
 
     def test_years_with_their_towns(self):
         years = self.get("years")
-        self.assertEqual([y["tax_year"] for y in years], list(YEARS))
+        self.assertEqual([y["tax_year"] for y in years], [*YEARS, 2026])
+        self.assertEqual((years[-1]["dra_towns"], years[-1]["doe_towns"]), (231, 0))
         self.assertEqual((years[0]["school_year"], years[0]["dra_towns"], years[0]["doe_towns"]), ("2011-12", 0, 237))
         self.assertEqual(self.get("years", year=2025), [{"tax_year": 2025, "school_year": "2025-26", "dra_towns": 237, "doe_towns": 237}])
         self.assertEqual(self.get("years", year=2014)[0]["dra_towns"], 236)
@@ -163,9 +169,12 @@ class PropertyTaxApiTests(unittest.TestCase):
         self.assertEqual([(s["district_id"], s["local_education_tax"]) for s in hampton["doe"]["cooperative_shares"]],
                          [(WINNACUNNET, 12796162.270408)])
         years = self.get("town", town_id=HAMPTON)
-        self.assertEqual([y["tax_year"] for y in years], list(YEARS))
+        self.assertEqual([y["tax_year"] for y in years], [*YEARS, 2026])
         self.assertIsNone(years[0]["dra"])  # DRA's figures begin in 2014
-        self.assertEqual(self.get("town", town_id=HAMPTON, year=2026), [])
+        self.assertIsNone(years[-1]["doe"])  # and come before the DOE's
+        self.assertEqual(self.get("town", town_id=HAMPTON, year=2027), [])
+        # Its rate wasn't set by late December
+        self.assertEqual(self.get("town", town_id=LINCOLN, year=2026), [])
 
     def test_a_member_towns_cooperative(self):
         [acworth] = self.get("town", town_id=3, year=2025)

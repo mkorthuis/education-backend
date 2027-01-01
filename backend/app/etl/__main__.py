@@ -30,7 +30,10 @@ from app.etl import (
     enrollment,
     enrollment_type,
     finance,
+    form_cost_per_pupil,
+    form_tuition,
     graduation_cohort,
+    home_value,
     location,
     measurement,
     measurement_state_target,
@@ -48,6 +51,7 @@ from app.etl import (
     reference,
     safety,
     special_education_aid,
+    spending_notes,
     staff,
     state_class_size,
     state_expenditure,
@@ -56,6 +60,7 @@ from app.etl import (
     teacher_salary,
     teacher_salary_band,
     town_enrollment,
+    village_tax,
 )
 
 DATASETS = {
@@ -73,7 +78,10 @@ DATASETS = {
     "enrollment-type": enrollment_type,
     "enrollment": enrollment,
     "finance": finance,
+    "form-cost-per-pupil": form_cost_per_pupil,
+    "form-tuition": form_tuition,
     "graduation-cohort": graduation_cohort,
+    "home-value": home_value,
     "location": location,
     "measurement": measurement,
     "measurement-state-target": measurement_state_target,
@@ -91,6 +99,7 @@ DATASETS = {
     "reference": reference,
     "safety": safety,
     "special-education-aid": special_education_aid,
+    "spending-notes": spending_notes,
     "staff": staff,
     "state-class-size": state_class_size,
     "state-expenditure": state_expenditure,
@@ -99,6 +108,7 @@ DATASETS = {
     "teacher-salary": teacher_salary,
     "teacher-salary-band": teacher_salary_band,
     "town-enrollment": town_enrollment,
+    "village-tax": village_tax,
 }
 
 

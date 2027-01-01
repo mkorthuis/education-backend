@@ -1,0 +1,31 @@
+# Home values by town, from Zillow's Home Value Index (app/etl/home_value.py).
+#
+# The index is the typical value of a home in a place each month: the middle third of its homes, houses and condos
+# together, smoothed and seasonally adjusted, in dollars. It's a market value, not an assessed one. Zillow recomputes
+# every month's figure when it publishes a new one (around the middle of the next month), so a new file replaces the
+# old one whole: `python -m app.etl fetch home-value`, then `python -m app.etl load home-value`.
+#
+# Zillow asks for "proper and clear attribution of all data to Zillow", so say it's Zillow's wherever it's shown.
+town_file: "../assets/home-value/zillow-home-value-index-towns.csv"
+source_page: https://www.zillow.com/research/data/
+source_url: https://files.zillowstatic.com/research/public_csvs/zhvi/City_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv
+
+# Zillow's name for a town, where it isn't the site's
+town_names:
+  "Hart'S Location": "Hart's Location"
+
+# Places Zillow lists that aren't towns: villages in Northumberland and Chesterfield, which are listed too
+not_towns:
+  - Groveton
+  - West Chesterfield
+
+# The state's index, read from Zillow's page for New Hampshire and the St. Louis Fed's copy of the series (NHUCSFRCONDOSMSAMID),
+# which agree to the dollar on November 2026. The property tax page needs two months: the newest, and the April that the
+# state's newest assessment ratios are measured at. Add both when the towns' file is fetched again.
+state_values:
+  - month: 2025-04-30
+    value: 482142
+    source_url: https://fred.stlouisfed.org/data/NHUCSFRCONDOSMSAMID
+  - month: 2026-11-30
+    value: 501325
+    source_url: https://www.zillow.com/home-values/39/nh/

@@ -33,6 +33,19 @@ class TownPropertyTax(BaseMixin, table=True):
     note: Optional[str] = None
 
 
+class TownVillageTaxRate(BaseMixin, table=True):
+    """A village district's tax rate in a town, per $1,000 of assessed value: only property inside the district pays it"""
+    __tablename__ = "town_village_tax_rate"
+
+    town_id_fk: int = Field(foreign_key="town.id")
+    tax_year: int
+    name: str = Field(max_length=100)
+    dra_name: str = Field(max_length=100)  # as DRA prints it: Hampton Beach Village has two rates, by property code
+    rate: float  # 0 for many districts, which charge users instead
+    apportioned: bool  # in more than one town, or part of one
+    date_rate_set: date
+
+
 class TownSchoolTax(BaseMixin, table=True):
     """The DOE valuations report's row for a town and tax year: its school tax dollars, valuations and rates"""
     __tablename__ = "town_school_tax"

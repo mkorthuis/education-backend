@@ -13,8 +13,11 @@ router = APIRouter()
 YEAR = Query(default=None, description="Only this tax year (set in the fall: 2025 pays for 2025-26); every year by default")
 ABOUT = (
     " Two state publishers, each as published: NH DRA's tax rates per $1,000 of assessed value (municipal, county, local "
-    "education, state education and total; tax years 2014-2025, with the full value rate and school tax dollars from 2018), "
-    "and NH DOE's valuations report of each town's school tax dollars, valuations and rates (tax years 2011-2025)."
+    "education, state education and total; tax years 2014-2026, with the full value rate and school tax dollars for 2018-2025; "
+    "2026 is the towns whose rates were set by late December), "
+    "and NH DOE's valuations report of each town's school tax dollars, valuations and rates (tax years 2011-2025). "
+    "village_rates are NH DRA's for the districts in a town that tax only the property inside them (tax years 2025-2026); the "
+    "total rate leaves them out."
 )
 
 

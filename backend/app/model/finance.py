@@ -238,6 +238,43 @@ class DistrictCostPerPupil(BaseMixin, table=True):
     district: "District" = Relationship(back_populates="cost_per_pupil")
 
 
+class FormCostPerPupil(BaseMixin, table=True):
+    """Cost per pupil and average daily membership from the end of a district's DOE-25, for years the state hasn't published"""
+    __tablename__ = "form_cost_per_pupil"
+
+    doe_form_id_fk: int = Field(foreign_key="doe_form.id")
+    elementary: Optional[float] = None
+    middle: Optional[float] = None
+    high: Optional[float] = None
+    total: float
+    adm_elementary: Optional[float] = None
+    adm_middle: Optional[float] = None
+    adm_high: Optional[float] = None
+    adm_total: float
+
+
+class FormTuitionPaid(BaseMixin, table=True):
+    """What a district pays other districts and schools for its students, from its DOE-25: part of its expenditure lines"""
+    __tablename__ = "form_tuition_paid"
+
+    doe_form_id_fk: int = Field(foreign_key="doe_form.id")
+    program: str = Field(max_length=20)  # regular, special or vocational
+    paid_to: str = Field(max_length=30)  # nh_district, out_of_state_district, academy or private_or_other
+    amount: float
+
+
+class DistrictSpendingNote(BaseMixin, table=True):
+    """What a district's DOE-25 can't say about its spending, written by hand with its source"""
+    __tablename__ = "district_spending_note"
+
+    district_id_fk: int = Field(foreign_key="district.id")
+    kind: str = Field(max_length=10)  # note: a sentence; tuition: where the students it pays tuition for go
+    year: int  # the fiscal year of the report it's about
+    text: str
+    source: str
+    date_checked: date
+
+
 class PrivateOrg(BaseMixin, table=True):
     """An organization that files, or needn't file, a private school's Form 990: the school itself or its operator"""
     __tablename__ = "private_org"

@@ -1,0 +1,207 @@
+tax_year,town,dra_name,rate,apportioned,date_rate_set
+2025,Albany,Conway Village Fire,0.00,yes,2025-11-26
+2025,Andover,Andover Fire Dist #1,0.44,no,2025-12-18
+2025,Andover,Andover Village,0.00,no,2025-12-18
+2025,Barrington,Swains Lake Village Water,0.00,no,2025-11-12
+2025,Bartlett,Bartlett Village Water,0.00,no,2025-12-11
+2025,Bartlett,Kearsarge Lighting,0.27,yes,2025-12-11
+2025,Bartlett,Lower Bartlett Water,1.37,no,2025-12-11
+2025,Bartlett,North Conway Water,1.25,yes,2025-12-11
+2025,Belmont,Sunray Shores Water,0.00,no,2025-11-07
+2025,Bethlehem,Bethlehem Village,0.48,no,2025-11-18
+2025,Boscawen,Penacook-Boscawen Water,0.00,no,2025-11-12
+2025,Bradford,Lake Todd Village,0.29,yes,2025-11-06
+2025,Bridgewater,Bridgewater-Hebron,0.32,yes,2025-12-09
+2025,Campton,Campton Village,0.23,no,2025-12-02
+2025,Campton,Waterville Estates,5.67,yes,2025-12-02
+2025,Center Harbor,Bay District,0.00,yes,2025-11-14
+2025,Chesterfield,Chesterfield Fire,0.94,no,2025-12-17
+2025,Chesterfield,Spofford Fire,1.47,no,2025-12-17
+2025,Colebrook,Colebrook Village Fire,0.90,no,2025-12-23
+2025,Conway,Center Conway Fire,0.86,no,2025-12-03
+2025,Conway,Conway Village Fire,0.00,yes,2025-12-03
+2025,Conway,Fire Assessment,0.98,yes,2025-12-03
+2025,Conway,Kearsarge Lighting,0.26,yes,2025-12-03
+2025,Conway,North Conway Water,1.19,yes,2025-12-03
+2025,Enfield,Eastman Village,1.78,yes,2025-11-14
+2025,Epsom,Epsom Village,0.00,no,2025-11-05
+2025,Fitzwilliam,Fitzwilliam Water,1.67,no,2026-01-22
+2025,Freedom,Freedom Village Water,0.00,no,2025-10-30
+2025,Gilford,Gunstock Acres,0.68,no,2025-10-31
+2025,Gilmanton,Sawyer Lake,1.09,no,2025-11-18
+2025,Goffstown,Goffstown Village,0.00,no,2025-10-21
+2025,Goffstown,Grasmere Village Water,0.00,no,2025-10-21
+2025,Grantham,Eastman Village,2.23,yes,2025-10-27
+2025,Greenville,Greenville Estates,0.00,no,2025-11-25
+2025,Hampton,Hampton Beach Village - EXEMPT (2000 & 3000),0.06,no,2025-10-30
+2025,Hampton,Hampton Beach Village (2000),0.56,no,2025-10-30
+2025,Hanover,Fire District #1,1.13,yes,2025-11-14
+2025,Hanover,Fire District #2,1.06,yes,2025-11-14
+2025,Hanover,Fire District #3,0.52,yes,2025-11-14
+2025,Haverhill,Haverhill Corner,0.71,no,2026-01-14
+2025,Haverhill,Mountain Lakes,2.93,no,2026-01-14
+2025,Haverhill,North Haverhill Water & Light,0.74,no,2026-01-14
+2025,Haverhill,Woodsville Fire,2.65,no,2026-01-14
+2025,Hebron,Bridgewater-Hebron,0.49,yes,2025-12-11
+2025,Hillsborough,Emerald Lake Village,2.31,no,2025-11-21
+2025,Hooksett,Central Hooksett Water,0.00,no,2025-12-02
+2025,Hooksett,Hooksett Village Water,0.00,no,2025-12-02
+2025,Hopkinton,Contoocook Village,1.34,no,2025-12-11
+2025,Hopkinton,Hopkinton Village,0.27,no,2025-12-11
+2025,Jackson,Jackson Water,2.09,no,2025-11-24
+2025,Loudon,Hardy Road Village,1.92,no,2025-11-18
+2025,Madison,Eidelweiss Village,3.27,no,2025-11-17
+2025,Meredith,Maple Ridge Road Village,0.65,no,2025-11-12
+2025,Merrimack,Fire Protection Area,0.28,yes,2025-10-24
+2025,Merrimack,Merrimack Village,0.00,no,2025-10-24
+2025,Middleton,Sunrise Lake Village,0.10,no,2025-12-11
+2025,Milton,Milton Water,0.00,no,2025-12-05
+2025,Moultonborough,Bay District,0.00,yes,2025-10-29
+2025,Nelson,Granite Lake Village,1.07,yes,2025-11-19
+2025,New Durham,Copple Crown Village,3.40,no,2025-11-26
+2025,New Hampton,New Hampton Village,0.00,no,2025-12-15
+2025,New London,New London-Springfield,1.49,yes,2025-11-17
+2025,Newbury,Lake Todd Village,0.29,yes,2025-11-06
+2025,Newfields,Newfields Sewer,0.00,no,2025-11-25
+2025,North Hampton,Little Boar's Head,0.11,no,2025-12-15
+2025,Northfield,Highlands,0.00,no,2025-12-03
+2025,Northfield,Northfield Sewer,0.00,no,2025-12-03
+2025,Northfield,Tilton Northfield Water,0.00,yes,2025-12-03
+2025,Northfield,Tilton-Northfield Fire,2.37,yes,2025-12-03
+2025,Northwood,Gulf Village District,0.75,no,2025-12-05
+2025,Northwood,Northwood Cove,0.63,no,2025-12-05
+2025,Northwood,Northwood Ridge Water,0.00,no,2025-12-05
+2025,Orford,Orford Village,0.00,no,2025-10-24
+2025,Ossipee,Center Ossipee Fire,1.54,no,2025-12-18
+2025,Ossipee,Ossipee Corner Light,1.25,no,2025-12-18
+2025,Ossipee,West Ossipee Fire,1.59,no,2025-12-18
+2025,Plainfield,Meriden Village Water,0.00,no,2025-10-21
+2025,Plymouth,Plymouth Water & Sewer,0.00,no,2025-12-09
+2025,Rollinsford,Rollinsford Water & Sewer,0.00,no,2025-11-18
+2025,Rye,Jenness Beach,0.17,no,2025-11-24
+2025,Rye,Rye Beach Village,0.37,no,2025-11-24
+2025,Rye,Rye Water District,0.55,no,2025-11-24
+2025,Seabrook,Seabrook Beach Village,0.00,no,2025-12-12
+2025,Springfield,Eastman Village,1.50,yes,2025-11-18
+2025,Springfield,New London-Springfield,1.04,yes,2025-11-18
+2025,Stewartstown,West Stewartstown Water,0.00,no,2025-11-10
+2025,Stoddard,Aten Road Village,1.69,no,2025-12-09
+2025,Stoddard,Granite Lake Village,0.83,yes,2025-12-09
+2025,Swanzey,North Swanzey Water & Fire,0.45,no,2025-11-17
+2025,Thornton,Waterville Estates,5.42,yes,2025-12-01
+2025,Tilton,Lochmere Village,0.00,no,2025-11-26
+2025,Tilton,Tilton Northfield Water,0.00,yes,2025-11-26
+2025,Tilton,Tilton-Northfield Fire,2.04,yes,2025-11-26
+2025,Tuftonboro,Lower Beech Pond,0.00,yes,2025-11-24
+2025,Wakefield,Sanbornville Precinct,0.00,no,2025-11-13
+2025,Walpole,North Walpole Village,2.41,no,2025-12-23
+2025,Walpole,Walpole Fire,0.59,no,2025-12-23
+2025,Warner,Warner Village Water,1.60,no,2025-10-30
+2025,Warren,South Main Street Water,0.00,no,2025-11-13
+2025,Washington,Ashuelot Pond Dam,2.16,no,2025-11-20
+2025,Washington,Highland Haven,0.30,no,2025-11-20
+2025,Webster,Pillsbury Lake,1.10,no,2025-11-13
+2025,Windham,Breezy Gale,1.04,no,2025-11-12
+2025,Windham,Cobbetts Pond Village,0.00,no,2025-11-12
+2025,Windham,Moeckel Pond Village,0.31,no,2025-11-12
+2025,Wolfeboro,Lower Beech Pond,0.00,yes,2025-11-25
+2026,Andover,Andover Fire Dist #1,0.43,no,2026-12-14
+2026,Andover,Andover Village,0.00,no,2026-12-14
+2026,Barrington,Swains Lake Village Water,0.00,no,2026-11-05
+2026,Bartlett,Bartlett Village Water,0.00,no,2026-12-10
+2026,Bartlett,Kearsarge Lighting,0.27,yes,2026-12-10
+2026,Bartlett,Lower Bartlett Water,1.60,no,2026-12-10
+2026,Bartlett,North Conway Water,1.61,yes,2026-12-10
+2026,Belmont,Sunray Shores Water,0.00,no,2026-11-17
+2026,Bethlehem,Bethlehem Village,0.51,no,2026-12-01
+2026,Boscawen,Penacook-Boscawen Water,0.00,no,2026-10-22
+2026,Bradford,Lake Todd Village,0.28,yes,2026-10-28
+2026,Bridgewater,Bridgewater-Hebron,0.33,yes,2026-12-07
+2026,Campton,Campton Village,0.22,no,2026-11-19
+2026,Campton,Waterville Estates,7.01,yes,2026-11-19
+2026,Center Harbor,Bay District,0.00,yes,2026-11-13
+2026,Colebrook,Colebrook Village Fire,0.93,no,2026-11-06
+2026,Conway,Center Conway Fire,0.96,no,2026-12-15
+2026,Conway,Fire Assessment,1.02,yes,2026-12-15
+2026,Conway,Kearsarge Lighting,0.28,yes,2026-12-15
+2026,Conway,North Conway Water,1.63,yes,2026-12-15
+2026,Enfield,Eastman Village,1.95,yes,2026-11-10
+2026,Epsom,Epsom Village,0.00,no,2026-11-24
+2026,Fitzwilliam,Fitzwilliam Water,0.00,no,2026-11-19
+2026,Freedom,Freedom Village Water,0.00,no,2026-11-03
+2026,Gilford,Gunstock Acres,0.68,no,2026-11-23
+2026,Gilmanton,Sawyer Lake,1.34,no,2026-11-19
+2026,Goffstown,Goffstown Village,0.00,no,2026-11-04
+2026,Goffstown,Grasmere Village Water,0.00,no,2026-11-04
+2026,Grantham,Eastman Village,2.34,yes,2026-11-06
+2026,Hampton,Hampton Beach Village - EXEMPT (2000 & 3000),0.07,no,2026-11-03
+2026,Hampton,Hampton Beach Village (2000),0.50,no,2026-11-03
+2026,Hanover,Fire District #1,1.16,yes,2026-12-04
+2026,Hanover,Fire District #2,1.11,yes,2026-12-04
+2026,Hanover,Fire District #3,0.56,yes,2026-12-04
+2026,Haverhill,Haverhill Corner,0.89,no,2026-11-25
+2026,Haverhill,Mountain Lakes,3.02,no,2026-11-25
+2026,Haverhill,North Haverhill Water & Light,0.75,no,2026-11-25
+2026,Haverhill,Woodsville Fire,2.65,no,2026-11-25
+2026,Hebron,Bridgewater-Hebron,0.28,yes,2026-12-09
+2026,Hillsborough,Emerald Lake Village,2.38,no,2026-11-24
+2026,Hooksett,Central Hooksett Water,0.00,no,2026-12-01
+2026,Hooksett,Hooksett Village Water,0.00,no,2026-12-01
+2026,Hopkinton,Contoocook Village,1.56,no,2026-12-08
+2026,Hopkinton,Hopkinton Village,0.31,no,2026-12-08
+2026,Jackson,Jackson Water,2.32,no,2026-12-02
+2026,Loudon,Hardy Road Village,1.27,no,2026-12-02
+2026,Madison,Eidelweiss Village,3.64,no,2026-12-09
+2026,Meredith,Maple Ridge Road Village,0.00,no,2026-11-24
+2026,Merrimack,Fire Protection Area,0.23,yes,2026-11-03
+2026,Merrimack,Merrimack Village,0.00,no,2026-11-03
+2026,Middleton,Sunrise Lake Village,0.10,no,2026-12-15
+2026,Milton,Milton Water,0.00,no,2026-12-03
+2026,Moultonborough,Bay District,0.00,yes,2026-11-09
+2026,Nelson,Granite Lake Village,0.58,yes,2026-11-06
+2026,New Durham,Copple Crown Village,3.71,no,2026-12-23
+2026,New Hampton,New Hampton Village,0.00,no,2026-12-18
+2026,New London,New London-Springfield,1.55,yes,2026-11-10
+2026,Newbury,Lake Todd Village,0.30,yes,2026-10-28
+2026,Newfields,Newfields Sewer,0.00,no,2026-11-24
+2026,North Hampton,Little Boar's Head,0.11,no,2026-11-10
+2026,Northfield,Highlands,0.00,no,2026-11-05
+2026,Northfield,Northfield Sewer,0.00,no,2026-11-05
+2026,Northfield,Tilton Northfield Water,0.00,yes,2026-11-05
+2026,Northfield,Tilton-Northfield Fire,2.40,yes,2026-11-05
+2026,Northwood,Gulf Village District,0.75,no,2026-12-15
+2026,Northwood,Northwood Cove,0.70,no,2026-12-15
+2026,Northwood,Northwood Ridge Water,0.00,no,2026-12-15
+2026,Orford,Orford Village,0.00,no,2026-11-04
+2026,Ossipee,Center Ossipee Fire,1.61,no,2026-12-24
+2026,Ossipee,Ossipee Corner Light,1.33,no,2026-12-24
+2026,Ossipee,West Ossipee Fire,1.73,no,2026-12-24
+2026,Plainfield,Meriden Village Water,0.00,no,2026-10-29
+2026,Plymouth,Plymouth Water & Sewer,0.00,no,2026-12-03
+2026,Rollinsford,Rollinsford Water & Sewer,0.00,no,2026-11-10
+2026,Rye,Jenness Beach,0.17,no,2026-11-24
+2026,Rye,Rye Beach Village,0.32,no,2026-11-24
+2026,Rye,Rye Water District,0.55,no,2026-11-24
+2026,Springfield,Eastman Village,1.59,yes,2026-11-10
+2026,Springfield,New London-Springfield,1.19,yes,2026-11-10
+2026,Stewartstown,West Stewartstown Water,0.00,no,2026-11-10
+2026,Stoddard,Aten Road Village,1.69,no,2026-12-23
+2026,Stoddard,Granite Lake Village,0.89,yes,2026-12-23
+2026,Swanzey,North Swanzey Water & Fire,0.57,no,2026-11-13
+2026,Thornton,Waterville Estates,6.74,yes,2026-10-30
+2026,Tilton,Lochmere Village,0.00,no,2026-11-13
+2026,Tilton,Tilton Northfield Water,0.00,yes,2026-11-13
+2026,Tilton,Tilton-Northfield Fire,2.05,yes,2026-11-13
+2026,Tuftonboro,Lower Beech Pond,0.04,yes,2026-12-07
+2026,Wakefield,Sanbornville Precinct,0.00,no,2026-11-04
+2026,Walpole,North Walpole Village,3.47,no,2026-12-18
+2026,Walpole,Walpole Fire,0.79,no,2026-12-18
+2026,Warner,Warner Village Water,1.65,no,2026-11-06
+2026,Warren,South Main Street Water,0.00,no,2026-11-19
+2026,Washington,Ashuelot Pond Dam,0.52,no,2026-11-24
+2026,Washington,Highland Haven,0.33,no,2026-11-24
+2026,Webster,Pillsbury Lake,1.10,no,2026-11-05
+2026,Windham,Breezy Gale,1.05,no,2026-10-28
+2026,Windham,Cobbetts Pond Village,0.00,no,2026-10-28
+2026,Windham,Moeckel Pond Village,0.34,no,2026-10-28
+2026,Wolfeboro,Lower Beech Pond,0.04,yes,2026-12-07
