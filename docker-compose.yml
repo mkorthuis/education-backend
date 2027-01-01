@@ -58,7 +58,8 @@ services:
     environment:
       - POSTGRES_SERVER=db
     healthcheck:
-      test: ["CMD", "curl", "-f", "https://localhost:8000/api/v1/utils/health-check/"]
+      # -k: the local certificate is self-signed
+      test: ["CMD", "curl", "-fk", "https://localhost:8000/api/v1/util/health-check"]
       interval: 10s
       timeout: 5s
       retries: 5
